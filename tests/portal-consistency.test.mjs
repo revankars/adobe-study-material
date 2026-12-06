@@ -184,7 +184,7 @@ test("AJO Developer dashboard displays the official prep guide and practice test
   assert.match(html, /href="https:\/\/certification\.adobe\.com\/courses\/1029"[^>]*>✏️ Practice Test/);
 });
 
-test("updated Real-Time CDP track retains legacy content with a visible notice", () => {
+test("updated Real-Time CDP track retains its content without the preparation notice", () => {
   const certs = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
   const cert = certs.find((item) => item.id === "ad0-e605");
   const exam = JSON.parse(readFileSync(new URL("../data/ad0-e605/exam.json", import.meta.url)));
@@ -204,7 +204,11 @@ test("updated Real-Time CDP track retains legacy content with a visible notice",
     renderQuickRevisionSelection([cert], { [cert.id]: revision }),
     renderQuickRevisionSummary(cert, revision),
   ];
-  pages.forEach((page) => assert.ok(page.includes(escapeHtml(cert.contentNotice))));
+  assert.equal(cert.contentNotice, undefined);
+  const notice = /inherited from the earlier AD0-E605 track/i;
+  pages.forEach((page) => assert.doesNotMatch(page, notice));
+  const guide = readFileSync(new URL("../Complete_Study_Guide_AD0-E615.html", import.meta.url), "utf8");
+  assert.doesNotMatch(guide, notice);
   for (const url of ["https://certification.adobe.com/certification/developer-expert2/1348",
     "https://certification.adobe.com/courses/1354", "https://certification.adobe.com/courses/1349"]) {
     assert.ok(pages[0].includes(url));

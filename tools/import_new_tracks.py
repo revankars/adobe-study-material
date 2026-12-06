@@ -34,13 +34,6 @@ def write_guide(src_name, out_name):
     soup = BeautifulSoup((SRC / src_name).read_text(encoding="utf8"), "html.parser")
     ensure_heading_ids(soup)
     soup.head.append(soup.new_tag("link", rel="stylesheet", href="assets/css/guide-theme.css"))
-    if out_name == "Complete_Study_Guide_AD0-E615.html":
-        notice = soup.new_tag("div", attrs={"class": "callout warn"})
-        heading = soup.new_tag("b")
-        heading.string = "AD0-E615 preparation:"
-        notice.append(heading)
-        notice.append(" This Architect guide was inherited from the earlier AD0-E605 track and has not been verified against the AD0-E615 exam. Use Adobe's current exam guide and practice test to check coverage.")
-        soup.main.insert(0, notice)
     (ROOT / out_name).write_text(str(soup), encoding="utf8")
     return soup
 

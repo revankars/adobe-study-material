@@ -806,7 +806,6 @@
     "name": "Adobe Real-Time CDP Developer Expert",
     "code": "AD0-E615",
     "description": "Real-Time CDP developer track: data modeling, identity, segmentation, governance, ingestion and activation.",
-    "contentNotice": "The guide and practice questions are inherited from the earlier AD0-E605 track and have not been verified against AD0-E615. The supplied guide is titled Architect. Use the current Adobe exam resources to check coverage.",
     "contentAvailable": true,
     "examFile": "data/ad0-e605/exam.json",
     "chaptersFile": "data/ad0-e605/chapters.json",
