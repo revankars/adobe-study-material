@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AJO B2B Practice Test (from PDF): 50 Questions</title>
+<style>
+:root{--bg:#fafaf8;--fg:#1f2328;--muted:#59636e;--line:#d8dce0;--accent:#b4232a;--card:#fff;--soft:#f1f2f0;--ok:#1a7f37;--okbg:#e6f4ea;--bad:#cf222e;--badbg:#fdecea;--sel:#fff1f1;--warn:#fff4e5;--warnline:#e8a33d}
+@media (prefers-color-scheme:dark){:root{--bg:#16181a;--fg:#e6e8ea;--muted:#9aa4ad;--line:#33383d;--accent:#ff6b72;--card:#1d2023;--soft:#23272b;--ok:#56d364;--okbg:#14301c;--bad:#ff7b72;--badbg:#3a1b1b;--sel:#2e1f20;--warn:#2b2417;--warnline:#c58a2c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Georgia,'Times New Roman',serif}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+h1{font-size:1.8rem;line-height:1.2;margin:0 0 6px}
+.sub{color:var(--muted);font:14px system-ui,sans-serif;margin:0 0 18px}
+header{border-bottom:3px solid var(--accent);margin-bottom:16px}
+.note{background:var(--soft);border-left:4px solid var(--accent);padding:10px 14px;border-radius:4px;font:14px/1.5 system-ui,sans-serif;margin:14px 0}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line);font:14px system-ui,sans-serif;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.prog{flex:1;min-width:120px;height:8px;background:var(--soft);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
+.mode{display:flex;gap:6px;align-items:center;font:14px system-ui,sans-serif;margin:12px 0}
+.mode label{padding:6px 12px;border:1px solid var(--line);border-radius:99px;cursor:pointer}
+.mode input{display:none}
+.mode input:checked+span{font-weight:700;color:var(--accent)}
+.mode label:has(input:checked){border-color:var(--accent);background:var(--sel)}
+h2.dom{font:600 1.1rem system-ui,sans-serif;color:var(--accent);margin:34px 0 8px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0}
+.q h3{margin:0 0 6px;font:600 .8rem system-ui,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.q h3 em{color:var(--accent);font-style:normal}
+.q p{margin:0 0 6px;white-space:pre-line}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid var(--line);border-radius:8px;margin:6px 0;cursor:pointer;font:15px/1.45 system-ui,sans-serif}
+.opt:hover{border-color:var(--accent)}
+.opt input{margin-top:3px}
+.opt.sel{background:var(--sel);border-color:var(--accent)}
+.locked .opt{cursor:default}
+.locked .opt:hover{border-color:var(--line)}
+.opt.right{background:var(--okbg);border-color:var(--ok)}
+.opt.wrong{background:var(--badbg);border-color:var(--bad)}
+.fb{margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--soft);font:14px/1.5 system-ui,sans-serif;display:none}
+.locked .fb{display:block}
+.fb .ok{color:var(--ok);font-weight:700}.fb .no{color:var(--bad);font-weight:700}
+.flag{margin-top:8px;padding:8px 12px;border-left:4px solid var(--warnline);background:var(--warn);border-radius:4px;font:13px/1.5 system-ui,sans-serif}
+button{font:600 15px system-ui,sans-serif;padding:10px 18px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}
+button.alt{background:transparent;color:var(--accent)}
+button.sm{padding:6px 12px;font-size:13px;margin-top:8px}
+button:disabled{opacity:.5;cursor:not-allowed}
+.actions{display:flex;gap:10px;margin:26px 0;flex-wrap:wrap}
+#report{display:none;border:2px solid var(--accent);border-radius:12px;padding:20px;background:var(--card);margin:26px 0}
+.big{font:700 2.6rem system-ui,sans-serif;margin:4px 0}
+.pass{color:var(--ok)}.fail{color:var(--bad)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;margin:12px 0}
+table{border-collapse:collapse;width:100%;font:14px/1.45 system-ui,sans-serif}
+th,td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--soft)}tr:last-child td{border-bottom:0}
+.meter{height:10px;background:var(--soft);border-radius:99px;overflow:hidden;min-width:90px}
+.meter i{display:block;height:100%;background:var(--accent)}
+.hide-check .chk{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>AJO B2B Edition Practice Test</h1>
+<p class="sub">50 questions converted from your PDF screenshots &middot; Business Practitioner Professional</p>
+</header>
+
+<div class="note"><b>How the answers were taken from the PDF.</b> Where a screenshot showed a Correct Response column, that is the answer key used. Where it showed only your response with a score of 100%, your selected answer is treated as correct. The PDF had no explanations, so none are invented here. Domain labels in the results report are my grouping by topic, not labels from the PDF. The real exam passes at 31 of 50 scored questions.</div>
+
+<div class="mode"><b>Mode:</b>
+<label><input type="radio" name="mode" value="exam" checked><span>Exam (answers after submit)</span></label>
+<label><input type="radio" name="mode" value="study"><span>Study (check each answer)</span></label>
+</div>
+
+<div class="bar"><span id="count">0 / 50 answered</span><div class="prog"><i id="pbar"></i></div><span id="timer">00:00</span></div>
+
+<div id="exam" class="hide-check"></div>
+
+<div class="actions">
+<button id="submit" disabled>Submit test</button>
+<button id="reset" class="alt">Reset</button>
+</div>
+<section id="report"></section>
+</div>
+
+<script>
+const DOMAINS=["Segmentation and Buying Group Creation","Journey Construction","Asset Management","Analytics and Intelligent Dashboards","Administration"];
+// [domain, question, options, correctIndices, optionalFlag]
+const Q=[
+[0,`A User is preparing to launch an account-based journey and wants entry to rely on a prebuilt, rules-based set of companies from an upstream data source, rather than recreating membership in a separately maintained named collection.\n\nWhich configuration meets this requirement?`,[`A published static account list generated from the current qualified set.`,`A manually maintained named-account list built for this initiative.`,`An account audience created in Adobe Experience Platform.`],[2]],
+[0,`A marketer needs to identify technical evaluators, but job title alone is not a reliable signal. The goal is to use a combination of persona-related profile details and offer-specific interest indicators.\n\nHow should the practitioner design the role template?`,[`Build the role template with person attributes defining decision makers and offer interest defining influencers.`,`Build the role using combined conditions from person attributes and offer-related criteria.`,`Build the role template with "or" logic for both person attributes and offer interest.`],[1]],
+[0,`A user at a company is preparing to create buying groups in Adobe Journey Optimizer B2B Edition for a new enterprise data platform product. The user has already defined an account audience in Adobe Experience Platform. The next step is to create a solution interest that represents the enterprise data platform product. The user navigates to the Buying Groups section and selects the Solution Interest tab.\n\nWhich component would the manager have in place before creating the solution interest?`,[`A live published roles template that defines the buying group roles to associate with the solution interest.`,`A draft account journey with at least one Send email action node configured for the target account audience.`,`An active buying group creation job linked to the account audience selected in Adobe Experience Platform.`],[0]],
+[0,`A marketer receives a leadership-approved roster of organizations that must be omitted from nurture activity for one quarter. The set is predetermined and should not change during the test window.\n\nWhat should the practitioner create?`,[`Create a published static account list from the approved roster.`,`Create a dynamic account audience from matching firmographic rules.`,`Create a journey entry condition from matched company-name values.`],[0]],
+[0,`A team needs one stakeholder design for a net-new enterprise motion and a different one for a smaller expansion motion. The current solution interest already depends on the existing live design, and the team does not want to disrupt active buying groups.\n\nWhat should the practitioner do?`,[`Edit the existing live role template and associate it with the expansion motion.`,`Duplicate the existing solution interest and associate it with the existing live role template.`,`Publish a second role template and associate it with a new solution interest for the expansion motion.`],[2]],
+[0,`A Marketing Operations Manager supports several business units that want different ways to represent progress from early qualification through final outcome, all within the same AJO B2B deployment.\n\nWhat should the manager understand before setting this up?`,[`That each business unit can use its own framework when it is tied to a different solution interest.`,`That several frameworks can coexist, but only one can remain live at a time.`,`That all business units must use one common framework across the deployment.`],[2]],
+[0,`A practitioner finishes configuring buyer-role logic for a new offering. When a teammate tries to attach that configuration to the downstream selling object, the configuration is not shown as an eligible choice. Review confirms the logic itself was built correctly.\n\nWhat should the practitioner do?`,[`Update the configuration to include the required scoring and ordering settings.`,`Move the configuration from draft status to live status.`,`Rebuild the configuration with the correct ordering sequence.`],[1]],
+[0,`A Marketing Operations Manager is preparing to generate Buying Groups in Adobe Journey Optimizer B2B Edition.\n\nWhen paired with the solution interest, which source should the manager use to initiate Buying Group generation?`,[`An Account List.`,`A Static List of contacts that includes the parent account field.`,`A Smart List of contacts that includes the parent account field.`,`An Account Audience.`],[3]],
+[0,`A company wants one buying-group setup for its core analytics offering and a different setup for its data-governance offering because the required stakeholder patterns differ.\n\nHow should the practitioner model this in AJO-B2B?`,[`Create one solution interest so both offerings can be paired with the same live role template.`,`Create separate role templates so the same solution interest can be paired with either live role template as needed.`,`Create separate solution interests so each offering can be paired with its own appropriate live role template.`],[2]],
+[0,`A Marketing Operations Manager is building a Buying Group model in Adobe Journey Optimizer B2B Edition. They need a single stage from which a buying group can advance to one of several different next stages, depending on which account activity occurs first.\n\nHow should the Marketing Operations Manager model this branching?`,[`Add a Split Paths node within the stage to route the buying group based on the triggering activity.`,`Create a parallel Buying Group model for each path and link them through a shared Solution Interest.`,`Configure multiple transition rules on the stage, each with its own conditions and target next stage.`],[2]],
+[0,`A User creates an account audience for high-value healthcare companies. Several expected accounts meet the revenue and industry criteria, but they do not move into activation. Review shows that a required standard account attribute used in downstream processing is blank on those records.\n\nWhat should the User add before using this audience operationally?`,[`A rule that includes only accounts with the required standard account field populated.`,`A static account list that includes accounts regardless of missing standard attribute values.`,`A wait step that allows incomplete account records more time to qualify.`],[0]],
+[0,`A Marketing Operations Manager starts the workflow that assembles decision teams for a newly targeted offering. Before launching it, the manager assumes the label for each output can be typed in manually.\n\nWhat should the manager expect instead?`,[`The label is taken directly from the target company record in Adobe Real-Time CDP B2B Edition.`,`The label is inherited from the live role template associated with the selected offering.`,`The label is generated in a read-only format based on the selected offering and target company.`],[2]],
+[0,`A company is launching a new product line and wants to standardize buying-group setup quickly. The default role set does not cover one needed responsibility, and the team wants people with the job title Security Operations to be assigned automatically without creating manual work each time a new related offering is added.\n\nWhich approach meets those requirements?`,[`Reuse the closest default role, adjust its weighting, and assign members manually when needed.`,`Create a separate role outside the template and maintain assignments independently for each offering.`,`Create a custom role, add it to the roles template, and define auto-assignment by job title.`],[2]],
+[0,`A regional campaign owner receives an approved spreadsheet of strategic companies for a six-week pilot. The population must remain exactly as approved and must not expand when other records later match similar firmographic traits.\n\nWhat would the practitioner create?`,[`A published static account list created from the leadership-provided roster.`,`A dynamic account audience built from matching firmographic criteria.`,`A rule-based account audience configured for industry and company-size criteria.`],[0]],
+[0,`A user is configuring buying group creation for a new solution interest in Adobe Journey Optimizer B2B Edition and wants to ensure that the resulting buying groups are aligned with Sales expectations.\n\nWhich two checks should the user perform before running the buying group creation job? (Choose two.)`,[`The dashboard filters and widgets match Sales reporting views.`,`The naming conventions match Sales' pipeline terminology.`,`The completeness thresholds align with Marketing Operations scoring guidelines.`,`The roles template matches Sales' agreed-upon personas for the solution.`,`The account audience aligns with Sales' coverage model.`],[3,4]],
+
+[1,`A practitioner wants a company to continue down a fallback route when no qualifying activity occurs within a defined period.\n\nWhich configuration should the practitioner use?`,[`Set a timeout on the Listen for an event node.`,`Set a timeout on the Take an action node.`,`Set a timeout on the Add to account list action.`],[0]],
+[1,`A marketer has already published an account journey. The journey routes audiences through a split path that sends various different emails to different types of accounts. After launch, feedback comes back from the sales team: There should be branching logic that further isolates target account messaging. The practitioner now needs to determine the proper next step, taking into account the limitations of making structural changes to a journey that is already live.\n\nWhat should the practitioner do next?`,[`Duplicate the live journey and make the required changes in the duplicate draft.`,`Edit the live journey and publish the updated branching logic immediately.`,`Pause the live journey and add the required branching logic before resuming it.`],[0]],
+[1,`A marketer wants a journey branch to pause until an interesting moment is registered and continue only when that activity is detected.\n\nWhich configuration should the practitioner use for that trigger?`,[`A Listen for an event node with the account event.`,`A Take an Action node with the account event.`,`A Listen for an event node with the person event.`],[0]],
+[1,`A marketer wants people from the same company to follow different engagement experiences based on role type, then continue within a shared company context.\n\nWhat should the practitioner use?`,[`Add a Take an Action node configured to route people by role type.`,`Add a Wait node configured to group people by role type before continuing.`,`Add a Split Paths node configured to branch by people.`],[2]],
+[1,`Within one company branch of a journey, the marketer needs another downstream decision based on additional company-level conditions.\n\nWhat should the practitioner do?`,[`Add a Take an Action node.`,`Apply an updated account entry condition.`,`Add another Split by Accounts node.`],[2]],
+[1,`A team wants a company to advance when the completeness score changes for a specific offering focus.\n\nWhat should the practitioner configure?`,[`A Listen for an event node without a solution interest.`,`A Take an action node with the relevant solution interest.`,`A Listen for an event node with the relevant solution interest.`],[2]],
+[1,`A journey author tries to remove a split node while later nodes are still attached to its branches.\n\nWhat must the practitioner do first?`,[`Pause the journey and save the draft before deleting the split node.`,`Delete the downstream nodes in each branch before deleting the split node.`,`Disable the split conditions in each branch before deleting the split node.`],[1]],
+[1,`A company's lifecycle marketing team is configuring an account journey for onboarding communications. The marketing team agrees that accounts should not be eligible to re-enter the journey until after they have completed the entire journey experience. Their concern is that accounts will begin the journey again, even if they are still in-progress within the journey.\n\nWhich re-entry timing setting should the practitioner choose?`,[`Build a new journey that kicks off after this journey has ended.`,`Select the option for Wait from end of journey.`,`Calculate the date that the journey will end, and manually enter that date.`],[1]],
+[1,`An account audience includes the following criteria:\n– Industry equals "Financial Services".\n– Annual revenue exceeds $50 million.\n– Account has a matched buying group for the "Cybersecurity Platform" solution interest.\n\nUpon publishing the journey, accounts are entering as expected. Two weeks later, the company acquires a new batch of accounts with no duplicates. These new accounts meet all three audience criteria. However, the new accounts are not entering the journey.\n\nWhat is preventing the new accounts from entering the journey?`,[`The journey uses an Entry qualifier that limits each account to a single entry of the journey.`,`The journey uses a Schedule qualifier that restricts account entry to a specific date and time.`,`The account audience is configured with streaming segmentations not enabled for profile.`],[1]],
+[1,`A marketer is designing an account-based workflow that must send communications, wait for responses, branch accounts based on engagement, and reunite paths before continuing.\n\nWhat should the practitioner use to support these requirements?`,[`Data management features such as score updates, field changes, task creation, approval steps, and account enrichment.`,`Orchestration nodes such as actions, event listeners, path splits, waits, and path merges.`,`Qualification tools such as audience rules, profile filters, account criteria, segment definitions, and scoring thresholds.`],[1]],
+[1,`A practitioner is reviewing the inventory and needs to identify which entries can still be modified.\n\nWhich column provides that information?`,[`The Published on column.`,`The Journey status column.`,`The Last update column.`],[1]],
+[1,`A user is designing a complex account journey that includes multiple Split Paths by accounts nodes, nested Split Paths by people nodes, email actions, SMS actions, wait nodes, and listener events. The user adds a Split Paths by people node within an existing people-level split path to create a more granular segmentation of Decision-Makers and Influencers based on their individual activity history.\n\nWhen the user attempts to save the journey, the system returns an error and does not allow the configuration to proceed.\n\nWhich guardrail is preventing the user from saving this journey configuration?`,[`Split Paths by people nodes cannot be combined with email and SMS actions within the same journey branch.`,`Split Paths by people nodes cannot be nested within an existing people-level split path.`,`Split Paths by people nodes cannot include more than two condition paths within a single node.`],[1]],
+[1,`A user is designing a long-running Adobe Journey Optimizer B2B Edition account journey for a curated set of strategic accounts. Requirements are:\n--Marketing must be able to manually add or remove accounts over time without republishing the journey.\n--The setup should avoid using the limited pool of Adobe Real-Time CDP account audiences.\n\nWhich configuration best meets these requirements?`,[`A static or dynamic Account List.`,`An account audience.`,`A person audience.`],[0]],
+[1,`A practitioner is alerted by marketing operations, legal, and sales leadership that a live journey must be shut down immediately. The business wants to ensure that no further activity occurs at all, including for companies that are already inside the journey and currently waiting at downstream nodes. The team needs to stop both new entries and any continued progression for accounts already in flight.\n\nWhat should the practitioner do next?`,[`Stop new entries to the journey.`,`Abort the journey.`,`Pause the journey.`],[1]],
+[1,`A user at a company is creating an account journey in Adobe Journey Optimizer B2B Edition to re-engage dormant buying groups for Product A. The journey targets an account audience of mid-market accounts that have not engaged with marketing content in the past 90 days. The user designs the following journey flow:\n1. Account audience node — Selects the mid-market dormant accounts audience.\n2. Send email action — Delivers a re-engagement email featuring new Product A capabilities.\n\nThe user attempts to publish the journey but receives a validation error indicating that the journey cannot be published. The user confirms that all email content assets are authored and approved, the account audience is active in Adobe Experience Platform, and the solution interest and roles template are correctly configured.\n\nWhat would the user do to resolve the validation error and successfully publish the journey?`,[`Set a Listen for an event node and a Wait node set to 14 days.`,`Set the End date for the journey in the Journey settings dialog.`,`Set a second Account audience node after the send email action node.`],[1]],
+
+[2,`An outside agency delivers a completed email package with source code and visual assets for an upcoming launch. The marketing team wants to preserve the existing build as much as possible, make only light edits before approval, and avoid spending time reconstructing the layout from scratch in another format.\n\nWhich starting approach aligns with all of those requirements?`,[`Use the generative authoring tool to recreate the design from a description of the agency-delivered assets.`,`Import the agency-delivered assets into the email designer by using the available file-based upload method.`,`Select an existing template and copy the agency-delivered content into the template structure.`],[1]],
+[2,`A team wants a single email to show one hero treatment to recipients linked to manufacturing accounts and another hero treatment to all other recipients.\n\nWhat should the practitioner configure?`,[`Create two separate email assets and use audience targeting so each recipient sees the correct hero section.`,`Enable conditional content on the component and define rule-based variants for the different recipient conditions.`,`Insert account-based personalization tokens in the hero section and rely on fallback text for non-manufacturing recipients.`],[1]],
+[2,`A marketer has prepared an email and wants to confirm that the subject line, message text, and mandatory fields display as expected before the journey is published.\n\nWhat should the practitioner use?`,[`Use the personalization editor to verify the output in each field before the required email fields are defined.`,`Use Litmus rendering tests to verify the output across devices after the email is approved for delivery.`,`Use Simulate content to verify the output with a selected profile after the required email fields are defined.`],[2]],
+[2,`A marketer is building an account journey in Adobe Journey Optimizer B2B Edition. The marketer wants to send an SMS message to specific buying group members when the account's buying group reaches a defined stage.\n\nAfter configuring the correct targeting, which approach should the marketer use to send the SMS message?`,[`Send the message with a people-level action.`,`Wait for a mobile engagement signal.`,`Route the audience through a people split.`],[0]],
+[2,`A marketer wants to add an SMS touchpoint to an account journey, and the message must be delivered at the individual recipient level rather than only at the company level.\n\nWhich configuration should the practitioner use?`,[`A Take an action node targeted to People.`,`A Listen for an event node configured for SMS activity.`,`A Split by People node configured for recipient selection.`],[0]],
+[2,`A performance marketing team has several email variations available in GenStudio and wants to bring one into AJO B2B for journey use. After transfer, the team wants the broadest ability to modify the email in the designer.\n\nWhich source experience should the practitioner choose?`,[`Prefer a GenStudio experience based on a custom-built layout with no template dependency.`,`Prefer a GenStudio experience based on any published asset, regardless of how it was originally authored.`,`Prefer a GenStudio experience based on a Journey Optimizer B2B Edition or Marketo Engage template.`],[2]],
+
+[3,`A marketer notices a role-coverage gap and wants to see the individual people associated with a specific role and offering-focus intersection.\n\nWhat should the practitioner click?`,[`Click on the Engagement Dashboard and Engagement by Buying Group.`,`Click the relevant cell in the Contact coverage section of the Intelligent Dashboard.`,`Click the Buying Group Overview to see which roles are missing.`],[1]],
+[3,`A marketer wants to determine whether recent marketing activity is associated with newly added buying-group members by role.\n\nWhich dashboard should the practitioner use?`,[`Use the Buying Group Dashboard and review Buying group completeness by stage.`,`Use the Intelligent Dashboard and review Contact coverage by role.`,`Use the Role Insights Dashboard and review Role acquisition over time.`],[2]],
+[3,`A journey is live, and a marketer notices that the activity timing they expect does not align with the volumes shown on the map.\n\nHow should the practitioner interpret the map?`,[`Treat the map as a real-time flow view, so totals update continuously while a company remains inside a node.`,`Treat the map as a post-completion view, so totals update after a company finishes the current node.`,`Treat the map as an entry-time view, so totals update as soon as a company reaches a node.`],[1],`This is the answer shown in your PDF. It appears to conflict with Section 4 of the study guide I wrote, which said the map shows live counts for live journeys. Check Adobe's journey map documentation before relying on either.`],
+[3,`A marketer reviews a low-volume event-driven step in a journey and wants to determine whether the issue is most likely within that step's own setup before investigating audience scope or broader reporting.\n\nWhat should the practitioner inspect first?`,[`Inspect the step configuration to review the selected trigger, the applied conditions, and the fallback timing behavior.`,`Inspect the Journey Overview data to review when companies most recently moved through that part of the journey.`,`Inspect the journey audience to review whether the expected companies are eligible to enter the journey.`],[0]],
+[3,`A practitioner wants a single comparative indicator for evaluating buying groups across different levels of recorded activity.\n\nWhat should the practitioner rely on?`,[`Rely on the total response volume, which is reported as an unweighted count of tracked interactions.`,`Rely on the most recent activity date, which is reported as the primary indicator of comparative activity.`,`Rely on the buying-group score, which is reported on a 0-100 scale.`],[2]],
+[3,`A journey owner sees much less downstream volume than expected after one company-level decision point and wants to determine whether the routing logic itself is limiting flow before changing later steps.\n\nWhat should the practitioner review first?`,[`Review the totals for each outcome from that decision point to see how many companies met each condition.`,`Review the totals for the later action nodes in the lower-volume outcome to see where companies were processed.`,`Review the account audience definition used at entry to see which companies were allowed into the journey.`],[0]],
+[3,`A marketer wants to review how buying groups are distributed by offering focus and then inspect the underlying records behind one visualization.\n\nWhich dashboard should the practitioner use?`,[`Open the Buying Groups Overview Dashboard and select Drill Through from the distribution visualization.`,`Open the Intelligent Dashboard and review the surging-account summary for the segment.`,`Open the Buying Group Dashboard and export the role-coverage data for offline analysis.`],[0]],
+
+[4,`A marketer adds a newly defined source signal to a journey, but the listening step never reacts. Before reviewing the node criteria, the practitioner wants to confirm that this source can be used in the environment at all.\n\nWhat should the practitioner verify first?`,[`Verify that the event definition and required condition fields were enabled through administrative setup.`,`Verify that the incoming records contain values for the fields referenced by the node conditions.`,`Verify that the node conditions use the intended fields, operators, and values.`],[0]],
+[4,`Which permission is required to create, update, and delete B2B web channel configurations?`,[`Manage Messages Presets`,`View Messages Presets`,`Manage Messages General settings`],[0]],
+[4,`A user is working with Sales leadership to improve prioritization of buying groups that show meaningful buying intent. They want to update the active engagement score weighting model so that higher-value engagement activities influence the buying group engagement score more than low-value activities.\n\nWhere would the user navigate to view and manage engagement score weighting models (active, draft, archived) in Adobe Journey Optimizer B2B Edition?`,[`Open Administration > Buying Groups and choose Stages models`,`Open Accounts > Buying Groups and choose Create buying groups`,`Navigate to Administration > Configurations and select Engagement score weighting`],[2]],
+[4,`In Adobe Journey Optimizer B2B Edition, when shared communication limits are enabled, the global rule set can be shared with which connected Adobe product?`,[`Marketo Engage`,`Adobe Journey Optimizer B2C`,`Adobe Real-Time CDP B2B Edition`],[0]],
+[4,`Which person-level attribute must be designated and populated for email-based functionality in the default AJO-B2B field mapping?`,[`The email opt-In Field.`,`The email unsubscribed field set to False.`,`The email address field.`,`The email opt-out Field.`],[2]],
+[4,`Which system serves as the source of truth for unified B2B data in an Adobe Journey Optimizer B2B Edition environment?`,[`Adobe Experience Platform`,`Adobe Marketo Engage`,`Adobe Journey Optimizer B2B Edition`],[0]],
+[4,`Where do administrators choose which fields from a selected Experience Platform event are available in AJO-B2B?`,[`In the Schemas area under Data Management, on the event's underlying XDM schema.`,`In the Sources area under Connections, where the event's streaming connection is configured.`,`In the Events tab of the XDM Classes configuration area.`],[2]]
+];
+
+const exam=document.getElementById('exam');
+const answers=Q.map(()=>[]);
+const locked=Q.map(()=>false);
+let submitted=false,tick,start=Date.now();
+const L='ABCDE';
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+
+let html='',last=-1;
+Q.forEach((q,i)=>{
+  if(q[0]!==last){last=q[0];html+=`<h2 class="dom">${DOMAINS[q[0]]}</h2>`}
+  const multi=q[3].length>1,type=multi?'checkbox':'radio';
+  html+=`<div class="q" id="q${i}"><h3>Question ${i+1}${multi?` <em>· Choose ${q[3].length}</em>`:''}</h3><p>${esc(q[1])}</p>`;
+  q[2].forEach((o,j)=>{html+=`<label class="opt" data-o="${j}"><input type="${type}" name="q${i}" value="${j}"><span><b>${L[j]}.</b> ${esc(o)}</span></label>`});
+  html+=`<button class="alt sm chk" data-check="${i}">Check answer</button><div class="fb"></div></div>`;
+});
+exam.innerHTML=html;
+
+function update(){
+  const n=answers.filter(a=>a.length).length;
+  document.getElementById('count').textContent=n+' / '+Q.length+' answered';
+  document.getElementById('pbar').style.width=(n/Q.length*100)+'%';
+  document.getElementById('submit').disabled=submitted||n===0;
+}
+function isRight(i){const a=[...answers[i]].sort().join(),c=[...Q[i][3]].sort().join();return a===c}
+function lock(i){
+  locked[i]=true;
+  const card=document.getElementById('q'+i);
+  card.classList.add('locked');
+  card.querySelectorAll('.opt').forEach(o=>{
+    const j=+o.dataset.o;o.querySelector('input').disabled=true;
+    if(Q[i][3].includes(j))o.classList.add('right');
+    else if(answers[i].includes(j))o.classList.add('wrong');
+  });
+  const v=!answers[i].length?'<span class="no">Not answered.</span>':isRight(i)?'<span class="ok">Correct.</span>':'<span class="no">Incorrect.</span>';
+  const corr=Q[i][3].map(j=>L[j]).join(' and ');
+  let h=`${v} Correct answer: <b>${corr}</b>.`;
+  if(Q[i][4])h+=`<div class="flag">${esc(Q[i][4])}</div>`;
+  card.querySelector('.fb').innerHTML=h;
+  card.querySelector('.chk').style.display='none';
+}
+exam.addEventListener('change',e=>{
+  if(submitted||e.target.tagName!=='INPUT')return;
+  const i=+e.target.name.slice(1);if(locked[i])return;
+  answers[i]=[...document.querySelectorAll(`#q${i} input:checked`)].map(x=>+x.value);
+  document.querySelectorAll(`#q${i} .opt`).forEach(o=>o.classList.toggle('sel',answers[i].includes(+o.dataset.o)));
+  update();
+});
+exam.addEventListener('click',e=>{
+  const b=e.target.closest('[data-check]');
+  if(b&&!submitted)lock(+b.dataset.check);
+});
+document.querySelectorAll('input[name=mode]').forEach(r=>r.addEventListener('change',()=>{
+  exam.classList.toggle('hide-check',document.querySelector('input[name=mode]:checked').value==='exam');
+}));
+function fmt(ms){const s=Math.floor(ms/1000);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+tick=setInterval(()=>{document.getElementById('timer').textContent=fmt(Date.now()-start)},1000);
+
+document.getElementById('submit').onclick=()=>{
+  const un=answers.filter(a=>!a.length).length;
+  if(un&&!confirm(un+' question(s) are unanswered and will count as incorrect. Submit anyway?'))return;
+  submitted=true;clearInterval(tick);
+  const elapsed=fmt(Date.now()-start);
+  const ds=DOMAINS.map(()=>0),dt=DOMAINS.map(()=>0),miss=[];
+  let correct=0;
+  Q.forEach((q,i)=>{
+    dt[q[0]]++;
+    if(isRight(i)){correct++;ds[q[0]]++}else miss.push(i+1);
+    lock(i);
+  });
+  const pct=Math.round(correct/Q.length*100),passed=correct>=31;
+  let rows='';
+  DOMAINS.forEach((d,k)=>{const p=Math.round(ds[k]/dt[k]*100);rows+=`<tr><td>${d}</td><td>${ds[k]} / ${dt[k]}</td><td><div class="meter"><i style="width:${p}%"></i></div></td><td>${p}%</td></tr>`});
+  const weak=DOMAINS.map((d,k)=>({d,p:ds[k]/dt[k]})).sort((a,b)=>a.p-b.p).slice(0,2).filter(x=>x.p<1);
+  const rep=document.getElementById('report');
+  rep.style.display='block';
+  rep.innerHTML=`<h2 style="margin:0 0 6px">Your results</h2>
+  <div class="big ${passed?'pass':'fail'}">${correct} / ${Q.length} (${pct}%)</div>
+  <p>Time: ${elapsed}. The real exam passes at 31 of 50 (62%), so this attempt is <b class="${passed?'pass':'fail'}">${passed?'at or above':'below'}</b> that mark.</p>
+  <div class="tw"><table><tr><th>Domain (my grouping)</th><th>Score</th><th>Progress</th><th>%</th></tr>${rows}</table></div>
+  <p><b>Focus next:</b> ${weak.length?weak.map(w=>w.d).join('; ')+'.':'No weak domains. Retake in a few days to confirm.'}</p>
+  <p><b>Questions to review:</b> ${miss.length?miss.join(', '):'none'}.</p>
+  <div class="actions"><button onclick="document.getElementById('q'+${(miss[0]||1)-1}).scrollIntoView({behavior:'smooth'})">Jump to first miss</button><button class="alt" onclick="location.reload()">Retake</button></div>`;
+  document.getElementById('submit').disabled=true;
+  rep.scrollIntoView({behavior:'smooth'});
+};
+document.getElementById('reset').onclick=()=>{if(!answers.some(a=>a.length)||confirm('Clear all answers and start over?'))location.reload()};
+update();
+</script>
+</body>
+</html>

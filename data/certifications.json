@@ -18,7 +18,159 @@
     },
     "questionCount": 45,
     "studyChapters": 3,
-    "studyTopics": 33
+    "studyTopics": 33,
+    "studySections": [
+      {
+        "id": "aa-core",
+        "title": "Architect study guide by exam domain",
+        "topics": [
+          {
+            "id": "aa-core-how-to-use-this-guide",
+            "title": "How to use this guide"
+          },
+          {
+            "id": "aa-core-1-exam-overview",
+            "title": "1. Exam overview Verified"
+          },
+          {
+            "id": "aa-core-2-discovery-18",
+            "title": "2. Discovery (18%)"
+          },
+          {
+            "id": "aa-core-3-solution-design-54",
+            "title": "3. Solution design (54%)"
+          },
+          {
+            "id": "aa-core-4-report-suite-administration",
+            "title": "4. Report suite administration Verified where noted"
+          },
+          {
+            "id": "aa-core-5-segments-and-calculated-metrics",
+            "title": "5. Segments and calculated metrics General guidance, Verify unless noted"
+          },
+          {
+            "id": "aa-core-6-data-governance-and-privacy",
+            "title": "6. Data governance and privacy Verified where noted"
+          },
+          {
+            "id": "aa-core-7-data-extraction-sources-and-connectors",
+            "title": "7. Data extraction, sources, and connectors"
+          },
+          {
+            "id": "aa-core-8-experience-cloud-users-groups-and-permissions",
+            "title": "8. Experience Cloud users, groups, and permissions General guidance, Verify"
+          },
+          {
+            "id": "aa-core-9-architecture-scenarios",
+            "title": "9. Architecture scenarios"
+          },
+          {
+            "id": "aa-core-10-post-implementation-validation",
+            "title": "10. Post-implementation validation General guidance, Verify"
+          },
+          {
+            "id": "aa-core-11-quick-reference",
+            "title": "11. Quick reference"
+          }
+        ]
+      },
+      {
+        "id": "aa-deep",
+        "title": "Analytics deep-dive topics",
+        "topics": [
+          {
+            "id": "aa-deep-1-exam-strategy-and-time-management",
+            "title": "1. Exam strategy and time management"
+          },
+          {
+            "id": "aa-deep-2-data-collection-data-feed-vs-data-warehouse",
+            "title": "2. Data collection: Data Feed vs. Data Warehouse"
+          },
+          {
+            "id": "aa-deep-3-processing-and-troubleshooting-errors",
+            "title": "3. Processing and troubleshooting errors"
+          },
+          {
+            "id": "aa-deep-4-gdpr-privacy-labels-and-data-governance",
+            "title": "4. GDPR – Privacy labels and data governance"
+          },
+          {
+            "id": "aa-deep-5-metrics-metric-types-and-attribution",
+            "title": "5. Metrics, metric types, and attribution"
+          },
+          {
+            "id": "aa-deep-6-evars-props-merchandising-variables-list-variables-and-eve",
+            "title": "6. eVars, props, merchandising variables, list variables, and events"
+          },
+          {
+            "id": "aa-deep-7-duplicate-appmeasurement-js-tags",
+            "title": "7. Duplicate AppMeasurement.js tags"
+          },
+          {
+            "id": "aa-deep-8-alerts-in-adobe-analytics",
+            "title": "8. Alerts in Adobe Analytics"
+          },
+          {
+            "id": "aa-deep-9-integrating-adobe-audience-manager-with-adobe-analytics",
+            "title": "9. Integrating Adobe Audience Manager with Adobe Analytics"
+          },
+          {
+            "id": "aa-deep-10-query-string-capturing",
+            "title": "10. Query string capturing"
+          },
+          {
+            "id": "aa-deep-11-the-s-products-variable",
+            "title": "11. The s.products variable"
+          },
+          {
+            "id": "aa-deep-12-troubleshooting-scenarios-and-answers",
+            "title": "12. Troubleshooting scenarios and answers"
+          },
+          {
+            "id": "aa-deep-13-corrections-and-important-distinctions",
+            "title": "13. Corrections and important distinctions"
+          },
+          {
+            "id": "aa-deep-14-user-administration",
+            "title": "14. User administration"
+          },
+          {
+            "id": "aa-deep-15-data-layer-implementation-shopping-cart-with-cart-id",
+            "title": "15. Data layer implementation: shopping cart with cart ID"
+          },
+          {
+            "id": "aa-deep-16-practice-scenarios",
+            "title": "16. Practice scenarios"
+          },
+          {
+            "id": "aa-deep-17-quick-revision-sheet",
+            "title": "17. Quick revision sheet"
+          },
+          {
+            "id": "aa-deep-18-final-preparation-priorities",
+            "title": "18. Final preparation priorities"
+          }
+        ]
+      },
+      {
+        "id": "aa-src",
+        "title": "Sources, open items and corrections",
+        "topics": [
+          {
+            "id": "aa-src-13-sources",
+            "title": "13. Sources"
+          },
+          {
+            "id": "aa-src-14-open-items",
+            "title": "14. Open items"
+          },
+          {
+            "id": "aa-src-15-corrections-to-earlier-notes",
+            "title": "15. Corrections to earlier notes"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ad0-e408",
@@ -39,7 +191,133 @@
     },
     "questionCount": 105,
     "studyChapters": 4,
-    "studyTopics": 25
+    "studyTopics": 25,
+    "studySections": [
+      {
+        "id": "tbp-core",
+        "title": "Study guide by exam domain",
+        "topics": [
+          {
+            "id": "tbp-core-exam-overview",
+            "title": "Exam Overview"
+          },
+          {
+            "id": "tbp-core-domain-1-planning-strategy-26",
+            "title": "Domain 1: Planning & Strategy (26%)"
+          },
+          {
+            "id": "tbp-core-domain-2-configuration-executing-managing-50",
+            "title": "Domain 2: Configuration, Executing & Managing (50%)"
+          },
+          {
+            "id": "tbp-core-domain-3-analyzing-reporting-16",
+            "title": "Domain 3: Analyzing & Reporting (16%)"
+          },
+          {
+            "id": "tbp-core-domain-4-troubleshooting-8",
+            "title": "Domain 4: Troubleshooting (8%)"
+          }
+        ]
+      },
+      {
+        "id": "tbp-ref",
+        "title": "Comparisons, limits and readiness checklist",
+        "topics": [
+          {
+            "id": "tbp-ref-technical-comparisons-quick-reference",
+            "title": "Technical Comparisons & Quick Reference"
+          },
+          {
+            "id": "tbp-ref-target-limits-reference-corrected",
+            "title": "Target Limits Reference (Corrected)"
+          },
+          {
+            "id": "tbp-ref-final-exam-readiness-checklist",
+            "title": "Final Exam Readiness Checklist"
+          }
+        ]
+      },
+      {
+        "id": "tbp-qa",
+        "title": "QA and preview settings",
+        "topics": [
+          {
+            "id": "tbp-qa-critical-exam-concept-qa-preview-modes",
+            "title": "Critical Exam Concept: QA Preview Modes"
+          },
+          {
+            "id": "tbp-qa-what-is-qa-mode",
+            "title": "What is QA Mode?"
+          },
+          {
+            "id": "tbp-qa-the-3-main-qa-preview-options",
+            "title": "The 3 Main QA/Preview Options"
+          },
+          {
+            "id": "tbp-qa-how-these-work-together",
+            "title": "How These Work Together"
+          },
+          {
+            "id": "tbp-qa-how-to-access-qa-mode",
+            "title": "How to Access QA Mode"
+          },
+          {
+            "id": "tbp-qa-important-considerations",
+            "title": "Important Considerations"
+          },
+          {
+            "id": "tbp-qa-exam-question-patterns",
+            "title": "Exam Question Patterns"
+          },
+          {
+            "id": "tbp-qa-quick-reference-table",
+            "title": "Quick Reference Table"
+          },
+          {
+            "id": "tbp-qa-exam-study-focus",
+            "title": "Exam Study Focus"
+          },
+          {
+            "id": "tbp-qa-you-now-understand",
+            "title": "You Now Understand:"
+          },
+          {
+            "id": "tbp-qa-related-exam-concepts",
+            "title": "Related Exam Concepts"
+          },
+          {
+            "id": "tbp-qa-practice-question",
+            "title": "Practice Question"
+          },
+          {
+            "id": "tbp-qa-key-takeaway-for-exam",
+            "title": "Key Takeaway for Exam"
+          }
+        ]
+      },
+      {
+        "id": "tbp-res",
+        "title": "Official Adobe resources for weak areas",
+        "topics": [
+          {
+            "id": "tbp-res-critical-resources-to-read",
+            "title": "Critical Resources to Read"
+          },
+          {
+            "id": "tbp-res-quick-memorization-guide",
+            "title": "Quick Memorization Guide"
+          },
+          {
+            "id": "tbp-res-study-schedule",
+            "title": "Study Schedule"
+          },
+          {
+            "id": "tbp-res-exam-readiness-after-studying",
+            "title": "Exam Readiness After Studying"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ad0-e409",
@@ -60,11 +338,181 @@
     },
     "questionCount": 61,
     "studyChapters": 4,
-    "studyTopics": 36
+    "studyTopics": 36,
+    "studySections": [
+      {
+        "id": "tam-about",
+        "title": "About this guide and exam strategy",
+        "topics": [
+          {
+            "id": "tam-about-about-this-document",
+            "title": "About this document"
+          },
+          {
+            "id": "tam-about-exam-facts",
+            "title": "Exam facts"
+          },
+          {
+            "id": "tam-about-weighting-and-priority",
+            "title": "Weighting and priority"
+          }
+        ]
+      },
+      {
+        "id": "tam-core",
+        "title": "Condensed core concepts",
+        "topics": [
+          {
+            "id": "tam-core-1-how-to-use-this-guide",
+            "title": "1. How to use this guide"
+          },
+          {
+            "id": "tam-core-2-core-concepts-and-page-load-order",
+            "title": "2. Core concepts and page-load order"
+          },
+          {
+            "id": "tam-core-3-methods-to-get-data-into-target",
+            "title": "3. Methods to get data into Target"
+          },
+          {
+            "id": "tam-core-at-js-functions",
+            "title": "at.js functions"
+          },
+          {
+            "id": "tam-core-4-target-request-mbox-parameters-and-multi-tenant-at-propert",
+            "title": "4. Target request (mbox) parameters and multi-tenant at_property"
+          },
+          {
+            "id": "tam-core-multi-tenant",
+            "title": "Multi-tenant"
+          },
+          {
+            "id": "tam-core-at-property",
+            "title": "at_property"
+          },
+          {
+            "id": "tam-core-parameter-rules-that-affect-answers",
+            "title": "Parameter rules that affect answers"
+          },
+          {
+            "id": "tam-core-5-profile-scripts-profile-attributes-audiences-and-debugging",
+            "title": "5. Profile scripts, profile attributes, audiences and debugging"
+          },
+          {
+            "id": "tam-core-audience-sources",
+            "title": "Audience sources"
+          },
+          {
+            "id": "tam-core-6-activities-delivery-by-url-adbox-and-redirector",
+            "title": "6. Activities, delivery by URL, AdBox and redirector"
+          },
+          {
+            "id": "tam-core-activity-types",
+            "title": "Activity types"
+          },
+          {
+            "id": "tam-core-7-offers-experiences-and-vec",
+            "title": "7. Offers, experiences and VEC"
+          },
+          {
+            "id": "tam-core-implementation-types",
+            "title": "Implementation types"
+          },
+          {
+            "id": "tam-core-8-recommendations-and-entity-attributes",
+            "title": "8. Recommendations and entity attributes"
+          },
+          {
+            "id": "tam-core-where-product-data-comes-from",
+            "title": "Where product data comes from"
+          },
+          {
+            "id": "tam-core-category-recommendations",
+            "title": "Category recommendations"
+          },
+          {
+            "id": "tam-core-9-analytics-reporting-and-access",
+            "title": "9. Analytics, reporting and access"
+          },
+          {
+            "id": "tam-core-10-mobile-server-side-and-the-q1-to-q49-answer-key",
+            "title": "10. Mobile, server-side, and the Q1 to Q49 answer key"
+          },
+          {
+            "id": "tam-core-mobile-and-server-side",
+            "title": "Mobile and server-side"
+          },
+          {
+            "id": "tam-core-answer-key",
+            "title": "Answer key"
+          },
+          {
+            "id": "tam-core-11-3-day-study-plan",
+            "title": "11. 3-day study plan"
+          }
+        ]
+      },
+      {
+        "id": "tam-ch",
+        "title": "Chapters by exam domain",
+        "topics": [
+          {
+            "id": "tam-ch-chapter-1-adobe-target-fundamentals-13",
+            "title": "Chapter 1: Adobe Target Fundamentals (13%)"
+          },
+          {
+            "id": "tam-ch-chapter-2-integrating-with-adobe-target-18",
+            "title": "Chapter 2: Integrating with Adobe Target (18%)"
+          },
+          {
+            "id": "tam-ch-chapter-3-administration-and-governance-6",
+            "title": "Chapter 3: Administration and Governance (6%)"
+          },
+          {
+            "id": "tam-ch-chapter-4-supported-touchpoints-6",
+            "title": "Chapter 4: Supported Touchpoints (6%)"
+          },
+          {
+            "id": "tam-ch-chapter-5-adobe-target-recommendations-11",
+            "title": "Chapter 5: Adobe Target Recommendations (11%)"
+          },
+          {
+            "id": "tam-ch-chapter-6-architecture-design-and-implementation-18",
+            "title": "Chapter 6: Architecture, Design, and Implementation (18%)"
+          },
+          {
+            "id": "tam-ch-chapter-7-troubleshooting-28",
+            "title": "Chapter 7: Troubleshooting (28%)"
+          }
+        ]
+      },
+      {
+        "id": "tam-ref",
+        "title": "Quick reference, practice exam and checklist",
+        "topics": [
+          {
+            "id": "tam-ref-chapter-8-quick-reference-notes",
+            "title": "Chapter 8: Quick-Reference Notes"
+          },
+          {
+            "id": "tam-ref-chapter-9-independent-practice-exam",
+            "title": "Chapter 9: Independent Practice Exam"
+          },
+          {
+            "id": "tam-ref-chapter-10-final-exam-readiness-checklist",
+            "title": "Chapter 10: Final Exam-Readiness Checklist"
+          },
+          {
+            "id": "tam-ref-chapter-11-references-and-verification-list",
+            "title": "Chapter 11: References and Verification List"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ad0-e607",
-    "name": "Adobe Journey Optimizer",
+    "name": "Adobe Journey Optimizer Business Practitioner Professional",
     "code": "AD0-E607",
     "description": "Master journey optimization, offer decisioning, and content authoring in Adobe Journey Optimizer.",
     "contentAvailable": true,
@@ -81,13 +529,284 @@
     },
     "questionCount": 68,
     "studyChapters": 6,
-    "studyTopics": 58
+    "studyTopics": 58,
+    "studySections": [
+      {
+        "id": "ajo-d1",
+        "title": "Campaign and journey optimization",
+        "topics": [
+          {
+            "id": "ajo-d1-journey-types-entry-points",
+            "title": "Journey Types & Entry Points"
+          },
+          {
+            "id": "ajo-d1-journey-activities",
+            "title": "Journey Activities"
+          },
+          {
+            "id": "ajo-d1-journey-validation",
+            "title": "Journey Validation"
+          },
+          {
+            "id": "ajo-d1-journey-evaluation-metrics",
+            "title": "Journey Evaluation Metrics"
+          },
+          {
+            "id": "ajo-d1-troubleshooting-journey-issues",
+            "title": "Troubleshooting Journey Issues"
+          },
+          {
+            "id": "ajo-d1-journey-entry-points-critical-distinction",
+            "title": "Journey Entry Points (Critical Distinction)"
+          },
+          {
+            "id": "ajo-d1-journey-entry-decision-tree",
+            "title": "Journey Entry Decision Tree"
+          },
+          {
+            "id": "ajo-d1-journey-evaluation-after-running",
+            "title": "Journey Evaluation (After Running)"
+          },
+          {
+            "id": "ajo-d1-core-difference",
+            "title": "Core Difference"
+          },
+          {
+            "id": "ajo-d1-when-to-use-each",
+            "title": "When to Use Each"
+          },
+          {
+            "id": "ajo-d1-exam-scenarios",
+            "title": "Exam Scenarios"
+          },
+          {
+            "id": "ajo-d1-both-support-same-tools",
+            "title": "Both Support Same Tools"
+          }
+        ]
+      },
+      {
+        "id": "ajo-d2",
+        "title": "Offer decisioning",
+        "topics": [
+          {
+            "id": "ajo-d2-core-concepts",
+            "title": "Core Concepts"
+          },
+          {
+            "id": "ajo-d2-the-4-stages-of-offer-decisioning",
+            "title": "The 4 Stages of Offer Decisioning"
+          },
+          {
+            "id": "ajo-d2-static-vs-dynamic-offers",
+            "title": "Static vs. Dynamic Offers"
+          },
+          {
+            "id": "ajo-d2-capping-ranking-logic",
+            "title": "Capping & Ranking Logic"
+          },
+          {
+            "id": "ajo-d2-using-offer-decisioning-in-journeys",
+            "title": "Using Offer Decisioning in Journeys"
+          },
+          {
+            "id": "ajo-d2-when-to-use-offer-decisioning",
+            "title": "When to Use Offer Decisioning"
+          },
+          {
+            "id": "ajo-d2-test-profiles-simulation",
+            "title": "Test Profiles & Simulation"
+          },
+          {
+            "id": "ajo-d2-core-concepts-detailed-notes",
+            "title": "Core Concepts (detailed notes)"
+          },
+          {
+            "id": "ajo-d2-static-vs-dynamic-offers-detailed-notes",
+            "title": "Static vs. Dynamic Offers (detailed notes)"
+          },
+          {
+            "id": "ajo-d2-when-to-use-offer-decisioning-detailed-notes",
+            "title": "When to Use Offer Decisioning (detailed notes)"
+          },
+          {
+            "id": "ajo-d2-configuration-levels",
+            "title": "Configuration Levels"
+          },
+          {
+            "id": "ajo-d2-using-in-journeys",
+            "title": "Using in Journeys"
+          },
+          {
+            "id": "ajo-d2-offer-hub-vs-edge-api-developer-expert",
+            "title": "Offer Hub vs. Edge API (Developer Expert)"
+          }
+        ]
+      },
+      {
+        "id": "ajo-d3",
+        "title": "Content authoring",
+        "topics": [
+          {
+            "id": "ajo-d3-personalized-fields",
+            "title": "Personalized Fields"
+          },
+          {
+            "id": "ajo-d3-visual-fragments",
+            "title": "Visual Fragments"
+          },
+          {
+            "id": "ajo-d3-expression-fragments",
+            "title": "Expression Fragments"
+          },
+          {
+            "id": "ajo-d3-email-templates",
+            "title": "Email Templates"
+          },
+          {
+            "id": "ajo-d3-asset-essentials",
+            "title": "Asset Essentials"
+          },
+          {
+            "id": "ajo-d3-content-experiments-a-b-testing",
+            "title": "Content Experiments (A/B Testing)"
+          },
+          {
+            "id": "ajo-d3-fragment-usage-guide",
+            "title": "Fragment Usage Guide"
+          },
+          {
+            "id": "ajo-d3-the-building-blocks",
+            "title": "The Building Blocks"
+          },
+          {
+            "id": "ajo-d3-content-experiments-a-b-testing-detailed-notes",
+            "title": "Content Experiments (A/B Testing) (detailed notes)"
+          },
+          {
+            "id": "ajo-d3-fragment-management-rules",
+            "title": "Fragment Management Rules"
+          },
+          {
+            "id": "ajo-d3-common-exam-traps",
+            "title": "Common Exam Traps"
+          }
+        ]
+      },
+      {
+        "id": "ajo-d4",
+        "title": "Foundations of Adobe Experience Platform",
+        "topics": [
+          {
+            "id": "ajo-d4-schemas-profile-vs-event",
+            "title": "Schemas: Profile vs. Event"
+          },
+          {
+            "id": "ajo-d4-datasets",
+            "title": "Datasets"
+          },
+          {
+            "id": "ajo-d4-identities",
+            "title": "Identities"
+          },
+          {
+            "id": "ajo-d4-audiences",
+            "title": "Audiences"
+          },
+          {
+            "id": "ajo-d4-data-governance",
+            "title": "Data Governance"
+          },
+          {
+            "id": "ajo-d4-the-data-flow-in-aep",
+            "title": "The Data Flow in AEP"
+          },
+          {
+            "id": "ajo-d4-schemas-the-data-blueprint",
+            "title": "Schemas (The Data Blueprint)"
+          },
+          {
+            "id": "ajo-d4-datasets-the-data-containers",
+            "title": "Datasets (The Data Containers)"
+          },
+          {
+            "id": "ajo-d4-identities-how-we-know-who-customers-are",
+            "title": "Identities (How We Know Who Customers Are)"
+          },
+          {
+            "id": "ajo-d4-audience-types",
+            "title": "Audience Types"
+          },
+          {
+            "id": "ajo-d4-critical-exam-connections",
+            "title": "Critical Exam Connections"
+          }
+        ]
+      },
+      {
+        "id": "ajo-gr",
+        "title": "Guardrails and system limits",
+        "topics": [
+          {
+            "id": "ajo-gr-diagnosis-framework",
+            "title": "Diagnosis Framework"
+          },
+          {
+            "id": "ajo-gr-quick-reference-table",
+            "title": "Quick Reference Table"
+          },
+          {
+            "id": "ajo-gr-tier-1-most-tested-guardrails",
+            "title": "Tier 1: Most Tested Guardrails"
+          },
+          {
+            "id": "ajo-gr-quick-guardrail-reference-table",
+            "title": "Quick Guardrail Reference Table"
+          }
+        ]
+      },
+      {
+        "id": "ajo-dt",
+        "title": "Decision trees and final exam tips",
+        "topics": [
+          {
+            "id": "ajo-dt-which-journey-type",
+            "title": "Which Journey Type?"
+          },
+          {
+            "id": "ajo-dt-which-guardrail-is-this",
+            "title": "Which Guardrail Is This?"
+          },
+          {
+            "id": "ajo-dt-personalization-fragments-or-fields",
+            "title": "Personalization, Fragments, or Fields?"
+          },
+          {
+            "id": "ajo-dt-should-this-be-a-journey-or-campaign",
+            "title": "\"Should This Be a Journey or Campaign?\""
+          },
+          {
+            "id": "ajo-dt-profile-or-event-schema",
+            "title": "\"Profile Or Event Schema?\""
+          },
+          {
+            "id": "ajo-dt-static-or-dynamic-offer",
+            "title": "\"Static or Dynamic Offer?\""
+          },
+          {
+            "id": "ajo-dt-final-exam-tips",
+            "title": "Final Exam TIPS"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ad0-e605",
     "name": "Adobe Real-Time CDP Developer Expert",
-    "code": "AD0-E605",
+    "code": "AD0-E615",
     "description": "Real-Time CDP developer track: data modeling, identity, segmentation, governance, ingestion and activation.",
+    "contentNotice": "The guide and practice questions are inherited from the earlier AD0-E605 track and have not been verified against AD0-E615. The supplied guide is titled Architect. Use the current Adobe exam resources to check coverage.",
     "contentAvailable": true,
     "examFile": "data/ad0-e605/exam.json",
     "chaptersFile": "data/ad0-e605/chapters.json",
@@ -95,12 +814,196 @@
     "icon": "⚡",
     "questionCount": 126,
     "officialLinks": {
-      "examDetails": "https://experienceleague.adobe.com/docs/certification/program/technical-certifications/rtcdp/rtcdp-expert/rtcdp-e-technical.html?lang=en",
+      "examDetails": "https://certification.adobe.com/certification/developer-expert2/1348",
+      "examPrepGuide": "https://certification.adobe.com/courses/1354",
       "overview": "https://experienceleague.adobe.com/en/docs/certification/program/technical-certifications/rtcdp/rtcdp-overview",
-      "certificationPortal": "https://certification.adobe.com/certification/real-time-customer-data-platform-developer-expert/198"
+      "certificationPortal": "https://certification.adobe.com/courses/1348",
+      "practiceTest": "https://certification.adobe.com/courses/1349"
     },
     "studyChapters": 6,
-    "studyTopics": 36
+    "studyTopics": 36,
+    "studySections": [
+      {
+        "id": "architecture",
+        "title": "Data Architecture",
+        "topics": [
+          {
+            "id": "h-core-architect-decisions",
+            "title": "Core architect decisions"
+          },
+          {
+            "id": "xdm",
+            "title": "XDM foundations: class, field group, schema, dataset"
+          },
+          {
+            "id": "keys",
+            "title": "Primary keys, identities, and namespaces"
+          },
+          {
+            "id": "relationships",
+            "title": "Relationships, cardinality, and multi-entity design"
+          },
+          {
+            "id": "h-profile-enablement-decide-deliberately",
+            "title": "Profile enablement: decide deliberately"
+          },
+          {
+            "id": "healthcare",
+            "title": "Healthcare architect scenarios from your notes"
+          },
+          {
+            "id": "h-data-architecture-exam-traps",
+            "title": "Data architecture exam traps"
+          }
+        ]
+      },
+      {
+        "id": "segmentation",
+        "title": "Segmentation and Audiences",
+        "topics": [
+          {
+            "id": "h-core-areas",
+            "title": "Core areas"
+          },
+          {
+            "id": "evaluation",
+            "title": "Batch vs streaming vs edge"
+          },
+          {
+            "id": "advanced",
+            "title": "Multi-entity, sequential, dynamic segmentation"
+          },
+          {
+            "id": "aggregates",
+            "title": "Aggregate functions and export jobs"
+          }
+        ]
+      },
+      {
+        "id": "profile",
+        "title": "Profile and Identity",
+        "topics": [
+          {
+            "id": "h-primary-and-secondary-identities",
+            "title": "Primary and secondary identities"
+          },
+          {
+            "id": "merge",
+            "title": "Merge policies: conflict resolution"
+          },
+          {
+            "id": "h-profile-collapse-split-and-identity-graph-changes",
+            "title": "Profile collapse, split, and identity graph changes"
+          },
+          {
+            "id": "hubedge",
+            "title": "Hub profile vs Edge profile"
+          },
+          {
+            "id": "h-profile-size-and-guardrails",
+            "title": "Profile size and guardrails"
+          },
+          {
+            "id": "h-fast-knowledge-answers",
+            "title": "Fast knowledge answers"
+          }
+        ]
+      },
+      {
+        "id": "governance",
+        "title": "Governance, DULE, ABAC, and Consent",
+        "topics": [
+          {
+            "id": "h-dule-framework-labels-policies-marketing-actions",
+            "title": "DULE framework: labels + policies + marketing actions"
+          },
+          {
+            "id": "h-policy-enforcement-workflow",
+            "title": "Policy enforcement workflow"
+          },
+          {
+            "id": "h-abac-vs-dule",
+            "title": "ABAC vs DULE"
+          },
+          {
+            "id": "h-consent",
+            "title": "Consent"
+          },
+          {
+            "id": "h-scenario-ethnicity-related-field",
+            "title": "Scenario: ethnicity-related field"
+          },
+          {
+            "id": "h-scenario-enabling-abac-on-a-field",
+            "title": "Scenario: enabling ABAC on a field"
+          }
+        ]
+      },
+      {
+        "id": "ingestion",
+        "title": "Data Sources and Ingestion",
+        "topics": [
+          {
+            "id": "h-batch-vs-streaming-ingestion",
+            "title": "Batch vs streaming ingestion"
+          },
+          {
+            "id": "h-data-flow-and-storage-layers",
+            "title": "Data flow and storage layers"
+          },
+          {
+            "id": "h-latency-documented-expectations-not-promises",
+            "title": "Latency: documented expectations, not promises"
+          },
+          {
+            "id": "h-what-happens-when-incorrect-data-is-ingested-again",
+            "title": "What happens when incorrect data is ingested again?"
+          },
+          {
+            "id": "h-identity-mapping-during-ingestion",
+            "title": "Identity mapping during ingestion"
+          },
+          {
+            "id": "h-operational-controls-and-monitoring",
+            "title": "Operational controls and monitoring"
+          },
+          {
+            "id": "h-security-and-authentication",
+            "title": "Security and authentication"
+          }
+        ]
+      },
+      {
+        "id": "activation",
+        "title": "Activation and Destinations",
+        "topics": [
+          {
+            "id": "h-destination-patterns",
+            "title": "Destination patterns"
+          },
+          {
+            "id": "h-audience-activation-vs-dataset-export",
+            "title": "Audience activation vs dataset export"
+          },
+          {
+            "id": "h-activation-configuration-checklist",
+            "title": "Activation configuration checklist"
+          },
+          {
+            "id": "h-guardrails-and-mapping-limits",
+            "title": "Guardrails and mapping limits"
+          },
+          {
+            "id": "h-multiple-audiences-on-one-destination",
+            "title": "Multiple audiences on one destination"
+          },
+          {
+            "id": "h-when-activation-fails-choose-the-correct-fix",
+            "title": "When activation fails: choose the correct fix"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "ad0-e606",
@@ -112,12 +1015,664 @@
     "chaptersFile": "data/ad0-e606/chapters.json",
     "questionsFile": "data/ad0-e606/questions.json",
     "icon": "🧭",
-    "questionCount": 15,
+    "questionCount": 65,
     "officialLinks": {
       "examDetails": "https://experienceleague.adobe.com/en/docs/certification/program/technical-certifications/ajo/ajo-expert/ajo-e-developer-23-10",
-      "certificationPortal": "https://certification.adobe.com/certification/journey-optimizer-developer-expert/199"
+      "examPrepGuide": "https://certification.adobe.com/courses/1193",
+      "certificationPortal": "https://certification.adobe.com/certification/journey-optimizer-developer-expert/199",
+      "practiceTest": "https://certification.adobe.com/courses/1029"
     },
     "studyChapters": 10,
-    "studyTopics": 34
+    "studyTopics": 34,
+    "studySections": [
+      {
+        "id": "blueprint",
+        "title": "Exam blueprint",
+        "topics": []
+      },
+      {
+        "id": "foundation",
+        "title": "AJO and RTCDP foundations",
+        "topics": []
+      },
+      {
+        "id": "admin",
+        "title": "1. Administration and configuration 20%",
+        "topics": [
+          {
+            "id": "h-1-1-permissions-roles-and-abac",
+            "title": "1.1 Permissions, roles, and ABAC"
+          },
+          {
+            "id": "h-1-2-sandboxes-and-business-unit-separation",
+            "title": "1.2 Sandboxes and business-unit separation"
+          },
+          {
+            "id": "h-1-3-channel-administration",
+            "title": "1.3 Channel administration"
+          },
+          {
+            "id": "h-1-4-events-custom-actions-custom-data-sources",
+            "title": "1.4 Events, custom actions, custom data sources"
+          },
+          {
+            "id": "h-1-5-ajo-apis-and-operational-controls",
+            "title": "1.5 AJO APIs and operational controls"
+          }
+        ]
+      },
+      {
+        "id": "journeys",
+        "title": "2. Journey orchestration 22%",
+        "topics": [
+          {
+            "id": "h-2-1-choose-a-journey-pattern",
+            "title": "2.1 Choose a journey pattern"
+          },
+          {
+            "id": "h-2-2-journey-build-sequence",
+            "title": "2.2 Journey build sequence"
+          },
+          {
+            "id": "h-2-3-activities-and-branching",
+            "title": "2.3 Activities and branching"
+          },
+          {
+            "id": "h-2-4-multi-channel-multi-step-design",
+            "title": "2.4 Multi-channel, multi-step design"
+          },
+          {
+            "id": "h-2-5-entrance-re-entry-and-concurrency",
+            "title": "2.5 Entrance, re-entry, and concurrency"
+          },
+          {
+            "id": "h-2-6-test-mode-proof-and-experimentation",
+            "title": "2.6 Test mode, proof, and experimentation"
+          },
+          {
+            "id": "h-2-7-reporting-and-performance-metrics",
+            "title": "2.7 Reporting and performance metrics"
+          }
+        ]
+      },
+      {
+        "id": "offers",
+        "title": "3. Offer decisioning 16%",
+        "topics": [
+          {
+            "id": "h-3-1-core-objects",
+            "title": "3.1 Core objects"
+          },
+          {
+            "id": "h-3-2-offer-creation-workflow",
+            "title": "3.2 Offer creation workflow"
+          },
+          {
+            "id": "h-3-3-eligibility-vs-ranking",
+            "title": "3.3 Eligibility vs ranking"
+          },
+          {
+            "id": "h-3-4-test-profiles-and-simulation",
+            "title": "3.4 Test profiles and simulation"
+          },
+          {
+            "id": "h-3-5-offer-hub-decisions-hub-vs-edge-decisioning-api",
+            "title": "3.5 Offer Hub / Decisions Hub vs Edge Decisioning API"
+          },
+          {
+            "id": "h-3-6-guardrails",
+            "title": "3.6 Guardrails"
+          }
+        ]
+      },
+      {
+        "id": "content",
+        "title": "4. Content authoring 22%",
+        "topics": [
+          {
+            "id": "h-4-1-lifecycle",
+            "title": "4.1 Lifecycle"
+          },
+          {
+            "id": "h-4-2-channel-specific-considerations",
+            "title": "4.2 Channel-specific considerations"
+          },
+          {
+            "id": "h-4-3-templates",
+            "title": "4.3 Templates"
+          },
+          {
+            "id": "h-4-4-personalization-and-helper-functions",
+            "title": "4.4 Personalization and helper functions"
+          },
+          {
+            "id": "h-4-5-preview-proof-validation-approval-publish-pause",
+            "title": "4.5 Preview, proof, validation, approval, publish, pause"
+          },
+          {
+            "id": "h-4-6-consent-and-suppression",
+            "title": "4.6 Consent and suppression"
+          }
+        ]
+      },
+      {
+        "id": "data",
+        "title": "5. Data modeling 18%",
+        "topics": [
+          {
+            "id": "h-5-1-xdm-schemas-and-schema-types",
+            "title": "5.1 XDM schemas and schema types"
+          },
+          {
+            "id": "h-5-2-datasets",
+            "title": "5.2 Datasets"
+          },
+          {
+            "id": "h-5-3-union-schemas",
+            "title": "5.3 Union schemas"
+          },
+          {
+            "id": "h-5-4-real-time-customer-profile",
+            "title": "5.4 Real-Time Customer Profile"
+          },
+          {
+            "id": "h-5-5-identity-namespaces-and-identity-graph",
+            "title": "5.5 Identity, namespaces, and identity graph"
+          },
+          {
+            "id": "h-5-6-ingestion-patterns",
+            "title": "5.6 Ingestion patterns"
+          },
+          {
+            "id": "h-5-7-segmentation-service-batch-streaming-edge",
+            "title": "5.7 Segmentation Service: batch, streaming, edge"
+          },
+          {
+            "id": "h-5-8-identity-and-segmentation-guardrails",
+            "title": "5.8 Identity and segmentation guardrails"
+          }
+        ]
+      },
+      {
+        "id": "debug",
+        "title": "Advanced troubleshooting",
+        "topics": [
+          {
+            "id": "h-incident-handling-sequence",
+            "title": "Incident handling sequence"
+          }
+        ]
+      },
+      {
+        "id": "api",
+        "title": "API revision framework",
+        "topics": []
+      },
+      {
+        "id": "scenarios",
+        "title": "Scenario-based decision framework",
+        "topics": [
+          {
+            "id": "h-common-distractors",
+            "title": "Common distractors"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ad0-e613",
+    "name": "Adobe Journey Optimizer B2B Edition Business Practitioner Professional",
+    "code": "AD0-E613",
+    "description": "Business-practitioner study track for account segmentation, buying groups, journeys, assets, analytics and administration in Journey Optimizer B2B Edition.",
+    "contentAvailable": true,
+    "examFile": "data/ad0-e613/exam.json",
+    "chaptersFile": "data/ad0-e613/chapters.json",
+    "questionsFile": "data/ad0-e613/questions.json",
+    "icon": "📘",
+    "officialLinks": {
+      "examDetails": "https://certification.adobe.com/certification/brb-business-practitioner-professional/1373",
+      "certificationPortal": "https://certification.adobe.com/courses/1373",
+      "examPrepGuide": "https://certification.adobe.com/courses/1377",
+      "practiceTest": "https://certification.adobe.com/courses/1374"
+    },
+    "questionCount": 100,
+    "studyChapters": 5,
+    "studyTopics": 24,
+    "studySections": [
+      {
+        "id": "section-1-segmentation-and-buying-group-creation-30",
+        "title": "Section 1: Segmentation and Buying Group Creation (30%)",
+        "topics": [
+          {
+            "id": "create-account-segments",
+            "title": "Create account segments"
+          },
+          {
+            "id": "create-roles-and-role-templates",
+            "title": "Create roles and role templates"
+          },
+          {
+            "id": "build-a-solution-interest",
+            "title": "Build a solution interest"
+          },
+          {
+            "id": "build-buying-groups",
+            "title": "Build buying groups"
+          },
+          {
+            "id": "buying-group-stages",
+            "title": "Buying group stages"
+          },
+          {
+            "id": "common-traps",
+            "title": "Common traps"
+          }
+        ]
+      },
+      {
+        "id": "section-2-journey-construction-30",
+        "title": "Section 2: Journey Construction (30%)",
+        "topics": [
+          {
+            "id": "journey-types-and-start-node",
+            "title": "Journey types and start node"
+          },
+          {
+            "id": "node-types",
+            "title": "Node types"
+          },
+          {
+            "id": "take-an-action-what-to-remember",
+            "title": "Take an action: what to remember"
+          },
+          {
+            "id": "split-and-merge-paths",
+            "title": "Split and merge paths"
+          },
+          {
+            "id": "listen-for-an-event",
+            "title": "Listen for an event"
+          },
+          {
+            "id": "journey-re-entry-account-journeys-only",
+            "title": "Journey re-entry (account journeys only)"
+          },
+          {
+            "id": "schedule-and-publish",
+            "title": "Schedule and publish"
+          }
+        ]
+      },
+      {
+        "id": "section-3-asset-management-12",
+        "title": "Section 3: Asset Management (12%)",
+        "topics": [
+          {
+            "id": "create-email-assets",
+            "title": "Create email assets"
+          },
+          {
+            "id": "personalize-messaging-assets",
+            "title": "Personalize messaging assets"
+          },
+          {
+            "id": "preview-and-test",
+            "title": "Preview and test"
+          },
+          {
+            "id": "author-and-manage-sms-messages",
+            "title": "Author and manage SMS messages"
+          }
+        ]
+      },
+      {
+        "id": "section-4-analytics-and-intelligent-dashboards-16",
+        "title": "Section 4: Analytics and Intelligent Dashboards (16%)",
+        "topics": [
+          {
+            "id": "monitor-and-analyze-journey-performance",
+            "title": "Monitor and analyze journey performance"
+          },
+          {
+            "id": "intelligent-dashboards",
+            "title": "Intelligent dashboards"
+          },
+          {
+            "id": "scores",
+            "title": "Scores"
+          }
+        ]
+      },
+      {
+        "id": "section-5-administration-12",
+        "title": "Section 5: Administration (12%)",
+        "topics": [
+          {
+            "id": "interpret-platform-configuration",
+            "title": "Interpret platform configuration"
+          },
+          {
+            "id": "configuration-settings",
+            "title": "Configuration settings"
+          },
+          {
+            "id": "channel-settings",
+            "title": "Channel settings"
+          },
+          {
+            "id": "identity-types",
+            "title": "Identity types"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ad0-e604",
+    "name": "Adobe Customer Journey Analytics Developer Expert",
+    "code": "AD0-E604",
+    "description": "Developer study track covering Customer Journey Analytics connections, data views, validation, troubleshooting, reporting and activation.",
+    "contentAvailable": true,
+    "examFile": "data/ad0-e604/exam.json",
+    "chaptersFile": "data/ad0-e604/chapters.json",
+    "questionsFile": "data/ad0-e604/questions.json",
+    "icon": "📘",
+    "questionCount": 102,
+    "officialLinks": {
+      "examDetails": "https://certification.adobe.com/certification/customer-journey-analytics-developer-expert/197?tab=certificate1",
+      "examPrepGuide": "https://certification.adobe.com/courses/1182",
+      "certificationPortal": "https://certification.adobe.com/courses/197",
+      "practiceTest": "https://certification.adobe.com/courses/1009"
+    },
+    "studySections": [
+      {
+        "id": "blueprint",
+        "title": "Exam blueprint and preparation strategy",
+        "topics": [
+          {
+            "id": "suggested-sequence",
+            "title": "Suggested sequence"
+          }
+        ]
+      },
+      {
+        "id": "mental-model",
+        "title": "The CJA mental model: four layers",
+        "topics": []
+      },
+      {
+        "id": "xdm",
+        "title": "Foundation: XDM schemas, classes, and identities",
+        "topics": [
+          {
+            "id": "understand-the-class-before-selecting-the-dataset",
+            "title": "Understand the class before selecting the dataset"
+          },
+          {
+            "id": "identity-strategy-the-most-important-connection-design-decision",
+            "title": "Identity strategy: the most important Connection design decision"
+          },
+          {
+            "id": "example-identitymap-shape",
+            "title": "Example identityMap shape"
+          }
+        ]
+      },
+      {
+        "id": "stitching",
+        "title": "Advanced topic — Identity stitching: field-based and graph-based",
+        "topics": [
+          {
+            "id": "field-based-versus-graph-based-stitching",
+            "title": "Field-based versus graph-based stitching"
+          },
+          {
+            "id": "how-graph-based-stitching-works",
+            "title": "How graph-based stitching works"
+          },
+          {
+            "id": "graph-based-stitching-prerequisites",
+            "title": "Graph-based stitching prerequisites"
+          },
+          {
+            "id": "preflight-data-quality-checks",
+            "title": "Preflight data-quality checks"
+          },
+          {
+            "id": "enable-stitching-in-the-connections-ui",
+            "title": "Enable stitching in the Connections UI"
+          },
+          {
+            "id": "important-limitations-and-exam-traps",
+            "title": "Important limitations and exam traps"
+          }
+        ]
+      },
+      {
+        "id": "summarydata",
+        "title": "Advanced topic — Summary-level data sources",
+        "topics": [
+          {
+            "id": "when-to-use-summary-data",
+            "title": "When to use summary data"
+          },
+          {
+            "id": "summary-schema-and-dataset-design",
+            "title": "Summary schema and dataset design"
+          },
+          {
+            "id": "hourly-versus-daily-granularity-and-timezone",
+            "title": "Hourly versus daily granularity and timezone"
+          },
+          {
+            "id": "connection-and-data-view-setup",
+            "title": "Connection and Data View setup"
+          },
+          {
+            "id": "combining-summary-and-event-data-campaign-roas-example",
+            "title": "Combining summary and event data: campaign ROAS example"
+          },
+          {
+            "id": "using-lookup-data-for-campaign-names",
+            "title": "Using lookup data for campaign names"
+          },
+          {
+            "id": "summary-data-validation-checklist",
+            "title": "Summary data validation checklist"
+          },
+          {
+            "id": "common-mistakes",
+            "title": "Common mistakes"
+          }
+        ]
+      },
+      {
+        "id": "connections",
+        "title": "Section 1 — Connections (22%)",
+        "topics": [
+          {
+            "id": "1-1-what-a-connection-controls",
+            "title": "1.1 What a Connection controls"
+          },
+          {
+            "id": "1-2-dataset-types-and-configuration",
+            "title": "1.2 Dataset types and configuration"
+          },
+          {
+            "id": "1-3-design-a-person-based-connection",
+            "title": "1.3 Design a person-based Connection"
+          },
+          {
+            "id": "1-4-import-new-data-versus-backfill",
+            "title": "1.4 Import new data versus backfill"
+          },
+          {
+            "id": "1-5-multiple-datasets-and-joins",
+            "title": "1.5 Multiple datasets and joins"
+          },
+          {
+            "id": "1-6-connection-design-checklist",
+            "title": "1.6 Connection design checklist"
+          }
+        ]
+      },
+      {
+        "id": "dataviews",
+        "title": "Section 2 — Data Views (30%)",
+        "topics": [
+          {
+            "id": "2-1-purpose-and-behavior",
+            "title": "2.1 Purpose and behavior"
+          },
+          {
+            "id": "2-2-create-a-data-view",
+            "title": "2.2 Create a Data View"
+          },
+          {
+            "id": "2-3-metrics-versus-dimensions",
+            "title": "2.3 Metrics versus dimensions"
+          },
+          {
+            "id": "2-4-component-settings-to-master",
+            "title": "2.4 Component settings to master"
+          },
+          {
+            "id": "2-5-persistence-allocation-expiration",
+            "title": "2.5 Persistence: allocation + expiration"
+          },
+          {
+            "id": "2-6-attribution",
+            "title": "2.6 Attribution"
+          },
+          {
+            "id": "2-7-session-settings",
+            "title": "2.7 Session settings"
+          },
+          {
+            "id": "2-8-derived-fields-and-transformations",
+            "title": "2.8 Derived fields and transformations"
+          }
+        ]
+      },
+      {
+        "id": "validation",
+        "title": "Section 3 — Data Validation and Troubleshooting (34%)",
+        "topics": [
+          {
+            "id": "3-1-validate-in-layers-never-start-with-workspace-alone",
+            "title": "3.1 Validate in layers — never start with Workspace alone"
+          },
+          {
+            "id": "3-2-query-service-prove-the-data-exists",
+            "title": "3.2 Query Service: prove the data exists"
+          },
+          {
+            "id": "3-3-reconcile-dataset-counts-with-connection-records",
+            "title": "3.3 Reconcile dataset counts with Connection records"
+          },
+          {
+            "id": "3-4-troubleshooting-matrix",
+            "title": "3.4 Troubleshooting matrix"
+          },
+          {
+            "id": "3-5-monitor-usage-and-licensing",
+            "title": "3.5 Monitor usage and licensing"
+          },
+          {
+            "id": "3-6-data-validation-acceptance-criteria",
+            "title": "3.6 Data validation acceptance criteria"
+          }
+        ]
+      },
+      {
+        "id": "reporting",
+        "title": "Section 4 — Reporting and Activation (14%)",
+        "topics": [
+          {
+            "id": "4-1-analysis-workspace-fundamentals",
+            "title": "4.1 Analysis Workspace fundamentals"
+          },
+          {
+            "id": "4-2-cross-channel-journey-example",
+            "title": "4.2 Cross-channel journey example"
+          },
+          {
+            "id": "4-3-filters-and-containers",
+            "title": "4.3 Filters and containers"
+          },
+          {
+            "id": "4-4-calculated-metrics-and-attribution",
+            "title": "4.4 Calculated metrics and attribution"
+          },
+          {
+            "id": "4-5-publish-a-cja-audience-to-aep-rt-cdp",
+            "title": "4.5 Publish a CJA audience to AEP / RT-CDP"
+          }
+        ]
+      },
+      {
+        "id": "permissions",
+        "title": "Platform interface, sandboxes, permissions, and governance",
+        "topics": [
+          {
+            "id": "sandboxes",
+            "title": "Sandboxes"
+          },
+          {
+            "id": "cja-access-control-roles",
+            "title": "CJA access-control roles"
+          },
+          {
+            "id": "dule-data-governance",
+            "title": "DULE / data governance"
+          }
+        ]
+      },
+      {
+        "id": "qa",
+        "title": "QA script and QC handoff to the AEP engineer",
+        "topics": [
+          {
+            "id": "what-a-qa-script-should-contain",
+            "title": "What a QA script should contain"
+          },
+          {
+            "id": "example-qc-test-cases",
+            "title": "Example QC test cases"
+          },
+          {
+            "id": "engineer-handoff-template",
+            "title": "Engineer handoff template"
+          }
+        ]
+      },
+      {
+        "id": "lab",
+        "title": "End-to-end practical lab",
+        "topics": [
+          {
+            "id": "data-inventory",
+            "title": "Data inventory"
+          },
+          {
+            "id": "lab-tasks",
+            "title": "Lab tasks"
+          }
+        ]
+      },
+      {
+        "id": "revision",
+        "title": "Rapid revision — concepts to recall under exam pressure",
+        "topics": []
+      },
+      {
+        "id": "questions",
+        "title": "Practice questions",
+        "topics": []
+      }
+    ],
+    "studyChapters": 14,
+    "studyTopics": 51
   }
 ]

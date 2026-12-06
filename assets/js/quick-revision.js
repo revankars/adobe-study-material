@@ -22,6 +22,7 @@ export function renderQuickRevisionSelection(certifications, summaries) {
           </div>
           <div class="revision-block-body">
             <p class="revision-description">${summary ? "One line for each section of the study guide, with a link to the full text." : "Summary not available yet."}</p>
+            ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
             <div class="revision-stats">
               <div class="stat"><span class="stat-label">Parts</span><span class="stat-value">${parts}</span></div>
               <div class="stat"><span class="stat-label">Points</span><span class="stat-value">${points}</span></div>
@@ -75,6 +76,7 @@ export function renderQuickRevisionSummary(cert, summary) {
         <button class="btn-back-to-subjects" data-action="view-revision-selection">← All quick revisions</button>
         <h1>${escapeHtml(cert.code)} quick revision</h1>
         <p class="revision-subtitle">${escapeHtml(cert.name)}. Open a point to read its full section in the study guide.</p>
+        ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
       </div>
       ${parts}
     </div>`;

@@ -1,3 +1,5 @@
+import { escapeHtml } from "./study.js";
+
 /**
  * Study Material Selection Component
  * Displays three study subject cards for each certification
@@ -29,10 +31,11 @@ export function renderStudyMaterialSelection(certifications) {
           
           <div class="card-body">
             <p class="card-description">${guide.description}</p>
+            ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
             
             <div class="card-stats">
               <div class="stat">
-                <span class="stat-label">Chapters</span>
+                <span class="stat-label">Guide sections</span>
                 <span class="stat-value">${guide.chapters}</span>
               </div>
               <div class="stat">
@@ -44,6 +47,10 @@ export function renderStudyMaterialSelection(certifications) {
                 <span class="stat-value">Comprehensive</span>
               </div>
             </div>
+            <details class="course-sections">
+              <summary>Guide sections</summary>
+              <ol>${(cert.studySections || []).map(section => `<li>${escapeHtml(section.title)}</li>`).join("")}</ol>
+            </details>
             
             <div class="card-benefits">
               <h4>Study Material Includes:</h4>
@@ -76,7 +83,7 @@ export function renderStudyMaterialSelection(certifications) {
       
       <div class="study-intro">
         <div class="intro-content">
-          <p><strong>Comprehensive Study Guides</strong></p>
+          <p class="intro-heading">Comprehensive Study Guides</p>
           <p>Each study guide provides complete coverage of certification requirements with:</p>
           <ul>
             <li>Well-organized chapters and sections</li>

@@ -1,3 +1,5 @@
+import { escapeHtml } from "./study.js";
+
 /**
  * Mock Tests Component
  * Displays three independent mock test blocks for each certification
@@ -31,6 +33,7 @@ export function renderMockTestsSelection(certifications) {
           
           <div class="test-block-body">
             <p class="test-description">${description}</p>
+            ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
             
             <div class="test-stats">
               <div class="stat">
@@ -74,15 +77,15 @@ export function renderMockTestsSelection(certifications) {
     <div class="mock-tests-container">
       <div class="mock-header">
         <h1>Mock Examinations</h1>
-        <p class="mock-subtitle">Test yourself under real exam conditions with full-length mock tests</p>
+        <p class="mock-subtitle">Practice under timed conditions with the available question sets</p>
       </div>
       
       <div class="mock-intro">
         <div class="intro-content">
-          <p><strong>Simulate Real Exam Experience</strong></p>
+          <p class="intro-heading">Simulate Real Exam Experience</p>
           <p>Mock exams are designed to replicate the actual Adobe certification exam environment with:</p>
           <ul>
-            <li>Time limit based on actual exam requirements</li>
+            <li>Time limit based on available exam information or practice pacing</li>
             <li>All questions presented in one session</li>
             <li>No explanations during the test (like real exams)</li>
             <li>Detailed performance report after completion</li>
@@ -101,10 +104,10 @@ export function renderMockTestsSelection(certifications) {
 
 function getMockTestDescription(certId) {
   const descriptions = {
-    'ad0-e207': 'Full-length mock exam for Adobe Analytics Architect Master (AD0-E207). Experience the real exam format with timed conditions and performance metrics.',
-    'ad0-e408': 'Full-length mock exam for Adobe Target Business Practitioner Professional (AD0-E408). Test under actual exam timing and conditions.',
-    'ad0-e409': 'Full-length mock exam for Adobe Target Architect Master (AD0-E409). Complete mock test with advanced scenarios and time pressure.',
-    'ad0-e607': 'Full-length mock exam for Adobe Journey Optimizer (AD0-E607). Complete mock test with journey, offer, and content scenarios.'
+    'ad0-e207': 'Timed practice for Adobe Analytics Architect Master (AD0-E207).',
+    'ad0-e408': 'Timed practice for Adobe Target Business Practitioner Professional (AD0-E408).',
+    'ad0-e409': 'Timed practice for Adobe Target Architect Master (AD0-E409).',
+    'ad0-e607': 'Timed practice for Adobe Journey Optimizer (AD0-E607).'
   };
   return descriptions[certId] || 'Mock examination for Adobe certification';
 }

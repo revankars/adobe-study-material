@@ -1,3 +1,5 @@
+import { escapeHtml } from "./study.js";
+
 /**
  * Practice Tests Component
  * Displays three independent practice test blocks for each certification
@@ -26,6 +28,7 @@ export function renderPracticeTestsSelection(certifications) {
           
           <div class="test-block-body">
             <p class="test-description">${description}</p>
+            ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
             
             <div class="test-stats">
               <div class="stat">
@@ -45,7 +48,7 @@ export function renderPracticeTestsSelection(certifications) {
             <div class="test-features">
               <h4>What's Included:</h4>
               <ul>
-                <li>✓ Detailed explanations</li>
+                <li>✓ Explanations where available</li>
                 <li>✓ Instant feedback</li>
                 <li>✓ Progress tracking</li>
                 <li>✓ Score report</li>
@@ -73,11 +76,12 @@ export function renderPracticeTestsSelection(certifications) {
       </div>
       
       <div class="practice-intro">
+        <p class="intro-heading">Practice with confidence</p>
         <p>Select a certification below to start practicing. Each test is designed to help you:</p>
         <ul>
           <li>Identify knowledge gaps</li>
           <li>Build exam confidence</li>
-          <li>Learn from detailed explanations</li>
+          <li>Review answers and available explanations</li>
           <li>Track your progress</li>
         </ul>
       </div>

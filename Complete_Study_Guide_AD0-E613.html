@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adobe Journey Optimizer B2B Edition Business Practitioner Professional: Study Guide</title>
+<style>
+:root{--bg:#fafaf8;--fg:#1f2328;--muted:#59636e;--line:#d8dce0;--accent:#b4232a;--card:#fff;--soft:#f1f2f0;--callout:#fff4e5;--calloutline:#e8a33d}
+@media (prefers-color-scheme:dark){:root{--bg:#16181a;--fg:#e6e8ea;--muted:#9aa4ad;--line:#33383d;--accent:#ff6b72;--card:#1d2023;--soft:#23272b;--callout:#2b2417;--calloutline:#c58a2c}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Georgia,'Times New Roman',serif}
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:40px;max-width:1180px;margin:0 auto;padding:32px 24px}
+nav{position:sticky;top:24px;align-self:start;max-height:calc(100vh - 48px);overflow:auto;font:14px/1.4 system-ui,sans-serif}
+nav b{display:block;margin-bottom:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-size:12px}
+nav a{display:block;padding:6px 10px;border-left:2px solid var(--line);color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--accent);border-color:var(--accent)}
+main{min-width:0}
+header{border-bottom:3px solid var(--accent);padding-bottom:18px;margin-bottom:8px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 8px}
+header p{margin:0;color:var(--muted);font-family:system-ui,sans-serif;font-size:14px}
+h2{font-size:1.6rem;margin:2.6em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+h3{font:600 1.1rem system-ui,sans-serif;margin:1.8em 0 .4em;color:var(--accent)}
+a{color:var(--accent)}
+ul,ol{padding-left:1.4em} li{margin:.3em 0;overflow-wrap:anywhere}
+li.task{list-style:none;margin-left:-1.2em} li.task input{margin-right:8px;transform:scale(1.2)}
+.tw{overflow-x:auto;margin:1em 0;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font:14px/1.5 system-ui,sans-serif}
+th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--soft);font-weight:600} tr:last-child td{border-bottom:0}
+blockquote{margin:1.2em 0;padding:12px 16px;background:var(--callout);border-left:4px solid var(--calloutline);border-radius:4px}
+blockquote p{margin:0}
+code{font-family:ui-monospace,monospace;font-size:.9em;background:var(--soft);padding:1px 4px;border-radius:3px}
+@media (max-width:860px){.layout{grid-template-columns:1fr} nav{position:static;max-height:none}}
+@media print{nav{display:none} .layout{display:block} body{background:#fff;color:#000}}
+</style><link rel="stylesheet" href="assets/css/guide-theme.css"></head><body>
+<div class="layout"><nav><b>Contents</b><a href="#exam-overview">Exam overview</a><a href="#section-1-segmentation-and-buying-group-creation-30">Section 1: Segmentation and Buying Group Creation (30%)</a><a href="#section-2-journey-construction-30">Section 2: Journey Construction (30%)</a><a href="#section-3-asset-management-12">Section 3: Asset Management (12%)</a><a href="#section-4-analytics-and-intelligent-dashboards-16">Section 4: Analytics and Intelligent Dashboards (16%)</a><a href="#section-5-administration-12">Section 5: Administration (12%)</a><a href="#numbers-and-limits-to-memorize">Numbers and limits to memorize</a><a href="#practice-questions">Practice questions</a><a href="#study-plan">Study plan</a><a href="#supplementary-notes">Supplementary notes</a><a href="#sources">Sources</a></nav>
+<main><header><h1>Adobe Journey Optimizer B2B Edition Business Practitioner Professional: Study Guide</h1><p>Exam AD0-E613 &middot; Prepared 5 December 2026 from Adobe's certification page, Experience League documentation and your supplied outline.</p></header>
+
+<h2 id="exam-overview">Exam overview</h2>
+<p>The exam (AD0-E613) has 50 scored questions, a 100-minute limit and a passing score of 31/50, and it is weighted most heavily toward segmentation, buying groups and journey construction. Adobe lists it at the Professional level, delivered online with a proctor, at $125 globally (<a href="https://certification.adobe.com/certification/brb-business-practitioner-professional/1373">Adobe certification page</a>).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Weight</th>
+<th>Approx. scored questions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Segmentation and Buying Group Creation</td>
+<td>30%</td>
+<td>15</td>
+</tr>
+<tr>
+<td>2. Journey Construction</td>
+<td>30%</td>
+<td>15</td>
+</tr>
+<tr>
+<td>3. Asset Management</td>
+<td>12%</td>
+<td>6</td>
+</tr>
+<tr>
+<td>4. Analytics and Intelligent Dashboards</td>
+<td>16%</td>
+<td>8</td>
+</tr>
+<tr>
+<td>5. Administration</td>
+<td>12%</td>
+<td>6</td>
+</tr>
+</tbody>
+</table></div>
+<p>The question counts are estimates from the weightings, not figures published by Adobe. The exam may also include up to 5 unscored questions that look identical to scored ones.</p>
+<ul>
+<li><strong>Recommended background:</strong> about 2 to 4 years of B2B marketing experience or 6+ months in the product, with exposure to account-based marketing (ABM), a B2B automation tool such as Marketo Engage, a customer data platform (CDP), audience segmentation and multi-channel journeys.</li>
+<li><strong>Retakes:</strong> wait at least 24 hours after a first failed attempt, then 15 calendar days after each later failure. Each attempt costs a separate fee.</li>
+<li><strong>Official prep:</strong> Adobe offers a free Journey Optimizer B2B Edition Foundations course (about 45 minutes), a practice test built from the exam blueprint, and an Exam Prep Guide (Adobe ID login).</li>
+<li><strong>Scope note:</strong> Adobe's blueprint for Section 5 also lists "Identify different types of identities supported in Journey," which is not in your pasted outline. It is covered in Section 5 below.</li>
+</ul>
+<p>In this guide, each section follows the objectives in Adobe's blueprint, then lists the facts most likely to be tested and common traps.</p>
+<h2 id="section-1-segmentation-and-buying-group-creation-30">Section 1: Segmentation and Buying Group Creation (30%)</h2>
+<p>A buying group is built from four parts: an account audience (who you sell to), a solution interest (what you sell), a roles template (who must be involved) and, optionally, a stages model (how far the deal has progressed). Each buying group is one solution interest in one account, so an audience of 39 accounts paired with one solution interest produces 39 buying groups (<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-overview">Buying groups overview</a>; <a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b-learn/tutorials/buying-groups/create-a-buying-group">Create a buying group tutorial</a>).</p>
+<h3 id="create-account-segments">Create account segments</h3>
+<ul>
+<li><strong>Account audience:</strong> a set of accounts that share behaviors or characteristics. Journey Optimizer B2B Edition uses the account segmentation capability of Real-Time Customer Data Platform (RTCDP) B2B and B2P editions, and can build audiences from any B2B entity in the system.</li>
+<li><strong>Role in journeys:</strong> an account audience is the input to an account journey. Every account journey starts with an account audience node, which accepts either an account audience or an account list.</li>
+<li><strong>XDM fields:</strong> Experience Data Model (XDM) fields supply the attributes used as filters and constraints in journey nodes, buying groups, email personalization and conditional content.</li>
+<li><strong>Data model:</strong> Experience Platform uses a highly denormalized hybrid data model for Real-Time Customer Profiles and Account Profiles, not a traditional relational model. Review the RTCDP B2B default guardrails.</li>
+<li><strong>Example audience:</strong> accounts that own Product Y with revenue over 1M, used to cross-sell Product X.</li>
+</ul>
+<h3 id="create-roles-and-role-templates">Create roles and role templates</h3>
+<p>A role template groups role definitions for one product offering type or account use case. Its status is Draft or Live, and only a Live template can be attached to a solution interest (<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-role-templates">Role templates</a>).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What to remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Default roles</td>
+<td>Six: Decision Maker, Influencer, Practitioner, Executive Steering Committee, Champion, Other. Custom roles can be added from the Roles list.</td>
+</tr>
+<tr>
+<td>Weighting</td>
+<td>Trivial 20, Minor 40, Normal 60, Important 80, Vital 100. Used for the engagement score. Vital, Important and Normal become 100, 80 and 60 out of 240.</td>
+</tr>
+<tr>
+<td>Auto-assignment conditions</td>
+<td>Optional per role. Filter types: person attributes (such as job title, country, person engagement score), custom objects (beta), intent data (category, product, keyword) and special filters (such as Member of Buying Group, Member of Profile Audience, people lists).</td>
+</tr>
+<tr>
+<td>Required for completeness score</td>
+<td>Checkbox per role. Only checked roles count toward completeness.</td>
+</tr>
+<tr>
+<td>Members required</td>
+<td>Set in Completeness score settings. Default is 1 member per role.</td>
+</tr>
+<tr>
+<td>Priority</td>
+<td>Role card order decides which role a lead is assigned to first.</td>
+</tr>
+<tr>
+<td>Publish rule</td>
+<td>At least one role must be defined before you can publish. Draft templates can be deleted.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Example condition: a job title starting with Director or Sr Director qualifies a person for Decision Maker.</p>
+<p>Completeness score is a percentage showing how fully a buying group is populated across its required roles, based on the members-required thresholds and actual assignments. It is calculated when the group is created, recalculated daily and recalculated on every update (<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-overview">Buying groups overview</a>). Use it to find gaps, for example a missing Decision Maker with a completeness score under 50.</p>
+<blockquote>
+<p><strong>IMPORTANT:</strong> Completeness measures role coverage. Engagement measures member activity. Weighting feeds engagement, and Members required and Required for completeness feed completeness. Do not mix them up on the exam.</p>
+</blockquote>
+<h3 id="build-a-solution-interest">Build a solution interest</h3>
+<p>A solution interest answers "what are we selling?" Define it before buying groups, and align marketing and sales on it (<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/solution-interests">Solution interests</a>).</p>
+<ul>
+<li><strong>Required:</strong> a unique name and one Live roles template. Only one live template can be associated.</li>
+<li><strong>Optional:</strong> a description, a buying group stage model, and the Update existing buying groups setting, which pushes changes to paired groups through the daily sync.</li>
+<li><strong>Locked after creation:</strong> the roles template cannot be changed, because buying groups depend on the pairing. Create a new solution interest instead.</li>
+<li><strong>Deletion:</strong> blocked while a buying group job or an account journey uses the solution interest, and a deleted one cannot be recovered.</li>
+<li><strong>Journey link:</strong> after buying groups exist, they are available to an account journey through the solution interest.</li>
+</ul>
+<h3 id="build-buying-groups">Build buying groups</h3>
+<p>Create buying groups by selecting a solution interest and an account audience, then monitor the creation jobs on the Solution interests tab. Evaluate completeness, engagement and intent afterward.</p>
+<ul>
+<li><strong>Member assignment precedence (highest first):</strong> 1) manual add or remove by a sales user, 2) journey action nodes (Assign to Buying group, Remove from Buying group), 3) system creation and maintenance jobs. A lower method never overrides a higher one.</li>
+<li><strong>Maintenance jobs:</strong> automated buying group maintenance runs daily, starting with the 2025.10 release.</li>
+<li><strong>Tabs on the Buying groups page:</strong> Overview (the Buying groups dashboard), Browse, Solution interests, Roles Templates, Stages.</li>
+</ul>
+<h3 id="buying-group-stages">Buying group stages</h3>
+<p>Stages track a buying group's progress from opportunity to customer (<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-group-stages">Buying group stages</a>).</p>
+<ul>
+<li><strong>Model rules:</strong> only one model is supported. One or more entry stages are required, one success stage is required and failure stages are optional. Every non-destination stage needs at least one allowed transition.</li>
+<li><strong>Lifecycle:</strong> a new model is Draft. Saved stages cannot be removed (they can be renamed while in Draft). Once published (Live), the model cannot be updated.</li>
+<li><strong>Use in journeys:</strong> associate the model with a solution interest. Then use the Update Buying Group Stage action, the Change in Buying Group Stage event, or a split path with a Buying group stage constraint. An invalid transition is not applied.</li>
+</ul>
+<h3 id="common-traps">Common traps</h3>
+<ul>
+<li><strong>Template status:</strong> a Draft template cannot be chosen for a solution interest.</li>
+<li><strong>One template per solution interest:</strong> to change it, create a new solution interest.</li>
+<li><strong>Non-linear stages:</strong> a stage can lead to several others, so progression does not have to be a straight line.</li>
+<li><strong>Account versus person split:</strong> Has Buying Group is used for account-level conditions, and Member of Buying Group for people-level conditions.</li>
+</ul>
+<h2 id="section-2-journey-construction-30">Section 2: Journey Construction (30%)</h2>
+<p>A journey is an automated, multistep marketing plan that orchestrates personalized experiences across channels in response to engagement, business events or scheduled campaigns. It always starts with an audience node and is built on the journey map by adding nodes with the plus icon (<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/journeys/create-publish-journey">Build and publish a journey</a>).</p>
+<h3 id="journey-types-and-start-node">Journey types and start node</h3>
+<ul>
+<li><strong>Account journey:</strong> input is an account audience node, which accepts an account audience or an account list. Actions can apply to accounts or to people within them.</li>
+<li><strong>Person journey:</strong> input is a person audience node.</li>
+<li><strong>Switching context:</strong> changing a selection from accounts to people deletes all subsequent nodes in each path.</li>
+</ul>
+<h3 id="node-types">Node types</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Node</th>
+<th>Purpose</th>
+<th>Key facts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Take an action</td>
+<td>Executes something: send email, send SMS, assign to buying group, change a score or stage.</td>
+<td>Account journeys choose Accounts or People as the action context.</td>
+</tr>
+<tr>
+<td>Listen for an event</td>
+<td>Advances the audience when an event occurs.</td>
+<td>Optional timeout (duration or date) with an optional timeout path. First qualifying event advances the audience.</td>
+</tr>
+<tr>
+<td>Split paths</td>
+<td>Segments accounts or people by conditions.</td>
+<td>Maximum 25 paths. Evaluated top to bottom, first match wins. Optional Other accounts or Other people default path.</td>
+</tr>
+<tr>
+<td>Merge paths</td>
+<td>Recombines split-by-account paths.</td>
+<td>Deleted only when one path remains connected.</td>
+</tr>
+<tr>
+<td>Variant split paths, Next best path, Wait</td>
+<td>Further routing and timing nodes.</td>
+<td>Listed in the node types for account journeys.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="take-an-action-what-to-remember">Take an action: what to remember</h3>
+<ul>
+<li><strong>Account actions:</strong> Update Buying Group Stage, Update Buying Group Status, Update account profile, Add to or remove from an account list, Add or remove an account from another journey, Account Interesting Moment, Activate to or Deactivate from a destination.</li>
+<li><strong>People actions:</strong> Assign to Buying Group (solution interest and role), Remove from Buying Group, Send email, Send SMS, Send WhatsApp, Update person profile, Add to or remove from a people list, Person Interesting Moment, and Marketo Engage list and request campaign actions.</li>
+<li><strong>Destinations:</strong> starting with the 2025.10 release, LinkedIn is the first supported destination type for Activate to destination.</li>
+<li><strong>Deprecated:</strong> Account Change Data Value was replaced by Update account profile in 2025.10.</li>
+</ul>
+<p>(<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/journeys/journey-nodes/action-nodes">Take an action</a>)</p>
+<h3 id="split-and-merge-paths">Split and merge paths</h3>
+<p>(<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/journeys/journey-nodes/split-merge-paths-nodes">Split and merge paths</a>)</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Split by accounts (account journeys only)</th>
+<th>Split by people (account and person journeys)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Allowed content</td>
+<td>Both account and people actions and events.</td>
+<td>People actions only.</td>
+</tr>
+<tr>
+<td>Nesting</td>
+<td>Can be nested and split further.</td>
+<td>Cannot be nested or split again.</td>
+</tr>
+<tr>
+<td>Merge</td>
+<td>Use a Merge paths node.</td>
+<td>Closes automatically with a Close split paths node.</td>
+</tr>
+<tr>
+<td>Typical filters</td>
+<td>Account attributes (annual revenue, industry, country and others), Account has matched buying group, Account Member of Account List.</td>
+<td>Person attributes, Event history, Member of Buying Group, Member of Profile Audience, people lists, Role in account.</td>
+</tr>
+<tr>
+<td>Unmatched</td>
+<td>Other accounts path. Without it, the journey ends for non-matching accounts.</td>
+<td>Other people path. Without it, non-matching people move on past the split.</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Buying group depth:</strong> the Account has matched buying group filter includes Number of people in buying group role, for example at least 3 Decision Makers and at least 2 Influencers.</li>
+<li><strong>Event history filter:</strong> looks back from the moment a person enters the journey. A switch to inactivity finds people who did not perform the activity.</li>
+<li><strong>Is Removed constraint:</strong> on Member of Buying Group it defaults to false, so only current members match. Removing it matches both current and removed members.</li>
+<li><strong>Profile audience timing:</strong> Member of Profile Audience reflects the last batch audience ingestion, not real time.</li>
+</ul>
+<h3 id="listen-for-an-event">Listen for an event</h3>
+<p>(<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/journeys/journey-nodes/listen-for-event-nodes">Listen for an event</a>)</p>
+<ul>
+<li><strong>Account events:</strong> Account had interesting moment, Change in Account Data Value, Change in Buying Group Stage, Change in Buying Group Status, Change in Completeness Score, Change in Engagement Score.</li>
+<li><strong>People events in an account journey:</strong> Lead Added to Buying Group (solution interest required), Lead Removed from Buying Group, Person profile changes, plus Experience Events.</li>
+<li><strong>Experience Events:</strong> an administrator must first add the event types and fields in Journey Optimizer B2B Edition before marketers can use them as triggers.</li>
+<li><strong>Restriction:</strong> in an account journey, Listen for an event cannot be added on a split path by people.</li>
+<li><strong>Pattern:</strong> an Experience Event that happened before entry cannot trigger the node. Use the Event history filter in a split by people instead.</li>
+</ul>
+<h3 id="journey-re-entry-account-journeys-only">Journey re-entry (account journeys only)</h3>
+<p>(<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/journeys/journey-re-entry">Journey re-entry</a>)</p>
+<p>An account can requalify when it is within the allowed number of re-entries, has met the wait threshold, and is not currently in the journey. Re-entry settings can be changed only while the journey is in Draft.</p>
+<ul>
+<li><strong>Re-entry timing:</strong> Wait from end of journey, or Wait from start of journey.</li>
+<li><strong>Re-entry delay:</strong> wait duration in hours or days.</li>
+<li><strong>Entry limit:</strong> maximum times one account may enter that journey. Each re-entry counts as a distinct entry on the journey map.</li>
+</ul>
+<h3 id="schedule-and-publish">Schedule and publish</h3>
+<ul>
+<li><strong>Start:</strong> Immediately, or On a specific date.</li>
+<li><strong>End date:</strong> required to publish, and at most three years from the start date.</li>
+<li><strong>After publish:</strong> the end date can be updated but the start date cannot.</li>
+<li><strong>Entry delay:</strong> after publishing an account journey, qualifying accounts can take up to 24 hours to enter.</li>
+<li><strong>Blockers:</strong> Publish is dimmed with "Resolve errors before publishing" when blocker errors exist.</li>
+<li><strong>Guardrails:</strong> deleting a split node requires deleting every subsequent node in each path, and paths that contain nodes cannot be deleted until those nodes are removed.</li>
+</ul>
+<blockquote>
+<p><strong>IMPORTANT:</strong> Two exam favorites are the split-by-people limits (people actions only, no nesting, auto-merge) and the account-versus-people event types inside an account journey. Know which node accepts which context.</p>
+</blockquote>
+<h2 id="section-3-asset-management-12">Section 3: Asset Management (12%)</h2>
+<p>This section covers building email assets, personalizing them with tokens, fragments and conditional content, and authoring SMS messages. Emails and SMS messages are created from a Take an action node in a journey, and emails can also be edited later from the Emails list.</p>
+<h3 id="create-email-assets">Create email assets</h3>
+<ul>
+<li><strong>Add an email to a journey:</strong> create, personalize and preview the message in the email design space, or send an email already defined in the connected Marketo Engage instance. After emails are live, monitor sends, deliveries and engagement in the Email performance report.</li>
+<li><strong>Email templates:</strong> standalone, reusable templates let content-focused team members work outside account journeys. Marketers then pick a template as a starting point inside a journey and adapt it.</li>
+<li><strong>Email authoring:</strong> after an email asset is added to a journey action node, define the content in the email design space.</li>
+<li><strong>Image to template:</strong> the image-to-HTML tool converts design files into HTML templates, supports JPEG and PNG, and uses drag and drop. The result is ready for further editing in the email design space.</li>
+<li><strong>AI Assistant for email content:</strong> generates personalized, brand-consistent email content from your marketing objective, styled to brand layouts and tone.</li>
+<li><strong>GenStudio for Performance Marketing:</strong> GenStudio experiences can be combined with Journey Optimizer B2B Edition email orchestration to bring AI-powered content creation into account journeys.</li>
+<li><strong>Email deduplication:</strong> in account journeys it prevents the same email being sent more than once to the same email address within a journey (<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/journeys/journey-nodes/action-nodes">Take an action</a>).</li>
+</ul>
+<h3 id="personalize-messaging-assets">Personalize messaging assets</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>What it does</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Content personalization</td>
+<td>Adapts messages to each recipient using data such as first name, industry and title.</td>
+<td>Works with account, person and system tokens.</td>
+</tr>
+<tr>
+<td>Standard tokens</td>
+<td>Placeholders populated when the content is generated.</td>
+<td>Available for emails, landing pages, fragments and templates.</td>
+</tr>
+<tr>
+<td>Custom tokens (My Tokens)</td>
+<td>A set of tokens with values specific to the account journey.</td>
+<td>Usable when authoring journey emails.</td>
+</tr>
+<tr>
+<td>Fragments</td>
+<td>Reusable content blocks (text, image or both) referenced across emails and templates.</td>
+<td>Typical uses: header and footer blocks, event invite banners, seasonal greetings. Authored in the visual design space.</td>
+</tr>
+<tr>
+<td>Conditional content</td>
+<td>Adapts email and fragment content by rules on profile attributes or contextual events.</td>
+<td>Rules are built in the rule builder and can be stored for reuse across account journeys.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="preview-and-test">Preview and test</h3>
+<ul>
+<li><strong>Simulate content:</strong> previews email content and sends test deliveries to specific recipients.</li>
+<li><strong>Required fields:</strong> From name, From address, Reply-to address and Subject line must be defined before preview and testing are available.</li>
+<li><strong>Rendering:</strong> a Litmus Enterprise account can be used to check how an email renders in popular clients (covered again in Section 4).</li>
+</ul>
+<h3 id="author-and-manage-sms-messages">Author and manage SMS messages</h3>
+<p>(<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/journey-content/sms-authoring">SMS authoring</a>)</p>
+<ul>
+<li><strong>Where it starts:</strong> add a Take an action node, choose People as the target, choose Send SMS, then click Create SMS. SMS is an account journey people action.</li>
+<li><strong>Prerequisite:</strong> an SMS service provider (gateway) must be configured in Administrator settings first.</li>
+<li><strong>Length:</strong> up to 1,600 characters, with every 160 characters counted as one SMS message.</li>
+<li><strong>Personalization:</strong> insert account, person or system tokens, with optional fallback text if a field is empty for a lead.</li>
+<li><strong>Links:</strong> link a published landing page or an external URL. Link Tracking requires URL shortening, and Lead Tracking tracks activity against a person.</li>
+<li><strong>SMS Type:</strong> Marketing (promotional, requires consent) or Transactional (non-commercial, such as order confirmations or password resets).</li>
+<li><strong>Properties:</strong> name (required, 100 characters maximum), description (optional, 300 maximum), SMS configuration (picks the provider and account) and sender number. The recipient number maps to profile.mobilePhone.number in Experience Platform.</li>
+<li><strong>Preview:</strong> Simulate Content with test profiles, up to 10 leads at a time. Save the message first.</li>
+<li><strong>Consent:</strong> all SMS marketing messages need an easy unsubscribe. Standard and custom opt-in and opt-out keywords are honored. Consent is a single state per lead at the instance level, and double opt-in at brand or list level is not supported.</li>
+</ul>
+<blockquote>
+<p><strong>IMPORTANT:</strong> Configure the SMS provider in Administrator settings before authoring. Without it, SMS cannot be created for account journeys.</p>
+</blockquote>
+<h2 id="section-4-analytics-and-intelligent-dashboards-16">Section 4: Analytics and Intelligent Dashboards (16%)</h2>
+<p>This section tests whether you can read journey performance and use the dashboards and scores that tell sales and marketing which buying groups are ready.</p>
+<h3 id="monitor-and-analyze-journey-performance">Monitor and analyze journey performance</h3>
+<ul>
+<li><strong>Account progression:</strong> on a published account journey the map shows, per node, how many accounts reached it and, for live journeys, how many are there now. Each re-entry counts as a distinct entry (<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/journeys/journey-re-entry">Journey re-entry</a>).</li>
+<li><strong>Email performance report:</strong> monitor send, delivery and engagement for emails live in journeys.</li>
+<li><strong>Emails list:</strong> work with email content outside the journey map to review or update settings and content.</li>
+<li><strong>Simulate content and Litmus:</strong> Simulate content previews and sends tests (needs From name, From address, Reply-to address and Subject line). A Litmus Enterprise account previews rendering across popular email clients.</li>
+<li><strong>Triggers to know:</strong> Listen for an event and Select Experience Events and fields. Administrators choose which Experience Events and fields from the union schema are available, then marketers build decisioning rules on them for near real-time actions.</li>
+<li><strong>Journey logic:</strong> split and merge paths segment people or accounts by condition and recombine them (see Section 2).</li>
+</ul>
+<h3 id="intelligent-dashboards">Intelligent dashboards</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Dashboard or page</th>
+<th>What it shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Intelligent Dashboard (Insights)</td>
+<td>Buying group and account metrics. Includes a buying group stages chart, top stagnant buying groups (not progressing despite high completeness), account surge, account highlights and contact coverage by role and solution interest (<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/dashboards/intelligent-dashboard">Intelligent Dashboard</a>).</td>
+</tr>
+<tr>
+<td>Web engagement dashboard</td>
+<td>How web visitors interact with key content, segmented by account industry and region, to guide content strategy and account targeting.</td>
+</tr>
+<tr>
+<td>Buying Groups Overview dashboard</td>
+<td>Built for the B2B sales handoff: marketing shares ready buying groups and members with essential data to sales.</td>
+</tr>
+<tr>
+<td>Engagement Overview dashboard</td>
+<td>Real-time account and individual engagement as snapshot donut charts plus trend line charts over time.</td>
+</tr>
+<tr>
+<td>Role Insights dashboard</td>
+<td>How buying group roles evolve and engage over time: role acquisition trends, engagement patterns, and how recent campaigns drive engagement by role.</td>
+</tr>
+<tr>
+<td>Account details page</td>
+<td>Account information, generative AI summaries and actions for associated contacts.</td>
+</tr>
+<tr>
+<td>Buying group details page</td>
+<td>Buying group overview with generative AI summaries and actions for associated contacts.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="scores">Scores</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Score</th>
+<th>Scale and logic</th>
+<th>Refresh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Engagement score</td>
+<td>Based on member activities, weighted actions and weighted roles. Buying group score is normalized 0 to 100. Uses activity in the last 30 days, so scores can decay as activity ages out. Person scores are multiplied by the person's normalized role weight and summed (<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/scoring/engagement-scores">Engagement scores</a>).</td>
+<td>Starts when the group is created, computed daily.</td>
+</tr>
+<tr>
+<td>Completeness score</td>
+<td>A percentage of required role membership. Each role is scored as members assigned versus members required, capped at 100% above threshold. The buying group score aggregates role scores (<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/scoring/completeness-scores">Completeness scores</a>).</td>
+<td>On create, on update, and daily.</td>
+</tr>
+<tr>
+<td>Intent score</td>
+<td>Machine-learning similarity between content and product or keyword taxonomy, normalized 0 to 1, aggregated from keyword to product and person to account (<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/ai-assistant/intent-scores">Intent scores</a>).</td>
+<td>Content relevance about every 12 hours, intent scores daily.</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Intent detection:</strong> the model predicts a solution or product of interest with high enough confidence from a lead's activity, other account co-members' activity and tagged content.</li>
+<li><strong>Zero weights:</strong> setting an activity weight to zero excludes it from intent. Intent uses the same weighting model as engagement scores.</li>
+<li><strong>Custom weighting:</strong> defining and activating an engagement score weighting model requires the Manage B2B Admin Configurations product permission.</li>
+<li><strong>Sales handoff signals:</strong> completeness shows whether the right roles are present, engagement shows how active they are, and stages show deal progress. Journeys can react to changes in each (Change in Completeness Score, Change in Engagement Score, Change in Buying Group Stage).</li>
+</ul>
+<blockquote>
+<p><strong>IMPORTANT:</strong> Stage visuals in the Intelligent Dashboard depend on a configured buying group stages model, while the buying group detail page needs only a created buying group.</p>
+</blockquote>
+<h2 id="section-5-administration-12">Section 5: Administration (12%)</h2>
+<p>Administration covers how the platform is set up, which data and events are available to marketers, how users get access, how channels are configured, and which identity types the data model uses.</p>
+<h3 id="interpret-platform-configuration">Interpret platform configuration</h3>
+<ul>
+<li><strong>Architecture:</strong> Journey Optimizer B2B Edition is built on Adobe Experience Platform. It is not on the same system or data store as Marketo Engage and receives its data from Experience Platform. It still relies on Marketo Engage entitlements and some backend features, such as email delivery, to provision and configure the system (<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/get-started/get-started">Onboarding guidance</a>).</li>
+<li><strong>XDM field management:</strong> XDM fields are the schema elements that feed the application. They act as filters and constraints in journey nodes and buying groups, and power email personalization and conditional content.</li>
+<li><strong>Default XDM fields:</strong> account audience data is stored as attributes in the XDM Business Account and XDM Business Person classes, and is synchronized periodically between Experience Platform and Journey Optimizer B2B Edition.</li>
+<li><strong>Experience Events and fields:</strong> administrators select the Experience Events and fields from the Experience Event union schema. Marketers then build rules on them in journeys.</li>
+<li><strong>Marketo data blueprint:</strong> covers integrating Marketo Engage with Journey Optimizer B2B Edition, including configuring a custom schema, ingesting profiles and accounts, and orchestrating journeys for buying groups.</li>
+<li><strong>Schema prerequisites:</strong> B2B schemas qualify for Real-Time Customer Profile only with access to Real-Time CDP B2B Edition, and B2B entities must use the standard relationships. Namespaces and schemas are generated with the Postman auto-generation utility (<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/get-started/admin-setup/namespaces-schemas">Namespaces and schemas</a>).</li>
+</ul>
+<h3 id="configuration-settings">Configuration settings</h3>
+<ul>
+<li><strong>Intent data:</strong> supports the Intent Detection model, which predicts a product of interest from a lead's activity, other account members' activity and tagged content. Intent filters can then be used in role conditions.</li>
+<li><strong>Engagement score weighting:</strong> a custom weighting model needs the Manage B2B Admin Configurations product permission.</li>
+<li><strong>Persona mapping and privacy:</strong> persona mapping, governance and privacy management are separate admin areas in the documentation.</li>
+<li><strong>Setup checklist:</strong> provisioning and sandbox binding come first, then user access.</li>
+</ul>
+<p>User access steps, in order (after provisioning is complete and sandboxes are bound):</p>
+<ol>
+<li>Create a Marketo Engage product profile in the Admin Console (new Marketo Engage instance only).</li>
+<li>Add a user group in the Admin Console.</li>
+<li>Edit built-in roles or create a custom role with Journey Optimizer B2B Edition permissions.</li>
+<li>Add users or groups to roles.</li>
+</ol>
+<h3 id="channel-settings">Channel settings</h3>
+<ul>
+<li><strong>SMS:</strong> configure the SMS service provider (SMS gateway) from Administrator settings before creating messages. When authoring an SMS, you then pick one of these predefined SMS configurations to choose the provider and account.</li>
+<li><strong>Web channel:</strong> a web configuration is a web property identified by a URL where content is delivered. It can match one page or several pages. Web configurations are required before marketers can add web personalization action nodes in journeys or design experience changes (<a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/admin/channels/configure-channels-web">Web channel configurations</a>).</li>
+<li><strong>Single page versus pages matching rule:</strong> a single page targets one Page URL. A pages matching rule targets many URLs with the same rule, such as a hero banner across a site or a top image on every product page. You can define up to 10 rules and must enter a Default authoring and preview URL.</li>
+<li><strong>Lifecycle:</strong> a saved web configuration is Draft and editable. Once a journey uses it, it becomes Active, and only the name and description can change. It can no longer be deleted.</li>
+<li><strong>Permissions:</strong> Channel Configurations &gt; Manage Messages Presets is needed to create, update and delete web configurations, and View Messages Presets to view them.</li>
+<li><strong>Web authoring:</strong> the web channel feature is marked Beta, and Google Chrome and Microsoft Edge are the only browsers that support authoring web pages. A datastream with the Journey Optimizer B2B Edition option enabled is needed to test web experiences.</li>
+</ul>
+<h3 id="identity-types">Identity types</h3>
+<p>B2B namespaces are used in the primary identity of each entity. Each has an identity symbol and an identity type:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Namespace</th>
+<th>Symbol</th>
+<th>Identity type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B2B Person</td>
+<td>b2b_person</td>
+<td>CROSS_DEVICE</td>
+</tr>
+<tr>
+<td>B2B Account</td>
+<td>b2b_account</td>
+<td>B2B_ACCOUNT</td>
+</tr>
+<tr>
+<td>B2B Opportunity</td>
+<td>b2b_opportunity</td>
+<td>B2B_OPPORTUNITY</td>
+</tr>
+<tr>
+<td>B2B Opportunity Person Relation</td>
+<td>b2b_opportunity_person_relation</td>
+<td>B2B_OPPORTUNITY_PERSON</td>
+</tr>
+<tr>
+<td>B2B Campaign</td>
+<td>b2b_campaign</td>
+<td>B2B_CAMPAIGN</td>
+</tr>
+<tr>
+<td>B2B Campaign Member</td>
+<td>b2b_campaign_member</td>
+<td>B2B_CAMPAIGN_MEMBER</td>
+</tr>
+<tr>
+<td>B2B Marketing List</td>
+<td>b2b_marketing_list</td>
+<td>B2B_MARKETING_LIST</td>
+</tr>
+<tr>
+<td>B2B Marketing List Member</td>
+<td>b2b_marketing_list_member</td>
+<td>B2B_MARKETING_LIST_MEMBER</td>
+</tr>
+<tr>
+<td>B2B Account Person Relation</td>
+<td>b2b_account_person_relation</td>
+<td>B2B_ACCOUNT_PERSON</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Person:</strong> base class XDM Individual Profile. Primary identity is b2b.personKey.sourceKey in the namespace B2B Person, with secondary identities in B2B Person and Email (workEmail.address).</li>
+<li><strong>Account:</strong> base class XDM Business Account. Primary identity is accountKey.sourceKey in the namespace B2B Account.</li>
+<li><strong>Relationship:</strong> a person points to an account through personComponents.sourceAccountKey.sourceKey (many-to-one), and an account can reference a parent account through accountParentKey.sourceKey.</li>
+</ul>
+<blockquote>
+<p><strong>IMPORTANT:</strong> Only B2B Person uses the CROSS_DEVICE identity type. Every other B2B namespace has an identity type matching its own name.</p>
+</blockquote>
+<h2 id="numbers-and-limits-to-memorize">Numbers and limits to memorize</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Fact</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exam</td>
+<td>50 scored questions, 100 minutes, pass at 31/50</td>
+</tr>
+<tr>
+<td>Role weighting values</td>
+<td>Trivial 20, Minor 40, Normal 60, Important 80, Vital 100</td>
+</tr>
+<tr>
+<td>Default buying group roles</td>
+<td>6 (Decision Maker, Influencer, Practitioner, Executive Steering Committee, Champion, Other)</td>
+</tr>
+<tr>
+<td>Default completeness per role</td>
+<td>1 member required</td>
+</tr>
+<tr>
+<td>Stages model</td>
+<td>1 model supported, 1 or more entry stages, 1 success stage, failure optional</td>
+</tr>
+<tr>
+<td>Split paths node</td>
+<td>25 paths maximum</td>
+</tr>
+<tr>
+<td>Journey end date</td>
+<td>Required, at most 3 years after start</td>
+</tr>
+<tr>
+<td>Account journey entry after publish</td>
+<td>Up to 24 hours</td>
+</tr>
+<tr>
+<td>SMS length</td>
+<td>1,600 characters, counted in 160-character segments</td>
+</tr>
+<tr>
+<td>Simulate content for SMS</td>
+<td>Up to 10 leads at a time</td>
+</tr>
+<tr>
+<td>Engagement score look-back</td>
+<td>30 days, buying group score scaled 0 to 100</td>
+</tr>
+<tr>
+<td>Intent score range</td>
+<td>0 to 1</td>
+</tr>
+<tr>
+<td>Pages matching rules</td>
+<td>Up to 10 per web configuration</td>
+</tr>
+<tr>
+<td>Add to external customer audience</td>
+<td>Up to 48 hours to populate</td>
+</tr>
+<tr>
+<td>Update Buying Group Status</td>
+<td>Status text up to 50 characters</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="practice-questions">Practice questions</h2>
+<p>Cover the answer column and test yourself. These are written from the documentation above, not taken from the live exam.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A solution interest already uses Roles template A. Can you swap in template B?</td>
+<td>No. The roles template cannot be changed, so create a new solution interest.</td>
+</tr>
+<tr>
+<td>What status must a roles template have before a solution interest can use it?</td>
+<td>Live (published). It needs at least one defined role to publish.</td>
+</tr>
+<tr>
+<td>A sales user manually adds a member, then a maintenance job removes them. What happens?</td>
+<td>The member stays, because manual action outranks journey actions and system jobs.</td>
+</tr>
+<tr>
+<td>Which roles template settings drive completeness, and which drives engagement?</td>
+<td>Members required and Required for completeness drive completeness. Weighting drives engagement.</td>
+</tr>
+<tr>
+<td>Can a split-by-people path contain a Listen for an event node in an account journey?</td>
+<td>No. Listen for an event cannot be added on a split path by people.</td>
+</tr>
+<tr>
+<td>Which split type allows only people actions and cannot be nested?</td>
+<td>Split by people, which also closes automatically with a merge.</td>
+</tr>
+<tr>
+<td>When can you change re-entry settings on an account journey?</td>
+<td>Only while the journey is in Draft.</td>
+</tr>
+<tr>
+<td>What three conditions let an account requalify for a journey?</td>
+<td>Within the allowed number of re-entries, past the wait time threshold, and not currently in the journey.</td>
+</tr>
+<tr>
+<td>After a stages model is published, what can you do to it?</td>
+<td>You cannot update it. It can be deleted only if no solution interest uses it.</td>
+</tr>
+<tr>
+<td>An invalid stage transition is attempted by a journey action. What happens?</td>
+<td>The action is not applied to the account.</td>
+</tr>
+<tr>
+<td>Which fields must be set before you can preview or send a test email?</td>
+<td>From name, From address, Reply-to address and Subject line.</td>
+</tr>
+<tr>
+<td>Which SMS type needs recipient consent?</td>
+<td>Marketing. Transactional is for non-commercial messages.</td>
+</tr>
+<tr>
+<td>Which identity type does the B2B Person namespace use?</td>
+<td>CROSS_DEVICE.</td>
+</tr>
+<tr>
+<td>Where does an administrator choose which Experience Events marketers can listen for?</td>
+<td>In the Experience Events and fields configuration, from the Experience Event union schema.</td>
+</tr>
+<tr>
+<td>Which dashboard supports the marketing to sales handoff?</td>
+<td>Buying Groups Overview dashboard.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="study-plan">Study plan</h2>
+<p>Because Sections 1 and 2 together are 60% of the exam, spend about half your time there and finish with a full practice test.</p>
+<ol>
+<li><strong>Days 1 and 2:</strong> Section 1. Build a roles template, a solution interest and a stages model in a sandbox if you have access, and note the order of dependencies.</li>
+<li><strong>Days 3 and 4:</strong> Section 2. Draw an account journey with a split by accounts, a split by people, a Listen for an event node with a timeout, and re-entry enabled.</li>
+<li><strong>Day 5:</strong> Section 3. Review email templates, fragments, My Tokens, conditional content and SMS authoring.</li>
+<li><strong>Day 6:</strong> Sections 4 and 5. Compare the three scores and the dashboards, then review identities, permissions and channel settings.</li>
+<li><strong>Day 7:</strong> take Adobe's practice test, review every miss against the documentation and repeat the weakest section.</li>
+</ol>
+<p>Adobe also recommends the Foundations course, the Business Practitioner Professional course and the Exam Prep Guide (Adobe ID login), and states that training alone is not enough without hands-on experience.</p>
+<h2 id="supplementary-notes">Supplementary notes</h2>
+<p>These notes come from a second study guide you supplied. Items that match Adobe documentation sit in the first four subsections. Claims I could not confirm in the pages opened for this guide are listed separately at the end of this section.</p>
+<h3 id="concept-map-how-the-pieces-connect">Concept map: how the pieces connect</h3>
+<p>Account and person data in Experience Platform and Real-Time CDP B2B feeds account audiences. A solution interest names the offering, a role template defines the stakeholders needed, and together with the audience they create buying groups. Account journeys then engage those buying groups. The recurring exam theme is the difference between targeting an account, identifying its buying group, and engaging the individuals within that group.</p>
+<h3 id="audience-list-and-group-distinctions">Audience, list and group distinctions</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Identifies</th>
+<th>Typical use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Person audience</td>
+<td>Individuals</td>
+<td>Person journey entry</td>
+</tr>
+<tr>
+<td>Account audience</td>
+<td>Organizations, built with segmentation rules</td>
+<td>Data-driven account targeting, for example healthcare companies with more than 500 employees</td>
+</tr>
+<tr>
+<td>Account list</td>
+<td>A collection of named accounts, published before use</td>
+<td>Named strategic accounts, for example 25 accounts chosen by sales</td>
+</tr>
+<tr>
+<td>Buying group</td>
+<td>The individuals in one account involved in one purchase decision</td>
+<td>Product-specific engagement</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both an account audience and an account list are valid inputs to the account audience node.</p>
+<ul>
+<li><strong>B2B data model:</strong> account (the organization), person, account-person relationship, opportunity and Experience Event. One account can have many people.</li>
+<li><strong>Denormalized model:</strong> Experience Platform uses a hybrid, highly denormalized model, so do not assume B2B entities behave like relational tables with simple joins. Missing relationships can affect audience qualification and personalization.</li>
+<li><strong>Role definition versus role condition:</strong> a role definition says what a role means. A role condition decides which people qualify for it. Assignment follows configured criteria, not job title alone.</li>
+<li><strong>Custom role example:</strong> a cybersecurity vendor can create a Compliance Officer role instead of forcing that stakeholder into an unrelated default role.</li>
+</ul>
+<h3 id="worked-examples">Worked examples</h3>
+<ul>
+<li><strong>Two products, two committees:</strong> Marketing Automation and Customer Data Platform likely need different stakeholders. Create separate role templates and separate solution interests.</li>
+<li><strong>Same account, two buying groups:</strong> one account can hold a Marketing Automation group (VP Marketing as Decision Maker) and a Customer Data Platform group (CIO as Decision Maker). Account hierarchies also let a product be sold at corporate level while another is sold to a division.</li>
+<li><strong>Naming:</strong> a generated buying group is named from the solution interest and account, for example Marketing Automation for Global Corporation.</li>
+<li><strong>Split by industry:</strong> technology accounts get a technical guide, financial services accounts a compliance guide, and a default Other accounts path gets a general overview. Paths run top to bottom, so order decides which path an account takes.</li>
+<li><strong>Re-entry example:</strong> let an account re-enter a product education journey after 90 days, at most twice, using the re-entry delay and entry limit.</li>
+<li><strong>High completeness, low movement:</strong> a group with all required roles that is not progressing through stages is the case the stagnant buying groups view is meant to surface.</li>
+</ul>
+<h3 id="content-features-compared">Content features compared</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Compare</th>
+<th>First</th>
+<th>Second</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Template versus fragment</td>
+<td>Reusable starting design for a whole email</td>
+<td>Reusable content block inserted into emails and templates</td>
+</tr>
+<tr>
+<td>Template versus email asset</td>
+<td>Reusable design</td>
+<td>The actual message used in a journey</td>
+</tr>
+<tr>
+<td>Personalization versus conditional content</td>
+<td>Replaces tokens with recipient data (Hello John)</td>
+<td>Shows a different content variant by rule (healthcare paragraph)</td>
+</tr>
+<tr>
+<td>Standard tokens versus My Tokens</td>
+<td>Use system and profile data</td>
+<td>Custom values specific to one account journey, such as product name or webinar URL</td>
+</tr>
+<tr>
+<td>Email versus SMS setup</td>
+<td>Email channel configuration and visual design</td>
+<td>SMS provider configuration and text authoring</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Troubleshooting cue:</strong> if Simulate content is unavailable, first check From name, From address, Reply-to address and Subject line.</li>
+<li><strong>Tool roles:</strong> AI Assistant and GenStudio help create content. They do not replace checking personalization, links, rendering and delivery configuration. The image-to-HTML tool reduces manual HTML work.</li>
+<li><strong>Audience refresh versus events:</strong> audience membership is evaluated daily, so newly qualifying records can wait up to 24 hours. For near-real-time response, use event-based triggers.</li>
+</ul>
+<h3 id="quick-scenario-sheet">Quick scenario sheet</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>If the question asks about</th>
+<th>Think of</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Which organizations enter a journey</td>
+<td>Account audience</td>
+</tr>
+<tr>
+<td>A predefined list of named accounts</td>
+<td>Published account list</td>
+</tr>
+<tr>
+<td>What product is being marketed</td>
+<td>Solution interest</td>
+</tr>
+<tr>
+<td>Which stakeholders are needed</td>
+<td>Role template</td>
+</tr>
+<tr>
+<td>Which people qualify for a role</td>
+<td>Role conditions</td>
+</tr>
+<tr>
+<td>Whether required roles are populated</td>
+<td>Completeness score</td>
+</tr>
+<tr>
+<td>How actively members interact</td>
+<td>Engagement score</td>
+</tr>
+<tr>
+<td>Predicting interest in a product</td>
+<td>Intent data</td>
+</tr>
+<tr>
+<td>Tracking buying progress</td>
+<td>Buying group stages</td>
+</tr>
+<tr>
+<td>Sending a message or changing a stage</td>
+<td>Take an action</td>
+</tr>
+<tr>
+<td>Responding to an activity</td>
+<td>Listen for an event</td>
+</tr>
+<tr>
+<td>Routing accounts or people</td>
+<td>Split paths</td>
+</tr>
+<tr>
+<td>Letting an account enter again</td>
+<td>Journey re-entry</td>
+</tr>
+<tr>
+<td>Which roles respond to campaigns</td>
+<td>Role Insights dashboard</td>
+</tr>
+<tr>
+<td>Groups ready for sales review</td>
+<td>Buying Groups Overview dashboard</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="readiness-checklist">Readiness checklist</h3>
+<ul>
+<li class="task"><input type="checkbox"> Explain account audiences versus account lists.</li>
+<li class="task"><input type="checkbox"> Explain the role of XDM schemas and fields, and the account-person relationship.</li>
+<li class="task"><input type="checkbox"> Name the six default roles and explain custom roles and role templates.</li>
+<li class="task"><input type="checkbox"> Describe role conditions and completeness scores.</li>
+<li class="task"><input type="checkbox"> Create a solution interest and state its prerequisites.</li>
+<li class="task"><input type="checkbox"> Walk through buying group creation, stages and engagement scores.</li>
+<li class="task"><input type="checkbox"> Choose the right journey node for an account or person scenario.</li>
+<li class="task"><input type="checkbox"> Explain path priority, default paths, merge paths and re-entry.</li>
+<li class="task"><input type="checkbox"> Distinguish templates, fragments, My Tokens and conditional content.</li>
+<li class="task"><input type="checkbox"> State the Simulate content prerequisites and SMS provider and consent requirements.</li>
+<li class="task"><input type="checkbox"> Match each dashboard to the business question it answers.</li>
+<li class="task"><input type="checkbox"> Explain the Marketo Engage and Experience Platform relationship, permissions and channel prerequisites.</li>
+</ul>
+<h3 id="items-to-verify-before-relying-on-them">Items to verify before relying on them</h3>
+<p>These statements from the supplied notes did not appear in the Adobe pages opened for this guide. Check the current documentation before memorizing them.</p>
+<ul>
+<li><strong>Built-in roles:</strong> names such as B2B Journey Manager, B2B Channel Manager, B2B System Administrator and B2B Sales User and their responsibilities.</li>
+<li><strong>Web channel prerequisite:</strong> Experience Platform Web SDK version 2.16 or later.</li>
+<li><strong>SMS providers:</strong> Sinch, Twilio and Infobip as the documented providers, with an API token and service ID.</li>
+<li><strong>Engagement score cap:</strong> a daily cap of 20 occurrences per activity type per member.</li>
+<li><strong>Dashboard details:</strong> a Top 5 high-velocity buying groups view, the full list of dashboard filters, and the three Role Insights view names.</li>
+<li><strong>Email authoring options:</strong> an Import HTML option, and fragments built in Theme mode not being compatible with Manual mode.</li>
+<li><strong>Exam weights:</strong> the notes say weights beyond 30% are unspecified. Adobe's exam page lists them, and the Overview section above uses those figures.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<p>The sources below are the pages opened for this guide. Section outlines and learning objectives come from your pasted exam outline and Adobe's certification page. Adobe documentation changes often, so recheck pages dated after the as-of date above.</p>
+<ul>
+<li><a href="https://certification.adobe.com/certification/brb-business-practitioner-professional/1373">Adobe Journey Optimizer B2B Business Practitioner Professional exam page</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-overview">Buying groups</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-role-templates">Buying group role templates</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/solution-interests">Solution interests</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-group-stages">Buying group stages</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/journeys/create-publish-journey">Build and publish a journey</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/journeys/journey-re-entry">Journey re-entry</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/journeys/journey-nodes/action-nodes">Take an action</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/journeys/journey-nodes/listen-for-event-nodes">Listen for an event</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/journeys/journey-nodes/split-merge-paths-nodes">Split and merge paths</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/journey-content/sms-authoring">SMS authoring</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/scoring/engagement-scores">Engagement scores</a> and <a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/scoring/completeness-scores">Completeness scores</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/ai-assistant/intent-scores">Intent scores</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/dashboards/intelligent-dashboard">Intelligent Dashboard</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/get-started/admin-setup/namespaces-schemas">B2B namespaces and schemas</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/admin/channels/configure-channels-web">Web channel configurations</a></li>
+</ul>
+</main></div></body></html>

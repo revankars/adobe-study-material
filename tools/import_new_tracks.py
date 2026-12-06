@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Imports the Real-Time CDP Developer Expert (AD0-E605) and Journey Optimizer Developer
+"""Imports the Real-Time CDP Developer Expert (AD0-E615) and Journey Optimizer Developer
 Expert (AD0-E606) tracks from the source files in original-sources/.
 
     python3 tools/import_new_tracks.py
@@ -9,6 +9,7 @@ that are in the guides), a review-only question bank, and the data files the por
 """
 import json, pathlib, re, shutil
 from bs4 import BeautifulSoup
+from import_ajo_developer_pdf import add_domain_ids, extract_pdf_questions
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "original-sources"
@@ -32,6 +33,14 @@ def ensure_heading_ids(soup):
 def write_guide(src_name, out_name):
     soup = BeautifulSoup((SRC / src_name).read_text(encoding="utf8"), "html.parser")
     ensure_heading_ids(soup)
+    soup.head.append(soup.new_tag("link", rel="stylesheet", href="assets/css/guide-theme.css"))
+    if out_name == "Complete_Study_Guide_AD0-E615.html":
+        notice = soup.new_tag("div", attrs={"class": "callout warn"})
+        heading = soup.new_tag("b")
+        heading.string = "AD0-E615 preparation:"
+        notice.append(heading)
+        notice.append(" This Architect guide was inherited from the earlier AD0-E605 track and has not been verified against the AD0-E615 exam. Use Adobe's current exam guide and practice test to check coverage.")
+        soup.main.insert(0, notice)
     (ROOT / out_name).write_text(str(soup), encoding="utf8")
     return soup
 
@@ -90,6 +99,8 @@ def build_ajo():
             "name": "Adobe Journey Optimizer Developer Expert",
             "specifications": {"totalQuestions": len(questions)},
             "examLogistics": logistics, "domains": domains}
+    add_domain_ids(exam)
+    questions.extend(extract_pdf_questions())
     return soup, exam, chapters, questions
 
 def subprocess_eval(js_array_literal):
@@ -105,7 +116,7 @@ def subprocess_eval(js_array_literal):
 # ---------------------------------------------------------------- Real-Time CDP Developer Expert
 def build_rtcdp():
     soup = write_guide("Adobe_RTCDP_Architect_Comprehensive_Study_Guide.html",
-                       "Complete_Study_Guide_AD0-E605.html")
+                       "Complete_Study_Guide_AD0-E615.html")
     questions = []
     quiz = soup.select_one("#quiz")
     for i, q in enumerate(quiz.select(".question"), 1):
@@ -135,10 +146,20 @@ def build_rtcdp():
         topics = [norm_ws(h.get_text(" ", strip=True)) for h in s.find_all("h3")]
         chapters.append({"id": s["id"], "title": title, "domain": title,
                          "overview": first_para(s), "topics": topics, "content": ""})
-    domains = [{"name": c["title"], "keyTopics": c["topics"]} for c in chapters]
-    exam = {"certificationId": "ad0-e605", "code": "AD0-E605",
+    domains = [
+        {"id": "domain-1", "name": "Data Architecture", "weight": 20},
+        {"id": "domain-2", "name": "Real-Time Customer Profile", "weight": 16},
+        {"id": "domain-3", "name": "Data Ingestion", "weight": 16},
+        {"id": "domain-4", "name": "Segmentation", "weight": 18},
+        {"id": "domain-5", "name": "Activation", "weight": 18},
+        {"id": "domain-6", "name": "Data Governance and Retention", "weight": 12},
+        {"id": None, "name": "Other / unassigned"},
+    ]
+    exam = {"certificationId": "ad0-e605", "code": "AD0-E615",
             "name": "Adobe Real-Time CDP Developer Expert",
-            "specifications": {"totalQuestions": len(questions)}, "domains": domains}
+            "specifications": {"totalQuestions": 50, "officialTimeLimitMinutes": 100,
+                               "passingScore": 35, "unscoredQuestions": "Up to 10"},
+            "domains": domains}
     return soup, exam, chapters, questions
 
 # ---------------------------------------------------------------- review-only bank (RTCDP)
@@ -192,13 +213,19 @@ def main():
         ("ad0-e605", rt_exam, rt_chapters, rt_qs, None)]:
         d = ROOT / "data" / cert
         d.mkdir(parents=True, exist_ok=True)
+        if cert == "ad0-e605" and (d / "questions.json").exists():
+            existing = json.loads((d / "questions.json").read_text(encoding="utf8"))["questions"]
+            imported = {question["id"]: question for question in questions}
+            existing_ids = {question["id"] for question in existing}
+            questions = [imported.get(question["id"], question) for question in existing]
+            questions.extend(question for question in imported.values() if question["id"] not in existing_ids)
         (d / "exam.json").write_text(json.dumps(exam, ensure_ascii=False, indent=2), encoding="utf8")
         (d / "chapters.json").write_text(json.dumps({"certificationId": cert, "chapters": chapters},
                                                     ensure_ascii=False, indent=2), encoding="utf8")
         (d / "questions.json").write_text(json.dumps({"certificationId": cert, "questions": questions},
                                                      ensure_ascii=False, indent=2), encoding="utf8")
     print("AD0-E606: guide ok, graded questions", len(ajo_qs), "| chapters", len(ajo_chapters))
-    print("AD0-E605: guide ok, graded questions", len(rt_qs), "| chapters", len(rt_chapters))
+    print("AD0-E615: guide ok, guide questions", len(rt_qs), "| chapters", len(rt_chapters))
 
 if __name__ == "__main__":
     main()

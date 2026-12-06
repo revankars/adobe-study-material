@@ -1,0 +1,61 @@
+{
+  "certificationId": "ad0-e604",
+  "code": "AD0-E604",
+  "name": "Adobe Customer Journey Analytics Developer Expert",
+  "specifications": {},
+  "domains": [
+    {
+      "id": "domain-1",
+      "name": "Connections",
+      "weight": 22,
+      "keyTopics": [
+        "1.1 What a Connection controls",
+        "1.2 Dataset types and configuration",
+        "1.3 Design a person-based Connection",
+        "1.4 Import new data versus backfill",
+        "1.5 Multiple datasets and joins",
+        "1.6 Connection design checklist"
+      ]
+    },
+    {
+      "id": "domain-2",
+      "name": "Data Views",
+      "weight": 30,
+      "keyTopics": [
+        "2.1 Purpose and behavior",
+        "2.2 Create a Data View",
+        "2.3 Metrics versus dimensions",
+        "2.4 Component settings to master",
+        "2.5 Persistence: allocation + expiration",
+        "2.6 Attribution",
+        "2.7 Session settings",
+        "2.8 Derived fields and transformations"
+      ]
+    },
+    {
+      "id": "domain-3",
+      "name": "Data Validation and Troubleshooting",
+      "weight": 34,
+      "keyTopics": [
+        "3.1 Validate in layers — never start with Workspace alone",
+        "3.2 Query Service: prove the data exists",
+        "3.3 Reconcile dataset counts with Connection records",
+        "3.4 Troubleshooting matrix",
+        "3.5 Monitor usage and licensing",
+        "3.6 Data validation acceptance criteria"
+      ]
+    },
+    {
+      "id": "domain-4",
+      "name": "Reporting and Activation",
+      "weight": 14,
+      "keyTopics": [
+        "4.1 Analysis Workspace fundamentals",
+        "4.2 Cross-channel journey example",
+        "4.3 Filters and containers",
+        "4.4 Calculated metrics and attribution",
+        "4.5 Publish a CJA audience to AEP / RT-CDP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adobe Customer Journey Analytics Developer Expert — Study Guide</title>
+<style>
+:root{--ink:#17251f;--muted:#617169;--green:#176b4b;--lime:#d8e9a8;--gold:#e6bd57;--paper:#fbfcf8;--card:#fff;--line:#dce5dc;--soft:#eef4ec;--code:#15251f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+header{background:linear-gradient(120deg,#123f31,#1d7652);color:#fff;padding:58px max(24px,calc((100vw - 1160px)/2)) 46px}
+header .eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:.76rem;color:#d8e9a8;font-weight:700}
+h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.08;max-width:900px;margin:.6rem 0 1rem}
+header p{max-width:780px;color:#e7f0e8;font-size:1.08rem}
+main{max-width:1160px;margin:auto;padding:28px 24px 80px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:34px}
+nav{position:sticky;top:18px;align-self:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;max-height:calc(100vh - 36px);overflow:auto}
+nav strong{display:block;margin-bottom:10px;color:var(--green)}nav a{display:block;color:#40554a;text-decoration:none;padding:6px 8px;border-radius:7px;font-size:.91rem}nav a:hover{background:var(--soft);color:var(--green)}
+article{min-width:0}.callout,.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:18px 0}.callout{border-left:5px solid var(--gold);background:#fffdf6}
+h2{font-size:1.8rem;line-height:1.2;margin:46px 0 14px;padding-bottom:10px;border-bottom:2px solid var(--line);color:#174d38}
+h3{font-size:1.25rem;margin:28px 0 8px;color:#245d43}h4{margin:18px 0 6px;color:#2c4b3b}
+p{margin:9px 0}ul,ol{padding-left:24px}li{margin:5px 0}
+table{border-collapse:collapse;width:100%;margin:14px 0 22px;background:#fff;font-size:.94rem}th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}th{background:#edf4ed;color:#234a37}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#eef2ee;padding:2px 5px;border-radius:4px;font-size:.9em}pre{overflow:auto;background:var(--code);color:#e8f1e9;padding:16px;border-radius:12px;line-height:1.5}pre code{background:none;color:inherit;padding:0}
+.pills{display:flex;gap:8px;flex-wrap:wrap}.pill{background:#e8f0e5;color:#22563d;padding:5px 10px;border-radius:99px;font-size:.82rem;font-weight:700}
+.weight{display:grid;grid-template-columns:1fr 54px;gap:10px;align-items:center;margin:12px 0}.bar{height:10px;background:#e7eee7;border-radius:20px;overflow:hidden}.bar span{display:block;height:100%;background:#33855c}
+.note{color:var(--muted);font-size:.92rem}.scenario{background:#f1f6ef;border:1px solid #d8e6d5;border-radius:12px;padding:15px;margin:14px 0}
+.checklist li{list-style:"☐  ";padding-left:4px}.q{border-top:1px solid var(--line);padding:14px 0}.answer{color:#315c43;font-weight:650}
+a{color:#176b4b}footer{border-top:1px solid var(--line);padding-top:22px;margin-top:45px;color:var(--muted);font-size:.9rem}
+@media(max-width:850px){main{display:block}nav{position:relative;top:auto;max-height:none;margin-bottom:25px;columns:2}nav strong{column-span:all}}
+@media(max-width:520px){main{padding:18px 14px 60px}header{padding:40px 20px}nav{columns:1}table{font-size:.84rem}th,td{padding:8px}}
+</style>
+</head>
+<body>
+<header>
+<div class="eyebrow">Certification preparation • Technical field guide</div>
+<h1>Adobe Customer Journey Analytics<br>Developer Expert</h1>
+<p>A practical, end-to-end study guide for designing Connections, configuring Data Views, validating and troubleshooting data, and turning cross-channel data into analysis and activation.</p>
+<div class="pills"><span class="pill">4 exam domains</span><span class="pill">Architecture + implementation</span><span class="pill">SQL + QA</span><span class="pill">Scenario practice</span></div>
+</header>
+<main>
+<nav><strong>Study navigation</strong>
+<a href="#blueprint">Exam blueprint</a><a href="#mental-model">CJA mental model</a><a href="#xdm">XDM and identity</a><a href="#stitching">Identity stitching / GBS</a><a href="#summarydata">Summary-level data</a>
+<a href="#connections">1. Connections — 22%</a><a href="#dataviews">2. Data Views — 30%</a>
+<a href="#validation">3. Validation & troubleshooting — 34%</a><a href="#reporting">4. Reporting & activation — 14%</a>
+<a href="#permissions">Permissions, sandboxes, governance</a><a href="#qa">QA and QC handoff</a><a href="#lab">End-to-end lab</a><a href="#revision">Rapid revision</a><a href="#questions">Practice questions</a><a href="#sources">Official references</a>
+</nav>
+<article>
+<section id="blueprint">
+<h2>Exam blueprint and preparation strategy</h2>
+<p>Use the percentages supplied in the study outline as the planning baseline. Confirm the current blueprint, exam code, delivery rules, and passing score in Adobe's certification portal before scheduling; this guide is a technical preparation resource, not a substitute for the current exam page.</p>
+<div class="weight"><b>Connections</b><b>22%</b><div class="bar"><span style="width:22%"></span></div><span class="note">Architecture, dataset selection, person IDs, backfill</span></div>
+<div class="weight"><b>Data Views</b><b>30%</b><div class="bar"><span style="width:30%"></span></div><span class="note">Component modeling, persistence, attribution, sessions</span></div>
+<div class="weight"><b>Validation & troubleshooting</b><b>34%</b><div class="bar"><span style="width:34%"></span></div><span class="note">Data QA, SQL, connection health, permissions, usage</span></div>
+<div class="weight"><b>Reporting & activation</b><b>14%</b><div class="bar"><span style="width:14%"></span></div><span class="note">Workspace, filters, journey analysis, audiences</span></div>
+<div class="callout"><b>How to study:</b> Build a small cross-channel implementation in a non-production sandbox. Be able to explain not only which setting to select, but why it is correct, what can go wrong, how to prove it, and what evidence to give the next engineer.</div>
+<h3>Suggested sequence</h3>
+<ol><li>Learn XDM classes, schema fields, identities, dataset types, and sandbox boundaries.</li><li>Design one person-based Connection with multiple datasets and a documented identity strategy.</li><li>Build a Data View with metrics, dimensions, session rules, persistence, attribution, and derived fields.</li><li>Validate source datasets with Query Service; reconcile them with Connection ingestion and Workspace.</li><li>Build a journey analysis and publish a qualified audience where the use case and permissions allow it.</li></ol>
+</section>
+
+<section id="mental-model">
+<h2>The CJA mental model: four layers</h2>
+<table><tr><th>Layer</th><th>What it does</th><th>Question it answers</th></tr>
+<tr><td>Experience Platform schemas</td><td>Define structure, field types, classes, identities, and governance labels.</td><td>What does each record mean?</td></tr>
+<tr><td>Experience Platform datasets</td><td>Store ingested records conforming to schemas.</td><td>Where is the data stored?</td></tr>
+<tr><td>CJA Connection</td><td>Brings selected datasets into CJA and defines how records relate through a person/account key.</td><td>Which datasets are analyzed together, and how are they linked?</td></tr>
+<tr><td>CJA Data View</td><td>Defines reporting components and interpretation: metrics, dimensions, sessions, persistence, attribution, formatting.</td><td>How should analysts interpret the data?</td></tr>
+<tr><td>Analysis Workspace</td><td>Consumes a Data View to build freeform tables, visualizations, filters, and calculated metrics.</td><td>What does the customer journey reveal?</td></tr></table>
+<p><b>Critical distinction:</b> A Connection is not a Data View. A Connection determines which datasets and identity relationships are available. A Data View determines how fields from that Connection are exposed and interpreted for reporting. A single Connection can support multiple Data Views with different business definitions.</p>
+</section>
+
+<section id="xdm">
+<h2>Foundation: XDM schemas, classes, and identities</h2>
+<h3>Understand the class before selecting the dataset</h3>
+<table><tr><th>XDM class / dataset pattern</th><th>Purpose</th><th>CJA use</th></tr>
+<tr><td><b>XDM ExperienceEvent</b></td><td>Time-series record of an observed event. Root <code>timestamp</code> and <code>_id</code> are required.</td><td>Web clicks, app interactions, purchases, call-center interactions, POS transactions.</td></tr>
+<tr><td><b>XDM Individual Profile</b></td><td>Record-based attributes about a person, such as loyalty tier or preferences.</td><td>Profile dataset joined using a compatible person identifier.</td></tr>
+<tr><td><b>Lookup dataset</b></td><td>Reference/enrichment records keyed to another dataset.</td><td>Map product ID to product name/category, campaign code to campaign metadata.</td></tr>
+<tr><td><b>Summary dataset</b></td><td>Pre-aggregated data at a defined time granularity.</td><td>Aggregate or time-series reporting where the grain is understood.</td></tr></table>
+<p>A schema is built from a class plus field groups and custom fields. The class establishes the record behavior and common properties. Field groups add reusable field structures. Custom fields model organization-specific data. Do not confuse a schema with a dataset: the schema defines structure; the dataset contains records.</p>
+<h3>Identity strategy: the most important Connection design decision</h3>
+<ul><li>Choose a stable person key that is consistently populated across the datasets you intend to combine.</li><li>Identity namespace and identifier value are distinct: the namespace describes the type/context of the ID; the value identifies the person within that namespace.</li><li>Identity values are case-sensitive in CJA Connection person-ID configuration. <code>abc123</code> and <code>ABC123</code> are different values.</li><li>If a record in an event dataset does not contain the selected Person ID, that record can be skipped for the Connection. Validate identity coverage before building the Connection.</li><li>Do not assume CJA automatically performs the same identity stitching or graph resolution as Real-Time Customer Profile. The Connection's selected Person ID is the linkage rule for the CJA data.</li><li><code>identityMap</code> can contain multiple namespaced IDs. Confirm the exact field/namespace available for selection and whether the ID is populated for the records you need.</li></ul>
+<div class="scenario"><b>Scenario — anonymous-to-authenticated journey</b><br>A visitor browses on a mobile app with ECID, signs in, and later purchases on the website with a CRM ID. If the web and app event datasets use different identifiers and no shared person key is present in the records as configured for the Connection, do not assume the journey will automatically merge. Define and validate the identity strategy upstream and in each dataset's Connection settings. Check sample records before interpreting people counts.</div>
+<h3>Example identityMap shape</h3>
+<pre><code>{
+  "identityMap": {
+    "ECID": [{
+      "id": "83238819066235616291057085344313877718",
+      "authenticatedState": "ambiguous",
+      "primary": true
+    }],
+    "CRMID": [{
+      "id": "customer-1042",
+      "authenticatedState": "authenticated",
+      "primary": false
+    }]
+  }
+}</code></pre>
+<p>This is illustrative only. Actual namespace keys, identity values, authentication state, and primary designation depend on the implementation.</p>
+</section>
+
+
+<section id="stitching">
+<h2>Advanced topic — Identity stitching: field-based and graph-based</h2>
+<p>Identity stitching rekeys event records so activity initially associated with a persistent device/browser identifier can be associated with a selected person identifier. It is particularly useful for analyzing authenticated and unauthenticated behavior across devices. It is not the same as simply selecting a Person ID on every dataset: stitching creates a stitched identity for an eligible event dataset using configured identity inputs.</p>
+<div class="callout"><b>Terminology:</b> <b>Persistent ID</b> is the identifier consistently available on event rows (for example ECID or an AppMeasurement visitor ID). <b>Person ID</b> is the desired person-level identity namespace/value. The stitching method determines how the persistent ID is translated to the person ID.</div>
+<h3>Field-based versus graph-based stitching</h3>
+<table><tr><th>Topic</th><th>Field-based stitching</th><th>Graph-based stitching (GBS)</th></tr>
+<tr><td>Resolution source</td><td>Uses the persistent ID and person ID values present in the event dataset.</td><td>Uses the persistent ID to query Experience Platform Identity Service's identity graph for the selected person-ID namespace.</td></tr>
+<tr><td>Identity requirement</td><td>A person ID must appear on event rows to associate the persistent ID with a person.</td><td>The graph must contain links between the persistent-ID namespace and selected person-ID namespace.</td></tr>
+<tr><td>Best fit</td><td>Login events or other events explicitly carrying both device and person IDs.</td><td>Organizations with a populated, governed identity graph and identities distributed across relevant datasets.</td></tr>
+<tr><td>Replay</td><td>Can replay historical events using identity information found in the event dataset.</td><td>Replays historical events against the updated identity graph, subject to the configured replay window.</td></tr>
+<tr><td>Diagnostics</td><td>Stitching metrics and Bad ID diagnostics are available in the UI as documented.</td><td>Stitching metrics and Bad IDs are not available for GBS in the same UI panels.</td></tr>
+</table>
+<h3>How graph-based stitching works</h3>
+<ol><li><b>Live stitching:</b> as each event arrives, CJA uses the persistent ID to query the identity graph for the selected namespace. If a person ID is resolved, the event is stitched immediately; otherwise the persistent ID can remain the resulting identifier.</li><li><b>Replay stitching:</b> at the configured cadence, CJA revisits historical events within the selected lookback window using the latest identity graph. This can connect previously anonymous activity after the person authenticates or an identity relationship becomes known.</li><li><b>Privacy / unstitching:</b> privacy requests require the corresponding identity to be removed and stitching associations across unauthenticated events to be undone according to Adobe's current process. Treat privacy handling as an implementation and legal control, not merely a reporting setting.</li></ol>
+<table><tr><th>Replay option</th><th>Trade-off</th></tr>
+<tr><td>Daily replay / 24-hour lookback</td><td>More frequent updates, but an anonymous visitor generally needs to authenticate within that same-day window for the earlier visit to be joined.</td></tr>
+<tr><td>Weekly replay / weekly lookback</td><td>Allows a longer authentication window; very recent anonymous events may wait until the next replay.</td></tr>
+<tr><td>Weekly replay / biweekly lookback</td><td>Longer opportunity to resolve identity, with a corresponding replay freshness trade-off.</td></tr>
+<tr><td>Weekly replay / monthly lookback</td><td>Longest of these listed windows; recent data can remain unresolved until the next weekly replay.</td></tr></table>
+<p>Events older than the configured lookback window are not replayed. A persistent ID that becomes recognized can be stitched live going forward, but that does not mean all older history is automatically rewritten outside the replay window.</p>
+<h3>Graph-based stitching prerequisites</h3>
+<ul><li>The source must be an eligible event dataset in the correct AEP sandbox and included in a person-based CJA Connection.</li><li>Every event row should carry a persistent ID (for example ECID).</li><li>The Experience Platform Identity Service graph must already be configured at sandbox level.</li><li>The graph must include the namespace selected as the Person ID and contain links between persistent IDs and person IDs.</li><li>Relevant event/profile datasets must contribute identity information to the graph where required; identity fields must be correctly declared in XDM or identityMap.</li><li>For historical replay to work as expected, the graph needs relevant historical identity relationships for the period being replayed.</li><li>GBS is included with the CJA Prime package or higher according to the cited Adobe documentation; do not assume an RT-CDP license is required, but verify the current contract and entitlement.</li></ul>
+<h3>Preflight data-quality checks</h3>
+<p>Adobe's enablement guidance recommends checking a seven-day sample. Persistent ID coverage should be above 95%. For field-based stitching, person-ID coverage should ideally be above 5%. For GBS, validate graph links directly in the Experience Platform Identity Graph Viewer instead of treating a non-null person-ID column as the sole test.</p>
+<pre><code>-- Template: replace table, field paths, timestamp format, and dates.
+SELECT
+  COUNT(*) AS total_events,
+  COUNT(persistent_id_field) AS events_with_persistent_id,
+  ROUND(COUNT(persistent_id_field) * 100.0 / COUNT(*), 2)
+    AS persistent_id_coverage_pct
+FROM your_event_dataset
+WHERE TO_TIMESTAMP(timestamp, 'YYYY-MM-DD HH24:MI:SS')
+      >= TIMESTAMP '2026-11-01 00:00:00'
+  AND TO_TIMESTAMP(timestamp, 'YYYY-MM-DD HH24:MI:SS')
+      < TIMESTAMP '2026-11-08 00:00:00';</code></pre>
+<p>Run a separate query for field-based person-ID coverage. For GBS, inspect representative persistent IDs in the Identity Graph Viewer and verify that the chosen person namespace is linked. Do not use the percentage thresholds as a substitute for graph-link validation.</p>
+<h3>Enable stitching in the Connections UI</h3>
+<ol><li>Confirm package entitlement and method-specific prerequisites.</li><li>Open the person-based Connection and add or edit the eligible event dataset.</li><li>In dataset settings, enable <b>Identity stitching</b>.</li><li>Select the persistent ID field or Identity Map namespace.</li><li>Select the Person ID source: field/Identity Map for field-based stitching, or Identity Graph plus namespace for GBS.</li><li>Select the replay window available under the organization's CJA package.</li><li>Review the preview and identity coverage diagnostics where available; review Bad IDs for field-based stitching.</li><li>Save the Connection and monitor stitching setup, processing, and backfill before validating reports.</li></ol>
+<h3>Important limitations and exam traps</h3>
+<ul><li>Identity stitching is enabled on event datasets in person-based Connections; it is not available for account-based Connections.</li><li>The number of event datasets that can be stitched depends on the licensed CJA package.</li><li>GBS queries the graph without using event timestamps to choose the person ID. A persistent ID can therefore resolve to a person identity whose graph relationship came from a record with an earlier timestamp.</li><li>Shared-device identity graphs can contain multiple candidate identities. Adobe documents lexicographic selection behavior in relevant scenarios; identity graph link rules and namespace priorities can affect behavior. Never assume the graph always selects the current browser user without validating shared-device design.</li><li>Adobe documents a hard limit of three months for backfilling identities into the identity graph. This is not the same as the CJA event replay lookback option.</li><li>When the source event schema changes, apply corresponding schema changes to the generated stitched dataset schema as required.</li><li>Removing the source dataset stops processing and results in removal of its stitched dataset.</li><li>The old Adobe Support-request process for enabling stitching is deprecated. Use the Connections UI workflow documented by Adobe.</li></ul>
+<div class="scenario"><b>Scenario — ECID to CRM identity</b><br>A visitor browses anonymously with ECID, authenticates on a mobile app where CRMID is captured, and later returns on the same browser. If the sandbox identity graph links that ECID to the CRMID namespace, GBS can resolve the persistent ID to CRMID during live processing or a later replay. If the graph has no link, GBS cannot infer the relationship. Check graph ingestion and replay windows before concluding the feature is broken.</div>
+<div class="scenario"><b>Scenario — choose field-based or graph-based</b><br>If every login event carries both ECID and CRMID, field-based stitching may be sufficient. If identity relationships are resolved across multiple eligible sources and populated in Identity Service, GBS may be appropriate. Choose based on data architecture, graph readiness, privacy design, package entitlement, and replay needs—not simply because graph-based sounds more advanced.</div>
+</section>
+
+<section id="summarydata">
+<h2>Advanced topic — Summary-level data sources</h2>
+<p>Summary data is time-series data that is not associated with an individual Person ID. It represents pre-aggregated measurements at a defined grain, such as campaign/day, channel/hour, product/day, or market/day. It is based on the XDM <b>Summary Metrics</b> class and currently supports hourly or daily time-series granularity.</p>
+<h3>When to use summary data</h3>
+<ul><li>Advertising impressions, spend, reach, and clicks from platforms that provide aggregate reports rather than person-level events.</li><li>Email sends/opens/clicks aggregated by campaign and day.</li><li>Cost of goods sold, inventory totals, store targets, survey results, market indices, or business KPIs.</li><li>Historical migration when only aggregate totals are available and rebuilding individual events is not possible.</li><li>Targets and goals at hourly or daily grain.</li></ul>
+<div class="callout"><b>Key distinction:</b> Summary data is not a substitute for event data when the question requires person-level paths, event sequencing, or individual-level attribution. It complements event data by adding aggregate measures to the reporting context.</div>
+<h3>Summary schema and dataset design</h3>
+<ul><li>Create a schema using the XDM Summary Metrics class.</li><li>Define the timestamp and the dimensions that define the summary row's grain (for example campaign code, channel, date).</li><li>Define numeric measure fields (for example impressions, media cost, email opens, target revenue).</li><li>Ensure each row represents one consistent dimensional combination and time bucket. Avoid mixing incompatible grains in one dataset.</li><li>Use the correct summary dataset type when adding it to the CJA Connection.</li></ul>
+<h3>Hourly versus daily granularity and timezone</h3>
+<table><tr><th>Rule</th><th>Implementation implication</th></tr>
+<tr><td>One summary schema cannot mix hourly and daily granularity, including across datasets using that schema.</td><td>Create separate schemas/datasets for hourly and daily feeds.</td></tr>
+<tr><td>Timezone is defined at the summary schema level for hourly data.</td><td>Set the schema timezone to the reporting timezone expected for the source feed.</td></tr>
+<tr><td>Daily data is interpreted using the day represented in the timestamp; Adobe documents UTC assumptions unless an offset is included.</td><td>Normalize the daily date before ingestion and validate day boundaries.</td></tr>
+<tr><td>Half-hour offsets are not fully retained in hourly summary reporting in the documented behavior.</td><td>Test timezone behavior for zones such as India Standard Time; Adobe notes the 30-minute offset is dropped for summary reporting.</td></tr></table>
+<h3>Connection and Data View setup</h3>
+<ol><li>In AEP, create the Summary Metrics schema and summary dataset, then ingest sample hourly or daily aggregate rows.</li><li>Create a CJA Connection and add the summary dataset. A summary-only Connection and Data View are supported; Event, Profile, or Lookup datasets are not mandatory if the use case only needs aggregate reporting.</li><li>For combined reporting, add the relevant event and lookup datasets to the same Connection.</li><li>Create a Data View and configure summary measures as metrics and summary dimensions as dimensions.</li><li>For summary dimensions that correspond to event dimensions, configure the <b>Summary Data Group</b> component setting so CJA can align the summary dimension with its event-side counterpart.</li><li>Save and validate in Workspace using matching dates and dimension values.</li></ol>
+<h3>Combining summary and event data: campaign ROAS example</h3>
+<table><tr><th>Campaign</th><th>Summary impressions</th><th>Summary cost</th><th>Event click-throughs</th><th>Event revenue</th><th>ROAS</th></tr>
+<tr><td>abc123</td><td>1,250</td><td>$1,500</td><td>1,250</td><td>$7,200</td><td>4.80</td></tr>
+<tr><td>def456</td><td>775</td><td>$650</td><td>775</td><td>$1,250</td><td>1.92</td></tr>
+<tr><td>ghi789</td><td>500</td><td>$500</td><td>500</td><td>$750</td><td>1.50</td></tr></table>
+<p>Here, campaign cost and impressions arrive as summary metrics while click-throughs and revenue come from event records. A shared campaign/tracking code plus the Data View's Summary Data Group configuration lets analysts report the measures together. ROAS = revenue ÷ cost. The values above are illustrative, not a prescribed Adobe dataset.</p>
+<h3>Using lookup data for campaign names</h3>
+<p>If a separate lookup dataset maps campaign code to campaign name, create a derived field using the Lookup function to match the summary/event campaign code to the lookup key. Add the derived field as a dimension, then configure the campaign-name dimension's Summary Data Group with the corresponding derived field. Validate unknown keys, duplicate lookup keys, and naming consistency.</p>
+<h3>Summary data validation checklist</h3>
+<ul class="checklist"><li>Schema uses XDM Summary Metrics class.</li><li>Dataset type is Summary and the Connection uses the intended sandbox.</li><li>Rows use one consistent grain and hourly or daily frequency.</li><li>Timestamp, timezone, and day-boundary behavior are verified.</li><li>Measures are numeric and dimensions are consistently populated.</li><li>Campaign/product keys match the event or lookup data where combined.</li><li>Summary Data Group is configured for corresponding dimensions.</li><li>Workspace metrics reconcile to source aggregate totals for identical date ranges.</li><li>Totals are not double-counted when combining sources of different grains.</li></ul>
+<h3>Common mistakes</h3>
+<ul><li>Trying to use summary data for person-level audience membership or journey sequencing.</li><li>Combining hourly and daily records under one summary schema.</li><li>Ignoring schema timezone for hourly metrics.</li><li>Assuming a shared campaign name automatically joins summary and event data without matching keys and Summary Data Group configuration.</li><li>Summing a daily total repeatedly across event rows without understanding how the summary grouping behaves.</li><li>Assuming a summary-only Connection must also contain an Event dataset; Adobe documents summary-only reporting as supported.</li></ul>
+</section>
+
+<section id="connections">
+<h2>Section 1 — Connections (22%)</h2>
+<h3>1.1 What a Connection controls</h3>
+<ul><li>Connection name, description, tags, and Experience Platform sandbox.</li><li>Which AEP datasets are included.</li><li>Dataset type and per-dataset settings such as Person ID, timestamp, lookup key/matching key, data source classification, import-new-data, and backfill.</li><li>Data retention window and usage implications, where configured.</li><li>How multiple datasets relate for person-based analysis (or account-based analysis where licensed and applicable).</li></ul>
+<h3>1.2 Dataset types and configuration</h3>
+<table><tr><th>Dataset type</th><th>Role</th><th>Configuration / watch-outs</th></tr>
+<tr><td>Event</td><td>Time-stamped behavioral activity.</td><td>Person ID and timestamp are essential. Missing selected Person ID values can cause records to be skipped.</td></tr>
+<tr><td>Profile</td><td>Person attributes / descriptive context.</td><td>Choose a compatible Person ID; validate one-record-per-person or update behavior and attribute freshness.</td></tr>
+<tr><td>Lookup</td><td>Enrichment keyed to event or other lookup data.</td><td>Define Key on lookup dataset and Matching Key on the dataset to enrich. Null or unmatched keys reduce enrichment coverage.</td></tr>
+<tr><td>Summary</td><td>Pre-aggregated, time-based measures.</td><td>Understand the dataset's granularity and timestamp. Do not treat summary rows as event-level records.</td></tr></table>
+<p>For standard person-based Connections, include at least one Event or Summary dataset. Multiple event, profile, lookup, and summary datasets can be combined. Dataset types may also include ad hoc or relational variants depending on the source and CJA capabilities available to the organization.</p>
+<h3>1.3 Design a person-based Connection</h3>
+<ol><li>Inventory required datasets and confirm they exist in the intended AEP sandbox.</li><li>Inspect each schema: class, identity descriptors, field paths, timestamp, data types, and labels.</li><li>Choose the primary Person ID based on the business identity strategy and actual coverage, not convenience.</li><li>Create the Connection and select the correct sandbox.</li><li>Add the event dataset(s), profile dataset(s), lookup dataset(s), and summary dataset(s) required by the reporting use cases.</li><li>For every dataset, configure its Person ID or lookup Key/Matching Key and verify timestamp selection.</li><li>Enable Import new data for ongoing ingestion if the Connection should remain current.</li><li>Choose backfill deliberately: all existing data or specific historical windows. Confirm retention and contract implications.</li><li>Save, monitor ingestion, and verify added/skipped/deleted records before creating production reports.</li></ol>
+<h3>1.4 Import new data versus backfill</h3>
+<table><tr><th>Setting</th><th>Meaning</th><th>Typical use</th></tr>
+<tr><td>Import new data</td><td>Continuously brings newly arriving dataset batches into the Connection.</td><td>Normal ongoing reporting.</td></tr>
+<tr><td>Backfill all existing data</td><td>Requests historical data already present in the dataset.</td><td>Initial launch when historical analysis is required.</td></tr>
+<tr><td>Request backfill</td><td>Requests a selected date range; multiple periods may be requested within product limits.</td><td>Targeted historical recovery or phased migration.</td></tr></table>
+<p>Backfill is not the same as ongoing ingestion. A Connection can have new-data import enabled while historical backfill is separately configured. Track backfill status and do not declare the Connection complete while required backfill is pending or failed.</p>
+<h3>1.5 Multiple datasets and joins</h3>
+<ul><li><b>Event + Event:</b> use a common person ID to analyze multiple channels on one journey timeline. Validate common identity coverage, timestamp semantics, and event definitions.</li><li><b>Event + Profile:</b> enrich behavioral events with profile attributes. Confirm the same Person ID is used and that profile data is sufficiently current.</li><li><b>Event + Lookup:</b> enrich event keys with descriptive attributes. Example: product SKU → product category. Verify key uniqueness and matching-key coverage.</li><li><b>Event + Summary:</b> combine event detail with aggregated measures only when the grain and intended interpretation are clear.</li></ul>
+<div class="callout"><b>Common exam trap:</b> Adding two datasets to a Connection does not guarantee a correct join. The identity/key configuration, data coverage, schema compatibility, and dataset grain determine whether the relationship is useful.</div>
+<h3>1.6 Connection design checklist</h3>
+<ul class="checklist"><li>Correct sandbox and datasets selected.</li><li>At least one Event or Summary dataset included.</li><li>Primary Person ID is stable, correctly namespaced, and populated.</li><li>All event datasets use compatible identity semantics.</li><li>Timestamp is the actual event time and timezone behavior is understood.</li><li>Lookup Key and Matching Key are compatible and sufficiently populated.</li><li>Import-new-data and backfill choices match the use case.</li><li>Retention and usage have been reviewed.</li><li>Skipped records and backfill failures have been investigated.</li></ul>
+</section>
+
+<section id="dataviews">
+<h2>Section 2 — Data Views (30%)</h2>
+<h3>2.1 Purpose and behavior</h3>
+<p>A Data View is the reporting layer on top of a Connection. It defines which fields become dimensions or metrics and how those components behave. Data View changes are non-destructive and retroactive: they change reporting interpretation, not the source dataset. Multiple Data Views can use the same Connection for different business definitions.</p>
+<h3>2.2 Create a Data View</h3>
+<ol><li>Open Data Views and create a new Data View.</li><li>Select the Connection.</li><li>Enter a clear name and description.</li><li>In Components, locate schema fields and standard components.</li><li>Drag fields into Metrics or Dimensions; change component type if appropriate.</li><li>Configure component name, description, format, inclusion/exclusion rules, persistence, attribution, and other supported settings.</li><li>Configure session settings, including timeout and optional session-start metrics.</li><li>Save, then validate the components in Analysis Workspace.</li></ol>
+<h3>2.3 Metrics versus dimensions</h3>
+<table><tr><th>Metric</th><th>Dimension</th></tr><tr><td>Quantifies an event, value, or outcome (Orders, Revenue, App Launches).</td><td>Describes or categorizes activity (Page Name, Campaign, Product Category, Device Type).</td></tr><tr><td>Usually numeric, but CJA component configuration can derive metrics from other field types.</td><td>Can contain strings, numbers, dates, objects, lists, or mixed values.</td></tr></table>
+<p>One schema field can be used more than once and configured differently. For example, Revenue can be exposed as a metric and as a dimension if a legitimate reporting use case exists. Do not assume the underlying XDM field's data type permanently dictates its CJA component type.</p>
+<h3>2.4 Component settings to master</h3>
+<table><tr><th>Setting</th><th>What it changes</th><th>Example / exam cue</th></tr>
+<tr><td>Component type</td><td>Metric or Dimension classification.</td><td>Numeric output as metric; categorical output as dimension.</td></tr>
+<tr><td>Component name / description</td><td>Analyst-facing label and documentation.</td><td>Rename <code>commerce.purchases.value</code> to “Order Revenue”.</td></tr>
+<tr><td>Format</td><td>Decimal, time, percent, currency, date presentation.</td><td>Revenue displayed as USD; conversion rate as percent.</td></tr>
+<tr><td>Include/exclude values</td><td>Limits which values contribute or appear.</td><td>Exclude internal/test events or “unknown”.</td></tr>
+<tr><td>Value bucketing</td><td>Groups numeric dimension values into ranges.</td><td>Age bands or order-value ranges.</td></tr>
+<tr><td>Persistence</td><td>Allows a dimension value to receive credit beyond the event on which it occurred.</td><td>Persist campaign touchpoint to later purchase.</td></tr>
+<tr><td>Attribution</td><td>Determines credit assignment for success events.</td><td>First Touch, Last Touch, Linear, participation-style analysis.</td></tr>
+<tr><td>Deduplication / metric behavior</td><td>Controls metric counting behavior where available.</td><td>Prevent duplicate order IDs from inflating order count.</td></tr></table>
+<h3>2.5 Persistence: allocation + expiration</h3>
+<p>Persistence is configured on dimensions. It combines two ideas:</p>
+<ul><li><b>Allocation:</b> which dimension value is retained when more than one value can be associated with a person.</li><li><b>Expiration:</b> how long the value remains eligible to receive credit.</li></ul>
+<table><tr><th>Allocation</th><th>Meaning</th></tr><tr><td>Most Recent</td><td>Latest value overwrites prior values.</td></tr><tr><td>Original</td><td>First value persists; later values do not replace it.</td></tr><tr><td>All</td><td>All values can persist simultaneously (subject to supported expiration choices).</td></tr><tr><td>First Known</td><td>First known value is applied across relevant events, including before/after its observed point as defined by the feature.</td></tr><tr><td>Last Known</td><td>Last known value is applied across relevant events, including before/after its observed point as defined by the feature.</td></tr></table>
+<p>Expiration choices include session, person reporting window, custom time (up to the documented maximum), or a metric event that ends persistence. The exact available options depend on allocation and product capabilities. Persistence is retroactive in analysis; it does not rewrite source records.</p>
+<div class="scenario"><b>Scenario — campaign attribution</b><br>A person first arrives from Paid Search, later returns from Email, and purchases. For a first-touch acquisition report, configure the campaign dimension to retain the original touchpoint. For a last-touch report, configure most-recent allocation. Use an appropriate expiration window and clearly label the resulting metric/dimension so analysts do not mistake the two definitions.</div>
+<h3>2.6 Attribution</h3>
+<p>Attribution distributes conversion credit among dimension items that occurred before a success event. Know the difference between attribution model, container, and lookback window.</p>
+<table><tr><th>Model</th><th>Interpretation</th></tr><tr><td>First Touch</td><td>All credit to the first eligible touchpoint.</td></tr><tr><td>Last Touch</td><td>All credit to the last eligible touchpoint.</td></tr><tr><td>Linear</td><td>Credit divided across eligible touchpoints.</td></tr><tr><td>Participation</td><td>Credit reflects participation/interaction across touchpoints; understand its specific metric behavior.</td></tr><tr><td>U-shaped / J-shaped / custom</td><td>Weighted credit patterns where supported by the selected attribution interface.</td></tr></table>
+<p><b>Container</b> controls the scope (for example Session or Person). <b>Lookback window</b> controls how far back eligible touchpoints are considered (for example reporting window, 14/30/90 days, or custom). A metric's attribution setting can override dimension allocation in particular reporting configurations. Always read the exact component and Workspace column settings.</p>
+<h3>2.7 Session settings</h3>
+<ul><li>Session timeout defines the idle period after which a new session starts.</li><li>A short timeout (for example, 30 minutes) is common for digital interaction analysis; longer windows may be appropriate for cross-channel or offline journeys.</li><li>A Data View can define a new session when a selected metric occurs (for example, app launch).</li><li>Session definitions are Data View-specific and non-destructive. Different Data Views can use different session definitions over the same Connection.</li></ul>
+<h3>2.8 Derived fields and transformations</h3>
+<p>Derived fields apply rule-based transformations to available fields inside CJA, and can be exposed as metrics or dimensions. Typical functions include conditional logic, string manipulation, lookup, date/time manipulation, and numeric calculations (the exact function catalog evolves).</p>
+<ul><li>Use derived fields for reusable, reporting-time transformations that belong in the CJA interpretation layer.</li><li>Use component settings for simple formatting, trimming/case normalization, basic value bucketing, persistence, and attribution when those settings already solve the problem.</li><li>Use AEP Data Prep / upstream ETL when the transformation must change the persisted source data, support downstream consumers beyond CJA, or be standardized before ingestion.</li><li>Remember: derived fields are managed at the Connection level; changes can affect Data Views associated with that Connection.</li></ul>
+<div class="callout"><b>Exam distinction:</b> A Data View transformation changes how CJA interprets data; it does not physically update the AEP dataset. Derived-field logic is not automatically faster than equivalent component settings—the choice is about clarity, reuse, and governance.</div>
+</section>
+
+<section id="validation">
+<h2>Section 3 — Data Validation and Troubleshooting (34%)</h2>
+<h3>3.1 Validate in layers — never start with Workspace alone</h3>
+<table><tr><th>Layer</th><th>What to inspect</th><th>Evidence</th></tr>
+<tr><td>Source / instrumentation</td><td>Events firing, payload values, timestamp, identity, event IDs, consent, channel.</td><td>Network payload, SDK logs, source-system logs.</td></tr>
+<tr><td>Schema</td><td>Class, field paths, types, identity descriptors, required fields, labels.</td><td>Schema UI and sample payload.</td></tr>
+<tr><td>Dataset</td><td>Ingestion status, batches, record count, null rates, duplicates, timestamp range.</td><td>Dataset preview, batch details, Query Service SQL.</td></tr>
+<tr><td>Connection</td><td>Sandbox, dataset selection, person ID, timestamp, import, backfill, skipped records.</td><td>Connection dataset status and usage/record details.</td></tr>
+<tr><td>Data View</td><td>Component mapping, type, filters, persistence, attribution, sessions, format.</td><td>Component configuration and Data View settings.</td></tr>
+<tr><td>Workspace</td><td>Date range, panel filters, segment scope, metric definition, attribution overrides.</td><td>Freeform table and independent reconciliation.</td></tr></table>
+<h3>3.2 Query Service: prove the data exists</h3>
+<p>Use Query Service to validate the dataset independently of CJA. In Query Editor, select the correct sandbox and inspect the dataset's physical table name. Table names and nested-field syntax vary by dataset; replace placeholders below with the actual table and field paths.</p>
+<h4>Count records</h4>
+<pre><code>SELECT COUNT(*) AS row_count
+FROM your_dataset_table;</code></pre>
+<h4>Inspect timestamp coverage</h4>
+<pre><code>SELECT
+  MIN(timestamp) AS first_event,
+  MAX(timestamp) AS last_event,
+  COUNT(*) AS total_rows
+FROM your_dataset_table;</code></pre>
+<h4>Check null identity coverage</h4>
+<pre><code>SELECT
+  COUNT(*) AS total_rows,
+  SUM(CASE WHEN person_id IS NULL OR person_id = ''
+           THEN 1 ELSE 0 END) AS missing_person_id
+FROM your_dataset_table;</code></pre>
+<h4>Check event distribution</h4>
+<pre><code>SELECT event_type, COUNT(*) AS events
+FROM your_dataset_table
+GROUP BY event_type
+ORDER BY events DESC;</code></pre>
+<h4>Check daily volume</h4>
+<pre><code>SELECT
+  DATE_TRUNC('day', timestamp) AS event_day,
+  COUNT(*) AS events
+FROM your_dataset_table
+GROUP BY DATE_TRUNC('day', timestamp)
+ORDER BY event_day;</code></pre>
+<h4>Find duplicate event identifiers (adapt field path)</h4>
+<pre><code>SELECT event_id, COUNT(*) AS occurrences
+FROM your_dataset_table
+GROUP BY event_id
+HAVING COUNT(*) &gt; 1
+ORDER BY occurrences DESC;</code></pre>
+<p><b>SQL caution:</b> AEP Query Service uses a SQL dialect and dataset-specific physical table naming. Nested XDM fields may require quoted paths or flattened naming. Confirm the table name from the Query Service UI and adapt identity/event field paths. The examples are templates, not guaranteed copy/paste SQL for every dataset.</p>
+<h3>3.3 Reconcile dataset counts with Connection records</h3>
+<ul><li>Compare the source dataset's row count and date range with Connection records added, skipped, and deleted for the same period.</li><li>Check batches added and the last-added timestamp to detect ingestion lag or stopped imports.</li><li>Investigate skipped rows first: selected Person ID missing, invalid timestamp, wrong timestamp field, or incompatible record configuration may explain exclusions.</li><li>Look at backfill status and date windows; a successful ongoing import does not prove historical backfill completed.</li><li>For a new Connection, allow for initial processing latency; do not confuse this with steady-state ingestion latency.</li></ul>
+<h3>3.4 Troubleshooting matrix</h3>
+<table><tr><th>Symptom</th><th>Likely causes</th><th>Checks / corrective action</th></tr>
+<tr><td>Dataset not visible in Connection picker</td><td>Wrong sandbox; insufficient AEP dataset/schema access; dataset not created or not available.</td><td>Verify sandbox and role permissions; open dataset directly in AEP.</td></tr>
+<tr><td>Records skipped</td><td>Selected Person ID absent/null; invalid or out-of-range event timestamp; bad dataset configuration.</td><td>Inspect skipped counts, sample rows, identity coverage, timestamp field and source payload.</td></tr>
+<tr><td>Connection has fewer rows than dataset</td><td>Backfill incomplete; skipped records; retention; import disabled; dataset changes/deletions.</td><td>Compare date ranges and Connection row-status metrics; review import/backfill settings.</td></tr>
+<tr><td>People metric unexpectedly low</td><td>Identity fragmentation, inconsistent ID formatting/case, missing Person ID, different IDs across channels.</td><td>Profile identity coverage by dataset; compare raw IDs and namespace; verify selected Person ID.</td></tr>
+<tr><td>Revenue inflated</td><td>Duplicate purchase events; repeated order rows; wrong metric definition; summary/event double counting.</td><td>Deduplicate by order ID where appropriate; inspect grain; separate summary and event measures.</td></tr>
+<tr><td>Product category is “No value”</td><td>Lookup key mismatch, missing key, non-unique lookup key, lookup dataset not configured correctly.</td><td>Compare source key and matching key values; test match coverage and uniqueness.</td></tr>
+<tr><td>Data View component absent</td><td>Field not in connected schema/dataset; field deprecated or filtered; permissions; wrong Data View.</td><td>Inspect Connection schema fields and Data View filters; validate access.</td></tr>
+<tr><td>Workspace report differs from SQL</td><td>Data View filters, sessionization, persistence, attribution, deduplication, date/time zone, segment scope.</td><td>Reconcile at the same grain and time window; remove filters; test raw event metric first.</td></tr>
+<tr><td>Historical data missing</td><td>Backfill not requested, incomplete, outside retention, or timestamp outside requested range.</td><td>Review backfill history and Connection retention; request an approved targeted backfill if needed.</td></tr>
+<tr><td>Data appears stale</td><td>Import-new-data off; source ingestion stopped; latest batch absent; processing delay.</td><td>Check latest batch in AEP and last-added timestamp in Connection.</td></tr></table>
+<h3>3.5 Monitor usage and licensing</h3>
+<p>Use the Connections Usage interface to monitor ingested and reportable rows across Connections. Review the organization's contract and entitlement definitions; do not assume a universal row allowance or billing formula. Usage measures, limits, and product packaging can differ by contract and change over time.</p>
+<ul><li>Monitor ingested rows and reportable rows as separate concepts; know which measure the contract uses.</li><li>Review daily/periodic trends and identify high-volume datasets, unexpected growth, and duplicate ingestion.</li><li>Set retention windows intentionally. Rolling retention applies to timestamped event and summary data; profile and lookup data have no independent timestamp-based rolling window and are retained in relation to event data according to Connection behavior.</li><li>Use the smallest useful historical window that supports the business requirement, subject to legal, analytics, and contractual needs.</li><li>Document an owner, review cadence, threshold, and escalation path.</li></ul>
+<h3>3.6 Data validation acceptance criteria</h3>
+<ul class="checklist"><li>Source event count reconciles to dataset count for the same window and expected ingestion behavior.</li><li>Required fields are populated and data types conform to schema.</li><li>Timestamp range, timezone, and late-arriving event behavior are understood.</li><li>Person ID coverage is measured per dataset; cross-channel ID match rate is documented.</li><li>Duplicate event/order behavior is tested.</li><li>Connection added/skipped/deleted counts are explained.</li><li>Backfill is complete for the required period.</li><li>Data View metric and dimension definitions are tested against sample records.</li><li>Workspace totals reconcile to an independent SQL result after applying equivalent logic.</li><li>Usage is within the contract's applicable limits and monitored.</li></ul>
+</section>
+
+<section id="reporting">
+<h2>Section 4 — Reporting and Activation (14%)</h2>
+<h3>4.1 Analysis Workspace fundamentals</h3>
+<p>Workspace projects are built on a selected Data View. Analysts drag dimensions, metrics, segments, date ranges, and visualizations into panels. A Freeform table is the core exploration surface; visualizations turn the table into a story.</p>
+<table><tr><th>Visualization</th><th>Best use</th></tr><tr><td>Freeform table</td><td>Rank dimensions, break down metrics, compare segments and periods.</td></tr><tr><td>Line chart</td><td>Trend over time; compare channels or conversion rates.</td></tr><tr><td>Bar / horizontal bar</td><td>Compare categories, campaigns, devices, channels.</td></tr><tr><td>Flow</td><td>Explore paths and transitions between pages/events.</td></tr><tr><td>Fallout</td><td>Measure progression and abandonment across defined steps.</td></tr><tr><td>Journey Canvas</td><td>Visualize multi-step customer paths and branching behavior.</td></tr><tr><td>Attribution panel</td><td>Compare how attribution models assign conversion credit.</td></tr><tr><td>Cohort table</td><td>Analyze retention, repeat behavior, and cohort progression.</td></tr></table>
+<h3>4.2 Cross-channel journey example</h3>
+<div class="scenario"><b>Business question:</b> Which channels and interactions contribute to a purchase when a customer researches on web, uses the mobile app, contacts a call center, and buys in store?<ol><li>Use a Connection containing web/app/call-center/POS event datasets with a validated shared Person ID.</li><li>Build a Data View with channel, event type, product, campaign, revenue, orders, and People metrics.</li><li>Use a person-level panel/segment to identify customers who used multiple channels before purchase.</li><li>Use Flow/Journey Canvas to inspect common paths; use Fallout for a defined funnel such as product view → add to cart → purchase.</li><li>Use attribution analysis to compare first-touch and last-touch channel credit.</li><li>Validate the resulting audience criteria and identity coverage before activation.</li></ol></div>
+<h3>4.3 Filters and containers</h3>
+<p>Filters (segments) define a subset of data. Understand the scope of each container and the difference between a condition on an event versus a condition across a person's journey.</p>
+<table><tr><th>Container</th><th>Interpretation</th><th>Example</th></tr><tr><td>Event</td><td>Only events meeting the condition.</td><td>Events where channel = Mobile App.</td></tr><tr><td>Session</td><td>Sessions containing or meeting the condition.</td><td>Sessions with an Add to Cart event.</td></tr><tr><td>Person</td><td>People whose behavior/attributes meet the condition across the selected scope.</td><td>People who used the app and later purchased in store.</td></tr></table>
+<p>Cross-dataset filtering works when datasets are part of the same Connection and the identity/key relationships are correctly configured. A person-level filter can evaluate a person's activity across connected event datasets. A filter does not repair identity gaps or create a missing join.</p>
+<h3>4.4 Calculated metrics and attribution</h3>
+<ul><li>Calculated metrics combine existing metrics with arithmetic, functions, and segment logic (for example Conversion Rate = Orders / Visits or Revenue per Person = Revenue / People).</li><li>Check denominator scope, zero handling, date range, and whether numerator and denominator use compatible containers.</li><li>Attribution settings may be defined in Data View components or overridden in Workspace columns. State which model, container, and lookback window are being used.</li><li>Use clearly named metrics such as “Orders — First Touch, 30-day Person” rather than ambiguous labels like “Orders FT”.</li></ul>
+<h3>4.5 Publish a CJA audience to AEP / RT-CDP</h3>
+<p>Audience analysis and audience publishing are different:</p>
+<ul><li><b>Audience analysis:</b> ingest audience membership data from AEP Profile datasets into CJA for analysis.</li><li><b>Audience publishing:</b> create an audience in CJA and publish it to Real-Time Customer Profile in AEP for downstream targeting/activation.</li></ul>
+<p>Typical publishing workflow:</p>
+<ol><li>Build and validate the qualifying filter/segment in Workspace or the Published Audiences interface.</li><li>Choose the appropriate audience creation flow and define the filter logic.</li><li>Select one-time or scheduled refresh where available. Refreshing audiences require a lookback window and expiration; current Adobe documentation describes refresh intervals such as every 4 hours, daily, weekly, or monthly, subject to product availability.</li><li>Confirm the identity field and profile eligibility requirements for the intended AEP destination/use case.</li><li>Publish and monitor audience status and availability in AEP.</li><li>Validate the audience count and sample membership; downstream destination activation is a separate governed step.</li></ol>
+<div class="callout"><b>Important:</b> Publishing an audience is not the same as sending every Workspace row directly to a destination. CJA publishes audience membership to Real-Time Customer Profile. RT-CDP destination activation, consent, governance, and destination permissions remain separate considerations.</div>
+</section>
+
+<section id="permissions">
+<h2>Platform interface, sandboxes, permissions, and governance</h2>
+<h3>Sandboxes</h3>
+<p>A sandbox is a logical partition of an Experience Platform instance. Schemas, datasets, profiles, and other resources are isolated by sandbox. A Connection is associated with a selected sandbox; a dataset in another sandbox will not simply appear as if it were in the selected one.</p>
+<ul><li><b>Development:</b> schema evolution, instrumentation tests, sample datasets.</li><li><b>QA / staging:</b> controlled validation and acceptance testing.</li><li><b>Production:</b> approved production datasets, reporting, and activation.</li></ul>
+<p>Do not assume resources or identities automatically move between sandboxes. Plan promotion, naming, access, and data replication deliberately.</p>
+<h3>CJA access-control roles</h3>
+<table><tr><th>Role / level</th><th>Typical responsibility</th></tr><tr><td>Product administrator</td><td>Broad CJA administration; can manage many shared assets and product-level capabilities. Some operations still require additional AEP permissions.</td></tr><tr><td>Product profile administrator</td><td>Manages users and permissions for assigned product profiles; can edit Data Views assigned to the profile but does not necessarily create new Data Views.</td></tr><tr><td>User-level access</td><td>Uses only assigned Data Views, Workspace projects, components, and tools according to product-profile permissions.</td></tr></table>
+<p>Permissions are granular. Depending on task, validate CJA Data View access, Workspace access, component/asset access, and AEP permissions for schemas, datasets, Query Service, and audiences. Query Service execution commonly requires <b>Manage Queries</b>; dataset read access is separately governed. A CJA Product Admin role does not automatically grant every AEP permission.</p>
+<h3>DULE / data governance</h3>
+<p>Adobe Experience Platform data governance is built around:</p>
+<ol><li><b>Labels:</b> classify data at schema-field or dataset level (identity, sensitive, contractual, custom categories).</li><li><b>Policies:</b> define prohibited or restricted data usage based on labels and marketing actions.</li><li><b>Marketing actions:</b> describe the intended use (for example export to a third party).</li><li><b>Enforcement:</b> relevant services evaluate policy violations when a governed action is attempted.</li></ol>
+<p>Do not confuse DULE policy enforcement with access control. Access control answers “which user can see or operate on this data?” DULE answers “is this use of the data permitted?” Data usage policies may be disabled until explicitly enabled. CJA component visibility, AEP field access, and activation eligibility are related but distinct controls.</p>
+</section>
+
+<section id="qa">
+<h2>QA script and QC handoff to the AEP engineer</h2>
+<h3>What a QA script should contain</h3>
+<table><tr><th>Field</th><th>Example content</th></tr><tr><td>Test ID / objective</td><td>CJA-IDENTITY-001 — Verify Person ID coverage across web and app events.</td></tr><tr><td>Preconditions</td><td>QA sandbox; approved schema; test identity; known test event sequence.</td></tr><tr><td>Steps</td><td>Trigger web view, app launch, login, add-to-cart, purchase; inspect payload and dataset.</td></tr><tr><td>Expected result</td><td>Each event has correct timestamp, event type, Person ID, and expected field values.</td></tr><tr><td>Evidence</td><td>Payload capture, dataset query result, batch ID, Connection status, Workspace screenshot.</td></tr><tr><td>Pass/fail criteria</td><td>Explicit thresholds for identity coverage, missing fields, duplicates, and count reconciliation.</td></tr><tr><td>Defect details</td><td>Observed vs expected, affected channel, sample event ID, time window, severity, owner.</td></tr></table>
+<h3>Example QC test cases</h3>
+<ol><li><b>Schema conformance:</b> required fields, types, enum values, and timestamp format match the XDM schema.</li><li><b>Identity:</b> Person ID exists, namespace/value are correct, case is normalized where required, and cross-channel match is proven.</li><li><b>Event completeness:</b> all expected events fire once and only once for the test flow.</li><li><b>Lookup enrichment:</b> product/campaign keys match; unknown keys are quantified.</li><li><b>Connection:</b> correct sandbox, dataset, timestamp, Person ID, ongoing import, and backfill.</li><li><b>Data View:</b> metrics/dimensions are correctly classified and formatted; filters and persistence behave as expected.</li><li><b>Workspace:</b> report totals reconcile to the expected test population and date range.</li><li><b>Governance:</b> labels, access restrictions, and applicable policy behavior are verified before audience activation.</li></ol>
+<h3>Engineer handoff template</h3>
+<pre><code>Project / sandbox:
+Dataset name and ID:
+Schema name and class:
+Event source / channel:
+Expected event volume and frequency:
+Required event fields:
+Required Person ID + namespace:
+Timestamp field + timezone:
+Lookup keys (if applicable):
+Known sample event IDs:
+Expected test journey:
+Validation SQL / expected results:
+CJA Connection settings:
+Backfill period:
+Data View component requirements:
+Known exclusions / edge cases:
+Acceptance thresholds:
+Evidence location:
+Defect owner / due date:</code></pre>
+</section>
+
+<section id="lab">
+<h2>End-to-end practical lab</h2>
+<p>Use a fictitious retailer with web, mobile app, call-center, POS, customer profile, and product catalog data.</p>
+<h3>Data inventory</h3>
+<table><tr><th>Dataset</th><th>Class / type</th><th>Identity / key</th><th>Core fields</th></tr>
+<tr><td>Web Events</td><td>ExperienceEvent / Event</td><td>CRMID or approved shared person key</td><td>timestamp, page, channel, campaign, product, order, revenue</td></tr>
+<tr><td>Mobile Events</td><td>ExperienceEvent / Event</td><td>Same selected person key, if present</td><td>timestamp, app action, screen, product, order</td></tr>
+<tr><td>Call Center</td><td>ExperienceEvent / Event</td><td>Same selected person key</td><td>timestamp, call reason, resolution, agent, order</td></tr>
+<tr><td>POS Transactions</td><td>ExperienceEvent / Event</td><td>Same selected person key</td><td>timestamp, store, transaction ID, product, revenue</td></tr>
+<tr><td>Customer Profile</td><td>Individual Profile / Profile</td><td>Person ID</td><td>loyalty tier, region, customer type</td></tr>
+<tr><td>Product Catalog</td><td>Lookup</td><td>SKU</td><td>product name, category, brand</td></tr></table>
+<h3>Lab tasks</h3>
+<ul class="checklist"><li>Inspect schemas and verify classes, field paths, identity descriptors, and data types.</li><li>Run SQL to count records, profile identity nulls, event types, daily volumes, and duplicates.</li><li>Create a person-based Connection in the correct sandbox.</li><li>Add all required datasets; configure Person ID, timestamp, and lookup Key/Matching Key.</li><li>Enable ongoing import and request the required historical backfill.</li><li>Monitor added/skipped/deleted records and confirm backfill completion.</li><li>Create a Data View with People, Sessions, Orders, Revenue, Channel, Product Category, Campaign, and Call Reason.</li><li>Configure a 30-minute digital session timeout; test a separate longer cross-channel session model if the use case requires it.</li><li>Configure first-touch and last-touch campaign dimensions/metrics and label them clearly.</li><li>Create a person-level filter for people who used mobile and later purchased in store.</li><li>Build a Freeform table, Flow or Journey visualization, Fallout, and attribution comparison.</li><li>Publish a qualified audience to AEP where permitted; validate audience membership and downstream availability.</li><li>Document the QA results, known limitations, and operational monitoring plan.</li></ul>
+</section>
+
+<section id="revision">
+<h2>Rapid revision — concepts to recall under exam pressure</h2>
+<ul>
+<li><b>Schema</b> defines structure; <b>dataset</b> stores records; <b>Connection</b> brings datasets together; <b>Data View</b> defines reporting interpretation; <b>Workspace</b> analyzes.</li>
+<li>ExperienceEvent = time-series event; Individual Profile = person record.</li>
+<li>Person ID is a deliberate join key; missing selected IDs can cause records to be skipped.</li>
+<li>Identity values are case-sensitive; namespace and value are not interchangeable.</li>
+<li>Import new data = ongoing; backfill = historical.</li>
+<li>Event + Profile enriches behavior; Event + Lookup enriches keys; Event + Event supports cross-channel timelines when identity is consistent.</li>
+<li>Data View settings are non-destructive and retroactive.</li>
+<li>Metric = measure; dimension = descriptive breakdown.</li>
+<li>Persistence = allocation + expiration; attribution = credit assignment.</li>
+<li>Session timeout is a Data View setting; a metric can define a new session.</li>
+<li>Derived fields transform data at the CJA layer; they do not rewrite the AEP dataset.</li>
+<li>Event container = event-level condition; Session = session-level; Person = person-level across activity.</li>
+<li>Audience analysis imports AEP audience membership for analysis; audience publishing sends a CJA-defined audience to AEP Real-Time Customer Profile.</li>
+<li>DULE governs permitted use; access control governs who can access data.</li>
+<li>Always reconcile source dataset → Connection → Data View → Workspace.</li>
+<li>Usage monitoring must be interpreted against the organization's contract, not an assumed universal limit.</li>
+</ul>
+</section>
+
+<section id="questions">
+<h2>Practice questions</h2>
+<p class="note">Try answering before expanding the answer. These are original study questions, not actual Adobe exam items.</p>
+<div class="q"><b>1. A dataset is visible in AEP but not in the CJA Connection dataset picker. What should you verify first?</b><details><summary>Show answer</summary><p class="answer">Verify the Connection's selected sandbox and the user's AEP schema/dataset permissions. Sandboxes isolate resources; access permissions can also affect visibility.</p></details></div>
+<div class="q"><b>2. A Connection has fewer event records than the source dataset. Name three likely causes.</b><details><summary>Show answer</summary><p class="answer">Missing selected Person ID, invalid/out-of-range timestamp, and incomplete backfill or disabled import. Also inspect retention and deleted/skipped records.</p></details></div>
+<div class="q"><b>3. Why might two channels not appear as one person journey?</b><details><summary>Show answer</summary><p class="answer">They may not share the configured Person ID; identity values may be missing, differently formatted, case-mismatched, or in incompatible namespaces. A shared Connection alone does not resolve identity gaps.</p></details></div>
+<div class="q"><b>4. You need both first-touch and last-touch campaign reporting from the same data. What is a good design?</b><details><summary>Show answer</summary><p class="answer">Create separately named component copies or Data Views with explicit allocation/attribution definitions and appropriate expiration/lookback windows. Document the definitions.</p></details></div>
+<div class="q"><b>5. Does changing a Data View component name or format modify the source AEP data?</b><details><summary>Show answer</summary><p class="answer">No. Data View configuration is non-destructive and changes CJA interpretation/presentation.</p></details></div>
+<div class="q"><b>6. Product ID exists on event rows, but Product Category is missing. What should you test?</b><details><summary>Show answer</summary><p class="answer">Check lookup dataset Key, event Matching Key, data types/normalization, null rates, key uniqueness, and actual match coverage.</p></details></div>
+<div class="q"><b>7. Which container should be used to identify people who used the mobile app and later purchased in store?</b><details><summary>Show answer</summary><p class="answer">Person container, assuming the event datasets are in the same Connection and linked through a valid Person ID. The logic must express the intended sequence/conditions.</p></details></div>
+<div class="q"><b>8. What is the difference between audience analysis and audience publishing?</b><details><summary>Show answer</summary><p class="answer">Audience analysis brings AEP audience membership into CJA for analysis. Audience publishing sends an audience defined in CJA to AEP Real-Time Customer Profile for activation use cases.</p></details></div>
+<div class="q"><b>9. A user is a CJA Product Administrator but cannot run a Query Service SQL query. Why?</b><details><summary>Show answer</summary><p class="answer">CJA admin status does not automatically grant all AEP permissions. The user may need Query Service Manage Queries and appropriate dataset/schema read permissions.</p></details></div>
+<div class="q"><b>10. What is the best first step when Workspace revenue does not match a SQL total?</b><details><summary>Show answer</summary><p class="answer">Align the time range, timezone, dataset grain, filters, metric definition, and duplicate handling. Start with a simple raw event-level measure, then add Data View and segment logic one layer at a time.</p></details></div>
+<div class="q"><b>11. Does a derived field physically update the AEP dataset?</b><details><summary>Show answer</summary><p class="answer">No. It applies a transformation in CJA's reporting layer. Use upstream data preparation when the persisted data itself or multiple downstream consumers must change.</p></details></div>
+<div class="q"><b>12. What should an engineer receive in a QC handoff?</b><details><summary>Show answer</summary><p class="answer">Sandbox, dataset/schema, class, event source, required fields, Person ID/namespace, timestamp/timezone, lookup keys, sample event IDs, expected journey, SQL validation, Connection/Data View settings, acceptance thresholds, evidence, and owner.</p></details></div>
+</section>
+
+<section id="sources">
+<h2>Official Adobe references</h2>
+<p>Use these Experience League pages as the authoritative reference set. Adobe documentation and product interfaces evolve; check the latest page before applying a setting in a live implementation.</p>
+<ul>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/overview" target="_blank" rel="noopener">Connections overview</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/create-connection" target="_blank" rel="noopener">Create or edit a Connection</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/manage-connections" target="_blank" rel="noopener">Manage Connections and inspect records</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/technotes/estimate-usage" target="_blank" rel="noopener">Manage CJA usage and retention</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/data-views" target="_blank" rel="noopener">Data Views overview</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/create-dataview" target="_blank" rel="noopener">Create or edit a Data View</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/session-settings" target="_blank" rel="noopener">Session settings</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/persistence" target="_blank" rel="noopener">Persistence component settings</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/attribution" target="_blank" rel="noopener">Attribution component settings</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/derived-fields" target="_blank" rel="noopener">Derived fields</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/experience-platform/xdm/classes/experienceevent" target="_blank" rel="noopener">XDM ExperienceEvent class</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/experience-platform/xdm/classes/individual-profile" target="_blank" rel="noopener">XDM Individual Profile class</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/experience-platform/xdm/field-groups/profile/identitymap" target="_blank" rel="noopener">IdentityMap field group</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/experience-platform/sandbox/troubleshooting-guide" target="_blank" rel="noopener">Sandboxes troubleshooting guide</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/technotes/access-control" target="_blank" rel="noopener">CJA access control</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/overview" target="_blank" rel="noopener">Query Service UI guide</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/experience-platform/query/data-governance/overview" target="_blank" rel="noopener">Query Service data governance and permissions</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/experience-platform/data-governance/e2e" target="_blank" rel="noopener">Data governance end-to-end guide</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/experience-platform/data-governance/policies/overview" target="_blank" rel="noopener">Data usage policies overview</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-components/audiences/audiences-overview" target="_blank" rel="noopener">Audience publishing overview</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-components/audiences/publish" target="_blank" rel="noopener">Create and publish audiences</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/panels/panels" target="_blank" rel="noopener">Analysis Workspace panels</a></li>
+
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/stitching/gbs" target="_blank" rel="noopener">Graph-based stitching</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/stitching/overview" target="_blank" rel="noopener">Stitching overview</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/stitching/use-stitching" target="_blank" rel="noopener">Request stitching — deprecated; read for legacy context only</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/stitching/use-stitching-ui" target="_blank" rel="noopener">Enable stitching in Connections UI</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/stitching/faq" target="_blank" rel="noopener">Stitching FAQ</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/customer-journey-analytics-learn/tutorials/data-views/create-summary-level-data-sources" target="_blank" rel="noopener">Create summary-level data sources tutorial</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/summary-data" target="_blank" rel="noopener">Summary data documentation</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-usecases/data-views/summary-data" target="_blank" rel="noopener">Use summary data with event and lookup data</a></li>
+<li><a href="https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/how-summary-data-enhances-adobe-customer-journey-analytics/ba-p/704635" target="_blank" rel="noopener">Adobe Community: How Summary Data Enhances CJA Datasets</a></li>
+</ul>
+</section>
+<footer>
+<p><b>Study guide maintenance note:</b> Product names, settings, supported options, permissions, and licensing entitlements can change. Verify current Experience League documentation and the organization's Adobe contract. The exam weighting in this guide follows the outline supplied for this preparation plan.</p>
+</footer>
+</article>
+</main>
+</body></html>

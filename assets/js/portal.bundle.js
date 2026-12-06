@@ -195,10 +195,8 @@ function downloadProgress(state) {
 
 const NS_dashboard = (function () {
   const { escapeHtml } = NS_study;
-  const { loadJson } = NS_data;
 
 function renderDashboard(certifications, chapters, questions, state, exam) {
-  const availableChapters = chapters?.chapters.length || 0;
   const attempted = state.results.reduce((total, result) => total + result.total, 0);
   const average = state.results.length
     ? Math.round(state.results.reduce((total, result) => total + result.percentage, 0) / state.results.length)
@@ -211,78 +209,43 @@ function renderDashboard(certifications, chapters, questions, state, exam) {
   
   return `
     <section class="dashboard-hero">
-      <div><p class="eyebrow">Your learning workspace</p><h1>Learn with focus.<br>Prepare with confidence.</h1><p>Study guides, practice tests, timed mock examinations and quick revision for four Adobe certifications.</p><button class="button primary" data-view="study">Continue studying <span aria-hidden="true">→</span></button></div>
+      <div><p class="eyebrow">Your learning workspace</p><h1>Learn with focus.<br>Prepare with confidence.</h1><p>Study guides, practice tests, timed mock examinations and quick revision for Adobe certification exams.</p><button class="button primary" data-view="study">Continue studying <span aria-hidden="true">→</span></button></div>
     </section>
-    <div class="disclaimer-section" style="background: #f5f5f5; border-left: 4px solid #0078d4; padding: 20px; margin: 30px 0; border-radius: 4px;">
-      <h3 style="margin: 0 0 10px 0; color: #333; font-size: 14px; font-weight: 600;">📋 Educational Disclaimer</h3>
-      <p style="margin: 0; color: #666; font-size: 13px; line-height: 1.6;">This study material is based on personal learning and preparation for Adobe certification examinations. It is an independent study resource and is not official Adobe training or examination content. Practice questions are independently created for learning and self-assessment and do not represent actual Adobe exam questions. I strongly recommend referring to the latest official Adobe exam guides and Adobe Experience League documentation as your primary study references. This project is not affiliated with or endorsed by Adobe Inc.</p>
+    <div class="disclaimer-section">
+      <h3>📋 Educational Disclaimer</h3>
+      <p>This study material is based on personal learning and preparation for Adobe certification examinations. It is an independent study resource and is not official Adobe training or examination content. Practice questions are independently created for learning and self-assessment and do not represent actual Adobe exam questions. I strongly recommend referring to the latest official Adobe exam guides and Adobe Experience League documentation as your primary study references. This project is not affiliated with or endorsed by Adobe Inc.</p>
     </div>
     <div class="section-title"><h2>Your certification tracks</h2><span>${certifications.length} learning paths</span></div>
     <div class="course-grid" id="course-grid">${certifications.map((cert) => {
       const current = cert.id === exam?.certificationId;
       return `<article class="course-card" data-cert-id="${cert.id}">
-        <div class="course-top"><span class="course-initial" title="Certification icon">${cert.icon || 'A'}</span><span class="badge ${cert.contentAvailable ? "ready" : ""}">${cert.contentAvailable ? "Study ready" : "Awaiting materials"}</span></div>
-        <h3>${escapeHtml(cert.name)}</h3><p class="exam-code">${escapeHtml(cert.code)}</p><p class="course-description">${escapeHtml(cert.description)}</p>
-        <div class="course-meta"><span><strong class="cert-chapters">${current ? availableChapters : "—"}</strong> <span class="unit-chapters">${availableChapters === 1 ? "chapter" : "chapters"}</span></span><span><strong class="cert-questions">${current ? questions?.questions.length || 0 : "—"}</strong> questions</span></div>
+        <div class="course-card-header">
+          <div class="course-top"><span class="course-initial" title="Certification icon">${cert.icon || 'A'}</span><span class="badge ${cert.contentAvailable ? "ready" : ""}">${cert.contentAvailable ? "Study ready" : "Awaiting materials"}</span></div>
+          <h3>${escapeHtml(cert.name)}</h3><p class="exam-code">${escapeHtml(cert.code)}</p>
+        </div>
+        <p class="course-description">${escapeHtml(cert.description)}</p>
+        ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
+        <div class="course-meta"><span><strong>${cert.studyChapters ?? "—"}</strong> guide ${cert.studyChapters === 1 ? "section" : "sections"}</span><span><strong>${cert.questionCount ?? "—"}</strong> questions</span></div>
+        <details class="course-sections"><summary>Guide sections</summary><ol>${(cert.studySections || []).map((section) => `<li>${escapeHtml(section.title)}</li>`).join("")}</ol></details>
         <button class="button primary" data-action="${current ? "open-study" : (cert.contentAvailable ? "load-certification" : "course-unavailable")}" data-cert-id="${cert.id}">${current ? "Study Material" : (cert.contentAvailable ? "Study Material" : "Content not added yet")}</button>
-        ${cert.officialLinks ? `<div class="official-links" style="margin-top: 15px; padding-top: 15px; border-top: 1px solid #eee;">
-          <p style="margin: 0 0 10px 0; font-size: 12px; font-weight: 600; color: #0078d4; text-transform: uppercase;">Official Resources</p>
-          <ul style="margin: 0; padding: 0; list-style: none;">
-            ${cert.officialLinks.examDetails ? `<li style="margin: 5px 0;"><a href="${escapeHtml(cert.officialLinks.examDetails)}" target="_blank" rel="noopener noreferrer" style="color: #0078d4; text-decoration: none; font-size: 12px; hover: underline;">📄 Exam Details & Objectives</a></li>` : ''}
-            ${cert.officialLinks.examPrepGuide ? `<li style="margin: 5px 0;"><a href="${escapeHtml(cert.officialLinks.examPrepGuide)}" target="_blank" rel="noopener noreferrer" style="color: #0078d4; text-decoration: none; font-size: 12px;">📚 Exam Prep Guide</a></li>` : ''}
-            ${cert.officialLinks.overview ? `<li style="margin: 5px 0;"><a href="${escapeHtml(cert.officialLinks.overview)}" target="_blank" rel="noopener noreferrer" style="color: #0078d4; text-decoration: none; font-size: 12px;">🎓 Certification Overview</a></li>` : ''}
-            ${cert.officialLinks.certificationPortal ? `<li style="margin: 5px 0;"><a href="${escapeHtml(cert.officialLinks.certificationPortal)}" target="_blank" rel="noopener noreferrer" style="color: #0078d4; text-decoration: none; font-size: 12px;">🌐 Certification Portal</a></li>` : ''}
-            ${cert.officialLinks.practiceTest ? `<li style="margin: 5px 0;"><a href="${escapeHtml(cert.officialLinks.practiceTest)}" target="_blank" rel="noopener noreferrer" style="color: #0078d4; text-decoration: none; font-size: 12px;">✏️ Practice Test</a></li>` : ''}
+        ${cert.officialLinks ? `<div class="official-links">
+          <p>Official Resources</p>
+          <ul>
+            ${cert.officialLinks.examDetails ? `<li><a href="${escapeHtml(cert.officialLinks.examDetails)}" target="_blank" rel="noopener noreferrer">📄 Exam Details & Objectives</a></li>` : ''}
+            ${cert.officialLinks.examPrepGuide ? `<li><a href="${escapeHtml(cert.officialLinks.examPrepGuide)}" target="_blank" rel="noopener noreferrer">📚 Exam Prep Guide</a></li>` : ''}
+            ${cert.officialLinks.overview ? `<li><a href="${escapeHtml(cert.officialLinks.overview)}" target="_blank" rel="noopener noreferrer">🎓 Certification Overview</a></li>` : ''}
+            ${cert.officialLinks.certificationPortal ? `<li><a href="${escapeHtml(cert.officialLinks.certificationPortal)}" target="_blank" rel="noopener noreferrer">🌐 Certification Portal</a></li>` : ''}
+            ${cert.officialLinks.practiceTest ? `<li><a href="${escapeHtml(cert.officialLinks.practiceTest)}" target="_blank" rel="noopener noreferrer">✏️ Practice Test</a></li>` : ''}
           </ul>
         </div>` : ''}
       </article>`;
     }).join("")}</div>
     <div class="two-column">
-      <section><div class="section-title"><h2>Exam domain weighting</h2><span>${certName} · verify current objectives</span></div><div class="panel">${exam?.domains?.map((domain) => `<div class="domain-row"><span>${escapeHtml(domain.name)}</span><div class="progress-track"><span style="width:${domain.weight}%"></span></div><strong>${domain.weight}%</strong></div>`).join("") || ""}</div></section>
+      <section><div class="section-title"><h2>Exam domain weighting</h2><span>${escapeHtml(certName)} · verify current objectives</span></div><div class="panel">${exam?.domains?.filter((domain) => typeof domain.weight === "number").map((domain) => `<div class="domain-row"><span>${escapeHtml(domain.name)}</span><div class="progress-track"><span style="width:${domain.weight}%"></span></div><strong>${domain.weight}%</strong></div>`).join("") || "<p>Domain weights are not configured for this certification.</p>"}</div></section>
     </div>`;
 }
 
-async function populateCertificationCounts(certifications) {
-  const grid = document.getElementById("course-grid");
-  if (!grid) return;
-
-  const cards = grid.querySelectorAll("[data-cert-id]");
-  
-  for (const card of cards) {
-    const certId = card.getAttribute("data-cert-id");
-    const cert = certifications.find(c => c.id === certId);
-    
-    if (!cert?.contentAvailable) {
-      continue;
-    }
-    
-    try {
-      const [chaptersData, questionsData] = await Promise.all([
-        loadJson(cert.chaptersFile),
-        loadJson(cert.questionsFile),
-      ]);
-      
-      if (!chaptersData || !questionsData) {
-        continue;
-      }
-      
-      const chaptersEl = card.querySelector(".cert-chapters");
-      const questionsEl = card.querySelector(".cert-questions");
-      
-      if (chaptersEl && chaptersData.chapters) {
-        chaptersEl.textContent = chaptersData.chapters.length;
-        const unit = chaptersEl.parentElement?.querySelector(".unit-chapters");
-        if (unit) unit.textContent = chaptersData.chapters.length === 1 ? "chapter" : "chapters";
-      }
-      if (questionsEl && questionsData.questions) questionsEl.textContent = questionsData.questions.length;
-    } catch (error) {
-      // Silently continue if data loading fails
-    }
-  }
-}
-
-
-  return { renderDashboard, populateCertificationCounts };
+  return { renderDashboard };
 })();
 
 const NS_quiz = (function () {
@@ -357,7 +320,9 @@ function buildResult(session, exam) {
       isCorrect: selected.length > 0 && isCorrect(question, selected),
       explanation: question.explanation,
       options: question.options,
-      incorrectExplanations: question.incorrectExplanations
+      incorrectExplanations: question.incorrectExplanations,
+      verification: question.verification,
+      codeOptions: question.codeOptions
     };
   });
   const correct = answers.filter((answer) => answer.isCorrect).length;
@@ -385,8 +350,8 @@ function buildResult(session, exam) {
     incorrect: total - correct - unanswered,
     unanswered,
     percentage,
-    threshold: exam.passingThreshold,
-    passed: percentage >= exam.passingThreshold * 100,
+    threshold: typeof exam.passingThreshold === "number" ? exam.passingThreshold : null,
+    passed: typeof exam.passingThreshold === "number" ? percentage >= exam.passingThreshold * 100 : null,
     elapsedSeconds,
     completedAt: new Date().toISOString(),
     domainScores,
@@ -410,7 +375,7 @@ function renderFeedback(question, correct) {
       return question.incorrectExplanations?.[option.id] ? `<p><b>${escapeHtml(letter)}.</b> ${escapeHtml(question.incorrectExplanations[option.id])}</p>` : "";
     }).join("")}
     ${question.verification ? `<p><b>Source note:</b> ${escapeHtml(question.verification)}</p>` : ""}
-    <p><b>Study reference:</b> ${escapeHtml(question.chapterId)}</p>
+    <p><b>Study topic:</b> ${escapeHtml(question.topic)}</p>
   </div>`;
 }
 
@@ -425,7 +390,7 @@ function renderQuiz(session) {
     <div class="quiz-layout">
       <div class="page-heading">
         <div><p class="eyebrow">${session.kind === "mock" ? "Sample mock examination" : "Practice test"} · ${examMode ? "Exam mode" : "Learning mode"}</p><h1>${session.kind === "mock" ? "Timed practice" : "Question practice"}</h1>
-          <p>${session.questions.length} questions · ${examMode ? "Answers and explanations appear after submission." : "Check explanations as you go."}</p>
+          <p>${session.questions.length} questions · ${examMode ? "Answers and available explanations appear after submission." : "Check answers and available explanations as you go."}</p>
         </div>
         ${session.durationSeconds ? `<div class="exam-timer" id="exam-timer" data-duration="${session.durationSeconds}" aria-live="polite">--:--</div>` : ""}
       </div>
@@ -441,7 +406,7 @@ function renderQuiz(session) {
             else if (selected.has(option.id)) status += " incorrect";
           }
           const letter = option.id.replace(/^opt-/, '').toUpperCase();
-          return `<button class="answer-option ${status}" data-action="answer" data-option-id="${escapeHtml(option.id)}" ${wasAnswered && !examMode ? "disabled" : ""}><span class="option-letter">${escapeHtml(letter)}</span><span>${escapeHtml(option.text)}</span></button>`;
+          return `<button class="answer-option ${question.codeOptions ? "code-option" : ""} ${status}" data-action="answer" data-option-id="${escapeHtml(option.id)}" ${wasAnswered && !examMode ? "disabled" : ""}><span class="option-letter">${escapeHtml(letter)}</span><span>${escapeHtml(option.text)}</span></button>`;
         }).join("")}</div>
         ${wasAnswered && !examMode ? renderFeedback(question, correct) : ""}
         ${examMode && session.flagged.includes(question.id) ? `<div class="callout info">Flagged for review before submission.</div>` : ""}
@@ -457,7 +422,7 @@ function renderQuiz(session) {
           <button class="button ${examMode ? "primary" : ""}" data-action="finish-quiz">Submit test</button>
         </div>
       </div>
-      ${session.kind === "mock" ? `<p class="muted center" style="margin-top:14px;font-size:10px">This is a ${session.questions.length}-question sample mock using the supplied guide's approximate two-minutes-per-question pacing. It is not a full-length exam simulation.</p>` : ""}
+      ${session.kind === "mock" ? `<p class="muted center" style="margin-top:14px;font-size:10px">This sample mock uses the available practice questions. Verify the official exam format and timing.</p>` : ""}
     </div>`;
 }
 
@@ -469,8 +434,8 @@ function renderResult(result, exam) {
       <div class="page-heading"><div><p class="eyebrow">Session complete</p><h1>Your results</h1><p>${escapeHtml(result.label)} · ${escapeHtml(result.mode)}</p></div><button class="button" data-action="return-dashboard">Dashboard</button></div>
       <section class="panel center">
         <div class="result-score"><strong>${result.percentage}%</strong><span>score</span></div>
-        <h2>${result.passed ? "Practice threshold met" : "Keep building your confidence"}</h2>
-        <p class="subheading">Configured practice threshold: ${Math.round(exam.passingThreshold * 100)}% <span class="badge verify">Source guide marks this threshold for verification</span></p>
+        <h2>${result.passed === null ? "Practice complete" : result.passed ? "Practice threshold met" : "Keep building your confidence"}</h2>
+        <p class="subheading">${result.threshold === null ? "No practice passing threshold is configured for this certification." : `Configured practice threshold: ${Math.round(result.threshold * 100)}% ${exam.passingThresholdNeedsVerification ? '<span class="badge verify">Source guide marks this threshold for verification</span>' : ""}`}</p>
         <div class="results-summary">
           <div class="result-mini"><strong>${result.total}</strong><span>Total questions</span></div>
           <div class="result-mini"><strong>${result.correct}</strong><span>Correct</span></div>
@@ -490,12 +455,16 @@ function renderResult(result, exam) {
         return `<details class="review-item"><summary>${index + 1}. ${escapeHtml(answer.question)} <span class="badge ${answer.isCorrect ? "ready" : answer.selected.length ? "verify" : ""}">${answer.isCorrect ? "Correct" : answer.selected.length ? "Incorrect" : "Unanswered"}</span></summary>
           <p><b>Your answer:</b> ${answer.selected.length ? escapeHtml(selectedLetters) : "No answer selected"}</p>
           <p><b>Correct answer:</b> ${escapeHtml(correctLetters)}</p>
+          ${answer.options.filter((option) => correct.has(option.id)).map((option) =>
+            `<p class="review-answer ${answer.codeOptions ? "code-option" : ""}"><b>${escapeHtml(option.id.replace(/^opt-/, '').toUpperCase())}.</b> ${escapeHtml(option.text)}</p>`
+          ).join("")}
           <p>${escapeHtml(answer.explanation)}</p>
+          ${answer.verification ? `<p><b>Source note:</b> ${escapeHtml(answer.verification)}</p>` : ""}
           ${answer.options.filter((option) => !correct.has(option.id)).map((option) => {
             const letter = option.id.replace(/^opt-/, '').toUpperCase();
             return answer.incorrectExplanations?.[option.id] ? `<p><b>${escapeHtml(letter)}. ${escapeHtml(option.text)}</b> — ${escapeHtml(answer.incorrectExplanations[option.id])}</p>` : "";
           }).join("")}
-          <p class="muted">Study chapter: ${escapeHtml(answer.topic)}</p>
+          <p class="muted">Study topic: ${escapeHtml(answer.topic)}</p>
         </details>`;
       }).join("")}</div>
       <div class="quiz-controls"><div class="quiz-controls-left"><button class="button" data-action="retry-incorrect" ${result.incorrect ? "" : "disabled"}>Retry incorrect</button><button class="button" data-action="retry-unanswered" ${result.unanswered ? "" : "disabled"}>Retry unanswered</button></div><div class="quiz-controls-right"><button class="button primary" data-action="start-practice">Retry all questions</button></div></div>
@@ -505,6 +474,8 @@ function renderResult(result, exam) {
 })();
 
 const NS_practice_tests = (function () {
+  const { escapeHtml } = NS_study;
+
 /**
  * Practice Tests Component
  * Displays three independent practice test blocks for each certification
@@ -533,6 +504,7 @@ function renderPracticeTestsSelection(certifications) {
           
           <div class="test-block-body">
             <p class="test-description">${description}</p>
+            ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
             
             <div class="test-stats">
               <div class="stat">
@@ -552,7 +524,7 @@ function renderPracticeTestsSelection(certifications) {
             <div class="test-features">
               <h4>What's Included:</h4>
               <ul>
-                <li>✓ Detailed explanations</li>
+                <li>✓ Explanations where available</li>
                 <li>✓ Instant feedback</li>
                 <li>✓ Progress tracking</li>
                 <li>✓ Score report</li>
@@ -580,11 +552,12 @@ function renderPracticeTestsSelection(certifications) {
       </div>
       
       <div class="practice-intro">
+        <p class="intro-heading">Practice with confidence</p>
         <p>Select a certification below to start practicing. Each test is designed to help you:</p>
         <ul>
           <li>Identify knowledge gaps</li>
           <li>Build exam confidence</li>
-          <li>Learn from detailed explanations</li>
+          <li>Review answers and available explanations</li>
           <li>Track your progress</li>
         </ul>
       </div>
@@ -609,6 +582,8 @@ function getTestDescription(certId) {
 })();
 
 const NS_mock_tests = (function () {
+  const { escapeHtml } = NS_study;
+
 /**
  * Mock Tests Component
  * Displays three independent mock test blocks for each certification
@@ -642,6 +617,7 @@ function renderMockTestsSelection(certifications) {
           
           <div class="test-block-body">
             <p class="test-description">${description}</p>
+            ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
             
             <div class="test-stats">
               <div class="stat">
@@ -685,15 +661,15 @@ function renderMockTestsSelection(certifications) {
     <div class="mock-tests-container">
       <div class="mock-header">
         <h1>Mock Examinations</h1>
-        <p class="mock-subtitle">Test yourself under real exam conditions with full-length mock tests</p>
+        <p class="mock-subtitle">Practice under timed conditions with the available question sets</p>
       </div>
       
       <div class="mock-intro">
         <div class="intro-content">
-          <p><strong>Simulate Real Exam Experience</strong></p>
+          <p class="intro-heading">Simulate Real Exam Experience</p>
           <p>Mock exams are designed to replicate the actual Adobe certification exam environment with:</p>
           <ul>
-            <li>Time limit based on actual exam requirements</li>
+            <li>Time limit based on available exam information or practice pacing</li>
             <li>All questions presented in one session</li>
             <li>No explanations during the test (like real exams)</li>
             <li>Detailed performance report after completion</li>
@@ -712,10 +688,10 @@ function renderMockTestsSelection(certifications) {
 
 function getMockTestDescription(certId) {
   const descriptions = {
-    'ad0-e207': 'Full-length mock exam for Adobe Analytics Architect Master (AD0-E207). Experience the real exam format with timed conditions and performance metrics.',
-    'ad0-e408': 'Full-length mock exam for Adobe Target Business Practitioner Professional (AD0-E408). Test under actual exam timing and conditions.',
-    'ad0-e409': 'Full-length mock exam for Adobe Target Architect Master (AD0-E409). Complete mock test with advanced scenarios and time pressure.',
-    'ad0-e607': 'Full-length mock exam for Adobe Journey Optimizer (AD0-E607). Complete mock test with journey, offer, and content scenarios.'
+    'ad0-e207': 'Timed practice for Adobe Analytics Architect Master (AD0-E207).',
+    'ad0-e408': 'Timed practice for Adobe Target Business Practitioner Professional (AD0-E408).',
+    'ad0-e409': 'Timed practice for Adobe Target Architect Master (AD0-E409).',
+    'ad0-e607': 'Timed practice for Adobe Journey Optimizer (AD0-E607).'
   };
   return descriptions[certId] || 'Mock examination for Adobe certification';
 }
@@ -723,6 +699,8 @@ function getMockTestDescription(certId) {
 })();
 
 const NS_study_selection = (function () {
+  const { escapeHtml } = NS_study;
+
 /**
  * Study Material Selection Component
  * Displays three study subject cards for each certification
@@ -754,10 +732,11 @@ function renderStudyMaterialSelection(certifications) {
           
           <div class="card-body">
             <p class="card-description">${guide.description}</p>
+            ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
             
             <div class="card-stats">
               <div class="stat">
-                <span class="stat-label">Chapters</span>
+                <span class="stat-label">Guide sections</span>
                 <span class="stat-value">${guide.chapters}</span>
               </div>
               <div class="stat">
@@ -769,6 +748,10 @@ function renderStudyMaterialSelection(certifications) {
                 <span class="stat-value">Comprehensive</span>
               </div>
             </div>
+            <details class="course-sections">
+              <summary>Guide sections</summary>
+              <ol>${(cert.studySections || []).map(section => `<li>${escapeHtml(section.title)}</li>`).join("")}</ol>
+            </details>
             
             <div class="card-benefits">
               <h4>Study Material Includes:</h4>
@@ -801,7 +784,7 @@ function renderStudyMaterialSelection(certifications) {
       
       <div class="study-intro">
         <div class="intro-content">
-          <p><strong>Comprehensive Study Guides</strong></p>
+          <p class="intro-heading">Comprehensive Study Guides</p>
           <p>Each study guide provides complete coverage of certification requirements with:</p>
           <ul>
             <li>Well-organized chapters and sections</li>
@@ -847,6 +830,7 @@ function renderQuickRevisionSelection(certifications, summaries) {
           </div>
           <div class="revision-block-body">
             <p class="revision-description">${summary ? "One line for each section of the study guide, with a link to the full text." : "Summary not available yet."}</p>
+            ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
             <div class="revision-stats">
               <div class="stat"><span class="stat-label">Parts</span><span class="stat-value">${parts}</span></div>
               <div class="stat"><span class="stat-label">Points</span><span class="stat-value">${points}</span></div>
@@ -900,6 +884,7 @@ function renderQuickRevisionSummary(cert, summary) {
         <button class="btn-back-to-subjects" data-action="view-revision-selection">← All quick revisions</button>
         <h1>${escapeHtml(cert.code)} quick revision</h1>
         <p class="revision-subtitle">${escapeHtml(cert.name)}. Open a point to read its full section in the study guide.</p>
+        ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
       </div>
       ${parts}
     </div>`;
@@ -907,9 +892,49 @@ function renderQuickRevisionSummary(cert, summary) {
   return { renderQuickRevisionSelection, renderQuickRevisionSummary };
 })();
 
+const NS_search = (function () {
+function excerpt(text, terms) {
+  const lower = text.toLowerCase();
+  const positions = terms.map((term) => lower.indexOf(term)).filter((position) => position >= 0);
+  const start = Math.max(0, (positions.length ? Math.min(...positions) : 0) - 45);
+  const end = Math.min(text.length, start + 160);
+  return `${start ? "…" : ""}${text.slice(start, end)}${end < text.length ? "…" : ""}`;
+}
+
+function searchPortal(query, certifications, guideIndex, loadedData) {
+  const terms = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  if (!terms.length) return [];
+  const matches = (text) => terms.every((term) => text.toLowerCase().includes(term));
+  const results = [];
+
+  certifications.filter((cert) => cert.contentAvailable).forEach((cert) => {
+    if (matches(`${cert.code} ${cert.name}`)) {
+      results.push({ type: "guide", certId: cert.id, title: cert.name, text: "Open the complete study guide", rank: 0 });
+    }
+    (guideIndex[cert.id] || []).forEach((entry) => {
+      const headings = `${entry.section} ${entry.title}`;
+      if (!matches(`${headings} ${entry.text}`)) return;
+      results.push({
+        type: "guide", certId: cert.id, anchor: entry.id, title: entry.title,
+        section: entry.section, text: excerpt(entry.text, terms), rank: matches(headings) ? 1 : 2
+      });
+    });
+    (loadedData[cert.id]?.questions?.questions || []).forEach((question) => {
+      if (!matches(`${question.topic} ${question.question}`)) return;
+      results.push({
+        type: "question", certId: cert.id, questionId: question.id, title: question.topic,
+        text: excerpt(question.question, terms), rank: 3
+      });
+    });
+  });
+  return results.sort((a, b) => a.rank - b.rank);
+}
+  return { searchPortal };
+})();
+
 const NS_app = (function () {
   const { createInitialState, loadProgress, saveProgress, downloadProgress, validateImportedProgress } = NS_storage;
-  const { renderDashboard, populateCertificationCounts } = NS_dashboard;
+  const { renderDashboard } = NS_dashboard;
   const { escapeHtml } = NS_study;
   const { loadJson } = NS_data;
   const { createQuizSession, selectedAnswer, setAnswer, submitCurrentAnswer, buildResult, renderQuiz, renderResult } = NS_quiz;
@@ -917,6 +942,7 @@ const NS_app = (function () {
   const { renderMockTestsSelection } = NS_mock_tests;
   const { renderStudyMaterialSelection } = NS_study_selection;
   const { renderQuickRevisionSelection, renderQuickRevisionSummary } = NS_quick_revision;
+  const { searchPortal } = NS_search;
 
 let state = createInitialState();
 let certifications = [];
@@ -928,6 +954,9 @@ let currentCertificationId = "ad0-e409";
 let currentChapterId = null; // Track which chapter/section is selected
 let currentTopicId = null; // Track which topic is being viewed
 let quickRevisionByCert = {}; // Summaries from data/<cert>/quick-revision.json
+let guideSearchIndex = {};
+let showingSearch = false;
+let lastSearchQuery = "";
 let loadedCertsData = {}; // Cache loaded cert data: { "ad0-e409": {chapters, questions, exam}, ... }
 let currentStudyMaterialHtml = null; // Cache loaded study material HTML
 let currentStudyViewingCertId = null; // Track which certification's study material is being viewed
@@ -951,6 +980,12 @@ async function loadData() {
   try {
     certifications = await loadJson("data/certifications.json");
     console.log("Certifications loaded:", certifications.map(c => c.id));
+    try {
+      guideSearchIndex = await loadJson("data/guide-search.json");
+    } catch (error) {
+      console.error("Could not load the guide search index:", error);
+      showToast("Guide search is unavailable. Check the browser console.");
+    }
     
     // Load all certifications' data in parallel
     const loadPromises = certifications
@@ -1035,7 +1070,6 @@ async function viewDashboard() {
   }
   getContentElement().innerHTML = renderDashboard(certifications, chapters, questions, state, exam);
   attachEventListeners();
-  await populateCertificationCounts(certifications);
 }
 
 function viewStudy() {
@@ -1057,6 +1091,16 @@ async function viewStudyMaterial(certId) {
   openStudyGuide(certId, null, "study");
 }
 
+function activateCachedCertification(certId) {
+  const cached = loadedCertsData[certId];
+  if (!cached) return false;
+  currentCertificationId = certId;
+  exam = cached.exam;
+  chapters = cached.chapters;
+  questions = cached.questions;
+  return true;
+}
+
 // Shows a complete study guide in its own frame. An anchor opens that section directly.
 // "from" decides where the back button goes: the study subjects or quick revision.
 function openStudyGuide(certId, anchor, from) {
@@ -1065,8 +1109,10 @@ function openStudyGuide(certId, anchor, from) {
     "ad0-e408": "Complete_Study_Guide_AD0-E408.html",
     "ad0-e409": "Complete_Study_Guide_AD0-E409.html",
     "ad0-e607": "Complete_Study_Guide_AD0-E607.html",
-    "ad0-e605": "Complete_Study_Guide_AD0-E605.html",
+    "ad0-e605": "Complete_Study_Guide_AD0-E615.html",
     "ad0-e606": "Complete_Study_Guide_AD0-E606.html",
+    "ad0-e613": "Complete_Study_Guide_AD0-E613.html",
+    "ad0-e604": "Complete_Study_Guide_AD0-E604.html",
   };
   const filename = studyGuideFiles[certId];
   if (!filename) {
@@ -1074,9 +1120,12 @@ function openStudyGuide(certId, anchor, from) {
     return;
   }
   const cert = certifications.find((c) => c.id === certId);
+  activateCachedCertification(certId);
   const title = escapeHtml(cert ? cert.name : certId);
   const src = anchor ? `${filename}#${encodeURIComponent(anchor)}` : filename;
-  const back = from === "revision"
+  const back = from === "search"
+    ? `<button class="btn-back-to-subjects" data-action="return-search">← Search results</button>`
+    : from === "revision"
     ? `<button class="btn-back-to-subjects" data-action="start-revision" data-cert-id="${escapeHtml(certId)}">← Quick revision</button>`
     : `<button class="btn-back-to-subjects" data-action="view-study-selection">← Study subjects</button>`;
   currentStudyViewingCertId = certId;
@@ -1087,7 +1136,7 @@ function openStudyGuide(certId, anchor, from) {
       <div class="study-frame-bar">
         ${back}
         <span class="study-frame-title">${title} study guide</span>
-        <a class="study-frame-open" href="${filename}" target="_blank" rel="noopener">Open in new tab ↗</a>
+        <a class="study-frame-open" href="${src}" target="_blank" rel="noopener">Open in new tab ↗</a>
       </div>
       <iframe class="study-frame" src="${src}" title="${title} study guide"></iframe>
     </div>`;
@@ -1097,14 +1146,6 @@ function viewPracticeSelection() {
   setSectionName("Practice tests");
   const content = renderPracticeTestsSelection(certifications);
   getContentElement().innerHTML = content;
-  
-  // Add event listeners for starting tests
-  document.querySelectorAll('.btn-start-test:not(:disabled)').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      const certId = e.currentTarget.dataset.certId;
-      startPracticeTestForCertification(certId);
-    });
-  });
 }
 
 function startPracticeTestForCertification(certId) {
@@ -1123,6 +1164,7 @@ function startPracticeTestForCertification(certId) {
     }
     
     if (questionsArray && questionsArray.length) {
+      activateCachedCertification(certId);
       currentQuizSession = createQuizSession(questionsArray, { mode: "learning", kind: "practice" });
       renderQuizQuestion();
       return;
@@ -1140,14 +1182,6 @@ function viewMockSelection() {
   setSectionName("Mock examinations");
   const content = renderMockTestsSelection(certifications);
   getContentElement().innerHTML = content;
-  
-  // Add event listeners for starting tests
-  document.querySelectorAll('.btn-start-mock:not(:disabled)').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      const certId = e.currentTarget.dataset.certId;
-      startMockTestForCertification(certId);
-    });
-  });
 }
 
 function startMockTestForCertification(certId) {
@@ -1172,6 +1206,7 @@ function startMockTestForCertification(certId) {
       const durationMinutes = certExam.specifications?.timeLimit || 
                              Math.ceil((questionsArray.length * 100) / 60);
       
+      activateCachedCertification(certId);
       currentQuizSession = createQuizSession(questionsArray, {
         mode: "exam",
         kind: "mock",
@@ -1205,38 +1240,31 @@ function viewRevision() {
   setSectionName("Quick revision");
   const content = renderQuickRevisionSelection(certifications, quickRevisionByCert);
   getContentElement().innerHTML = content;
-  
-  // Add event listeners for starting quick revision
-  document.querySelectorAll('.btn-start-revision:not(:disabled)').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      const certId = e.currentTarget.dataset.certId;
-      viewQuickRevisionForCertification(certId);
-    });
-  });
 }
 
 function renderQuizQuestion() {
   setSectionName(currentQuizSession.kind === "mock" ? "Mock examination" : "Practice tests");
-  getContentElement().innerHTML = renderQuiz(currentQuizSession);
+  const notice = certifications.find((cert) => cert.id === currentCertificationId)?.contentNotice;
+  getContentElement().innerHTML = `${notice ? `<p class="callout">${escapeHtml(notice)}</p>` : ""}${renderQuiz(currentQuizSession)}`;
   attachEventListeners();
 }
 
 function startMockTimer() {
-  setTimeout(() => {
+  const session = currentQuizSession;
+  const tick = () => {
+    if (currentQuizSession !== session || session.completed) return;
     const timerEl = document.getElementById("exam-timer");
-    if (!timerEl || !currentQuizSession) return;
-    let remaining = currentQuizSession.durationSeconds;
-    const tick = () => {
-      remaining -= 1;
+    const remaining = Math.max(0, session.durationSeconds - Math.floor((Date.now() - session.startedAt) / 1000));
+    if (timerEl) {
       const minutes = Math.floor(remaining / 60).toString().padStart(2, "0");
-      const seconds = Math.max(0, remaining % 60).toString().padStart(2, "0");
+      const seconds = (remaining % 60).toString().padStart(2, "0");
       timerEl.textContent = `${minutes}:${seconds}`;
-      if (remaining <= 60) timerEl.classList.add("warning");
-      if (remaining > 0) setTimeout(tick, 1000);
-      else finishQuiz();
-    };
-    tick();
-  }, 0);
+      timerEl.classList.toggle("warning", remaining <= 60);
+    }
+    if (remaining > 0 && timerEl) setTimeout(tick, 1000);
+    else if (remaining === 0 && timerEl) finishQuiz();
+  };
+  tick();
 }
 
 function renderQuizResult() {
@@ -1249,7 +1277,8 @@ function renderQuizResult() {
     date: new Date().toLocaleDateString()
   });
   saveProgress(state);
-  getContentElement().innerHTML = renderResult(result, exam);
+  const notice = certifications.find((cert) => cert.id === currentCertificationId)?.contentNotice;
+  getContentElement().innerHTML = `${notice ? `<p class="callout">${escapeHtml(notice)}</p>` : ""}${renderResult(result, exam)}`;
   attachEventListeners();
 }
 
@@ -1263,6 +1292,7 @@ function finishQuiz() {
 function attachEventListeners() {}
 
 function handleView(view) {
+  showingSearch = false;
   document.querySelectorAll("[data-view]").forEach((b) => b.classList.toggle("active", b.getAttribute("data-view") === view));
   document.querySelector(".sidebar")?.classList.remove("open");
   switch (view) {
@@ -1290,8 +1320,12 @@ function initEventHandling() {
     }
     if (event.target.closest('a[href^="#"]')) event.preventDefault();
   });
-  document.getElementById("global-search")?.addEventListener("keyup", (event) => {
-    if (event.key === "Enter" || event.target.value.length > 0) performSearch(event.target.value);
+  document.getElementById("global-search")?.addEventListener("input", (event) => {
+    if (event.target.value.trim()) performSearch(event.target.value);
+    else if (showingSearch) handleView("dashboard");
+  });
+  document.getElementById("global-search")?.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" && event.target.value.trim()) performSearch(event.target.value);
   });
 }
 
@@ -1314,6 +1348,32 @@ function handleAction(event) {
       });
       break;
 
+    case "open-search-section":
+      showingSearch = false;
+      setSectionName("Study material");
+      document.querySelectorAll(".nav-link").forEach((button) => button.classList.toggle("active", button.getAttribute("data-view") === "study"));
+      openStudyGuide(event.currentTarget.getAttribute("data-cert-id"), event.currentTarget.getAttribute("data-anchor"), "search");
+      break;
+
+    case "open-search-question": {
+      const certId = event.currentTarget.getAttribute("data-cert-id");
+      const question = loadedCertsData[certId]?.questions?.questions.find((item) => item.id === questionId);
+      if (question) {
+        showingSearch = false;
+        activateCachedCertification(certId);
+        document.querySelectorAll(".nav-link").forEach((button) => button.classList.toggle("active", button.getAttribute("data-view") === "practice"));
+        currentQuizSession = createQuizSession([question], { mode: "learning", kind: "practice" });
+        renderQuizQuestion();
+      } else {
+        showToast("Could not open this practice question.");
+      }
+      break;
+    }
+
+    case "return-search":
+      document.getElementById("global-search").value = lastSearchQuery;
+      performSearch(lastSearchQuery);
+      break;
     case "open-chapter":
       if (chapterId) {
         state.lastChapterId = chapterId;
@@ -1595,31 +1655,21 @@ function handleAction(event) {
 }
 
 function performSearch(query) {
-  if (!query.trim() || !chapters || !questions) return;
-  const q = query.toLowerCase();
-  const results = [];
-  chapters.chapters.forEach((chapter) => {
-    if (chapter.title.toLowerCase().includes(q) || chapter.overview?.toLowerCase().includes(q)) {
-      results.push({ type: "chapter", chapter: chapter.title, text: chapter.overview || chapter.title, chapterId: chapter.id });
-    }
-    // Search topics too
-    chapter.topics?.forEach((topic) => {
-      if (typeof topic === 'string' && topic.toLowerCase().includes(q)) {
-        results.push({ type: "chapter", chapter: chapter.title, text: topic, chapterId: chapter.id });
-      } else if (typeof topic === 'object' && (topic.title.toLowerCase().includes(q) || topic.content.toLowerCase().includes(q))) {
-        results.push({ type: "chapter", chapter: chapter.title, text: topic.title, chapterId: chapter.id });
-      }
-    });
-  });
-  questions.questions.forEach((question) => {
-    if (question.question.toLowerCase().includes(q)) {
-      results.push({ type: "question", chapter: question.topic, text: question.question, chapterId: question.chapterId, questionId: question.id });
-    }
-  });
-  setSectionName(`Search: "${query}"`);
+  const trimmed = query.trim();
+  if (!trimmed) return;
+  const results = searchPortal(trimmed, certifications, guideSearchIndex, loadedCertsData);
+  showingSearch = true;
+  lastSearchQuery = trimmed;
+  document.querySelectorAll(".nav-link").forEach((button) => button.classList.remove("active"));
+  document.body.classList.remove("viewing-study-material");
+  setSectionName(`Search: "${trimmed}"`);
   getContentElement().innerHTML = `
     <div class="page-heading"><div><p class="eyebrow">Search results</p><h1>Found ${results.length} match${results.length === 1 ? "" : "es"}</h1></div></div>
-    ${results.length ? `<div class="search-results">${results.map((result) => `<button class="search-result" data-action="${result.type === "chapter" ? "open-chapter" : "chapter-quiz"}" data-chapter-id="${result.chapterId}" ${result.questionId ? `data-question-id="${result.questionId}"` : ''}><div><strong>${result.chapter}</strong><p>${result.text.substring(0, 100)}…</p></div><small>${result.type}</small></button>`).join("")}</div>` : `<div class="empty-state"><strong>No results found</strong><p>Try different search terms or explore the study material.</p></div>`}`;
+    ${results.length ? `<div class="search-results">${results.map((result) => {
+      const cert = certifications.find((item) => item.id === result.certId);
+      const context = result.section && result.section !== result.title ? ` · ${result.section}` : "";
+      return `<button class="search-result" data-action="${result.type === "guide" ? "open-search-section" : "open-search-question"}" data-cert-id="${escapeHtml(result.certId)}" data-anchor="${escapeHtml(result.anchor || "")}" data-question-id="${escapeHtml(result.questionId || "")}"><div><strong>${escapeHtml(result.title)}</strong><p>${escapeHtml(cert.code)} · ${escapeHtml(cert.name)}${escapeHtml(context)}</p><p>${escapeHtml(result.text)}</p></div><small>${result.type === "guide" ? "Study guide" : "Practice question"}</small></button>`;
+    }).join("")}</div>` : `<div class="empty-state"><strong>No results found</strong><p>Try different search terms or explore the study material.</p></div>`}`;
   attachEventListeners();
 }
 

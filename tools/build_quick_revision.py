@@ -15,8 +15,10 @@ GUIDES = {
     "ad0-e408": "Complete_Study_Guide_AD0-E408.html",
     "ad0-e409": "Complete_Study_Guide_AD0-E409.html",
     "ad0-e607": "Complete_Study_Guide_AD0-E607.html",
-    "ad0-e605": "Complete_Study_Guide_AD0-E605.html",
+    "ad0-e605": "Complete_Study_Guide_AD0-E615.html",
     "ad0-e606": "Complete_Study_Guide_AD0-E606.html",
+    "ad0-e613": "Complete_Study_Guide_AD0-E613.html",
+    "ad0-e604": "Complete_Study_Guide_AD0-E604.html",
 }
 MAX_POINT = 190
 
@@ -33,9 +35,9 @@ def first_sentence(text):
         sentence = sentence[:MAX_POINT].rsplit(" ", 1)[0].rstrip(",;:") + "…"
     return sentence
 
-def section_text(h4):
-    """Text of the paragraphs that belong to this heading (up to the next heading)."""
-    out, node = [], h4.find_next_sibling()
+def section_text(heading):
+    """Text of the paragraphs that belong to a heading, up to the next heading."""
+    out, node = [], heading.find_next_sibling()
     while node is not None and node.name not in ("h4", "h3", "h2", "section"):
         if node.name in ("p", "li"):
             out.append(node.get_text(" ", strip=True))
@@ -44,6 +46,22 @@ def section_text(h4):
                 out.append(p.get_text(" ", strip=True))
         node = node.find_next_sibling()
     return [t for t in out if len(t) > 30]
+
+def build_heading_sections(soup):
+    parts_out = []
+    for heading in soup.select("main h2[id^='section-']"):
+        title = clean(heading.get_text(" ", strip=True))
+        points = []
+        node = heading.find_next_sibling()
+        while node is not None and node.name != "h2":
+            if node.name == "h3" and node.get("id"):
+                paragraphs = [p for p in section_text(node) if not clean(p).endswith(":")]
+                if paragraphs:
+                    points.append({"text": first_sentence(paragraphs[0]), "anchor": node["id"]})
+            node = node.find_next_sibling()
+        if points:
+            parts_out.append({"id": heading["id"], "title": title, "points": points})
+    return parts_out
 
 def build_plain(soup):
     """Guides written as plain sections: each <section id> is a part, each <h3> a point."""
@@ -76,6 +94,8 @@ def build(cert, filename):
     subject = soup.select_one("section.subject")
     if subject is None:
         parts_out = build_plain(soup)
+        if not parts_out:
+            parts_out = build_heading_sections(soup)
         data = {"certificationId": cert, "guide": filename, "parts": parts_out}
         out = ROOT / "data" / cert / "quick-revision.json"
         out.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf8")

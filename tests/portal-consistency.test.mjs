@@ -1,0 +1,248 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { renderDashboard } from "../assets/js/dashboard.js";
+import { buildResult, createQuizSession, renderQuiz, renderResult, setAnswer, submitCurrentAnswer } from "../assets/js/quiz.js";
+import { searchPortal } from "../assets/js/search.js";
+import { escapeHtml } from "../assets/js/study.js";
+import { renderStudyMaterialSelection } from "../assets/js/study-selection.js";
+import { renderPracticeTestsSelection } from "../assets/js/practice-tests.js";
+import { renderMockTestsSelection } from "../assets/js/mock-tests.js";
+import { renderQuickRevisionSelection, renderQuickRevisionSummary } from "../assets/js/quick-revision.js";
+
+test("dashboard uses guide section counts and titles instead of legacy chapters", () => {
+  const cert = {
+    id: "sample", code: "EXAM", name: "Sample", description: "", contentAvailable: true,
+    studyChapters: 2, questionCount: 1,
+    studySections: [{ title: "First section" }, { title: "Second section" }]
+  };
+  const html = renderDashboard([cert], { chapters: [{ id: "old" }] }, { questions: [] },
+    { results: [], completedChapters: [] }, { certificationId: "sample", domains: [{ name: "Unknown" }] });
+  assert.match(html, /<strong>2<\/strong> guide sections/);
+  assert.match(html, /First section/);
+  assert.match(html, /Second section/);
+  assert.doesNotMatch(html, /undefined%/);
+});
+
+test("results do not invent a passing threshold when it is missing", () => {
+  const question = {
+    id: "q1", type: "single", question: "Question", topic: "Topic",
+    options: [{ id: "a", text: "Answer" }], correctAnswers: ["a"], explanation: "Explanation"
+  };
+  const session = createQuizSession([question]);
+  setAnswer(session, "a");
+  const noThreshold = { domains: [] };
+  const result = buildResult(session, noThreshold);
+  assert.equal(result.passed, null);
+  assert.match(renderResult(result, noThreshold), /No practice passing threshold is configured/);
+  assert.doesNotMatch(renderResult(result, noThreshold), /NaN/);
+
+  const configured = buildResult(session, { domains: [], passingThreshold: 0.62 });
+  assert.equal(configured.passed, true);
+  assert.equal(configured.threshold, 0.62);
+});
+
+test("Analytics practice choices include the restored source answers", () => {
+  const { questions } = JSON.parse(readFileSync(new URL("../data/ad0-e207/questions.json", import.meta.url)));
+  assert.ok(questions.every((question) => question.options.every((option) => option.text !== "[Missing option]")));
+  assert.equal(questions[0].options[3].text, "The purchase is de-duplicated for 13 months only.");
+  assert.equal(questions[32].options[1].text, "The event's Unique Event Recording set to Use Event ID.");
+});
+
+test("every indexed guide section and topic has a matching guide anchor", () => {
+  const certifications = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
+  for (const cert of certifications) {
+    const guide = readFileSync(new URL(`../Complete_Study_Guide_${cert.code}.html`, import.meta.url), "utf8");
+    assert.equal(cert.studyChapters, cert.studySections.length, cert.code);
+    assert.equal(cert.studyTopics, cert.studySections.reduce((sum, section) => sum + section.topics.length, 0), cert.code);
+    for (const section of cert.studySections) {
+      for (const item of [section, ...section.topics]) {
+        assert.ok(guide.includes(`id="${item.id}"`), `${cert.code}: ${item.id}`);
+      }
+    }
+  }
+});
+
+test("search covers guide text and questions across certifications", () => {
+  const certs = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
+  const index = JSON.parse(readFileSync(new URL("../data/guide-search.json", import.meta.url)));
+  const questionData = { "ad0-e613": { questions: { questions: [
+    { id: "sample", topic: "Account journeys", question: "How do journey authors build buying groups?" }
+  ] } } };
+  const journey = searchPortal("  JoUrNeY  ", certs, index, questionData);
+  assert.ok(journey.some((result) => result.certId === "ad0-e613" && result.type === "guide" && !result.anchor));
+  assert.ok(journey.some((result) => result.certId === "ad0-e606" && result.type === "guide" && result.anchor));
+  assert.ok(journey.some((result) => result.certId === "ad0-e613" && result.questionId === "sample"));
+  const bodyOnly = searchPortal("over-stitch profiles", certs, index, {});
+  assert.ok(bodyOnly.some((result) => result.certId === "ad0-e605" && result.anchor === "keys"));
+  assert.deepEqual(searchPortal("  ", certs, index, questionData), []);
+});
+
+test("search entries link to real guide anchors", () => {
+  const certs = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
+  const index = JSON.parse(readFileSync(new URL("../data/guide-search.json", import.meta.url)));
+  for (const cert of certs) {
+    const guide = readFileSync(new URL(`../Complete_Study_Guide_${cert.code}.html`, import.meta.url), "utf8");
+    assert.ok(index[cert.id].length, cert.code);
+    const anchors = new Set(index[cert.id].map((entry) => entry.id));
+    for (const section of cert.studySections) {
+      for (const item of [section, ...section.topics]) {
+        assert.ok(anchors.has(item.id), `${cert.code}: missing search entry ${item.id}`);
+      }
+    }
+    for (const entry of index[cert.id]) {
+      assert.ok(guide.includes(`id="${entry.id}"`), `${cert.code}: ${entry.id}`);
+    }
+  }
+});
+
+test("all PDF practice questions retain their source answers and score correctly", () => {
+  const source = readFileSync(new URL("../original-sources/AJO-B2B-Practice-Test-from-PDF.html", import.meta.url), "utf8");
+  const array = source.match(/const Q=(\[[\s\S]*?\n\]);/);
+  assert.ok(array, "PDF question array is present");
+  const rows = JSON.parse(array[1].replace(/`((?:\\.|[^`])*)`/g, (_, value) =>
+    JSON.stringify(JSON.parse(`"${value.replace(/"/g, '\\"')}"`))));
+  const bank = JSON.parse(readFileSync(new URL("../data/ad0-e613/questions.json", import.meta.url))).questions;
+  const exam = JSON.parse(readFileSync(new URL("../data/ad0-e613/exam.json", import.meta.url)));
+  const imported = bank.filter((question) => question.id.startsWith("ad0-e613-pdf-"));
+  assert.equal(bank.length, 100);
+  assert.equal(imported.length, 50);
+  assert.equal(new Set(bank.map((question) => question.id)).size, bank.length);
+  for (const [index, item] of rows.entries()) {
+    const [domain, stem, options, correct, verification] = item;
+    const question = imported[index];
+    assert.equal(question.question, stem);
+    assert.deepEqual(question.options.map((option) => option.text), options);
+    assert.deepEqual(question.correctAnswers, correct.map((answer) => `opt-${"abcdefghijklmnopqrstuvwxyz"[answer]}`));
+    assert.equal(question.domainId, exam.domains[domain].id);
+    assert.equal(question.type, correct.length > 1 ? "multi" : "single");
+    assert.equal(question.verification, verification);
+    assert.match(question.explanation, /No explanation was provided/);
+    const session = createQuizSession([question]);
+    question.correctAnswers.forEach((answer) => setAnswer(session, answer));
+    assert.ok(submitCurrentAnswer(session));
+    const result = buildResult(session, exam);
+    assert.equal(result.correct, 1, question.id);
+    if (verification) assert.ok(renderResult(result, exam).includes(escapeHtml(verification)));
+  }
+  const multi = imported.find((question) => question.type === "multi");
+  const incomplete = createQuizSession([multi], { mode: "exam", kind: "mock" });
+  setAnswer(incomplete, multi.correctAnswers[0]);
+  assert.equal(buildResult(incomplete, exam).correct, 0);
+});
+
+test("CJA practice and mock sessions score all supplied questions and support search", () => {
+  const certs = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
+  const index = JSON.parse(readFileSync(new URL("../data/guide-search.json", import.meta.url)));
+  const questions = JSON.parse(readFileSync(new URL("../data/ad0-e604/questions.json", import.meta.url))).questions;
+  const exam = JSON.parse(readFileSync(new URL("../data/ad0-e604/exam.json", import.meta.url)));
+  const cert = certs.find((item) => item.id === "ad0-e604");
+  assert.equal(questions.length, 102);
+  assert.equal(cert.questionCount, questions.length);
+  assert.equal(new Set(questions.map((question) => question.id)).size, questions.length);
+  for (const kind of ["practice", "mock"]) {
+    const session = createQuizSession(questions, { kind, mode: kind === "mock" ? "exam" : "learning" });
+    for (let i = 0; i < session.questions.length; i++) {
+      session.index = i;
+      const question = session.questions[i];
+      question.correctAnswers.forEach((answer) => setAnswer(session, answer));
+      assert.ok(submitCurrentAnswer(session), question.id);
+    }
+    const result = buildResult(session, exam);
+    assert.equal(result.correct, 102);
+    assert.equal(result.percentage, 100);
+    assert.equal(result.domainScores.reduce((total, domain) => total + domain.total, 0), 102);
+  }
+  const results = searchPortal("persistent ID coverage", certs, index,
+    { "ad0-e604": { questions: { questions } } });
+  assert.ok(results.some((result) => result.certId === "ad0-e604" && result.type === "guide"));
+  assert.ok(results.some((result) => result.certId === "ad0-e604" && result.questionId));
+});
+
+test("CJA dashboard displays all four official resources", () => {
+  const certs = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
+  const cert = certs.find((item) => item.id === "ad0-e604");
+  const html = renderDashboard([cert], { chapters: [] }, { questions: [] },
+    { results: [], completedChapters: [] }, { certificationId: cert.id, domains: [] });
+  for (const [label, url] of Object.entries({
+    "Exam Details & Objectives": "https://certification.adobe.com/certification/customer-journey-analytics-developer-expert/197?tab=certificate1",
+    "Exam Prep Guide": "https://certification.adobe.com/courses/1182",
+    "Certification Portal": "https://certification.adobe.com/courses/197",
+    "Practice Test": "https://certification.adobe.com/courses/1009",
+  })) {
+    assert.ok(html.includes(url), url);
+    assert.ok(html.includes(label), label);
+  }
+});
+
+test("AJO Developer dashboard displays the official prep guide and practice test", () => {
+  const certs = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
+  const cert = certs.find((item) => item.id === "ad0-e606");
+  const html = renderDashboard([cert], { chapters: [] }, { questions: [] },
+    { results: [], completedChapters: [] }, { certificationId: cert.id, domains: [] });
+  assert.match(html, /href="https:\/\/certification\.adobe\.com\/courses\/1193"[^>]*>📚 Exam Prep Guide/);
+  assert.match(html, /href="https:\/\/certification\.adobe\.com\/courses\/1029"[^>]*>✏️ Practice Test/);
+});
+
+test("updated Real-Time CDP track retains legacy content with a visible notice", () => {
+  const certs = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
+  const cert = certs.find((item) => item.id === "ad0-e605");
+  const exam = JSON.parse(readFileSync(new URL("../data/ad0-e605/exam.json", import.meta.url)));
+  const questions = JSON.parse(readFileSync(new URL("../data/ad0-e605/questions.json", import.meta.url))).questions;
+  const revision = JSON.parse(readFileSync(new URL("../data/ad0-e605/quick-revision.json", import.meta.url)));
+  assert.equal(cert.code, "AD0-E615");
+  assert.equal(exam.code, cert.code);
+  assert.equal(questions.length, 126);
+  assert.equal(cert.questionCount, questions.length);
+  assert.equal(exam.domains.filter((domain) => domain.weight).reduce((sum, domain) => sum + domain.weight, 0), 100);
+  const pages = [
+    renderDashboard([cert], { chapters: [] }, { questions: [] },
+      { results: [], completedChapters: [] }, { certificationId: cert.id, domains: [] }),
+    renderStudyMaterialSelection([cert]),
+    renderPracticeTestsSelection([cert]),
+    renderMockTestsSelection([cert]),
+    renderQuickRevisionSelection([cert], { [cert.id]: revision }),
+    renderQuickRevisionSummary(cert, revision),
+  ];
+  pages.forEach((page) => assert.ok(page.includes(escapeHtml(cert.contentNotice))));
+  for (const url of ["https://certification.adobe.com/certification/developer-expert2/1348",
+    "https://certification.adobe.com/courses/1354", "https://certification.adobe.com/courses/1349"]) {
+    assert.ok(pages[0].includes(url));
+  }
+  const session = createQuizSession(questions);
+  const result = buildResult(session, exam);
+  assert.equal(result.domainScores.reduce((sum, domain) => sum + domain.total, 0), 126);
+});
+
+test("AJO Developer PDF questions score fully and retain code and verification notes", () => {
+  const certs = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
+  const questions = JSON.parse(readFileSync(new URL("../data/ad0-e606/questions.json", import.meta.url))).questions;
+  const exam = JSON.parse(readFileSync(new URL("../data/ad0-e606/exam.json", import.meta.url)));
+  const pdf = questions.filter((question) => question.id.startsWith("ad0-e606-pdf-"));
+  assert.equal(questions.length, 65);
+  assert.equal(pdf.length, 50);
+  assert.equal(certs.find((cert) => cert.id === "ad0-e606").questionCount, 65);
+  assert.equal(pdf.filter((question) => question.type === "multi").length, 4);
+  for (const kind of ["practice", "mock"]) {
+    const session = createQuizSession(questions, { kind, mode: kind === "mock" ? "exam" : "learning" });
+    for (let i = 0; i < session.questions.length; i++) {
+      session.index = i;
+      const question = session.questions[i];
+      question.correctAnswers.forEach((answer) => setAnswer(session, answer));
+      assert.ok(submitCurrentAnswer(session));
+    }
+    const result = buildResult(session, exam);
+    assert.equal(result.correct, 65);
+    assert.equal(result.domainScores.reduce((total, domain) => total + domain.total, 0), 65);
+    const review = renderResult(result, exam);
+    const flagged = pdf.find((question) => question.verification);
+    assert.ok(review.includes(escapeHtml(flagged.verification)));
+    assert.ok(review.includes(escapeHtml(flagged.options[2].text)));
+    session.index = session.questions.findIndex((question) => question.id === flagged.id);
+    assert.match(renderQuiz(session), /answer-option code-option/);
+  }
+  const multi = pdf.find((question) => question.type === "multi");
+  const incomplete = createQuizSession([multi]);
+  setAnswer(incomplete, multi.correctAnswers[0]);
+  assert.equal(buildResult(incomplete, exam).correct, 0);
+});

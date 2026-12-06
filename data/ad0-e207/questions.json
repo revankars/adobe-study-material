@@ -24,7 +24,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "The purchase is de-duplicated for 13 months only."
         }
       ],
       "correctAnswers": [
@@ -56,7 +56,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Revenue will be converted to the wrong currency."
         }
       ],
       "correctAnswers": [
@@ -88,7 +88,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Each event has its own table, so event1:ABC and event2:ABC are both counted."
         }
       ],
       "correctAnswers": [
@@ -120,7 +120,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "No, because the visit timeout applies."
         }
       ],
       "correctAnswers": [
@@ -152,7 +152,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "The event is counted once per visitor."
         }
       ],
       "correctAnswers": [
@@ -184,7 +184,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Use a page name for the product."
         }
       ],
       "correctAnswers": [
@@ -216,7 +216,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "This works if the rule is saved and enabled."
         }
       ],
       "correctAnswers": [
@@ -248,7 +248,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Only data in the virtual report suites."
         }
       ],
       "correctAnswers": [
@@ -280,7 +280,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Neither, unless the rule is set to case-sensitive."
         }
       ],
       "correctAnswers": [
@@ -312,7 +312,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Use VISTA rules for the remaining 10."
         }
       ],
       "correctAnswers": [
@@ -344,7 +344,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "A virtual report suite."
         }
       ],
       "correctAnswers": [
@@ -376,7 +376,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Data Sources."
         }
       ],
       "correctAnswers": [
@@ -408,7 +408,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "At report time, using the exchange rate for the report date."
         }
       ],
       "correctAnswers": [
@@ -440,7 +440,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Before IP exclusion."
         }
       ],
       "correctAnswers": [
@@ -472,7 +472,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "A visitor container segment."
         }
       ],
       "correctAnswers": [
@@ -504,7 +504,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "The row is deleted."
         }
       ],
       "correctAnswers": [
@@ -536,7 +536,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "It does not expire."
         }
       ],
       "correctAnswers": [
@@ -568,7 +568,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Neither; the row is dropped."
         }
       ],
       "correctAnswers": [
@@ -600,7 +600,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Customer Attributes."
         }
       ],
       "correctAnswers": [
@@ -632,7 +632,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Data Sources."
         }
       ],
       "correctAnswers": [
@@ -664,7 +664,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "It deletes data for the brand's customers when requested."
         }
       ],
       "correctAnswers": [
@@ -696,7 +696,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Use a VISTA rule."
         }
       ],
       "correctAnswers": [
@@ -728,7 +728,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "A governance label on the purchase event."
         }
       ],
       "correctAnswers": [
@@ -760,7 +760,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Report Builder."
         }
       ],
       "correctAnswers": [
@@ -792,7 +792,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Status lookup."
         }
       ],
       "correctAnswers": [
@@ -824,7 +824,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "In every script tag on the page."
         }
       ],
       "correctAnswers": [
@@ -856,7 +856,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "The report suite is in the wrong time zone."
         }
       ],
       "correctAnswers": [
@@ -880,7 +880,7 @@
         },
         {
           "id": "B",
-          "text": "Use Visitor.appendVisitorIDsTo on links to site"
+          "text": "Use Visitor.appendVisitorIDsTo on links to site B."
         },
         {
           "id": "C",
@@ -888,7 +888,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Use a campaign code only."
         }
       ],
       "correctAnswers": [
@@ -920,7 +920,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Track only on full reloads."
         }
       ],
       "correctAnswers": [
@@ -952,7 +952,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "A calculated metric with no segment."
         }
       ],
       "correctAnswers": [
@@ -984,7 +984,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "A row count of search events."
         }
       ],
       "correctAnswers": [
@@ -1016,7 +1016,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Visits."
         }
       ],
       "correctAnswers": [
@@ -1040,7 +1040,7 @@
         },
         {
           "id": "B",
-          "text": "The event’s Unique Event Recording set to Use Event I"
+          "text": "The event's Unique Event Recording set to Use Event ID."
         },
         {
           "id": "C",
@@ -1048,7 +1048,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Data Warehouse enabled."
         }
       ],
       "correctAnswers": [
@@ -1080,7 +1080,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Use the page name."
         }
       ],
       "correctAnswers": [
@@ -1112,7 +1112,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Export Data Feeds and filter them."
         }
       ],
       "correctAnswers": [
@@ -1144,7 +1144,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "The revenue is ignored."
         }
       ],
       "correctAnswers": [
@@ -1176,7 +1176,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "A marketing channel rule, because it changes channels."
         }
       ],
       "correctAnswers": [
@@ -1208,7 +1208,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "It is copied to a new report suite."
         }
       ],
       "correctAnswers": [
@@ -1240,7 +1240,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Whether the marketing channels are set."
         }
       ],
       "correctAnswers": [
@@ -1272,7 +1272,7 @@
         },
         {
           "id": "D",
-          "text": "[Missing option]"
+          "text": "Data Warehouse is not enabled."
         }
       ],
       "correctAnswers": [

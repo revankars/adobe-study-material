@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AD0-E606 Adobe Journey Optimizer Developer Expert: 50-Question Practice Exam</title>
+<style>
+:root{--bg:#fafaf8;--fg:#1f2328;--muted:#59636e;--line:#d8dce0;--accent:#b4232a;--card:#fff;--soft:#f1f2f0;--ok:#1a7f37;--okbg:#e6f4ea;--bad:#cf222e;--badbg:#fdecea;--sel:#fff1f1}
+@media (prefers-color-scheme:dark){:root{--bg:#16181a;--fg:#e6e8ea;--muted:#9aa4ad;--line:#33383d;--accent:#ff6b72;--card:#1d2023;--soft:#23272b;--ok:#56d364;--okbg:#14301c;--bad:#ff7b72;--badbg:#3a1b1b;--sel:#2e1f20}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Georgia,'Times New Roman',serif}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 80px}
+h1{font-size:1.8rem;line-height:1.2;margin:0 0 6px}
+.sub{color:var(--muted);font:14px system-ui,sans-serif;margin:0 0 18px}
+header{border-bottom:3px solid var(--accent);margin-bottom:16px}
+.note{background:var(--soft);border-left:4px solid var(--accent);padding:10px 14px;border-radius:4px;font:14px/1.5 system-ui,sans-serif;margin:14px 0}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line);font:14px system-ui,sans-serif;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.prog{flex:1;min-width:120px;height:8px;background:var(--soft);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
+.opts{display:flex;gap:10px 18px;flex-wrap:wrap;font:14px system-ui,sans-serif;margin:12px 0;align-items:center}
+.opts label{cursor:pointer}
+h2.dom{font:600 1.1rem system-ui,sans-serif;color:var(--accent);margin:34px 0 8px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0}
+.q h3{margin:0 0 6px;font:600 .8rem system-ui,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.q h3 em{color:var(--accent);font-style:normal}
+.q p{margin:0 0 6px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid var(--line);border-radius:8px;margin:6px 0;cursor:pointer;font:15px/1.45 system-ui,sans-serif}
+.opt:hover{border-color:var(--accent)}
+.opt input{margin-top:3px}
+.opt.sel{background:var(--sel);border-color:var(--accent)}
+.locked .opt{cursor:default}
+.locked .opt:hover{border-color:var(--line)}
+.opt.right{background:var(--okbg);border-color:var(--ok)}
+.opt.wrong{background:var(--badbg);border-color:var(--bad)}
+.fb{margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--soft);font:14px/1.5 system-ui,sans-serif;display:none}
+.locked .fb{display:block}
+.fb .ok{color:var(--ok);font-weight:700}.fb .no{color:var(--bad);font-weight:700}
+button{font:600 15px system-ui,sans-serif;padding:10px 18px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}
+button.alt{background:transparent;color:var(--accent)}
+button.sm{padding:6px 12px;font-size:13px;margin-top:8px}
+button:disabled{opacity:.5;cursor:not-allowed}
+.actions{display:flex;gap:10px;margin:26px 0;flex-wrap:wrap}
+#report{display:none;border:2px solid var(--accent);border-radius:12px;padding:20px;background:var(--card);margin:26px 0}
+.big{font:700 2.6rem system-ui,sans-serif;margin:4px 0}
+.pass{color:var(--ok)}.fail{color:var(--bad)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;margin:12px 0}
+table{border-collapse:collapse;width:100%;font:14px/1.45 system-ui,sans-serif}
+th,td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--soft)}tr:last-child td{border-bottom:0}
+.meter{height:10px;background:var(--soft);border-radius:99px;overflow:hidden;min-width:90px}
+.meter i{display:block;height:100%;background:var(--accent)}
+.hide-check .chk{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>AD0-E606: Adobe Journey Optimizer Developer Expert</h1>
+<p class="sub">50 original practice questions &middot; scenario-based &middot; scored report by section</p>
+</header>
+
+<div class="note"><b>Practice questions, not actual Adobe exam questions.</b> The answer key is the one supplied with your text file. This is the Developer Expert exam, not the B2B Business Practitioner exam used in the other practice tests. The text file gave no official domain weights or pass mark, so the 70% target below is a practice benchmark I chose. Q18, Q19 and Q22 carry the notes from your answer key.</div>
+
+<div class="opts">
+<b>Mode:</b>
+<label><input type="radio" name="mode" value="exam" checked> Exam (answers after submit)</label>
+<label><input type="radio" name="mode" value="study"> Study (check each answer)</label>
+<label><input type="checkbox" id="shuf" checked> Shuffle answer order</label>
+</div>
+
+<div class="bar"><span id="count">0 / 50 answered</span><div class="prog"><i id="pbar"></i></div><span id="timer">00:00</span></div>
+
+<div id="exam" class="hide-check"></div>
+
+<div class="actions">
+<button id="submit" disabled>Submit exam</button>
+<button id="reset" class="alt">Reset</button>
+</div>
+<section id="report"></section>
+</div>
+
+<script>
+const SECTIONS=["Administration and Configuration","Journey Orchestration","Offer Decisioning","Content Authoring","Data Modeling and Adobe Experience Platform","APIs, Integration and Troubleshooting"];
+// [section, question, options (original A–D order), correct original indices, optional note]
+const Q=[
+[0,`An organization wants to make REST API calls to Adobe Journey Optimizer. Which authentication method should be used for new integrations?`,[`OAuth Server-to-Server`,`JWT authentication`,`Basic authentication`,`SAML authentication`],[0]],
+[0,`A developer needs to call an Adobe Experience Platform API. Which three core credentials are required by the standard Platform API authentication process?`,[`Access token, API key, organization ID`,`Client secret, username, password`,`Sandbox ID, JWT, refresh token`,`API key, SAML token, dataset ID`],[0]],
+[0,`A company needs to maintain isolated development and production environments in Adobe Experience Platform. Which feature should it use?`,[`Identity namespaces`,`Sandboxes`,`Dataset profiles`,`Schema field groups`],[1]],
+[0,`An API request to Experience Platform fails because the required sandbox context is missing. Which request header should the developer verify?`,[`x-profile-id`,`x-sandbox-name`,`x-dataset-schema`,`x-identity-graph`],[1]],
+[0,`An administrator wants to control which users can create and publish journeys. What should be configured?`,[`Identity namespaces`,`Role-based access control and permissions`,`Dataset retention`,`Segment evaluation`],[1]],
+[0,`A developer needs to deploy a configuration from a development environment to production. Which approach is appropriate?`,[`Manually copy customer profile records`,`Use supported sandbox configuration and promotion capabilities`,`Export the identity graph and import it into production`,`Recreate every customer identity manually`],[1]],
+[0,`A company wants to ensure that customer data is used only for approved marketing purposes. Which Experience Platform capability supports this requirement?`,[`Data usage labels and policies`,`Journey wait activities`,`Offer ranking`,`Email fragments`],[0]],
+[0,`An API integration receives an authorization error even though its access token is valid. What should the developer investigate first?`,[`Whether the API integration has the required product permissions and scopes`,`Whether the email template contains a subject line`,`Whether the customer has an active journey`,`Whether the dataset contains more than 1,000 records`],[0]],
+[0,`A developer needs to identify the correct organization context when making Experience Platform API calls. Which header should be checked?`,[`x-gw-ims-org-id`,`x-profile-name`,`x-journey-version`,`x-segment-key`],[0]],
+[0,`A company wants to separate test data from production data. Which configuration is most appropriate?`,[`Use separate sandboxes`,`Use the same sandbox and different email templates`,`Use different identity namespaces only`,`Use separate journey activities only`],[0]],
+
+[1,`A journey must react immediately when a customer completes a purchase. Purchase data arrives as an XDM event through streaming ingestion. Which entry mechanism is most appropriate?`,[`Read Audience entry`,`Unitary event entry`,`Scheduled batch entry`,`Manual profile import`],[1]],
+[1,`A developer wants to use an external REST service inside a Journey Optimizer journey. Which activity should be configured?`,[`Read Audience`,`Custom Action`,`Wait activity`,`Audience Qualification`],[1]],
+[1,`Before publishing a Journey Optimizer journey, a developer runs Validate and receives configuration errors. What should happen next?`,[`Publish immediately and monitor the errors`,`Fix the errors and run validation again`,`Delete all message activities`,`Enable test mode without fixing errors`],[1]],
+[1,`A developer needs to test a journey using Adobe Experience Platform profiles. Which condition is required for Journey Test mode?`,[`Profiles must belong to a batch audience only`,`Profiles must be designated as test profiles`,`Profiles must have no identity namespace`,`Profiles must already have received a production message`],[1]],
+[1,`A company wants to send a message to an audience on a scheduled basis rather than trigger it from individual customer events. Which journey type supports scheduled audience entry?`,[`Unitary event journey`,`Read Audience journey`,`Audience Qualification journey`,`Business event journey`],[1]],
+[1,`A journey uses an external Custom Action. The external API sometimes responds slowly. Which configuration should the developer review?`,[`Custom Action timeout and error-handling configuration`,`Email subject line`,`Identity namespace priority`,`Offer placement dimensions`],[0]],
+[1,`A customer enters a journey and must wait until a specific date before receiving a message. Which activity should be used?`,[`Condition activity`,`Wait activity`,`End activity`,`Read Audience activity`],[1]],
+[1,`A company wants to react when a customer becomes part of a streaming audience. Which journey entry mechanism should it consider?`,[`Read Audience`,`Audience Qualification`,`Scheduled batch import`,`Manual profile selection`],[1],`Audience Qualification is the entry mechanism for reacting to a customer entering or exiting an audience.`],
+[1,`A developer wants to prevent a customer from receiving the same journey communication repeatedly. Which capability should be considered?`,[`Journey re-entry rules and appropriate deduplication logic`,`Schema field groups`,`Dataset expiration`,`Content fragments`],[0],`Journey re-entry rules and deduplication logic control repeat entries and repeat messages.`],
+[1,`A journey has passed validation. A developer subsequently edits one of its message activities. What should the developer do before publishing?`,[`Publish using the previous validation result`,`Run validation again`,`Delete the journey and recreate it`,`Disable all message activities`],[1]],
+
+[2,`A company wants to present personalized offers based on customer eligibility and business priorities. Which capability should it use?`,[`Adobe Experience Decisioning`,`Adobe Privacy Service`,`Adobe Catalog Service`,`Adobe Identity Service`],[0]],
+[2,`Which components are part of the Experience Decisioning building blocks? Select all correct answers.`,[`Decision items`,`Collections`,`Ranking methods`,`Identity namespaces`],[0,1,2],`Decision items, collections and ranking methods are building blocks. Identity namespaces belong to Identity Service.`],
+[2,`An offer should only be presented to customers who meet a specific business condition. Which configuration controls this?`,[`Offer eligibility`,`Offer placement`,`Dataset expiration`,`Identity stitching`],[0]],
+[2,`A decision policy must return an alternative item when no eligible decision item is available. Which feature supports this requirement?`,[`Fallback item`,`Identity namespace`,`Journey timeout`,`Dataset merge policy`],[0]],
+[2,`A business wants to prevent an offer from being displayed too frequently to the same customer. Which feature should be configured?`,[`Offer capping`,`Schema validation`,`Dataset expiration`,`Identity resolution`],[0]],
+[2,`A developer needs to control the order in which eligible offers are selected. Which configuration is most relevant?`,[`Ranking strategy`,`Dataset retention`,`Identity namespace`,`Journey entry schedule`],[0]],
+[2,`A company has multiple offers and wants to group them according to business criteria before using them in a decision. Which feature should it use?`,[`Collections`,`Identity graphs`,`Data streams`,`Journey versions`],[0]],
+[2,`A developer wants to display an offer in a specific location within a web page. Which Decisioning component defines the context in which an offer is returned?`,[`Placement`,`Merge policy`,`Dataset`,`Sandbox`],[0]],
+
+[3,`A marketing team wants to personalize an email using customer profile attributes. Which Journey Optimizer capability should be used?`,[`Personalization expressions`,`Identity graph export`,`Dataset expiration`,`Sandbox cloning`],[0]],
+[3,`A developer wants to reuse the same content section across multiple email campaigns. Which feature is most appropriate?`,[`Content fragments`,`Identity namespaces`,`Segment definitions`,`Dataset schemas`],[0]],
+[3,`An email should display different content depending on a customer's membership level. Which functionality supports this requirement?`,[`Conditional content and personalization logic`,`Dataset deletion`,`Identity stitching`,`API authentication`],[0]],
+[3,`A developer wants to preview personalized email content using different customer profiles before sending. What should be used?`,[`Email rendering and personalization preview/testing`,`Dataset expiration`,`Identity graph deletion`,`Sandbox reset`],[0]],
+[3,`A marketing team wants to deliver personalized messages through different communication channels. Which Journey Optimizer capability supports this?`,[`Channel configurations and message authoring`,`Schema field groups`,`Catalog metadata`,`Identity namespaces`],[0]],
+[3,`A developer needs to include a customer's first name in an email subject line. Which capability is required?`,[`Personalization using profile attributes`,`Offer capping`,`Dataset merge policies`,`API rate limiting`],[0]],
+[3,`A marketing team wants to make a reusable email design component that can be maintained centrally. Which approach is appropriate?`,[`Use reusable content fragments`,`Duplicate the entire email for every campaign`,`Create a separate identity graph`,`Create a new dataset for every email`],[0]],
+[3,`An email preview displays an empty value for a personalized customer attribute. What should the developer investigate?`,[`Whether the profile attribute exists, is populated, and is correctly referenced`,`Whether the sandbox has a different name`,`Whether the journey contains a wait activity`,`Whether the offer has a ranking score`],[0]],
+
+[4,`A developer needs to create a standardized data structure for customer purchase records in Experience Platform. Which component should be designed first?`,[`Dataset`,`XDM schema`,`Identity graph`,`Segment definition`],[1]],
+[4,`What is the primary responsibility of Identity Service in Adobe Experience Platform?`,[`Creating email templates`,`Linking customer identities into identity graphs`,`Publishing journeys`,`Ranking offers`],[1]],
+[4,`A developer enables a dataset for Real-Time Customer Profile. What is the expected purpose?`,[`Make the dataset available for profile composition`,`Convert every record into a journey event`,`Automatically create all audience definitions`,`Replace the XDM schema`],[0]],
+[4,`A company wants to build an audience based on customer attributes and behavioral data in Real-Time Customer Profile. Which service should it use?`,[`Catalog Service`,`Segmentation Service`,`Privacy Service`,`Identity Service`],[1]],
+[4,`An Experience Platform event schema contains two fields marked as identities. What can happen when records containing these identities are ingested?`,[`Identity Service can link the identities in an identity graph`,`The schema is automatically converted into a dataset`,`All records become marketing campaigns`,`All fields become primary identities`],[0]],
+[4,`A developer needs to ingest customer data continuously into Experience Platform. Which ingestion method is most appropriate?`,[`Streaming ingestion`,`Manual CSV download`,`Email campaign import`,`Journey publishing`],[0]],
+[4,`A company wants to combine profile attributes from multiple datasets when building a unified customer profile. Which configuration determines how conflicting profile fragments are prioritized?`,[`Merge policy`,`Offer placement`,`Journey timeout`,`Content fragment`],[0]],
+[4,`A developer wants to create a customer audience using historical data ingested in batches. Which evaluation method is generally appropriate?`,[`Batch segmentation`,`Custom Action`,`Journey Dry Run`,`Offer ranking`],[0]],
+[4,`A company wants to ensure that personal information is not used for an unauthorized marketing purpose. Which feature should be applied?`,[`Data usage labels and governance policies`,`Journey wait activities`,`Offer ranking strategies`,`Email fragments`],[0]],
+
+[5,`Journey Optimizer API requests are failing with HTTP 401 Unauthorized. What should the developer investigate first?`,[`Access token validity and authentication configuration`,`Email template layout`,`Offer ranking method`,`Customer purchase history`],[0]],
+[5,`A developer is calling an Experience Platform API and receives HTTP 403 Forbidden. What is the most likely area to investigate?`,[`Missing permissions or insufficient authorization`,`Invalid email subject`,`Missing content fragment`,`Incorrect offer placement`],[0]],
+[5,`A developer needs to retrieve metadata about datasets in Adobe Experience Platform. Which API should be considered?`,[`Catalog Service API`,`Journey execution API`,`Email rendering API`,`Offer placement API`],[0]],
+[5,`An external REST API called from a Custom Action returns an error. Which troubleshooting approach is most appropriate?`,[`Review the endpoint, authentication, request payload, response status and timeout configuration`,`Delete the customer profile`,`Disable all identity namespaces`,`Recreate the Experience Platform sandbox`],[0]],
+[5,`A developer needs to create a new audience definition programmatically in Adobe Experience Platform. Which API should be investigated?`,[`Segmentation Service API`,`Identity Service API only`,`Email Rendering API`,`Journey Message API`],[0]]
+];
+
+const exam=document.getElementById('exam');
+const L='ABCD';
+let answers,locked,order,submitted,tick,start;
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+
+function build(){
+  answers=Q.map(()=>[]);locked=Q.map(()=>false);submitted=false;
+  const sh=document.getElementById('shuf').checked;
+  order=Q.map(q=>sh?shuffle(q[2].map((_,k)=>k)):q[2].map((_,k)=>k));
+  let html='',last=-1;
+  Q.forEach((q,i)=>{
+    if(q[0]!==last){last=q[0];html+=`<h2 class="dom">Section ${q[0]+1}: ${SECTIONS[q[0]]}</h2>`}
+    const multi=q[3].length>1,type=multi?'checkbox':'radio';
+    html+=`<div class="q" id="q${i}"><h3>Question ${i+1}${multi?` <em>· Select all correct answers</em>`:''}</h3><p>${esc(q[1])}</p>`;
+    order[i].forEach((k,pos)=>{html+=`<label class="opt" data-o="${k}"><input type="${type}" name="q${i}" value="${k}"><span><b>${L[pos]}.</b> ${esc(q[2][k])}</span></label>`});
+    html+=`<button class="alt sm chk" data-check="${i}">Check answer</button><div class="fb"></div></div>`;
+  });
+  exam.innerHTML=html;
+  document.getElementById('report').style.display='none';
+  document.getElementById('submit').disabled=true;
+  clearInterval(tick);start=Date.now();document.getElementById('timer').textContent='00:00';
+  tick=setInterval(()=>{document.getElementById('timer').textContent=fmt(Date.now()-start)},1000);
+  update();
+}
+function update(){
+  const n=answers.filter(a=>a.length).length;
+  document.getElementById('count').textContent=n+' / '+Q.length+' answered';
+  document.getElementById('pbar').style.width=(n/Q.length*100)+'%';
+  document.getElementById('submit').disabled=submitted||n===0;
+}
+function isRight(i){return [...answers[i]].sort().join()===[...Q[i][3]].sort().join()}
+function lock(i){
+  locked[i]=true;
+  const card=document.getElementById('q'+i);card.classList.add('locked');
+  card.querySelectorAll('.opt').forEach(o=>{
+    const k=+o.dataset.o;o.querySelector('input').disabled=true;
+    if(Q[i][3].includes(k))o.classList.add('right');
+    else if(answers[i].includes(k))o.classList.add('wrong');
+  });
+  const v=!answers[i].length?'<span class="no">Not answered.</span>':isRight(i)?'<span class="ok">Correct.</span>':'<span class="no">Incorrect.</span>';
+  const corr=Q[i][3].map(k=>`<b>${L[order[i].indexOf(k)]}</b>`).join(', ');
+  let h=`${v} Correct answer: ${corr}.`;
+  if(Q[i][4])h+=` ${esc(Q[i][4])}`;
+  card.querySelector('.fb').innerHTML=h;
+  card.querySelector('.chk').style.display='none';
+}
+exam.addEventListener('change',e=>{
+  if(submitted||e.target.tagName!=='INPUT')return;
+  const i=+e.target.name.slice(1);if(locked[i])return;
+  answers[i]=[...document.querySelectorAll(`#q${i} input:checked`)].map(x=>+x.value);
+  document.querySelectorAll(`#q${i} .opt`).forEach(o=>o.classList.toggle('sel',answers[i].includes(+o.dataset.o)));
+  update();
+});
+exam.addEventListener('click',e=>{const b=e.target.closest('[data-check]');if(b&&!submitted)lock(+b.dataset.check)});
+document.querySelectorAll('input[name=mode]').forEach(r=>r.addEventListener('change',()=>{
+  exam.classList.toggle('hide-check',document.querySelector('input[name=mode]:checked').value==='exam');
+}));
+document.getElementById('shuf').addEventListener('change',()=>{
+  if(!answers.some(a=>a.length)||confirm('Changing the answer order restarts the exam. Continue?'))build();
+  else document.getElementById('shuf').checked=!document.getElementById('shuf').checked;
+});
+function fmt(ms){const s=Math.floor(ms/1000);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+
+document.getElementById('submit').onclick=()=>{
+  const un=answers.filter(a=>!a.length).length;
+  if(un&&!confirm(un+' question(s) are unanswered and will count as incorrect. Submit anyway?'))return;
+  submitted=true;clearInterval(tick);
+  const elapsed=fmt(Date.now()-start);
+  const ds=SECTIONS.map(()=>0),dt=SECTIONS.map(()=>0),miss=[];let correct=0;
+  Q.forEach((q,i)=>{dt[q[0]]++;if(isRight(i)){correct++;ds[q[0]]++}else miss.push(i+1);lock(i)});
+  const pct=Math.round(correct/Q.length*100),passed=pct>=70;
+  let rows='';
+  SECTIONS.forEach((d,k)=>{const p=Math.round(ds[k]/dt[k]*100);rows+=`<tr><td>${d}</td><td>${ds[k]} / ${dt[k]}</td><td><div class="meter"><i style="width:${p}%"></i></div></td><td>${p}%</td></tr>`});
+  const weak=SECTIONS.map((d,k)=>({d,p:ds[k]/dt[k]})).sort((a,b)=>a.p-b.p).slice(0,2).filter(x=>x.p<1);
+  const rep=document.getElementById('report');rep.style.display='block';
+  rep.innerHTML=`<h2 style="margin:0 0 6px">Your results</h2>
+  <div class="big ${passed?'pass':'fail'}">${correct} / ${Q.length} (${pct}%)</div>
+  <p>Time: ${elapsed}. Practice target is 70% (35 correct), a benchmark chosen for this practice set and not Adobe's passing score. This attempt is <b class="${passed?'pass':'fail'}">${passed?'at or above':'below'}</b> it.</p>
+  <div class="tw"><table><tr><th>Section</th><th>Score</th><th>Progress</th><th>%</th></tr>${rows}</table></div>
+  <p><b>Focus next:</b> ${weak.length?weak.map(w=>w.d).join('; ')+'.':'No weak sections. Retake in a few days to confirm.'}</p>
+  <p><b>Questions to review:</b> ${miss.length?miss.join(', '):'none'}.</p>
+  <div class="actions"><button onclick="document.getElementById('q'+${(miss[0]||1)-1}).scrollIntoView({behavior:'smooth'})">Jump to first miss</button><button class="alt" onclick="build();window.scrollTo(0,0)">Retake (reshuffled)</button></div>`;
+  document.getElementById('submit').disabled=true;
+  rep.scrollIntoView({behavior:'smooth'});
+};
+document.getElementById('reset').onclick=()=>{if(!answers.some(a=>a.length)||confirm('Clear all answers and start over?'))build()};
+build();
+</script>
+</body>
+</html>

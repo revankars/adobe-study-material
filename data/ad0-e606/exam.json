@@ -16,7 +16,8 @@
         "1.3 Channel administration",
         "1.4 Events, custom actions, custom data sources",
         "1.5 AJO APIs and operational controls"
-      ]
+      ],
+      "id": "domain-1"
     },
     {
       "name": "Journey orchestration",
@@ -29,7 +30,8 @@
         "2.5 Entrance, re-entry, and concurrency",
         "2.6 Test mode, proof, and experimentation",
         "2.7 Reporting and performance metrics"
-      ]
+      ],
+      "id": "domain-2"
     },
     {
       "name": "Offer decisioning",
@@ -41,7 +43,8 @@
         "3.4 Test profiles and simulation",
         "3.5 Offer Hub / Decisions Hub vs Edge Decisioning API",
         "3.6 Guardrails"
-      ]
+      ],
+      "id": "domain-3"
     },
     {
       "name": "Content authoring",
@@ -53,7 +56,8 @@
         "4.4 Personalization and helper functions",
         "4.5 Preview, proof, validation, approval, publish, pause",
         "4.6 Consent and suppression"
-      ]
+      ],
+      "id": "domain-4"
     },
     {
       "name": "Data modeling",
@@ -67,7 +71,12 @@
         "5.6 Ingestion patterns",
         "5.7 Segmentation Service: batch, streaming, edge",
         "5.8 Identity and segmentation guardrails"
-      ]
+      ],
+      "id": "domain-5"
+    },
+    {
+      "id": null,
+      "name": "Other / unassigned"
     }
   ]
 }

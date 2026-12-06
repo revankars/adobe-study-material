@@ -1,0 +1,3123 @@
+{
+  "certificationId": "ad0-e613",
+  "questions": [
+    {
+      "id": "ad0-e613-practice-001",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Account segmentation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketing team wants to identify organizations in the financial services industry with annual revenue exceeding $100 million. The team wants to use these organizations as the starting audience for an account journey. Which feature should the team use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Person segmentation"
+        },
+        {
+          "id": "opt-b",
+          "text": "Account audience"
+        },
+        {
+          "id": "opt-c",
+          "text": "Buying group stages"
+        },
+        {
+          "id": "opt-d",
+          "text": "Email audience"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Account audiences identify organizations using account attributes and segmentation criteria.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-002",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Account audience data",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Your organization wants to create account audiences using account attributes, person attributes, and other B2B-related data. Which Adobe capability provides the account segmentation functionality used by Journey Optimizer B2B Edition?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Adobe Marketo Engage Smart Campaigns"
+        },
+        {
+          "id": "opt-b",
+          "text": "Adobe Analytics"
+        },
+        {
+          "id": "opt-c",
+          "text": "Real-Time CDP B2B and B2P editions"
+        },
+        {
+          "id": "opt-d",
+          "text": "Adobe Target"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Journey Optimizer B2B Edition uses account segmentation capabilities from Real-Time CDP B2B and B2P editions.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-003",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "XDM fields",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketing specialist wants to filter accounts based on an organization's industry and use a person's job title to personalize email content. Which technology provides the underlying standardized data fields?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "XDM"
+        },
+        {
+          "id": "opt-b",
+          "text": "Litmus"
+        },
+        {
+          "id": "opt-c",
+          "text": "GenStudio"
+        },
+        {
+          "id": "opt-d",
+          "text": "SMS gateway"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "XDM (Experience Data Model) provides the standardized schema fields used for filtering, personalization and other application functionality.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-004",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Buying group role templates",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A software company sells cybersecurity and customer data platform solutions. Each solution has different stakeholders involved in purchasing decisions. What is the recommended approach?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use one generic role for all stakeholders."
+        },
+        {
+          "id": "opt-b",
+          "text": "Create separate role templates appropriate to each solution."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a separate account audience for every stakeholder."
+        },
+        {
+          "id": "opt-d",
+          "text": "Create a separate journey for every employee."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Different solution offerings can require different stakeholder role templates.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-005",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Default buying group roles",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketing specialist is configuring a buying group role template and wants to use a standard stakeholder responsible for approving purchases. Which default role is most appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Practitioner"
+        },
+        {
+          "id": "opt-b",
+          "text": "Champion"
+        },
+        {
+          "id": "opt-c",
+          "text": "Decision Maker"
+        },
+        {
+          "id": "opt-d",
+          "text": "Influencer"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "A Decision Maker is responsible for purchasing decisions or approvals.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-006",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Custom roles",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A company wants to include a cybersecurity architect in its buying group. The role does not exist in the organization's current role definitions. What should the administrator or marketer do?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create a custom role definition."
+        },
+        {
+          "id": "opt-b",
+          "text": "Modify the XDM Business Account class."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a new SMS channel."
+        },
+        {
+          "id": "opt-d",
+          "text": "Create a new account journey."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Custom role definitions let organizations support business-specific stakeholder requirements.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-007",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Completeness score",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A buying group requires one Decision Maker, two Practitioners and one Champion. The group currently has one Decision Maker, one Practitioner and one Champion. Assume each required member contributes equally to the completeness score. What is the completeness score?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "50%"
+        },
+        {
+          "id": "opt-b",
+          "text": "75%"
+        },
+        {
+          "id": "opt-c",
+          "text": "80%"
+        },
+        {
+          "id": "opt-d",
+          "text": "100%"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Three of four required members are present: 3 ÷ 4 = 75%. This relies on the equal-contribution assumption stated in the question. Adobe's own calculation scores each role first (members assigned versus members required) and then aggregates the role scores.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-008",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Completeness versus engagement",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A buying group has all required stakeholder roles populated. However, none of the members have interacted with recent marketing campaigns. Which metric should the marketing team investigate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Account completeness"
+        },
+        {
+          "id": "opt-b",
+          "text": "Engagement score"
+        },
+        {
+          "id": "opt-c",
+          "text": "Email template score"
+        },
+        {
+          "id": "opt-d",
+          "text": "Role acquisition score"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Engagement measures member activity, whereas completeness measures required role coverage. Completeness asks: do we have the right people? Engagement asks: are those people interacting? A fully populated group can still have poor engagement.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-009",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Solution interests",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketing organization wants to create buying groups for a new enterprise software product. What should it establish before creating the buying groups?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "An SMS message."
+        },
+        {
+          "id": "opt-b",
+          "text": "A web engagement dashboard."
+        },
+        {
+          "id": "opt-c",
+          "text": "A solution interest."
+        },
+        {
+          "id": "opt-d",
+          "text": "An email fragment."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Solution interests define the offering or product around which buying groups are organized.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-010",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Buying group creation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketing specialist has configured a solution interest and the associated roles template. What is the purpose of creating the buying group?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "To define the email sender address."
+        },
+        {
+          "id": "opt-b",
+          "text": "To associate qualified people with the appropriate stakeholder roles for an account and solution."
+        },
+        {
+          "id": "opt-c",
+          "text": "To create a new XDM schema."
+        },
+        {
+          "id": "opt-d",
+          "text": "To replace the account audience."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Buying groups organize relevant people into stakeholder roles associated with an account and solution.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-011",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Account hierarchy",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A multinational company has a corporate headquarters account and several subsidiary accounts. The corporate headquarters purchases an enterprise platform, while a subsidiary purchases a different product. What should the marketing team understand when creating buying groups?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "All products must be sold at the corporate level."
+        },
+        {
+          "id": "opt-b",
+          "text": "Accounts cannot have hierarchical relationships."
+        },
+        {
+          "id": "opt-c",
+          "text": "Different products can be associated with different levels of an account hierarchy."
+        },
+        {
+          "id": "opt-d",
+          "text": "Buying groups can only be created at the person level."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Different offerings can be associated with different levels of an account hierarchy.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-012",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Buying group stages",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketing team wants to track how buying groups progress toward becoming customers. Which capability should it use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Buying group stages"
+        },
+        {
+          "id": "opt-b",
+          "text": "Email fragments"
+        },
+        {
+          "id": "opt-c",
+          "text": "My Tokens"
+        },
+        {
+          "id": "opt-d",
+          "text": "Pages matching rule"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Buying group stages track progress toward converting opportunities into customers.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-013",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Role templates and completeness",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An organization wants a buying group to have at least two Practitioners before it is considered fully populated. Where should this requirement be configured?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Email template"
+        },
+        {
+          "id": "opt-b",
+          "text": "Role template"
+        },
+        {
+          "id": "opt-c",
+          "text": "Journey re-entry settings"
+        },
+        {
+          "id": "opt-d",
+          "text": "SMS configuration"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Required role-member thresholds are configured in the role template (Members required in the completeness score settings).",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-014",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Account audience versus account list",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Sales provides marketing with a predefined list of 50 strategic organizations. Marketing wants to use exactly those organizations as the entry audience for an account journey. Which option is most appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A person audience"
+        },
+        {
+          "id": "opt-b",
+          "text": "An account list"
+        },
+        {
+          "id": "opt-c",
+          "text": "An engagement score"
+        },
+        {
+          "id": "opt-d",
+          "text": "A conditional content rule"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "An account list is appropriate for a predefined collection of named accounts.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-015",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Account segmentation and activation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer creates an account audience using B2B account attributes and wants to activate it in an account journey. What is the correct relationship between these features?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The audience defines the accounts eligible to enter the account journey."
+        },
+        {
+          "id": "opt-b",
+          "text": "The audience automatically creates email content."
+        },
+        {
+          "id": "opt-c",
+          "text": "The audience replaces buying group role templates."
+        },
+        {
+          "id": "opt-d",
+          "text": "The audience automatically assigns sales representatives."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "An account audience defines which accounts are eligible to enter an account journey.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-016",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Account journey entry",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer creates an account journey but has not configured its starting node. Which node must be configured to define the accounts entering the journey?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Take an action"
+        },
+        {
+          "id": "opt-b",
+          "text": "Listen for an event"
+        },
+        {
+          "id": "opt-c",
+          "text": "Account audience"
+        },
+        {
+          "id": "opt-d",
+          "text": "Merge paths"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "The account audience node defines which accounts enter an account journey.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-017",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Account audience inputs",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer wants to start an account journey using a predefined list of named accounts rather than a dynamically generated audience. Which input option should be selected?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Account list"
+        },
+        {
+          "id": "opt-b",
+          "text": "Person profile"
+        },
+        {
+          "id": "opt-c",
+          "text": "Email template"
+        },
+        {
+          "id": "opt-d",
+          "text": "Experience Event"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Account list is the alternative entry input to an account audience.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-018",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Take an action",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A person qualifies for a campaign, and the marketing team wants to send an email to that person. Which journey node should be used?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Listen for an event"
+        },
+        {
+          "id": "opt-b",
+          "text": "Take an action"
+        },
+        {
+          "id": "opt-c",
+          "text": "Merge paths"
+        },
+        {
+          "id": "opt-d",
+          "text": "Account audience"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Take an action executes an activity such as sending an email. Remember: Take an action = do something. Listen for an event = wait for something to happen. A brochure download is detected by Listen for an event, and Take an action then sends the follow-up email.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-019",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Listen for an event",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An organization wants an account journey to advance when a specified customer activity occurs. Which node is appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Take an action"
+        },
+        {
+          "id": "opt-b",
+          "text": "Wait"
+        },
+        {
+          "id": "opt-c",
+          "text": "Listen for an event"
+        },
+        {
+          "id": "opt-d",
+          "text": "Account audience"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Listen for an event advances the journey when the configured event occurs.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-020",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Experience Event configuration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Journey authors cannot find a required Experience Event when configuring event-based journey decision rules. What should an administrator investigate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Whether the event and its associated fields have been selected from the Experience Event union schema."
+        },
+        {
+          "id": "opt-b",
+          "text": "Whether the email template contains a footer."
+        },
+        {
+          "id": "opt-c",
+          "text": "Whether the buying group has a 100% completeness score."
+        },
+        {
+          "id": "opt-d",
+          "text": "Whether an SMS message has been published."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Administrators must select the relevant Experience Events and fields for decisioning before marketers can use them.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-021",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Split paths",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A company wants technology accounts to receive technical content and healthcare accounts to receive healthcare-specific content. Which journey capability should it use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Email fragments"
+        },
+        {
+          "id": "opt-b",
+          "text": "Split paths"
+        },
+        {
+          "id": "opt-c",
+          "text": "Journey re-entry"
+        },
+        {
+          "id": "opt-d",
+          "text": "My Tokens"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Split paths route accounts or people according to specified conditions.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-022",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Path priority",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A journey has two split paths. Path 1: accounts with revenue above $50 million. Path 2: technology accounts. An account meets both conditions. Which path takes precedence when the conditions are evaluated in order?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Path 2 always takes precedence."
+        },
+        {
+          "id": "opt-b",
+          "text": "The account follows the first matching path."
+        },
+        {
+          "id": "opt-c",
+          "text": "The account automatically enters both paths."
+        },
+        {
+          "id": "opt-d",
+          "text": "The account is excluded from the journey."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Paths are evaluated top to bottom and the first matching path takes precedence. Path order matters, which makes this a classic scenario question.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-023",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Merge paths",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A journey separates accounts into healthcare, financial services and technology paths. After the paths complete their specific marketing activities, the company wants all accounts to continue through a common journey step. What should it use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Merge paths"
+        },
+        {
+          "id": "opt-b",
+          "text": "Account audience"
+        },
+        {
+          "id": "opt-c",
+          "text": "Role template"
+        },
+        {
+          "id": "opt-d",
+          "text": "Experience Event schema"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Merge paths bring separate journey paths together.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-024",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Journey re-entry",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An organization wants an account to enter the same account journey again, but only after a specified waiting period and within a defined re-entry limit. Which feature should be configured?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Split paths"
+        },
+        {
+          "id": "opt-b",
+          "text": "Journey re-entry"
+        },
+        {
+          "id": "opt-c",
+          "text": "Conditional content"
+        },
+        {
+          "id": "opt-d",
+          "text": "Buying group completeness"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Re-entry settings control whether and when an account can enter again. They are configured while the journey is in Draft.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-025",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Audience refresh",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A new account qualifies for an audience, but it does not immediately appear as eligible for the associated journey. What should the marketer understand?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Account audience evaluation is periodic and can take up to 24 hours for newly qualifying records to become eligible."
+        },
+        {
+          "id": "opt-b",
+          "text": "Every account must be manually added to a buying group first."
+        },
+        {
+          "id": "opt-c",
+          "text": "Account audiences cannot be used in journeys."
+        },
+        {
+          "id": "opt-d",
+          "text": "All account journeys require an SMS provider."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Audience qualification is periodically evaluated, so newly qualifying records may not appear immediately. Do not confuse this with event-driven progression: when an immediate response to an available event is needed, use a Listen for an event node.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-026",
+      "chapterId": "section-3-asset-management-12",
+      "domainId": "domain-3",
+      "topic": "Email creation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer wants to create a new email message within an account journey. Where should the marketer start?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Buying Groups Overview Dashboard"
+        },
+        {
+          "id": "opt-b",
+          "text": "Take an action node"
+        },
+        {
+          "id": "opt-c",
+          "text": "Account details"
+        },
+        {
+          "id": "opt-d",
+          "text": "Role Insights Dashboard"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Email messages are added through a Take an action node in the journey.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-027",
+      "chapterId": "section-3-asset-management-12",
+      "domainId": "domain-3",
+      "topic": "Email templates",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A content team wants to create reusable email designs that journey marketers can adapt for different campaigns. Which asset should the team create?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Email template"
+        },
+        {
+          "id": "opt-b",
+          "text": "Buying group"
+        },
+        {
+          "id": "opt-c",
+          "text": "Account list"
+        },
+        {
+          "id": "opt-d",
+          "text": "Experience Event"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Email templates provide reusable starting designs. Template = reusable starting design for a whole email. Fragment = reusable component within an email.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-028",
+      "chapterId": "section-3-asset-management-12",
+      "domainId": "domain-3",
+      "topic": "Fragments",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketing team wants to reuse the same corporate footer across 20 email messages. Which feature is best suited to this requirement?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Conditional content"
+        },
+        {
+          "id": "opt-b",
+          "text": "Journey re-entry"
+        },
+        {
+          "id": "opt-c",
+          "text": "Fragment"
+        },
+        {
+          "id": "opt-d",
+          "text": "Solution interest"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Fragments are reusable content components, such as headers and footers.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-029",
+      "chapterId": "section-3-asset-management-12",
+      "domainId": "domain-3",
+      "topic": "Personalization",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An email should automatically display the recipient's first name. Which capability should be used?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Journey re-entry"
+        },
+        {
+          "id": "opt-b",
+          "text": "Personalization token"
+        },
+        {
+          "id": "opt-c",
+          "text": "Split paths"
+        },
+        {
+          "id": "opt-d",
+          "text": "Buying group stage"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Personalization tokens insert recipient-specific information into content.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-030",
+      "chapterId": "section-3-asset-management-12",
+      "domainId": "domain-3",
+      "topic": "My Tokens",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer wants to reuse a campaign-specific webinar URL in several email messages within the same journey. Which feature should be used?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Standard role"
+        },
+        {
+          "id": "opt-b",
+          "text": "XDM Business Account"
+        },
+        {
+          "id": "opt-c",
+          "text": "My Tokens"
+        },
+        {
+          "id": "opt-d",
+          "text": "Account list"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "My Tokens are custom journey-specific values that can be reused in emails.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-031",
+      "chapterId": "section-3-asset-management-12",
+      "domainId": "domain-3",
+      "topic": "Conditional content",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A company sends emails to healthcare and financial services accounts. It wants to show different content blocks based on the recipient's industry. What should it use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Conditional content"
+        },
+        {
+          "id": "opt-b",
+          "text": "Email performance reporting"
+        },
+        {
+          "id": "opt-c",
+          "text": "Journey re-entry"
+        },
+        {
+          "id": "opt-d",
+          "text": "Buying group stages"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Conditional content displays different content according to configured rules.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-032",
+      "chapterId": "section-3-asset-management-12",
+      "domainId": "domain-3",
+      "topic": "Email simulation prerequisites",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer cannot access Simulate content for an email. Which set of required fields should be checked?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Account name, industry, revenue, and region."
+        },
+        {
+          "id": "opt-b",
+          "text": "From name, From address, Reply-to address, and Subject line."
+        },
+        {
+          "id": "opt-c",
+          "text": "Solution interest, role template, stage, and completeness."
+        },
+        {
+          "id": "opt-d",
+          "text": "SMS provider, API key, service ID, and sender ID."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "All four sender and subject fields are required for simulation and testing. Memorize them: From name, From address, Reply-to address, Subject line.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-033",
+      "chapterId": "section-3-asset-management-12",
+      "domainId": "domain-3",
+      "topic": "Email source",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer wants to use an email that has already been defined in the connected Marketo Engage instance. Which statement is correct?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The email must be recreated manually in Journey Optimizer B2B Edition."
+        },
+        {
+          "id": "opt-b",
+          "text": "Journey Optimizer B2B Edition can use existing emails from the connected Marketo Engage instance."
+        },
+        {
+          "id": "opt-c",
+          "text": "The email must be converted into an SMS message."
+        },
+        {
+          "id": "opt-d",
+          "text": "Existing Marketo emails can only be used in analytics dashboards."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Existing emails from the connected Marketo Engage instance can be used.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-034",
+      "chapterId": "section-3-asset-management-12",
+      "domainId": "domain-3",
+      "topic": "SMS configuration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketing team wants to launch an SMS campaign but has not configured an SMS gateway. What must happen first?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The marketer must create a buying group."
+        },
+        {
+          "id": "opt-b",
+          "text": "An administrator must configure the SMS service provider."
+        },
+        {
+          "id": "opt-c",
+          "text": "The marketer must create an email fragment."
+        },
+        {
+          "id": "opt-d",
+          "text": "The account audience must be converted to a person audience."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "An administrator must configure the SMS service provider before SMS authoring. The administrator configures the provider; the marketer creates and personalizes the message.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-035",
+      "chapterId": "section-3-asset-management-12",
+      "domainId": "domain-3",
+      "topic": "AI Assistant",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketing team wants to accelerate email copy creation while maintaining brand-consistent content. Which capability is most appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Account audience segmentation"
+        },
+        {
+          "id": "opt-b",
+          "text": "AI Assistant for email content"
+        },
+        {
+          "id": "opt-c",
+          "text": "Buying group stages"
+        },
+        {
+          "id": "opt-d",
+          "text": "Journey re-entry"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "AI Assistant supports generative AI-assisted email content creation.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-036",
+      "chapterId": "section-4-analytics-and-intelligent-dashboards-16",
+      "domainId": "domain-4",
+      "topic": "Intelligent Dashboard",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketing director wants a consolidated view of buying group and account metrics to support marketing strategy. Which capability should the director use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Email template editor"
+        },
+        {
+          "id": "opt-b",
+          "text": "Intelligent Dashboard"
+        },
+        {
+          "id": "opt-c",
+          "text": "SMS authoring"
+        },
+        {
+          "id": "opt-d",
+          "text": "XDM schema editor"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The Intelligent Dashboard provides account and buying group insights.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-037",
+      "chapterId": "section-4-analytics-and-intelligent-dashboards-16",
+      "domainId": "domain-4",
+      "topic": "Buying group sales handoff",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Marketing wants to identify buying groups suitable for sales follow-up and share their members and relevant information with the sales team. Which dashboard is designed for this process?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Web Engagement Dashboard"
+        },
+        {
+          "id": "opt-b",
+          "text": "Role Insights Dashboard"
+        },
+        {
+          "id": "opt-c",
+          "text": "Buying Groups Overview Dashboard"
+        },
+        {
+          "id": "opt-d",
+          "text": "Email performance report"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Buying Groups Overview supports the marketing-to-sales handoff.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-038",
+      "chapterId": "section-4-analytics-and-intelligent-dashboards-16",
+      "domainId": "domain-4",
+      "topic": "Engagement by role",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A company wants to determine whether Champions or Decision Makers are interacting more frequently with marketing campaigns. Which dashboard is appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Role Insights Dashboard"
+        },
+        {
+          "id": "opt-b",
+          "text": "Web Engagement Dashboard"
+        },
+        {
+          "id": "opt-c",
+          "text": "Buying Groups Overview Dashboard"
+        },
+        {
+          "id": "opt-d",
+          "text": "Account audience editor"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Role Insights focuses on buying group role acquisition and engagement.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-039",
+      "chapterId": "section-4-analytics-and-intelligent-dashboards-16",
+      "domainId": "domain-4",
+      "topic": "Web engagement",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketing director wants to compare website engagement across account industries and regions. Which dashboard should be used?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Engagement Overview Dashboard"
+        },
+        {
+          "id": "opt-b",
+          "text": "Web Engagement Dashboard"
+        },
+        {
+          "id": "opt-c",
+          "text": "Role Insights Dashboard"
+        },
+        {
+          "id": "opt-d",
+          "text": "Buying Groups Overview Dashboard"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Web Engagement provides visibility into website visitor interactions across industries and regions.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-040",
+      "chapterId": "section-4-analytics-and-intelligent-dashboards-16",
+      "domainId": "domain-4",
+      "topic": "Engagement scores",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Adobe calculates buying group engagement scores using which combination of factors?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Email subject lines, sender names, and templates."
+        },
+        {
+          "id": "opt-b",
+          "text": "Buying group member activities, weighted actions, and weighted roles."
+        },
+        {
+          "id": "opt-c",
+          "text": "Account revenue, employee count, and industry only."
+        },
+        {
+          "id": "opt-d",
+          "text": "Journey publication dates and account list size."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Engagement scores use member activities, weighted actions and weighted roles. They are computed daily.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-041",
+      "chapterId": "section-4-analytics-and-intelligent-dashboards-16",
+      "domainId": "domain-4",
+      "topic": "Intent data",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Several employees from an account repeatedly consume content related to a specific product. Marketing wants to identify the likely solution interest. Which capability is designed to predict this interest?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Completeness score"
+        },
+        {
+          "id": "opt-b",
+          "text": "Intent Detection"
+        },
+        {
+          "id": "opt-c",
+          "text": "Journey re-entry"
+        },
+        {
+          "id": "opt-d",
+          "text": "Email simulation"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Intent Detection predicts interest in products and solutions using activity and related data.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-042",
+      "chapterId": "section-4-analytics-and-intelligent-dashboards-16",
+      "domainId": "domain-4",
+      "topic": "Engagement versus completeness",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketing manager wants to identify accounts where all required buying group roles are represented but campaign engagement is low. Which combination of metrics is most useful?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Completeness and engagement scores"
+        },
+        {
+          "id": "opt-b",
+          "text": "Email delivery and SMS provider scores"
+        },
+        {
+          "id": "opt-c",
+          "text": "Revenue and account industry"
+        },
+        {
+          "id": "opt-d",
+          "text": "Role templates and email fragments"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Completeness and engagement together identify coverage and activity gaps.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-043",
+      "chapterId": "section-4-analytics-and-intelligent-dashboards-16",
+      "domainId": "domain-4",
+      "topic": "Engagement trends",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketing team wants to examine engagement across accounts, individuals and buying groups using charts and trends over time. Which dashboard is most appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Engagement Overview Dashboard"
+        },
+        {
+          "id": "opt-b",
+          "text": "Web channel configuration"
+        },
+        {
+          "id": "opt-c",
+          "text": "Email template editor"
+        },
+        {
+          "id": "opt-d",
+          "text": "Account audience node"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Engagement Overview provides account, person and buying group engagement trends.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-044",
+      "chapterId": "section-5-administration-12",
+      "domainId": "domain-5",
+      "topic": "Platform architecture",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A company implements Journey Optimizer B2B Edition and Marketo Engage. An administrator needs to explain the relationship between the platforms. Which statement is correct?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Both products use exactly the same system and data store."
+        },
+        {
+          "id": "opt-b",
+          "text": "Journey Optimizer B2B Edition is built on Experience Platform and receives data from it, while continuing to rely on Marketo Engage entitlements and certain backend capabilities."
+        },
+        {
+          "id": "opt-c",
+          "text": "Journey Optimizer B2B Edition replaces Experience Platform."
+        },
+        {
+          "id": "opt-d",
+          "text": "Marketo Engage is the only data source supported."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Journey Optimizer B2B Edition is built on Experience Platform but retains dependencies on Marketo Engage, such as entitlements and email delivery. Remember the three parts: Experience Platform is the data foundation, Journey Optimizer B2B Edition orchestrates account and buying group journeys, and Marketo Engage supplies connected capabilities and some backend services.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-045",
+      "chapterId": "section-5-administration-12",
+      "domainId": "domain-5",
+      "topic": "User permissions",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A new user needs access to Journey Optimizer B2B Edition. Which approach should the administrator follow?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Share another user's login credentials."
+        },
+        {
+          "id": "opt-b",
+          "text": "Configure product access and appropriate permissions through the Admin Console and role assignments."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a new email template."
+        },
+        {
+          "id": "opt-d",
+          "text": "Add the user to an account audience."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "User access is managed through product profiles, user groups and permissions in the Admin Console.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-046",
+      "chapterId": "section-5-administration-12",
+      "domainId": "domain-5",
+      "topic": "XDM default fields",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Where are the default account and person attributes associated with the B2B data model stored?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "XDM Business Account and XDM Business Person classes."
+        },
+        {
+          "id": "opt-b",
+          "text": "Email templates and fragments."
+        },
+        {
+          "id": "opt-c",
+          "text": "SMS provider configuration."
+        },
+        {
+          "id": "opt-d",
+          "text": "Journey performance reports."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Default B2B attributes are associated with the XDM Business Account and XDM Business Person classes.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-047",
+      "chapterId": "section-5-administration-12",
+      "domainId": "domain-5",
+      "topic": "Experience Events",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An organization wants marketers to use specific Experience Events in journey decision rules. Who is responsible for selecting the available events and their associated fields?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Email recipients"
+        },
+        {
+          "id": "opt-b",
+          "text": "Administrators"
+        },
+        {
+          "id": "opt-c",
+          "text": "Sales representatives"
+        },
+        {
+          "id": "opt-d",
+          "text": "Website visitors"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Administrators select Experience Events and fields for use in journey decision rules.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-048",
+      "chapterId": "section-5-administration-12",
+      "domainId": "domain-5",
+      "topic": "Web configuration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer wants to personalize several product pages that share a common URL pattern. Which web configuration option is most appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Single page"
+        },
+        {
+          "id": "opt-b",
+          "text": "Pages matching rule"
+        },
+        {
+          "id": "opt-c",
+          "text": "Email fragment"
+        },
+        {
+          "id": "opt-d",
+          "text": "Account list"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "A pages matching rule targets multiple URLs that satisfy defined conditions. Single page targets one specific URL.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-049",
+      "chapterId": "section-5-administration-12",
+      "domainId": "domain-5",
+      "topic": "Web SDK",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An administrator is preparing the web channel configuration. Which technical component is required for the documented web channel implementation?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Adobe Experience Platform Web SDK"
+        },
+        {
+          "id": "opt-b",
+          "text": "Litmus Enterprise"
+        },
+        {
+          "id": "opt-c",
+          "text": "SMS gateway"
+        },
+        {
+          "id": "opt-d",
+          "text": "Marketo email template editor"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The Experience Platform Web SDK supports the web channel implementation. Verify before relying on this: I could not confirm a Web SDK requirement or minimum version in the Adobe web channel page I reviewed. That page does note a datastream with the Journey Optimizer B2B Edition option enabled for testing.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-practice-050",
+      "chapterId": "section-5-administration-12",
+      "domainId": "domain-5",
+      "topic": "SMS channel administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An organization wants to use an external SMS service provider to deliver journey messages. Which responsibility belongs to the administrator?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Assigning Decision Makers to buying groups."
+        },
+        {
+          "id": "opt-b",
+          "text": "Creating email fragments."
+        },
+        {
+          "id": "opt-c",
+          "text": "Configuring the SMS service provider and required credentials."
+        },
+        {
+          "id": "opt-d",
+          "text": "Creating account audiences."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "SMS provider configuration is a channel administration task, not a buying group creation task.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Exam.html"
+    },
+    {
+      "id": "ad0-e613-pdf-001",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Segmentation and Buying Group Creation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A User is preparing to launch an account-based journey and wants entry to rely on a prebuilt, rules-based set of companies from an upstream data source, rather than recreating membership in a separately maintained named collection.\n\nWhich configuration meets this requirement?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A published static account list generated from the current qualified set."
+        },
+        {
+          "id": "opt-b",
+          "text": "A manually maintained named-account list built for this initiative."
+        },
+        {
+          "id": "opt-c",
+          "text": "An account audience created in Adobe Experience Platform."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-002",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Segmentation and Buying Group Creation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer needs to identify technical evaluators, but job title alone is not a reliable signal. The goal is to use a combination of persona-related profile details and offer-specific interest indicators.\n\nHow should the practitioner design the role template?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Build the role template with person attributes defining decision makers and offer interest defining influencers."
+        },
+        {
+          "id": "opt-b",
+          "text": "Build the role using combined conditions from person attributes and offer-related criteria."
+        },
+        {
+          "id": "opt-c",
+          "text": "Build the role template with \"or\" logic for both person attributes and offer interest."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-003",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Segmentation and Buying Group Creation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A user at a company is preparing to create buying groups in Adobe Journey Optimizer B2B Edition for a new enterprise data platform product. The user has already defined an account audience in Adobe Experience Platform. The next step is to create a solution interest that represents the enterprise data platform product. The user navigates to the Buying Groups section and selects the Solution Interest tab.\n\nWhich component would the manager have in place before creating the solution interest?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A live published roles template that defines the buying group roles to associate with the solution interest."
+        },
+        {
+          "id": "opt-b",
+          "text": "A draft account journey with at least one Send email action node configured for the target account audience."
+        },
+        {
+          "id": "opt-c",
+          "text": "An active buying group creation job linked to the account audience selected in Adobe Experience Platform."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-004",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Segmentation and Buying Group Creation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer receives a leadership-approved roster of organizations that must be omitted from nurture activity for one quarter. The set is predetermined and should not change during the test window.\n\nWhat should the practitioner create?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create a published static account list from the approved roster."
+        },
+        {
+          "id": "opt-b",
+          "text": "Create a dynamic account audience from matching firmographic rules."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a journey entry condition from matched company-name values."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-005",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Segmentation and Buying Group Creation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A team needs one stakeholder design for a net-new enterprise motion and a different one for a smaller expansion motion. The current solution interest already depends on the existing live design, and the team does not want to disrupt active buying groups.\n\nWhat should the practitioner do?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Edit the existing live role template and associate it with the expansion motion."
+        },
+        {
+          "id": "opt-b",
+          "text": "Duplicate the existing solution interest and associate it with the existing live role template."
+        },
+        {
+          "id": "opt-c",
+          "text": "Publish a second role template and associate it with a new solution interest for the expansion motion."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-006",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Segmentation and Buying Group Creation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A Marketing Operations Manager supports several business units that want different ways to represent progress from early qualification through final outcome, all within the same AJO B2B deployment.\n\nWhat should the manager understand before setting this up?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "That each business unit can use its own framework when it is tied to a different solution interest."
+        },
+        {
+          "id": "opt-b",
+          "text": "That several frameworks can coexist, but only one can remain live at a time."
+        },
+        {
+          "id": "opt-c",
+          "text": "That all business units must use one common framework across the deployment."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-007",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Segmentation and Buying Group Creation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A practitioner finishes configuring buyer-role logic for a new offering. When a teammate tries to attach that configuration to the downstream selling object, the configuration is not shown as an eligible choice. Review confirms the logic itself was built correctly.\n\nWhat should the practitioner do?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Update the configuration to include the required scoring and ordering settings."
+        },
+        {
+          "id": "opt-b",
+          "text": "Move the configuration from draft status to live status."
+        },
+        {
+          "id": "opt-c",
+          "text": "Rebuild the configuration with the correct ordering sequence."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-008",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Segmentation and Buying Group Creation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A Marketing Operations Manager is preparing to generate Buying Groups in Adobe Journey Optimizer B2B Edition.\n\nWhen paired with the solution interest, which source should the manager use to initiate Buying Group generation?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "An Account List."
+        },
+        {
+          "id": "opt-b",
+          "text": "A Static List of contacts that includes the parent account field."
+        },
+        {
+          "id": "opt-c",
+          "text": "A Smart List of contacts that includes the parent account field."
+        },
+        {
+          "id": "opt-d",
+          "text": "An Account Audience."
+        }
+      ],
+      "correctAnswers": [
+        "opt-d"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-009",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Segmentation and Buying Group Creation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A company wants one buying-group setup for its core analytics offering and a different setup for its data-governance offering because the required stakeholder patterns differ.\n\nHow should the practitioner model this in AJO-B2B?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create one solution interest so both offerings can be paired with the same live role template."
+        },
+        {
+          "id": "opt-b",
+          "text": "Create separate role templates so the same solution interest can be paired with either live role template as needed."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create separate solution interests so each offering can be paired with its own appropriate live role template."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-010",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Segmentation and Buying Group Creation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A Marketing Operations Manager is building a Buying Group model in Adobe Journey Optimizer B2B Edition. They need a single stage from which a buying group can advance to one of several different next stages, depending on which account activity occurs first.\n\nHow should the Marketing Operations Manager model this branching?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Add a Split Paths node within the stage to route the buying group based on the triggering activity."
+        },
+        {
+          "id": "opt-b",
+          "text": "Create a parallel Buying Group model for each path and link them through a shared Solution Interest."
+        },
+        {
+          "id": "opt-c",
+          "text": "Configure multiple transition rules on the stage, each with its own conditions and target next stage."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-011",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Segmentation and Buying Group Creation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A User creates an account audience for high-value healthcare companies. Several expected accounts meet the revenue and industry criteria, but they do not move into activation. Review shows that a required standard account attribute used in downstream processing is blank on those records.\n\nWhat should the User add before using this audience operationally?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A rule that includes only accounts with the required standard account field populated."
+        },
+        {
+          "id": "opt-b",
+          "text": "A static account list that includes accounts regardless of missing standard attribute values."
+        },
+        {
+          "id": "opt-c",
+          "text": "A wait step that allows incomplete account records more time to qualify."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-012",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Segmentation and Buying Group Creation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A Marketing Operations Manager starts the workflow that assembles decision teams for a newly targeted offering. Before launching it, the manager assumes the label for each output can be typed in manually.\n\nWhat should the manager expect instead?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The label is taken directly from the target company record in Adobe Real-Time CDP B2B Edition."
+        },
+        {
+          "id": "opt-b",
+          "text": "The label is inherited from the live role template associated with the selected offering."
+        },
+        {
+          "id": "opt-c",
+          "text": "The label is generated in a read-only format based on the selected offering and target company."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-013",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Segmentation and Buying Group Creation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A company is launching a new product line and wants to standardize buying-group setup quickly. The default role set does not cover one needed responsibility, and the team wants people with the job title Security Operations to be assigned automatically without creating manual work each time a new related offering is added.\n\nWhich approach meets those requirements?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Reuse the closest default role, adjust its weighting, and assign members manually when needed."
+        },
+        {
+          "id": "opt-b",
+          "text": "Create a separate role outside the template and maintain assignments independently for each offering."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a custom role, add it to the roles template, and define auto-assignment by job title."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-014",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Segmentation and Buying Group Creation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A regional campaign owner receives an approved spreadsheet of strategic companies for a six-week pilot. The population must remain exactly as approved and must not expand when other records later match similar firmographic traits.\n\nWhat would the practitioner create?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A published static account list created from the leadership-provided roster."
+        },
+        {
+          "id": "opt-b",
+          "text": "A dynamic account audience built from matching firmographic criteria."
+        },
+        {
+          "id": "opt-c",
+          "text": "A rule-based account audience configured for industry and company-size criteria."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-015",
+      "chapterId": "section-1-segmentation-and-buying-group-creation-30",
+      "domainId": "domain-1",
+      "topic": "Segmentation and Buying Group Creation",
+      "difficulty": "professional",
+      "type": "multi",
+      "question": "A user is configuring buying group creation for a new solution interest in Adobe Journey Optimizer B2B Edition and wants to ensure that the resulting buying groups are aligned with Sales expectations.\n\nWhich two checks should the user perform before running the buying group creation job? (Choose two.)",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The dashboard filters and widgets match Sales reporting views."
+        },
+        {
+          "id": "opt-b",
+          "text": "The naming conventions match Sales' pipeline terminology."
+        },
+        {
+          "id": "opt-c",
+          "text": "The completeness thresholds align with Marketing Operations scoring guidelines."
+        },
+        {
+          "id": "opt-d",
+          "text": "The roles template matches Sales' agreed-upon personas for the solution."
+        },
+        {
+          "id": "opt-e",
+          "text": "The account audience aligns with Sales' coverage model."
+        }
+      ],
+      "correctAnswers": [
+        "opt-d",
+        "opt-e"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-016",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Journey Construction",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A practitioner wants a company to continue down a fallback route when no qualifying activity occurs within a defined period.\n\nWhich configuration should the practitioner use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Set a timeout on the Listen for an event node."
+        },
+        {
+          "id": "opt-b",
+          "text": "Set a timeout on the Take an action node."
+        },
+        {
+          "id": "opt-c",
+          "text": "Set a timeout on the Add to account list action."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-017",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Journey Construction",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer has already published an account journey. The journey routes audiences through a split path that sends various different emails to different types of accounts. After launch, feedback comes back from the sales team: There should be branching logic that further isolates target account messaging. The practitioner now needs to determine the proper next step, taking into account the limitations of making structural changes to a journey that is already live.\n\nWhat should the practitioner do next?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Duplicate the live journey and make the required changes in the duplicate draft."
+        },
+        {
+          "id": "opt-b",
+          "text": "Edit the live journey and publish the updated branching logic immediately."
+        },
+        {
+          "id": "opt-c",
+          "text": "Pause the live journey and add the required branching logic before resuming it."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-018",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Journey Construction",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer wants a journey branch to pause until an interesting moment is registered and continue only when that activity is detected.\n\nWhich configuration should the practitioner use for that trigger?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A Listen for an event node with the account event."
+        },
+        {
+          "id": "opt-b",
+          "text": "A Take an Action node with the account event."
+        },
+        {
+          "id": "opt-c",
+          "text": "A Listen for an event node with the person event."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-019",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Journey Construction",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer wants people from the same company to follow different engagement experiences based on role type, then continue within a shared company context.\n\nWhat should the practitioner use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Add a Take an Action node configured to route people by role type."
+        },
+        {
+          "id": "opt-b",
+          "text": "Add a Wait node configured to group people by role type before continuing."
+        },
+        {
+          "id": "opt-c",
+          "text": "Add a Split Paths node configured to branch by people."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-020",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Journey Construction",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Within one company branch of a journey, the marketer needs another downstream decision based on additional company-level conditions.\n\nWhat should the practitioner do?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Add a Take an Action node."
+        },
+        {
+          "id": "opt-b",
+          "text": "Apply an updated account entry condition."
+        },
+        {
+          "id": "opt-c",
+          "text": "Add another Split by Accounts node."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-021",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Journey Construction",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A team wants a company to advance when the completeness score changes for a specific offering focus.\n\nWhat should the practitioner configure?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A Listen for an event node without a solution interest."
+        },
+        {
+          "id": "opt-b",
+          "text": "A Take an action node with the relevant solution interest."
+        },
+        {
+          "id": "opt-c",
+          "text": "A Listen for an event node with the relevant solution interest."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-022",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Journey Construction",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A journey author tries to remove a split node while later nodes are still attached to its branches.\n\nWhat must the practitioner do first?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Pause the journey and save the draft before deleting the split node."
+        },
+        {
+          "id": "opt-b",
+          "text": "Delete the downstream nodes in each branch before deleting the split node."
+        },
+        {
+          "id": "opt-c",
+          "text": "Disable the split conditions in each branch before deleting the split node."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-023",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Journey Construction",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A company's lifecycle marketing team is configuring an account journey for onboarding communications. The marketing team agrees that accounts should not be eligible to re-enter the journey until after they have completed the entire journey experience. Their concern is that accounts will begin the journey again, even if they are still in-progress within the journey.\n\nWhich re-entry timing setting should the practitioner choose?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Build a new journey that kicks off after this journey has ended."
+        },
+        {
+          "id": "opt-b",
+          "text": "Select the option for Wait from end of journey."
+        },
+        {
+          "id": "opt-c",
+          "text": "Calculate the date that the journey will end, and manually enter that date."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-024",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Journey Construction",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An account audience includes the following criteria:\n– Industry equals \"Financial Services\".\n– Annual revenue exceeds $50 million.\n– Account has a matched buying group for the \"Cybersecurity Platform\" solution interest.\n\nUpon publishing the journey, accounts are entering as expected. Two weeks later, the company acquires a new batch of accounts with no duplicates. These new accounts meet all three audience criteria. However, the new accounts are not entering the journey.\n\nWhat is preventing the new accounts from entering the journey?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The journey uses an Entry qualifier that limits each account to a single entry of the journey."
+        },
+        {
+          "id": "opt-b",
+          "text": "The journey uses a Schedule qualifier that restricts account entry to a specific date and time."
+        },
+        {
+          "id": "opt-c",
+          "text": "The account audience is configured with streaming segmentations not enabled for profile."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-025",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Journey Construction",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer is designing an account-based workflow that must send communications, wait for responses, branch accounts based on engagement, and reunite paths before continuing.\n\nWhat should the practitioner use to support these requirements?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Data management features such as score updates, field changes, task creation, approval steps, and account enrichment."
+        },
+        {
+          "id": "opt-b",
+          "text": "Orchestration nodes such as actions, event listeners, path splits, waits, and path merges."
+        },
+        {
+          "id": "opt-c",
+          "text": "Qualification tools such as audience rules, profile filters, account criteria, segment definitions, and scoring thresholds."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-026",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Journey Construction",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A practitioner is reviewing the inventory and needs to identify which entries can still be modified.\n\nWhich column provides that information?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The Published on column."
+        },
+        {
+          "id": "opt-b",
+          "text": "The Journey status column."
+        },
+        {
+          "id": "opt-c",
+          "text": "The Last update column."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-027",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Journey Construction",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A user is designing a complex account journey that includes multiple Split Paths by accounts nodes, nested Split Paths by people nodes, email actions, SMS actions, wait nodes, and listener events. The user adds a Split Paths by people node within an existing people-level split path to create a more granular segmentation of Decision-Makers and Influencers based on their individual activity history.\n\nWhen the user attempts to save the journey, the system returns an error and does not allow the configuration to proceed.\n\nWhich guardrail is preventing the user from saving this journey configuration?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Split Paths by people nodes cannot be combined with email and SMS actions within the same journey branch."
+        },
+        {
+          "id": "opt-b",
+          "text": "Split Paths by people nodes cannot be nested within an existing people-level split path."
+        },
+        {
+          "id": "opt-c",
+          "text": "Split Paths by people nodes cannot include more than two condition paths within a single node."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-028",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Journey Construction",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A user is designing a long-running Adobe Journey Optimizer B2B Edition account journey for a curated set of strategic accounts. Requirements are:\n--Marketing must be able to manually add or remove accounts over time without republishing the journey.\n--The setup should avoid using the limited pool of Adobe Real-Time CDP account audiences.\n\nWhich configuration best meets these requirements?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A static or dynamic Account List."
+        },
+        {
+          "id": "opt-b",
+          "text": "An account audience."
+        },
+        {
+          "id": "opt-c",
+          "text": "A person audience."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-029",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Journey Construction",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A practitioner is alerted by marketing operations, legal, and sales leadership that a live journey must be shut down immediately. The business wants to ensure that no further activity occurs at all, including for companies that are already inside the journey and currently waiting at downstream nodes. The team needs to stop both new entries and any continued progression for accounts already in flight.\n\nWhat should the practitioner do next?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Stop new entries to the journey."
+        },
+        {
+          "id": "opt-b",
+          "text": "Abort the journey."
+        },
+        {
+          "id": "opt-c",
+          "text": "Pause the journey."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-030",
+      "chapterId": "section-2-journey-construction-30",
+      "domainId": "domain-2",
+      "topic": "Journey Construction",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A user at a company is creating an account journey in Adobe Journey Optimizer B2B Edition to re-engage dormant buying groups for Product A. The journey targets an account audience of mid-market accounts that have not engaged with marketing content in the past 90 days. The user designs the following journey flow:\n1. Account audience node — Selects the mid-market dormant accounts audience.\n2. Send email action — Delivers a re-engagement email featuring new Product A capabilities.\n\nThe user attempts to publish the journey but receives a validation error indicating that the journey cannot be published. The user confirms that all email content assets are authored and approved, the account audience is active in Adobe Experience Platform, and the solution interest and roles template are correctly configured.\n\nWhat would the user do to resolve the validation error and successfully publish the journey?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Set a Listen for an event node and a Wait node set to 14 days."
+        },
+        {
+          "id": "opt-b",
+          "text": "Set the End date for the journey in the Journey settings dialog."
+        },
+        {
+          "id": "opt-c",
+          "text": "Set a second Account audience node after the send email action node."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-031",
+      "chapterId": "section-3-asset-management-12",
+      "domainId": "domain-3",
+      "topic": "Asset Management",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An outside agency delivers a completed email package with source code and visual assets for an upcoming launch. The marketing team wants to preserve the existing build as much as possible, make only light edits before approval, and avoid spending time reconstructing the layout from scratch in another format.\n\nWhich starting approach aligns with all of those requirements?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use the generative authoring tool to recreate the design from a description of the agency-delivered assets."
+        },
+        {
+          "id": "opt-b",
+          "text": "Import the agency-delivered assets into the email designer by using the available file-based upload method."
+        },
+        {
+          "id": "opt-c",
+          "text": "Select an existing template and copy the agency-delivered content into the template structure."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-032",
+      "chapterId": "section-3-asset-management-12",
+      "domainId": "domain-3",
+      "topic": "Asset Management",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A team wants a single email to show one hero treatment to recipients linked to manufacturing accounts and another hero treatment to all other recipients.\n\nWhat should the practitioner configure?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create two separate email assets and use audience targeting so each recipient sees the correct hero section."
+        },
+        {
+          "id": "opt-b",
+          "text": "Enable conditional content on the component and define rule-based variants for the different recipient conditions."
+        },
+        {
+          "id": "opt-c",
+          "text": "Insert account-based personalization tokens in the hero section and rely on fallback text for non-manufacturing recipients."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-033",
+      "chapterId": "section-3-asset-management-12",
+      "domainId": "domain-3",
+      "topic": "Asset Management",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer has prepared an email and wants to confirm that the subject line, message text, and mandatory fields display as expected before the journey is published.\n\nWhat should the practitioner use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use the personalization editor to verify the output in each field before the required email fields are defined."
+        },
+        {
+          "id": "opt-b",
+          "text": "Use Litmus rendering tests to verify the output across devices after the email is approved for delivery."
+        },
+        {
+          "id": "opt-c",
+          "text": "Use Simulate content to verify the output with a selected profile after the required email fields are defined."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-034",
+      "chapterId": "section-3-asset-management-12",
+      "domainId": "domain-3",
+      "topic": "Asset Management",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer is building an account journey in Adobe Journey Optimizer B2B Edition. The marketer wants to send an SMS message to specific buying group members when the account's buying group reaches a defined stage.\n\nAfter configuring the correct targeting, which approach should the marketer use to send the SMS message?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Send the message with a people-level action."
+        },
+        {
+          "id": "opt-b",
+          "text": "Wait for a mobile engagement signal."
+        },
+        {
+          "id": "opt-c",
+          "text": "Route the audience through a people split."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-035",
+      "chapterId": "section-3-asset-management-12",
+      "domainId": "domain-3",
+      "topic": "Asset Management",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer wants to add an SMS touchpoint to an account journey, and the message must be delivered at the individual recipient level rather than only at the company level.\n\nWhich configuration should the practitioner use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A Take an action node targeted to People."
+        },
+        {
+          "id": "opt-b",
+          "text": "A Listen for an event node configured for SMS activity."
+        },
+        {
+          "id": "opt-c",
+          "text": "A Split by People node configured for recipient selection."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-036",
+      "chapterId": "section-3-asset-management-12",
+      "domainId": "domain-3",
+      "topic": "Asset Management",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A performance marketing team has several email variations available in GenStudio and wants to bring one into AJO B2B for journey use. After transfer, the team wants the broadest ability to modify the email in the designer.\n\nWhich source experience should the practitioner choose?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Prefer a GenStudio experience based on a custom-built layout with no template dependency."
+        },
+        {
+          "id": "opt-b",
+          "text": "Prefer a GenStudio experience based on any published asset, regardless of how it was originally authored."
+        },
+        {
+          "id": "opt-c",
+          "text": "Prefer a GenStudio experience based on a Journey Optimizer B2B Edition or Marketo Engage template."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-037",
+      "chapterId": "section-4-analytics-and-intelligent-dashboards-16",
+      "domainId": "domain-4",
+      "topic": "Analytics and Intelligent Dashboards",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer notices a role-coverage gap and wants to see the individual people associated with a specific role and offering-focus intersection.\n\nWhat should the practitioner click?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Click on the Engagement Dashboard and Engagement by Buying Group."
+        },
+        {
+          "id": "opt-b",
+          "text": "Click the relevant cell in the Contact coverage section of the Intelligent Dashboard."
+        },
+        {
+          "id": "opt-c",
+          "text": "Click the Buying Group Overview to see which roles are missing."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-038",
+      "chapterId": "section-4-analytics-and-intelligent-dashboards-16",
+      "domainId": "domain-4",
+      "topic": "Analytics and Intelligent Dashboards",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer wants to determine whether recent marketing activity is associated with newly added buying-group members by role.\n\nWhich dashboard should the practitioner use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use the Buying Group Dashboard and review Buying group completeness by stage."
+        },
+        {
+          "id": "opt-b",
+          "text": "Use the Intelligent Dashboard and review Contact coverage by role."
+        },
+        {
+          "id": "opt-c",
+          "text": "Use the Role Insights Dashboard and review Role acquisition over time."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-039",
+      "chapterId": "section-4-analytics-and-intelligent-dashboards-16",
+      "domainId": "domain-4",
+      "topic": "Analytics and Intelligent Dashboards",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A journey is live, and a marketer notices that the activity timing they expect does not align with the volumes shown on the map.\n\nHow should the practitioner interpret the map?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Treat the map as a real-time flow view, so totals update continuously while a company remains inside a node."
+        },
+        {
+          "id": "opt-b",
+          "text": "Treat the map as a post-completion view, so totals update after a company finishes the current node."
+        },
+        {
+          "id": "opt-c",
+          "text": "Treat the map as an entry-time view, so totals update as soon as a company reaches a node."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html",
+      "verification": "This is the answer shown in your PDF. It appears to conflict with Section 4 of the study guide I wrote, which said the map shows live counts for live journeys. Check Adobe's journey map documentation before relying on either."
+    },
+    {
+      "id": "ad0-e613-pdf-040",
+      "chapterId": "section-4-analytics-and-intelligent-dashboards-16",
+      "domainId": "domain-4",
+      "topic": "Analytics and Intelligent Dashboards",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer reviews a low-volume event-driven step in a journey and wants to determine whether the issue is most likely within that step's own setup before investigating audience scope or broader reporting.\n\nWhat should the practitioner inspect first?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Inspect the step configuration to review the selected trigger, the applied conditions, and the fallback timing behavior."
+        },
+        {
+          "id": "opt-b",
+          "text": "Inspect the Journey Overview data to review when companies most recently moved through that part of the journey."
+        },
+        {
+          "id": "opt-c",
+          "text": "Inspect the journey audience to review whether the expected companies are eligible to enter the journey."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-041",
+      "chapterId": "section-4-analytics-and-intelligent-dashboards-16",
+      "domainId": "domain-4",
+      "topic": "Analytics and Intelligent Dashboards",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A practitioner wants a single comparative indicator for evaluating buying groups across different levels of recorded activity.\n\nWhat should the practitioner rely on?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Rely on the total response volume, which is reported as an unweighted count of tracked interactions."
+        },
+        {
+          "id": "opt-b",
+          "text": "Rely on the most recent activity date, which is reported as the primary indicator of comparative activity."
+        },
+        {
+          "id": "opt-c",
+          "text": "Rely on the buying-group score, which is reported on a 0-100 scale."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-042",
+      "chapterId": "section-4-analytics-and-intelligent-dashboards-16",
+      "domainId": "domain-4",
+      "topic": "Analytics and Intelligent Dashboards",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A journey owner sees much less downstream volume than expected after one company-level decision point and wants to determine whether the routing logic itself is limiting flow before changing later steps.\n\nWhat should the practitioner review first?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Review the totals for each outcome from that decision point to see how many companies met each condition."
+        },
+        {
+          "id": "opt-b",
+          "text": "Review the totals for the later action nodes in the lower-volume outcome to see where companies were processed."
+        },
+        {
+          "id": "opt-c",
+          "text": "Review the account audience definition used at entry to see which companies were allowed into the journey."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-043",
+      "chapterId": "section-4-analytics-and-intelligent-dashboards-16",
+      "domainId": "domain-4",
+      "topic": "Analytics and Intelligent Dashboards",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer wants to review how buying groups are distributed by offering focus and then inspect the underlying records behind one visualization.\n\nWhich dashboard should the practitioner use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Open the Buying Groups Overview Dashboard and select Drill Through from the distribution visualization."
+        },
+        {
+          "id": "opt-b",
+          "text": "Open the Intelligent Dashboard and review the surging-account summary for the segment."
+        },
+        {
+          "id": "opt-c",
+          "text": "Open the Buying Group Dashboard and export the role-coverage data for offline analysis."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-044",
+      "chapterId": "section-5-administration-12",
+      "domainId": "domain-5",
+      "topic": "Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer adds a newly defined source signal to a journey, but the listening step never reacts. Before reviewing the node criteria, the practitioner wants to confirm that this source can be used in the environment at all.\n\nWhat should the practitioner verify first?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Verify that the event definition and required condition fields were enabled through administrative setup."
+        },
+        {
+          "id": "opt-b",
+          "text": "Verify that the incoming records contain values for the fields referenced by the node conditions."
+        },
+        {
+          "id": "opt-c",
+          "text": "Verify that the node conditions use the intended fields, operators, and values."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-045",
+      "chapterId": "section-5-administration-12",
+      "domainId": "domain-5",
+      "topic": "Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which permission is required to create, update, and delete B2B web channel configurations?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Manage Messages Presets"
+        },
+        {
+          "id": "opt-b",
+          "text": "View Messages Presets"
+        },
+        {
+          "id": "opt-c",
+          "text": "Manage Messages General settings"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-046",
+      "chapterId": "section-5-administration-12",
+      "domainId": "domain-5",
+      "topic": "Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A user is working with Sales leadership to improve prioritization of buying groups that show meaningful buying intent. They want to update the active engagement score weighting model so that higher-value engagement activities influence the buying group engagement score more than low-value activities.\n\nWhere would the user navigate to view and manage engagement score weighting models (active, draft, archived) in Adobe Journey Optimizer B2B Edition?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Open Administration > Buying Groups and choose Stages models"
+        },
+        {
+          "id": "opt-b",
+          "text": "Open Accounts > Buying Groups and choose Create buying groups"
+        },
+        {
+          "id": "opt-c",
+          "text": "Navigate to Administration > Configurations and select Engagement score weighting"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-047",
+      "chapterId": "section-5-administration-12",
+      "domainId": "domain-5",
+      "topic": "Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "In Adobe Journey Optimizer B2B Edition, when shared communication limits are enabled, the global rule set can be shared with which connected Adobe product?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Marketo Engage"
+        },
+        {
+          "id": "opt-b",
+          "text": "Adobe Journey Optimizer B2C"
+        },
+        {
+          "id": "opt-c",
+          "text": "Adobe Real-Time CDP B2B Edition"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-048",
+      "chapterId": "section-5-administration-12",
+      "domainId": "domain-5",
+      "topic": "Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which person-level attribute must be designated and populated for email-based functionality in the default AJO-B2B field mapping?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The email opt-In Field."
+        },
+        {
+          "id": "opt-b",
+          "text": "The email unsubscribed field set to False."
+        },
+        {
+          "id": "opt-c",
+          "text": "The email address field."
+        },
+        {
+          "id": "opt-d",
+          "text": "The email opt-out Field."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-049",
+      "chapterId": "section-5-administration-12",
+      "domainId": "domain-5",
+      "topic": "Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which system serves as the source of truth for unified B2B data in an Adobe Journey Optimizer B2B Edition environment?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Adobe Experience Platform"
+        },
+        {
+          "id": "opt-b",
+          "text": "Adobe Marketo Engage"
+        },
+        {
+          "id": "opt-c",
+          "text": "Adobe Journey Optimizer B2B Edition"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e613-pdf-050",
+      "chapterId": "section-5-administration-12",
+      "domainId": "domain-5",
+      "topic": "Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Where do administrators choose which fields from a selected Experience Platform event are available in AJO-B2B?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "In the Schemas area under Data Management, on the event's underlying XDM schema."
+        },
+        {
+          "id": "opt-b",
+          "text": "In the Sources area under Connections, where the event's streaming connection is configured."
+        },
+        {
+          "id": "opt-c",
+          "text": "In the Events tab of the XDM Classes configuration area."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+    }
+  ]
+}

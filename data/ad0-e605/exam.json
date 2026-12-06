@@ -1,76 +1,20 @@
 {
   "certificationId": "ad0-e605",
-  "code": "AD0-E605",
+  "code": "AD0-E615",
   "name": "Adobe Real-Time CDP Developer Expert",
   "specifications": {
-    "totalQuestions": 10
+    "totalQuestions": 50,
+    "officialTimeLimitMinutes": 100,
+    "passingScore": 35,
+    "unscoredQuestions": "Up to 10"
   },
   "domains": [
-    {
-      "name": "Data Architecture",
-      "keyTopics": [
-        "Core architect decisions",
-        "XDM foundations: class, field group, schema, dataset",
-        "Primary keys, identities, and namespaces",
-        "Relationships, cardinality, and multi-entity design",
-        "Profile enablement: decide deliberately",
-        "Healthcare architect scenarios from your notes",
-        "Data architecture exam traps"
-      ]
-    },
-    {
-      "name": "Segmentation and Audiences",
-      "keyTopics": [
-        "Core areas",
-        "Batch vs streaming vs edge",
-        "Multi-entity, sequential, dynamic segmentation",
-        "Aggregate functions and export jobs"
-      ]
-    },
-    {
-      "name": "Profile and Identity",
-      "keyTopics": [
-        "Primary and secondary identities",
-        "Merge policies: conflict resolution",
-        "Profile collapse, split, and identity graph changes",
-        "Hub profile vs Edge profile",
-        "Profile size and guardrails",
-        "Fast knowledge answers"
-      ]
-    },
-    {
-      "name": "Governance, DULE, ABAC, and Consent",
-      "keyTopics": [
-        "DULE framework: labels + policies + marketing actions",
-        "Policy enforcement workflow",
-        "ABAC vs DULE",
-        "Consent",
-        "Scenario: ethnicity-related field",
-        "Scenario: enabling ABAC on a field"
-      ]
-    },
-    {
-      "name": "Data Sources and Ingestion",
-      "keyTopics": [
-        "Batch vs streaming ingestion",
-        "Data flow and storage layers",
-        "Latency: documented expectations, not promises",
-        "What happens when incorrect data is ingested again?",
-        "Identity mapping during ingestion",
-        "Operational controls and monitoring",
-        "Security and authentication"
-      ]
-    },
-    {
-      "name": "Activation and Destinations",
-      "keyTopics": [
-        "Destination patterns",
-        "Audience activation vs dataset export",
-        "Activation configuration checklist",
-        "Guardrails and mapping limits",
-        "Multiple audiences on one destination",
-        "When activation fails: choose the correct fix"
-      ]
-    }
+    { "id": "domain-1", "name": "Data Architecture", "weight": 20 },
+    { "id": "domain-2", "name": "Real-Time Customer Profile", "weight": 16 },
+    { "id": "domain-3", "name": "Data Ingestion", "weight": 16 },
+    { "id": "domain-4", "name": "Segmentation", "weight": 18 },
+    { "id": "domain-5", "name": "Activation", "weight": 18 },
+    { "id": "domain-6", "name": "Data Governance and Retention", "weight": 12 },
+    { "id": null, "name": "Other / unassigned" }
   ]
 }

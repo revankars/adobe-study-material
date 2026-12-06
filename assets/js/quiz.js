@@ -69,7 +69,9 @@ export function buildResult(session, exam) {
       isCorrect: selected.length > 0 && isCorrect(question, selected),
       explanation: question.explanation,
       options: question.options,
-      incorrectExplanations: question.incorrectExplanations
+      incorrectExplanations: question.incorrectExplanations,
+      verification: question.verification,
+      codeOptions: question.codeOptions
     };
   });
   const correct = answers.filter((answer) => answer.isCorrect).length;
@@ -97,8 +99,8 @@ export function buildResult(session, exam) {
     incorrect: total - correct - unanswered,
     unanswered,
     percentage,
-    threshold: exam.passingThreshold,
-    passed: percentage >= exam.passingThreshold * 100,
+    threshold: typeof exam.passingThreshold === "number" ? exam.passingThreshold : null,
+    passed: typeof exam.passingThreshold === "number" ? percentage >= exam.passingThreshold * 100 : null,
     elapsedSeconds,
     completedAt: new Date().toISOString(),
     domainScores,
@@ -122,7 +124,7 @@ function renderFeedback(question, correct) {
       return question.incorrectExplanations?.[option.id] ? `<p><b>${escapeHtml(letter)}.</b> ${escapeHtml(question.incorrectExplanations[option.id])}</p>` : "";
     }).join("")}
     ${question.verification ? `<p><b>Source note:</b> ${escapeHtml(question.verification)}</p>` : ""}
-    <p><b>Study reference:</b> ${escapeHtml(question.chapterId)}</p>
+    <p><b>Study topic:</b> ${escapeHtml(question.topic)}</p>
   </div>`;
 }
 
@@ -137,7 +139,7 @@ export function renderQuiz(session) {
     <div class="quiz-layout">
       <div class="page-heading">
         <div><p class="eyebrow">${session.kind === "mock" ? "Sample mock examination" : "Practice test"} · ${examMode ? "Exam mode" : "Learning mode"}</p><h1>${session.kind === "mock" ? "Timed practice" : "Question practice"}</h1>
-          <p>${session.questions.length} questions · ${examMode ? "Answers and explanations appear after submission." : "Check explanations as you go."}</p>
+          <p>${session.questions.length} questions · ${examMode ? "Answers and available explanations appear after submission." : "Check answers and available explanations as you go."}</p>
         </div>
         ${session.durationSeconds ? `<div class="exam-timer" id="exam-timer" data-duration="${session.durationSeconds}" aria-live="polite">--:--</div>` : ""}
       </div>
@@ -153,7 +155,7 @@ export function renderQuiz(session) {
             else if (selected.has(option.id)) status += " incorrect";
           }
           const letter = option.id.replace(/^opt-/, '').toUpperCase();
-          return `<button class="answer-option ${status}" data-action="answer" data-option-id="${escapeHtml(option.id)}" ${wasAnswered && !examMode ? "disabled" : ""}><span class="option-letter">${escapeHtml(letter)}</span><span>${escapeHtml(option.text)}</span></button>`;
+          return `<button class="answer-option ${question.codeOptions ? "code-option" : ""} ${status}" data-action="answer" data-option-id="${escapeHtml(option.id)}" ${wasAnswered && !examMode ? "disabled" : ""}><span class="option-letter">${escapeHtml(letter)}</span><span>${escapeHtml(option.text)}</span></button>`;
         }).join("")}</div>
         ${wasAnswered && !examMode ? renderFeedback(question, correct) : ""}
         ${examMode && session.flagged.includes(question.id) ? `<div class="callout info">Flagged for review before submission.</div>` : ""}
@@ -169,7 +171,7 @@ export function renderQuiz(session) {
           <button class="button ${examMode ? "primary" : ""}" data-action="finish-quiz">Submit test</button>
         </div>
       </div>
-      ${session.kind === "mock" ? `<p class="muted center" style="margin-top:14px;font-size:10px">This is a ${session.questions.length}-question sample mock using the supplied guide's approximate two-minutes-per-question pacing. It is not a full-length exam simulation.</p>` : ""}
+      ${session.kind === "mock" ? `<p class="muted center" style="margin-top:14px;font-size:10px">This sample mock uses the available practice questions. Verify the official exam format and timing.</p>` : ""}
     </div>`;
 }
 
@@ -181,8 +183,8 @@ export function renderResult(result, exam) {
       <div class="page-heading"><div><p class="eyebrow">Session complete</p><h1>Your results</h1><p>${escapeHtml(result.label)} · ${escapeHtml(result.mode)}</p></div><button class="button" data-action="return-dashboard">Dashboard</button></div>
       <section class="panel center">
         <div class="result-score"><strong>${result.percentage}%</strong><span>score</span></div>
-        <h2>${result.passed ? "Practice threshold met" : "Keep building your confidence"}</h2>
-        <p class="subheading">Configured practice threshold: ${Math.round(exam.passingThreshold * 100)}% <span class="badge verify">Source guide marks this threshold for verification</span></p>
+        <h2>${result.passed === null ? "Practice complete" : result.passed ? "Practice threshold met" : "Keep building your confidence"}</h2>
+        <p class="subheading">${result.threshold === null ? "No practice passing threshold is configured for this certification." : `Configured practice threshold: ${Math.round(result.threshold * 100)}% ${exam.passingThresholdNeedsVerification ? '<span class="badge verify">Source guide marks this threshold for verification</span>' : ""}`}</p>
         <div class="results-summary">
           <div class="result-mini"><strong>${result.total}</strong><span>Total questions</span></div>
           <div class="result-mini"><strong>${result.correct}</strong><span>Correct</span></div>
@@ -202,12 +204,16 @@ export function renderResult(result, exam) {
         return `<details class="review-item"><summary>${index + 1}. ${escapeHtml(answer.question)} <span class="badge ${answer.isCorrect ? "ready" : answer.selected.length ? "verify" : ""}">${answer.isCorrect ? "Correct" : answer.selected.length ? "Incorrect" : "Unanswered"}</span></summary>
           <p><b>Your answer:</b> ${answer.selected.length ? escapeHtml(selectedLetters) : "No answer selected"}</p>
           <p><b>Correct answer:</b> ${escapeHtml(correctLetters)}</p>
+          ${answer.options.filter((option) => correct.has(option.id)).map((option) =>
+            `<p class="review-answer ${answer.codeOptions ? "code-option" : ""}"><b>${escapeHtml(option.id.replace(/^opt-/, '').toUpperCase())}.</b> ${escapeHtml(option.text)}</p>`
+          ).join("")}
           <p>${escapeHtml(answer.explanation)}</p>
+          ${answer.verification ? `<p><b>Source note:</b> ${escapeHtml(answer.verification)}</p>` : ""}
           ${answer.options.filter((option) => !correct.has(option.id)).map((option) => {
             const letter = option.id.replace(/^opt-/, '').toUpperCase();
             return answer.incorrectExplanations?.[option.id] ? `<p><b>${escapeHtml(letter)}. ${escapeHtml(option.text)}</b> — ${escapeHtml(answer.incorrectExplanations[option.id])}</p>` : "";
           }).join("")}
-          <p class="muted">Study chapter: ${escapeHtml(answer.topic)}</p>
+          <p class="muted">Study topic: ${escapeHtml(answer.topic)}</p>
         </details>`;
       }).join("")}</div>
       <div class="quiz-controls"><div class="quiz-controls-left"><button class="button" data-action="retry-incorrect" ${result.incorrect ? "" : "disabled"}>Retry incorrect</button><button class="button" data-action="retry-unanswered" ${result.unanswered ? "" : "disabled"}>Retry unanswered</button></div><div class="quiz-controls-right"><button class="button primary" data-action="start-practice">Retry all questions</button></div></div>

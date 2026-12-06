@@ -1,5 +1,5 @@
 import { createInitialState, loadProgress, saveProgress, downloadProgress, validateImportedProgress } from "./storage.js";
-import { renderDashboard, populateCertificationCounts } from "./dashboard.js";
+import { renderDashboard } from "./dashboard.js";
 import { escapeHtml } from "./study.js";
 import { loadJson } from "./data.js";
 import { createQuizSession, selectedAnswer, setAnswer, submitCurrentAnswer, buildResult, renderQuiz, renderResult } from "./quiz.js";
@@ -7,6 +7,7 @@ import { renderPracticeTestsSelection } from "./practice-tests.js";
 import { renderMockTestsSelection } from "./mock-tests.js";
 import { renderStudyMaterialSelection } from "./study-selection.js";
 import { renderQuickRevisionSelection, renderQuickRevisionSummary } from "./quick-revision.js";
+import { searchPortal } from "./search.js";
 
 let state = createInitialState();
 let certifications = [];
@@ -18,6 +19,9 @@ let currentCertificationId = "ad0-e409";
 let currentChapterId = null; // Track which chapter/section is selected
 let currentTopicId = null; // Track which topic is being viewed
 let quickRevisionByCert = {}; // Summaries from data/<cert>/quick-revision.json
+let guideSearchIndex = {};
+let showingSearch = false;
+let lastSearchQuery = "";
 let loadedCertsData = {}; // Cache loaded cert data: { "ad0-e409": {chapters, questions, exam}, ... }
 let currentStudyMaterialHtml = null; // Cache loaded study material HTML
 let currentStudyViewingCertId = null; // Track which certification's study material is being viewed
@@ -41,6 +45,12 @@ async function loadData() {
   try {
     certifications = await loadJson("data/certifications.json");
     console.log("Certifications loaded:", certifications.map(c => c.id));
+    try {
+      guideSearchIndex = await loadJson("data/guide-search.json");
+    } catch (error) {
+      console.error("Could not load the guide search index:", error);
+      showToast("Guide search is unavailable. Check the browser console.");
+    }
     
     // Load all certifications' data in parallel
     const loadPromises = certifications
@@ -125,7 +135,6 @@ async function viewDashboard() {
   }
   getContentElement().innerHTML = renderDashboard(certifications, chapters, questions, state, exam);
   attachEventListeners();
-  await populateCertificationCounts(certifications);
 }
 
 function viewStudy() {
@@ -147,6 +156,16 @@ async function viewStudyMaterial(certId) {
   openStudyGuide(certId, null, "study");
 }
 
+function activateCachedCertification(certId) {
+  const cached = loadedCertsData[certId];
+  if (!cached) return false;
+  currentCertificationId = certId;
+  exam = cached.exam;
+  chapters = cached.chapters;
+  questions = cached.questions;
+  return true;
+}
+
 // Shows a complete study guide in its own frame. An anchor opens that section directly.
 // "from" decides where the back button goes: the study subjects or quick revision.
 function openStudyGuide(certId, anchor, from) {
@@ -155,8 +174,10 @@ function openStudyGuide(certId, anchor, from) {
     "ad0-e408": "Complete_Study_Guide_AD0-E408.html",
     "ad0-e409": "Complete_Study_Guide_AD0-E409.html",
     "ad0-e607": "Complete_Study_Guide_AD0-E607.html",
-    "ad0-e605": "Complete_Study_Guide_AD0-E605.html",
+    "ad0-e605": "Complete_Study_Guide_AD0-E615.html",
     "ad0-e606": "Complete_Study_Guide_AD0-E606.html",
+    "ad0-e613": "Complete_Study_Guide_AD0-E613.html",
+    "ad0-e604": "Complete_Study_Guide_AD0-E604.html",
   };
   const filename = studyGuideFiles[certId];
   if (!filename) {
@@ -164,9 +185,12 @@ function openStudyGuide(certId, anchor, from) {
     return;
   }
   const cert = certifications.find((c) => c.id === certId);
+  activateCachedCertification(certId);
   const title = escapeHtml(cert ? cert.name : certId);
   const src = anchor ? `${filename}#${encodeURIComponent(anchor)}` : filename;
-  const back = from === "revision"
+  const back = from === "search"
+    ? `<button class="btn-back-to-subjects" data-action="return-search">← Search results</button>`
+    : from === "revision"
     ? `<button class="btn-back-to-subjects" data-action="start-revision" data-cert-id="${escapeHtml(certId)}">← Quick revision</button>`
     : `<button class="btn-back-to-subjects" data-action="view-study-selection">← Study subjects</button>`;
   currentStudyViewingCertId = certId;
@@ -177,7 +201,7 @@ function openStudyGuide(certId, anchor, from) {
       <div class="study-frame-bar">
         ${back}
         <span class="study-frame-title">${title} study guide</span>
-        <a class="study-frame-open" href="${filename}" target="_blank" rel="noopener">Open in new tab ↗</a>
+        <a class="study-frame-open" href="${src}" target="_blank" rel="noopener">Open in new tab ↗</a>
       </div>
       <iframe class="study-frame" src="${src}" title="${title} study guide"></iframe>
     </div>`;
@@ -187,14 +211,6 @@ function viewPracticeSelection() {
   setSectionName("Practice tests");
   const content = renderPracticeTestsSelection(certifications);
   getContentElement().innerHTML = content;
-  
-  // Add event listeners for starting tests
-  document.querySelectorAll('.btn-start-test:not(:disabled)').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      const certId = e.currentTarget.dataset.certId;
-      startPracticeTestForCertification(certId);
-    });
-  });
 }
 
 function startPracticeTestForCertification(certId) {
@@ -213,6 +229,7 @@ function startPracticeTestForCertification(certId) {
     }
     
     if (questionsArray && questionsArray.length) {
+      activateCachedCertification(certId);
       currentQuizSession = createQuizSession(questionsArray, { mode: "learning", kind: "practice" });
       renderQuizQuestion();
       return;
@@ -230,14 +247,6 @@ function viewMockSelection() {
   setSectionName("Mock examinations");
   const content = renderMockTestsSelection(certifications);
   getContentElement().innerHTML = content;
-  
-  // Add event listeners for starting tests
-  document.querySelectorAll('.btn-start-mock:not(:disabled)').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      const certId = e.currentTarget.dataset.certId;
-      startMockTestForCertification(certId);
-    });
-  });
 }
 
 function startMockTestForCertification(certId) {
@@ -262,6 +271,7 @@ function startMockTestForCertification(certId) {
       const durationMinutes = certExam.specifications?.timeLimit || 
                              Math.ceil((questionsArray.length * 100) / 60);
       
+      activateCachedCertification(certId);
       currentQuizSession = createQuizSession(questionsArray, {
         mode: "exam",
         kind: "mock",
@@ -295,38 +305,31 @@ function viewRevision() {
   setSectionName("Quick revision");
   const content = renderQuickRevisionSelection(certifications, quickRevisionByCert);
   getContentElement().innerHTML = content;
-  
-  // Add event listeners for starting quick revision
-  document.querySelectorAll('.btn-start-revision:not(:disabled)').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      const certId = e.currentTarget.dataset.certId;
-      viewQuickRevisionForCertification(certId);
-    });
-  });
 }
 
 function renderQuizQuestion() {
   setSectionName(currentQuizSession.kind === "mock" ? "Mock examination" : "Practice tests");
-  getContentElement().innerHTML = renderQuiz(currentQuizSession);
+  const notice = certifications.find((cert) => cert.id === currentCertificationId)?.contentNotice;
+  getContentElement().innerHTML = `${notice ? `<p class="callout">${escapeHtml(notice)}</p>` : ""}${renderQuiz(currentQuizSession)}`;
   attachEventListeners();
 }
 
 function startMockTimer() {
-  setTimeout(() => {
+  const session = currentQuizSession;
+  const tick = () => {
+    if (currentQuizSession !== session || session.completed) return;
     const timerEl = document.getElementById("exam-timer");
-    if (!timerEl || !currentQuizSession) return;
-    let remaining = currentQuizSession.durationSeconds;
-    const tick = () => {
-      remaining -= 1;
+    const remaining = Math.max(0, session.durationSeconds - Math.floor((Date.now() - session.startedAt) / 1000));
+    if (timerEl) {
       const minutes = Math.floor(remaining / 60).toString().padStart(2, "0");
-      const seconds = Math.max(0, remaining % 60).toString().padStart(2, "0");
+      const seconds = (remaining % 60).toString().padStart(2, "0");
       timerEl.textContent = `${minutes}:${seconds}`;
-      if (remaining <= 60) timerEl.classList.add("warning");
-      if (remaining > 0) setTimeout(tick, 1000);
-      else finishQuiz();
-    };
-    tick();
-  }, 0);
+      timerEl.classList.toggle("warning", remaining <= 60);
+    }
+    if (remaining > 0 && timerEl) setTimeout(tick, 1000);
+    else if (remaining === 0 && timerEl) finishQuiz();
+  };
+  tick();
 }
 
 function renderQuizResult() {
@@ -339,7 +342,8 @@ function renderQuizResult() {
     date: new Date().toLocaleDateString()
   });
   saveProgress(state);
-  getContentElement().innerHTML = renderResult(result, exam);
+  const notice = certifications.find((cert) => cert.id === currentCertificationId)?.contentNotice;
+  getContentElement().innerHTML = `${notice ? `<p class="callout">${escapeHtml(notice)}</p>` : ""}${renderResult(result, exam)}`;
   attachEventListeners();
 }
 
@@ -353,6 +357,7 @@ function finishQuiz() {
 function attachEventListeners() {}
 
 function handleView(view) {
+  showingSearch = false;
   document.querySelectorAll("[data-view]").forEach((b) => b.classList.toggle("active", b.getAttribute("data-view") === view));
   document.querySelector(".sidebar")?.classList.remove("open");
   switch (view) {
@@ -380,8 +385,12 @@ function initEventHandling() {
     }
     if (event.target.closest('a[href^="#"]')) event.preventDefault();
   });
-  document.getElementById("global-search")?.addEventListener("keyup", (event) => {
-    if (event.key === "Enter" || event.target.value.length > 0) performSearch(event.target.value);
+  document.getElementById("global-search")?.addEventListener("input", (event) => {
+    if (event.target.value.trim()) performSearch(event.target.value);
+    else if (showingSearch) handleView("dashboard");
+  });
+  document.getElementById("global-search")?.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" && event.target.value.trim()) performSearch(event.target.value);
   });
 }
 
@@ -404,6 +413,32 @@ function handleAction(event) {
       });
       break;
 
+    case "open-search-section":
+      showingSearch = false;
+      setSectionName("Study material");
+      document.querySelectorAll(".nav-link").forEach((button) => button.classList.toggle("active", button.getAttribute("data-view") === "study"));
+      openStudyGuide(event.currentTarget.getAttribute("data-cert-id"), event.currentTarget.getAttribute("data-anchor"), "search");
+      break;
+
+    case "open-search-question": {
+      const certId = event.currentTarget.getAttribute("data-cert-id");
+      const question = loadedCertsData[certId]?.questions?.questions.find((item) => item.id === questionId);
+      if (question) {
+        showingSearch = false;
+        activateCachedCertification(certId);
+        document.querySelectorAll(".nav-link").forEach((button) => button.classList.toggle("active", button.getAttribute("data-view") === "practice"));
+        currentQuizSession = createQuizSession([question], { mode: "learning", kind: "practice" });
+        renderQuizQuestion();
+      } else {
+        showToast("Could not open this practice question.");
+      }
+      break;
+    }
+
+    case "return-search":
+      document.getElementById("global-search").value = lastSearchQuery;
+      performSearch(lastSearchQuery);
+      break;
     case "open-chapter":
       if (chapterId) {
         state.lastChapterId = chapterId;
@@ -685,31 +720,21 @@ function handleAction(event) {
 }
 
 function performSearch(query) {
-  if (!query.trim() || !chapters || !questions) return;
-  const q = query.toLowerCase();
-  const results = [];
-  chapters.chapters.forEach((chapter) => {
-    if (chapter.title.toLowerCase().includes(q) || chapter.overview?.toLowerCase().includes(q)) {
-      results.push({ type: "chapter", chapter: chapter.title, text: chapter.overview || chapter.title, chapterId: chapter.id });
-    }
-    // Search topics too
-    chapter.topics?.forEach((topic) => {
-      if (typeof topic === 'string' && topic.toLowerCase().includes(q)) {
-        results.push({ type: "chapter", chapter: chapter.title, text: topic, chapterId: chapter.id });
-      } else if (typeof topic === 'object' && (topic.title.toLowerCase().includes(q) || topic.content.toLowerCase().includes(q))) {
-        results.push({ type: "chapter", chapter: chapter.title, text: topic.title, chapterId: chapter.id });
-      }
-    });
-  });
-  questions.questions.forEach((question) => {
-    if (question.question.toLowerCase().includes(q)) {
-      results.push({ type: "question", chapter: question.topic, text: question.question, chapterId: question.chapterId, questionId: question.id });
-    }
-  });
-  setSectionName(`Search: "${query}"`);
+  const trimmed = query.trim();
+  if (!trimmed) return;
+  const results = searchPortal(trimmed, certifications, guideSearchIndex, loadedCertsData);
+  showingSearch = true;
+  lastSearchQuery = trimmed;
+  document.querySelectorAll(".nav-link").forEach((button) => button.classList.remove("active"));
+  document.body.classList.remove("viewing-study-material");
+  setSectionName(`Search: "${trimmed}"`);
   getContentElement().innerHTML = `
     <div class="page-heading"><div><p class="eyebrow">Search results</p><h1>Found ${results.length} match${results.length === 1 ? "" : "es"}</h1></div></div>
-    ${results.length ? `<div class="search-results">${results.map((result) => `<button class="search-result" data-action="${result.type === "chapter" ? "open-chapter" : "chapter-quiz"}" data-chapter-id="${result.chapterId}" ${result.questionId ? `data-question-id="${result.questionId}"` : ''}><div><strong>${result.chapter}</strong><p>${result.text.substring(0, 100)}…</p></div><small>${result.type}</small></button>`).join("")}</div>` : `<div class="empty-state"><strong>No results found</strong><p>Try different search terms or explore the study material.</p></div>`}`;
+    ${results.length ? `<div class="search-results">${results.map((result) => {
+      const cert = certifications.find((item) => item.id === result.certId);
+      const context = result.section && result.section !== result.title ? ` · ${result.section}` : "";
+      return `<button class="search-result" data-action="${result.type === "guide" ? "open-search-section" : "open-search-question"}" data-cert-id="${escapeHtml(result.certId)}" data-anchor="${escapeHtml(result.anchor || "")}" data-question-id="${escapeHtml(result.questionId || "")}"><div><strong>${escapeHtml(result.title)}</strong><p>${escapeHtml(cert.code)} · ${escapeHtml(cert.name)}${escapeHtml(context)}</p><p>${escapeHtml(result.text)}</p></div><small>${result.type === "guide" ? "Study guide" : "Practice question"}</small></button>`;
+    }).join("")}</div>` : `<div class="empty-state"><strong>No results found</strong><p>Try different search terms or explore the study material.</p></div>`}`;
   attachEventListeners();
 }
 

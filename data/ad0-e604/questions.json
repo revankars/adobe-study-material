@@ -1,0 +1,3371 @@
+{
+  "certificationId": "ad0-e604",
+  "questions": [
+    {
+      "id": "ad0-e604-practice-001",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A web event dataset contains ECID on nearly every event, but CRMID appears only after login. The team wants anonymous-to-authenticated journeys and has a populated AEP identity graph linking ECID to CRMID. Which approach best fits?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use CRMID as the raw person ID and discard all anonymous events."
+        },
+        {
+          "id": "opt-b",
+          "text": "Evaluate graph-based stitching using ECID as persistent ID and CRMID namespace as the target person ID."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a lookup dataset from ECID to CRMID and assume CJA automatically resolves it."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use a summary dataset because the visitor is anonymous."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "GBS uses the persistent ID to query the Identity Service graph for the selected person namespace. It requires graph readiness and valid links; a raw CRMID selection alone cannot rekey anonymous events.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-002",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A seven-day preflight query shows persistent ID coverage of 91%. Adobe's UI guidance says persistent ID coverage should be above 95%. What should the engineer do?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Enable stitching immediately because person ID coverage matters more."
+        },
+        {
+          "id": "opt-b",
+          "text": "Investigate missing persistent IDs and improve instrumentation before enabling stitching."
+        },
+        {
+          "id": "opt-c",
+          "text": "Increase the replay window to 30 days."
+        },
+        {
+          "id": "opt-d",
+          "text": "Change the schema class to Individual Profile."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Persistent ID is required to identify each event's device/browser context. The documented preflight target is above 95%; replay cannot recover events with no persistent ID.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-003",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An organization is enabling field-based stitching. Only 2% of events contain a person ID, but the login event correctly carries both ECID and CRMID. What is the best next step?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Reject the implementation because the field-based person ID target is 95%."
+        },
+        {
+          "id": "opt-b",
+          "text": "Confirm whether each persistent ID has at least one suitable person-ID event and evaluate the documented ideally-above-5% coverage guidance."
+        },
+        {
+          "id": "opt-c",
+          "text": "Switch to summary data."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use the timestamp as Person ID."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Adobe's UI guidance says person-ID coverage for field-based stitching should ideally be above 5%, while persistent ID coverage should be above 95%. A login event can associate a persistent ID with a person.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-004",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "The administrator is following an old runbook that says to open an Adobe Support ticket to request stitching. What should they do now?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Continue with the support ticket because it is mandatory."
+        },
+        {
+          "id": "opt-b",
+          "text": "Use the Enable identity stitching option in the Connections UI; the request method is deprecated."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a new AEP sandbox."
+        },
+        {
+          "id": "opt-d",
+          "text": "Enable stitching in Analysis Workspace."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Adobe marks the support-request procedure as deprecated and directs administrators to enable stitching in event dataset settings in the Connections UI.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-005",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A team wants graph-based stitching but its identity graph is not populated with historical ECID-to-CRMID links for the requested backfill period. What is the likely outcome?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The graph automatically reconstructs all historical identity links from CJA events."
+        },
+        {
+          "id": "opt-b",
+          "text": "Historical replay may not produce the desired stitching because the graph needs relevant historical identity relationships."
+        },
+        {
+          "id": "opt-c",
+          "text": "All events are converted to summary data."
+        },
+        {
+          "id": "opt-d",
+          "text": "CJA creates CRMIDs for unknown ECIDs."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "GBS depends on the Identity Service graph. For historical backfill, Adobe says the graph should already contain historical identities for the relevant period.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-006",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A product owner asks whether identity stitching is supported on an account-based Connection. What is the correct answer?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Yes, for all event datasets."
+        },
+        {
+          "id": "opt-b",
+          "text": "No, identity stitching is available for event datasets in person-based Connections, not account-based Connections."
+        },
+        {
+          "id": "opt-c",
+          "text": "Only summary datasets can be stitched."
+        },
+        {
+          "id": "opt-d",
+          "text": "Only profile datasets can be stitched."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The Connections UI documentation explicitly limits identity stitching to event datasets in person-based Connections.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-007",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A GBS replay uses a monthly lookback and weekly frequency. A visitor authenticates today. Why might yesterday's anonymous events not be restitched immediately?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The monthly window prevents all replay."
+        },
+        {
+          "id": "opt-b",
+          "text": "Replay runs weekly, so recent events may wait until the next scheduled replay."
+        },
+        {
+          "id": "opt-c",
+          "text": "GBS only stitches profile datasets."
+        },
+        {
+          "id": "opt-d",
+          "text": "CJA requires a manual SQL update."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Replay cadence and lookback are separate. Weekly frequency means the replay is not immediate, even though the window covers recent events.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-008",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A persistent ID is linked in the identity graph to two email identities on a shared tablet. What should the implementation team do?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Assume CJA selects the most recently typed email in all cases."
+        },
+        {
+          "id": "opt-b",
+          "text": "Review shared-device behavior, identity graph link rules, namespace priorities, and test representative IDs."
+        },
+        {
+          "id": "opt-c",
+          "text": "Disable all identity namespaces."
+        },
+        {
+          "id": "opt-d",
+          "text": "Convert the events to daily summary rows."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Shared-device graphs can contain multiple candidates. Adobe documents selection behavior and the influence of graph-linking rules; this must be explicitly tested.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-009",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A dataset has both ECID and CRMID fields, but neither field is declared as an identity in its XDM schema. The team wants field-based stitching. What should be corrected?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Mark the relevant fields as identities in the schema or use a correctly configured identityMap."
+        },
+        {
+          "id": "opt-b",
+          "text": "Change the dataset to Lookup."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a new Workspace project."
+        },
+        {
+          "id": "opt-d",
+          "text": "Set the Data View session timeout to zero."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Adobe's preflight guidance requires XDM fields used as persistent or person IDs to be properly marked as identities, or supplied through identityMap.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-010",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A graph-based stitching engineer sees no Person ID coverage metric in the stitching preview. Is this necessarily a failure?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Yes; every stitching method must show the same metrics."
+        },
+        {
+          "id": "opt-b",
+          "text": "No; stitching metrics and Bad IDs panels are not available for graph-based stitching."
+        },
+        {
+          "id": "opt-c",
+          "text": "Yes; the source dataset is always corrupt."
+        },
+        {
+          "id": "opt-d",
+          "text": "No; GBS does not use person identities."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Adobe explicitly notes stitching metrics and Bad IDs are not available for GBS in those UI panels. Validate graph links through Identity Graph Viewer.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-011",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "The organization wants to stitch anonymous events for up to 90 days. Which setting governs how far back events are replayed?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Data View session timeout."
+        },
+        {
+          "id": "opt-b",
+          "text": "The stitching replay lookback window, subject to package options."
+        },
+        {
+          "id": "opt-c",
+          "text": "Dataset retention only."
+        },
+        {
+          "id": "opt-d",
+          "text": "Workspace panel date range."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Replay lookback is a stitching configuration and is distinct from Data View sessionization, Connection retention, and Workspace reporting date ranges.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-012",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A GBS implementation needs identity relationships from several event and profile datasets. What must be true of the relevant sources?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "They must be enabled to contribute identity data to the Identity Service graph where required."
+        },
+        {
+          "id": "opt-b",
+          "text": "They must all be summary datasets."
+        },
+        {
+          "id": "opt-c",
+          "text": "They must all use the same event timestamp."
+        },
+        {
+          "id": "opt-d",
+          "text": "They must be in separate sandboxes."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "GBS depends on Identity Service. Relevant datasets must be configured for identity graph ingestion so identity relationships are available.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-013",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An engineer removes the source event dataset after enabling stitching. What should they expect?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The stitched dataset continues independently forever."
+        },
+        {
+          "id": "opt-b",
+          "text": "The stitching process stops and the generated stitched dataset is removed by the system."
+        },
+        {
+          "id": "opt-c",
+          "text": "Only Workspace visualizations are deleted."
+        },
+        {
+          "id": "opt-d",
+          "text": "The identity graph is automatically rebuilt."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Adobe documents that removing the source dataset stops processing and the stitched dataset is removed.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-014",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A privacy deletion request applies to an identity used in GBS. What is the correct operational response?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Delete only the visible Workspace row."
+        },
+        {
+          "id": "opt-b",
+          "text": "Follow the current privacy workflow to remove the identity and undo relevant stitching associations across unauthenticated events."
+        },
+        {
+          "id": "opt-c",
+          "text": "Increase the replay window."
+        },
+        {
+          "id": "opt-d",
+          "text": "Keep the graph link to preserve historical attribution."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Stitching has privacy/unstitching implications. The current Adobe process must be followed, including identity removal and undoing applicable associations.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-015",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A Connection contains a stitched web dataset and an unstitched app dataset. What else is needed for a unified cross-channel report?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Nothing; adding both datasets automatically aligns every identifier."
+        },
+        {
+          "id": "opt-b",
+          "text": "Configure compatible person IDs for the datasets and validate that the stitched identifier aligns with the other dataset's person key."
+        },
+        {
+          "id": "opt-c",
+          "text": "Set both datasets to Summary."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use only a session container."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Stitching rekeys the selected event dataset; cross-channel analysis still requires the other datasets in the Connection and correct person-ID configuration.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-061",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A team is creating a new CJA Connection and has six candidate datasets: two web/mobile behavioral datasets, a CRM customer table, a product catalog, campaign metadata, and aggregate media-spend data. What is the best first step?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Classify each dataset by its analytical role and schema: event for timestamped behavior, profile for person attributes, lookup for keyed reference data, and summary for aggregate metrics; then confirm they are in the same sandbox."
+        },
+        {
+          "id": "opt-b",
+          "text": "Add all six as event datasets because CJA converts every dataset to events."
+        },
+        {
+          "id": "opt-c",
+          "text": "Add all six as profile datasets so every row is person-based."
+        },
+        {
+          "id": "opt-d",
+          "text": "Create six separate Connections because a Connection can contain only one dataset."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Choose dataset type by purpose, not by source-system name. Event datasets provide behavioral rows; profile datasets enrich people; lookup datasets enrich event values through matching keys; summary datasets provide aggregate time-series metrics. All selected datasets must be available in the same AEP sandbox. Check the CJA edition for multi-event support and limits.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-062",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A user says a CJA Connection cannot be created because they added only a Profile dataset and a Lookup dataset. Which requirement explains the issue?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A Connection must include at least one Event dataset or one Summary dataset; Profile and Lookup datasets alone are not sufficient."
+        },
+        {
+          "id": "opt-b",
+          "text": "A Connection must contain exactly one Profile dataset."
+        },
+        {
+          "id": "opt-c",
+          "text": "A Connection must contain a Lookup dataset with a Person ID."
+        },
+        {
+          "id": "opt-d",
+          "text": "A Connection cannot contain Profile datasets."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The current Connections overview states that a Connection needs at least one Event or Summary dataset. Profile and Lookup datasets supplement qualifying data; they do not independently provide the required event/summary foundation. This is an important correction to older shorthand that says an Event dataset is always mandatory.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-063",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A product catalog is refreshed weekly and contains product ID, category, brand, and product name. Website events contain product ID. Which dataset type and configuration are most appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Lookup dataset; match the catalog key to the product ID field in the event dataset, ensuring compatible data types."
+        },
+        {
+          "id": "opt-b",
+          "text": "Profile dataset; match product ID to the Person ID."
+        },
+        {
+          "id": "opt-c",
+          "text": "Event dataset; assign a timestamp to each catalog row."
+        },
+        {
+          "id": "opt-d",
+          "text": "Summary dataset; use product ID as the aggregate metric."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A Lookup dataset enriches event records using a matching key. The key and event-side field must have compatible data types and values. Profile is for person-level attributes; Summary is for aggregate metrics over time.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-064",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An administrator wants to keep only the most recent 12 months of event data in CJA. Which setting should be configured, and what does it do?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Enable the rolling data retention window in Connection settings and select 12 months; it governs retention of event data based on event timestamps."
+        },
+        {
+          "id": "opt-b",
+          "text": "Enable backfill for 12 months; this automatically deletes all older events."
+        },
+        {
+          "id": "opt-c",
+          "text": "Set a 12-month expiration on every metric in the Data View."
+        },
+        {
+          "id": "opt-d",
+          "text": "Set the AEP sandbox to expire after 12 months."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The rolling data window is a Connection-level retention control for event data, based on timestamps. Profile and Lookup datasets do not have independent timestamps; their retained data follows the Connection's applicable event-data window. It is not the same as backfill.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-065",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A new historical batch must be loaded into a dataset that was already added to a Connection. Which concept should the analyst distinguish from rolling retention?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Backfill controls whether historical data is brought into CJA; rolling retention controls how long event data is retained."
+        },
+        {
+          "id": "opt-b",
+          "text": "Backfill controls session timeout; rolling retention controls attribution."
+        },
+        {
+          "id": "opt-c",
+          "text": "Backfill is the same as a Data View date range."
+        },
+        {
+          "id": "opt-d",
+          "text": "Rolling retention imports historical records, while backfill deletes old records."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Backfill/import-history and rolling retention solve different problems. Backfill concerns bringing existing historical records into CJA. Rolling retention removes data outside the configured retention window. Confirm the dataset's import/backfill controls and current product behavior in the Connection UI.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-066",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A team cannot see a dataset while building a Connection. The dataset exists in AEP, but it was created in a different sandbox. What is the most likely cause?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The Connection is sandbox-specific; create/use a Connection in the sandbox containing the dataset or move/recreate the dataset appropriately."
+        },
+        {
+          "id": "opt-b",
+          "text": "The dataset must be converted to a Data View first."
+        },
+        {
+          "id": "opt-c",
+          "text": "The dataset is invisible until a Workspace project is created."
+        },
+        {
+          "id": "opt-d",
+          "text": "The Person ID must be renamed to ECID."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A CJA Connection draws datasets from one selected AEP sandbox. A dataset in another sandbox will not appear as an eligible dataset in that Connection. The sandbox cannot be changed after the Connection is saved, so verify it before configuring datasets.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-067",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A web dataset uses ECID as its Person ID, while a mobile dataset uses a CRM ID. Both contain the same customer journey, but cross-channel people and sessions are fragmented. What should be reviewed first?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Identity strategy: determine a common, consistently populated Person ID or an appropriate supported stitching approach across the event datasets."
+        },
+        {
+          "id": "opt-b",
+          "text": "Change both datasets to Lookup type."
+        },
+        {
+          "id": "opt-c",
+          "text": "Use the product SKU as the Person ID."
+        },
+        {
+          "id": "opt-d",
+          "text": "Increase the Workspace panel width."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "CJA combines event datasets using their configured Person ID semantics. Different identity values do not become the same person merely because they belong to the same customer. Align identity strategy or use an eligible stitching capability where appropriate; validate coverage and namespace behavior.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-068",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A Connection shows skipped event records. Which pair of problems is a plausible cause that should be investigated in the dataset and Connection diagnostics?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Missing/invalid event timestamp and missing or invalid Person ID."
+        },
+        {
+          "id": "opt-b",
+          "text": "Long dimension labels and a large Workspace panel."
+        },
+        {
+          "id": "opt-c",
+          "text": "An unused calculated metric and an unpublished audience."
+        },
+        {
+          "id": "opt-d",
+          "text": "An incorrect chart color and a missing project description."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Event records need a valid timestamp and a valid configured Person ID. Inspect skipped-record details in the Connection panel and verify the underlying event rows, identity field/namespace, and timestamp values. Do not assume every skipped row has the same cause.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-069",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An analyst says stitching works because the web and CRM datasets both contain a field named customer_id. What is the key requirement beyond matching field names?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The values must resolve to the same configured identity/namespace semantics and be usable by the selected stitching method; matching labels alone do not stitch records."
+        },
+        {
+          "id": "opt-b",
+          "text": "The fields must have different names."
+        },
+        {
+          "id": "opt-c",
+          "text": "The field must be a metric."
+        },
+        {
+          "id": "opt-d",
+          "text": "The datasets must be in separate sandboxes."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Stitching depends on the configured identity namespace and actual identity values/graph relationships, not simply identical field labels. Review the stitching FAQ and Connection configuration, including persistent ID, selected Person ID namespace, and identity graph readiness.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-070",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A CJA administrator accidentally selects the wrong AEP sandbox while creating a Connection. After saving, what is the correct remediation?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create a new Connection using the correct sandbox; the sandbox selection cannot be changed on the saved Connection."
+        },
+        {
+          "id": "opt-b",
+          "text": "Edit the saved Connection and switch its sandbox in place."
+        },
+        {
+          "id": "opt-c",
+          "text": "Change the Data View's timezone to the correct sandbox."
+        },
+        {
+          "id": "opt-d",
+          "text": "Rename the datasets; sandbox membership updates automatically."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The sandbox is selected when a Connection is created and cannot be changed after saving. The FAQ's practical troubleshooting clue for an unavailable dataset is often that the wrong sandbox was selected.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-016",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A campaign dimension must preserve the first campaign value for a person across later events. Which persistence allocation is appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Most Recent"
+        },
+        {
+          "id": "opt-b",
+          "text": "Original"
+        },
+        {
+          "id": "opt-c",
+          "text": "All"
+        },
+        {
+          "id": "opt-d",
+          "text": "No value"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Original retains the first value rather than allowing later values to overwrite it. Select expiration to match the business reporting window.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-017",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A Data View is used for executive acquisition reporting and operational channel reporting. The two teams need different session timeouts. What is the cleanest design?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Change the source event timestamps."
+        },
+        {
+          "id": "opt-b",
+          "text": "Create separate Data Views on the same Connection with different session settings."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create duplicate AEP datasets."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use a calculated metric to simulate a session."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Data View settings are independently configurable. Separate Data Views can represent distinct business definitions without modifying source data.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-018",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A numeric field named order_value should appear as currency in Workspace. Where should the reporting behavior be configured?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Only in the AEP ingestion pipeline."
+        },
+        {
+          "id": "opt-b",
+          "text": "In the Data View component settings, using the appropriate metric format/currency configuration."
+        },
+        {
+          "id": "opt-c",
+          "text": "In the Connection Person ID setting."
+        },
+        {
+          "id": "opt-d",
+          "text": "In the Identity Graph Viewer."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Data View component settings control reporting component type, name, and formatting. This is non-destructive to the source dataset.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-019",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A marketer needs both first-touch and last-touch campaign credit. What is the best practice?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use one ambiguous Campaign metric and change its name in Workspace."
+        },
+        {
+          "id": "opt-b",
+          "text": "Create clearly named component/reporting definitions with explicit allocation or attribution model and lookback window."
+        },
+        {
+          "id": "opt-c",
+          "text": "Change the AEP schema class."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use a Profile dataset as the campaign dimension."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "First-touch and last-touch are different business definitions. Make model, scope, and window explicit to prevent misleading interpretation.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-020",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A field is missing from the Data View component list. What should be checked first?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Whether a Workspace visualization is selected."
+        },
+        {
+          "id": "opt-b",
+          "text": "Whether the field exists in a dataset schema included in the Connection and whether component inclusion/access settings permit it."
+        },
+        {
+          "id": "opt-c",
+          "text": "Whether a replay window is monthly."
+        },
+        {
+          "id": "opt-d",
+          "text": "Whether the browser cache is disabled."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "A Data View can expose fields from its Connection. Confirm dataset inclusion, schema path, component filtering, and access.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-021",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A reporting analyst needs a dimension value to remain eligible until a purchase event occurs. Which persistence concept is relevant?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Expiration by metric event."
+        },
+        {
+          "id": "opt-b",
+          "text": "Summary Data Group."
+        },
+        {
+          "id": "opt-c",
+          "text": "Identity graph namespace."
+        },
+        {
+          "id": "opt-d",
+          "text": "Dataset backfill."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Persistence expiration can be tied to a metric event, allowing the retained dimension value to stop persisting when the specified event occurs.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-022",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A derived field is created to normalize campaign codes for CJA reporting. What does this change?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "It rewrites the source AEP dataset rows."
+        },
+        {
+          "id": "opt-b",
+          "text": "It creates a CJA-layer transformation available for reporting; source records remain unchanged."
+        },
+        {
+          "id": "opt-c",
+          "text": "It changes the AEP schema class."
+        },
+        {
+          "id": "opt-d",
+          "text": "It changes identity graph links."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Derived fields are reporting-layer transformations, not physical updates to the persisted dataset.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-023",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An analyst reports 30-minute sessions, but the Data View timeout is 30 minutes and a new session-start metric is configured on app launch. What should be tested?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Whether app launch triggers session starts as intended and how that interacts with timeout rules."
+        },
+        {
+          "id": "opt-b",
+          "text": "Whether all metrics are converted to dimensions."
+        },
+        {
+          "id": "opt-c",
+          "text": "Whether the lookup key is unique."
+        },
+        {
+          "id": "opt-d",
+          "text": "Whether the Connection has a summary dataset."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Session timeout and optional session-start metrics jointly shape sessionization. Validate the actual event sequence against the intended rule.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-024",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A field containing values 1–100 must be reported in ranges 1–10, 11–20, etc. Which feature is most directly relevant?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Value bucketing on a dimension."
+        },
+        {
+          "id": "opt-b",
+          "text": "Identity stitching."
+        },
+        {
+          "id": "opt-c",
+          "text": "Connection backfill."
+        },
+        {
+          "id": "opt-d",
+          "text": "Audience publishing."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Value bucketing groups numeric dimension values into defined ranges for reporting.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-025",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A Data View component's label is changed from raw XDM path to 'Net Sales'. What happens to the underlying AEP records?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "They are renamed."
+        },
+        {
+          "id": "opt-b",
+          "text": "They are unchanged; only the CJA component label changes."
+        },
+        {
+          "id": "opt-c",
+          "text": "They are deleted and reingested."
+        },
+        {
+          "id": "opt-d",
+          "text": "They are stitched."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Data View component names are analyst-facing labels and do not mutate source dataset fields.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-026",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An executive wants last-touch credit across all channels during the 30 days before conversion. Which three choices must be made explicit?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Metric color, panel layout, and project title."
+        },
+        {
+          "id": "opt-b",
+          "text": "Attribution model, container/scope, and lookback window."
+        },
+        {
+          "id": "opt-c",
+          "text": "Schema class, dataset ID, and sandbox name only."
+        },
+        {
+          "id": "opt-d",
+          "text": "Identity graph refresh, dataset batch, and retention."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Attribution is defined by the model, scope/container, and lookback period; these determine eligible touchpoints and credit assignment.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-027",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A Data View uses a session container segment for 'sessions with add-to-cart'. A report instead needs people who ever added to cart and later purchased. What should change?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use a person-level filter with logic that captures the required journey conditions."
+        },
+        {
+          "id": "opt-b",
+          "text": "Use a lookup key."
+        },
+        {
+          "id": "opt-c",
+          "text": "Change metric formatting to currency."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use a summary schema."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The required population is people across their activity, not only sessions containing a single event. A Person container is appropriate when identity is valid.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-028",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A dimension is persisted using Most Recent allocation for 30 days. What does that mean?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The first value remains forever."
+        },
+        {
+          "id": "opt-b",
+          "text": "The latest value replaces prior values and remains eligible for the configured 30-day expiration."
+        },
+        {
+          "id": "opt-c",
+          "text": "All values are retained indefinitely."
+        },
+        {
+          "id": "opt-d",
+          "text": "Only the current event receives credit."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Most Recent is an allocation rule; 30 days is the expiration rule. They are separate parts of persistence configuration.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-029",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A component is configured as a metric, but analysts need to break it down by product category. What should the developer provide?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A dimension component for product category and a metric for the measure."
+        },
+        {
+          "id": "opt-b",
+          "text": "A new Connection per category."
+        },
+        {
+          "id": "opt-c",
+          "text": "A person ID based on product category."
+        },
+        {
+          "id": "opt-d",
+          "text": "A stitching replay."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Metrics quantify outcomes; dimensions categorize/break down those outcomes. Configure both components appropriately.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-030",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A CJA developer wants a transformation reused across several Data Views on one Connection. Which feature should be evaluated?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A Connection-level derived field."
+        },
+        {
+          "id": "opt-b",
+          "text": "A Workspace-only annotation."
+        },
+        {
+          "id": "opt-c",
+          "text": "A new identity namespace."
+        },
+        {
+          "id": "opt-d",
+          "text": "A Data View session timeout."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Derived fields are managed at the Connection level and can be reused by Data Views built on that Connection, subject to the field's intended semantics.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-071",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A report displays a blank/unspecified bucket for a dimension, and the analyst wants a friendlier label such as 'Not provided'. Where should the analyst configure this?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "In the Data View component settings for that dimension, use the available No Value/unspecified value handling or value override option."
+        },
+        {
+          "id": "opt-b",
+          "text": "In the AEP dataset's timestamp field."
+        },
+        {
+          "id": "opt-c",
+          "text": "In the Connection's sandbox selector."
+        },
+        {
+          "id": "opt-d",
+          "text": "In the Workspace visualization's color palette."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No Value/unspecified handling is a Data View component configuration task, not a change to source records. The exact control label can vary by component type and UI version; confirm the current component settings rather than assuming that a source-data update is required.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-072",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A dimension should retain its value only for the current visit. Which persistence configuration is the closest match?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Set the dimension's persistence expiration to Session and choose the appropriate allocation model for the intended behavior."
+        },
+        {
+          "id": "opt-b",
+          "text": "Set expiration to Never and allocation to Original."
+        },
+        {
+          "id": "opt-c",
+          "text": "Set the Connection rolling data window to one month."
+        },
+        {
+          "id": "opt-d",
+          "text": "Set the Workspace project date range to one session."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Dimension persistence is configured in Data View component settings. Expiration controls how long a value persists; allocation controls which value is retained when multiple values occur. Session expiration scopes persistence to the session. Attribution settings and persistence settings are related concepts but are not interchangeable.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-073",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A conversion should receive credit only for touchpoints within the session in which the conversion occurred. Which attribution configuration should be selected?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use the Session attribution container; its lookback is limited to the beginning of the conversion session and follows the Data View session definition."
+        },
+        {
+          "id": "opt-b",
+          "text": "Use Person container with a 90-day lookback."
+        },
+        {
+          "id": "opt-c",
+          "text": "Use First Touch with no expiration."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use a 12-month Connection rolling window."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The Session attribution container looks back to the beginning of the session in which the conversion occurred. Adobe documents that when Session is selected, the attribution lookback is automatically set to the reporting window and cannot be changed. This is distinct from choosing an attribution model such as Last Touch.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-074",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A metric should count how many times a particular event value occurs, rather than summing a numeric field's contents. Which metric behavior is appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use the event/dimension's Count Instances behavior where available; distinguish it from Count Values and numeric Sum."
+        },
+        {
+          "id": "opt-b",
+          "text": "Use only Average."
+        },
+        {
+          "id": "opt-c",
+          "text": "Use the Person metric and rename it to Instances."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use the Connection record count as the metric."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Count Instances counts occurrences/instances of the component. Count Values counts populated values under its defined behavior, while Sum adds numeric values. The correct choice depends on the component's data type and intended measure; inspect the Behavior/metric settings and validate against raw records.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-075",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An analyst wants to remove test purchases with transaction IDs beginning TEST from reporting without deleting source data. What is the best approach?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use the Data View component's exclude/include value controls or an appropriate Data View filter/derived field to exclude the dummy values from analysis."
+        },
+        {
+          "id": "opt-b",
+          "text": "Delete the AEP event dataset."
+        },
+        {
+          "id": "opt-c",
+          "text": "Change the event timestamp to null."
+        },
+        {
+          "id": "opt-d",
+          "text": "Disable all purchase events in the SDK."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Use a non-destructive Data View configuration to exclude known test/dummy values. Confirm whether the exclusion is component-specific or should apply across multiple components; a Data View filter or derived field may be more appropriate for broader logic. Do not delete source data just to hide test transactions.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-076",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A numeric field contains order values. The analyst wants ranges such as 0–49, 50–99, and 100+. Which feature should be used?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create value buckets/ranges for the dimension or derived component, then validate boundary behavior."
+        },
+        {
+          "id": "opt-b",
+          "text": "Use attribution expiration."
+        },
+        {
+          "id": "opt-c",
+          "text": "Use a Lookup dataset's Person ID."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use a Flow visualization."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Bucketing groups numeric values into defined ranges for easier analysis. Carefully define inclusive/exclusive boundaries, null handling, and the upper range so values are not omitted or double-counted.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-077",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A dimension should report the number of occurrences for each value, and the analyst sees a Behavior setting with Count options. What should be validated?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "That the component is configured for the intended Count behavior and that the metric semantics (Count Instances versus Count Values) match the business question."
+        },
+        {
+          "id": "opt-b",
+          "text": "That the Connection is configured for graph stitching."
+        },
+        {
+          "id": "opt-c",
+          "text": "That the Workspace project uses a dark theme."
+        },
+        {
+          "id": "opt-d",
+          "text": "That the field is marked as a primary key in every dataset."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Behavior controls how a component is interpreted or counted in the Data View. Do not confuse a dimension's lowercase/formatting behavior with metric counting. Validate the configured Count behavior and compare the result with a small known sample.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-078",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "The default People metric has a confusing label for a business audience. Where should it be renamed?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "In the Data View, select the People metric component and edit its component name/label in the component settings."
+        },
+        {
+          "id": "opt-b",
+          "text": "In the AEP Identity Service namespace settings."
+        },
+        {
+          "id": "opt-c",
+          "text": "In the Connection sandbox selector."
+        },
+        {
+          "id": "opt-d",
+          "text": "In the Workspace Freeform table cell."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The People metric is a Data View component. Rename/curate it in the Data View component configuration so the label is consistent wherever that Data View is used.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-079",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A client wants to capture the product family from a value such as 'category.subcategory.product'. Which approach is suitable if the required part is defined by delimiters?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use a derived field Substring/split-style transformation with the correct delimiter and position, then test values with missing or extra delimiters."
+        },
+        {
+          "id": "opt-b",
+          "text": "Use attribution allocation."
+        },
+        {
+          "id": "opt-c",
+          "text": "Use a Venn visualization."
+        },
+        {
+          "id": "opt-d",
+          "text": "Change the dataset type to Profile."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Substring and related derived-field transformations can extract a portion of a string. Define the delimiter and segment/position carefully, and test edge cases. For a URL, use URL parsing functions when the goal is to isolate a URL component rather than manually slicing arbitrary characters.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-080",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A URL dimension contains values such as https://www.example.com/products/shoes. The analyst needs the path without protocol or host. What is the most robust approach?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use a URL Parse transformation/function and select the required URL component, rather than relying on a fixed character offset."
+        },
+        {
+          "id": "opt-b",
+          "text": "Use a numeric bucket."
+        },
+        {
+          "id": "opt-c",
+          "text": "Use Last Touch attribution."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use the People container."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "URL parsing is designed to extract structured URL parts. It is more resilient than hard-coded substring positions when protocols, host lengths, query strings, or URL formats vary.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-081",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A report should show only the most recent two weeks of records. Which configuration should the analyst consider first, and what distinction matters?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use the Data View's reporting date range for the analysis window; use Connection rolling retention only when the goal is to retain/delete stored event history."
+        },
+        {
+          "id": "opt-b",
+          "text": "Set every dimension's expiration to two weeks."
+        },
+        {
+          "id": "opt-c",
+          "text": "Enable 12-month backfill."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use a Flow visualization with two nodes."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A Data View date range/reporting window controls what period is available or selected for analysis in that Data View, depending on the current UI feature. Connection rolling retention is a storage/retention control and can remove older data; it is not simply a report filter. Backfill is historical ingestion, not a reporting date range.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-082",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A retailer uses a 4-5-4 fiscal calendar. The analyst needs fiscal months to align to the retailer's defined calendar rather than standard calendar months. What should be configured?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use the supported custom calendar/fiscal calendar settings and validate the fiscal year start, week pattern, and start/end boundaries for each fiscal period."
+        },
+        {
+          "id": "opt-b",
+          "text": "Change the AEP sandbox timezone only."
+        },
+        {
+          "id": "opt-c",
+          "text": "Set attribution to First Touch."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use the Lookup dataset's primary key as the date."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A 4-5-4 calendar is a retail fiscal calendar pattern, not a standard calendar-month setting. Configure the applicable custom calendar in the reporting/Data View context supported by the product, then test dates around month and fiscal-year boundaries (including March/April) against the retailer's official calendar. Do not guess the boundary dates without the calendar definition.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-083",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A project owner wants analysts to see only approved dimensions and metrics. What is the correct curation workflow?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Curate components in the Data View by including/excluding or organizing the dimensions and metrics, then ensure the Workspace project uses that Data View."
+        },
+        {
+          "id": "opt-b",
+          "text": "Delete unapproved fields from the AEP schema."
+        },
+        {
+          "id": "opt-c",
+          "text": "Hide columns separately in every Workspace panel and assume that changes all projects."
+        },
+        {
+          "id": "opt-d",
+          "text": "Remove the Connection."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Data View curation determines which components are available to Workspace users of that Data View. It is different from deleting fields in AEP and different from hiding columns in one Workspace project.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-084",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A report needs a dimension's value to persist using the most recently seen value for the session. Which pair of settings should be reviewed?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Allocation model = Most Recent, and expiration = Session."
+        },
+        {
+          "id": "opt-b",
+          "text": "Attribution model = Linear, and Connection retention = 12 months."
+        },
+        {
+          "id": "opt-c",
+          "text": "Container = People, and timestamp = Hour."
+        },
+        {
+          "id": "opt-d",
+          "text": "Lookup key = Person ID, and expiration = Never."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Allocation and expiration are separate persistence settings. Most Recent determines which value wins when multiple values occur; Session determines how long that value persists. Confirm whether this behavior is appropriate for the dimension's business meaning.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-085",
+      "chapterId": "dataviews",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A client asks to apply a filter to all reports that use a particular Data View, rather than repeatedly adding a segment in each Workspace panel. Where should the analyst look?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Data View-level filters/settings, while confirming whether the requirement is truly global to every project using that Data View."
+        },
+        {
+          "id": "opt-b",
+          "text": "Only the chart visualization settings."
+        },
+        {
+          "id": "opt-c",
+          "text": "Only the AEP dataset's display name."
+        },
+        {
+          "id": "opt-d",
+          "text": "Only the browser's URL."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A Data View-level filter affects the interpretation/availability of data for projects using that Data View. A Workspace segment/filter is applied at the project or panel/report level. Choose the scope deliberately because Data View changes can affect multiple users and projects.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-031",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "Workspace revenue is 18% higher than the source SQL sum. What is the best diagnostic sequence?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Assume CJA is wrong and recreate the Connection."
+        },
+        {
+          "id": "opt-b",
+          "text": "Align date range, timezone, filters, metric definition, dataset grain, and duplicate handling; then compare layer by layer."
+        },
+        {
+          "id": "opt-c",
+          "text": "Change all event timestamps to midnight."
+        },
+        {
+          "id": "opt-d",
+          "text": "Delete the Data View."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "A valid reconciliation compares equivalent data and logic. Filters, attribution, deduplication, date boundaries, and grain commonly explain differences.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-032",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A dataset preview shows 100,000 rows, but the Connection reports 82,000 added and 18,000 skipped. What should be investigated?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Only Workspace chart colors."
+        },
+        {
+          "id": "opt-b",
+          "text": "Skipped-record reasons, especially missing selected Person ID and invalid timestamps."
+        },
+        {
+          "id": "opt-c",
+          "text": "The campaign lookup display name."
+        },
+        {
+          "id": "opt-d",
+          "text": "The user's browser zoom."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The counts reconcile numerically; inspect skipped records and Connection settings to identify why those records were not imported.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-033",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A daily event count drops to zero after a deployment. What should be checked first?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Data View attribution model."
+        },
+        {
+          "id": "opt-b",
+          "text": "Source instrumentation and AEP ingestion/batch status for the affected period."
+        },
+        {
+          "id": "opt-c",
+          "text": "Audience refresh schedule."
+        },
+        {
+          "id": "opt-d",
+          "text": "Workspace visualization type."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Start at the source and dataset layers. Confirm events are still being emitted and ingested before troubleshooting reporting components.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-034",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A Query Service count is correct, but Workspace People is much lower than expected. Which cause is most likely?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Identity fragmentation or missing/inconsistent Person IDs."
+        },
+        {
+          "id": "opt-b",
+          "text": "The line chart is too narrow."
+        },
+        {
+          "id": "opt-c",
+          "text": "Currency format is incorrect."
+        },
+        {
+          "id": "opt-d",
+          "text": "A summary dataset has a daily timestamp."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "People counts depend on identity linkage. Compare identity coverage and values across all connected datasets.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-035",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A lookup enrichment returns 'No value' for many product categories. What should be tested?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Lookup Key and Matching Key equality, data type/normalization, nulls, and key uniqueness."
+        },
+        {
+          "id": "opt-b",
+          "text": "Data View session timeout."
+        },
+        {
+          "id": "opt-c",
+          "text": "The GBS replay schedule."
+        },
+        {
+          "id": "opt-d",
+          "text": "The Workspace panel title."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Lookup enrichment depends on matching keys. Type mismatches, whitespace, case, missing values, or duplicate keys can reduce match quality.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-036",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A report has an unexplained gap for historical months, but current events are flowing. What should be checked?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Whether historical backfill was requested and completed, and whether the period is within retention."
+        },
+        {
+          "id": "opt-b",
+          "text": "Whether the Data View name is unique."
+        },
+        {
+          "id": "opt-c",
+          "text": "Whether the profile dataset has a lookup key."
+        },
+        {
+          "id": "opt-d",
+          "text": "Whether the user changed their password."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Ongoing import and historical backfill are separate. Check backfill status and retention for the missing period.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-037",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A dataset has a high duplicate purchase count. Which validation is most useful?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Group by stable order/event ID and inspect duplicate frequency and source retry behavior."
+        },
+        {
+          "id": "opt-b",
+          "text": "Change the person ID namespace."
+        },
+        {
+          "id": "opt-c",
+          "text": "Increase session timeout."
+        },
+        {
+          "id": "opt-d",
+          "text": "Publish an audience."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Deduplication starts with a stable business/event key and source behavior. Determine whether duplicates are true repeat purchases or repeated ingestion.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-038",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A developer must verify identity coverage across a seven-day period. Which system is appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "AEP Query Service against the dataset, plus Identity Graph Viewer for GBS graph links."
+        },
+        {
+          "id": "opt-b",
+          "text": "Only a Workspace pie chart."
+        },
+        {
+          "id": "opt-c",
+          "text": "Only an audience export."
+        },
+        {
+          "id": "opt-d",
+          "text": "Only the Data View component list."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Query Service validates source-field coverage. For GBS, graph relationships must also be inspected in the Identity Graph Viewer.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-039",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An administrator sees no Bad ID panel for a GBS dataset. What should they conclude?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The data has no invalid IDs."
+        },
+        {
+          "id": "opt-b",
+          "text": "The Bad IDs diagnostic is not available for graph-based stitching; use other validation methods."
+        },
+        {
+          "id": "opt-c",
+          "text": "The Connection is corrupted."
+        },
+        {
+          "id": "opt-d",
+          "text": "The dataset is actually a summary dataset."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Adobe documents that Bad ID diagnostics are not available for GBS in the stitching preview. Absence of the panel is not proof of clean data.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-040",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A placeholder person ID 'undefined' appears on over a million events monthly in a field-based stitching dataset. What risk exists?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "It can be classified as a Bad ID and future events with that value may be discarded from Connection data."
+        },
+        {
+          "id": "opt-b",
+          "text": "It will improve cross-device resolution."
+        },
+        {
+          "id": "opt-c",
+          "text": "It converts all events to profile records."
+        },
+        {
+          "id": "opt-d",
+          "text": "It forces a daily replay."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Adobe describes Bad IDs including placeholder values such as 'undefined'; future events containing a marked Bad ID can be discarded.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-041",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A team wants to validate the hourly summary metric for a timezone with a 30-minute offset. What should they know?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "All timezone offsets are preserved exactly in CJA."
+        },
+        {
+          "id": "opt-b",
+          "text": "Adobe documents that the 30-minute offset is dropped when reporting summary data; validate expected hour bucketing."
+        },
+        {
+          "id": "opt-c",
+          "text": "Hourly data is unsupported."
+        },
+        {
+          "id": "opt-d",
+          "text": "The data must be converted to Profile class."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Summary-data timezone handling has a documented half-hour offset limitation. Test actual reporting buckets for the configured schema timezone.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-042",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "The event dataset's Person ID field is populated, but the graph viewer does not show the selected ECID linked to CRMID. What is the likely issue?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The graph lacks the identity relationship or relevant source identity ingestion."
+        },
+        {
+          "id": "opt-b",
+          "text": "The Data View needs a new metric."
+        },
+        {
+          "id": "opt-c",
+          "text": "The session timeout is too short."
+        },
+        {
+          "id": "opt-d",
+          "text": "The event dataset should be a lookup."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "GBS resolves through the Identity Service graph. A populated CRMID field elsewhere does not prove the graph has the required edge.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-043",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "The QA analyst reports a discrepancy between CJA and SQL. The SQL query uses UTC but the Workspace panel uses a local timezone. What is the likely impact?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Date boundary differences can cause rows to fall into different reporting days."
+        },
+        {
+          "id": "opt-b",
+          "text": "The Connection Person ID changes."
+        },
+        {
+          "id": "opt-c",
+          "text": "The dataset class changes."
+        },
+        {
+          "id": "opt-d",
+          "text": "The audience is automatically refreshed."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Timezone alignment is essential for reconciliation, especially around midnight and daily summary/event boundaries.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-044",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "The Connection's last-added timestamp is several days old, but AEP batches are arriving successfully. What should be inspected?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Import new data setting and Connection processing status."
+        },
+        {
+          "id": "opt-b",
+          "text": "Only Data View formatting."
+        },
+        {
+          "id": "opt-c",
+          "text": "The XDM field group color."
+        },
+        {
+          "id": "opt-d",
+          "text": "Workspace attribution container."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "If source batches arrive but Connection data is stale, verify ongoing import configuration and Connection processing/ingestion status.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-045",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A user can open CJA Workspace but cannot run Query Service SQL. Which explanation is strongest?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "CJA Workspace access automatically includes all AEP query permissions."
+        },
+        {
+          "id": "opt-b",
+          "text": "CJA and AEP permissions are separate; the user may need Query Service Manage Queries and dataset access."
+        },
+        {
+          "id": "opt-c",
+          "text": "The user needs a different browser."
+        },
+        {
+          "id": "opt-d",
+          "text": "The dataset must be summary-only."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "CJA permissions do not automatically grant every AEP capability. Query Service access and dataset read permissions must be granted separately.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-046",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A Connection is nearing a contractual usage limit. What is the correct response?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Assume a universal Adobe row cap and delete data."
+        },
+        {
+          "id": "opt-b",
+          "text": "Review the organization's entitlement definitions, ingested/reportable usage, dataset volume, retention, and growth trend."
+        },
+        {
+          "id": "opt-c",
+          "text": "Disable all Data Views."
+        },
+        {
+          "id": "opt-d",
+          "text": "Change all event data to daily summaries."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "CJA usage entitlements vary by contract. Monitor the relevant contractual measures, identify volume drivers, and plan retention/optimization.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-047",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A source dataset has 10 million records; the Connection has 9.2 million. Which conclusion is justified?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The Connection is definitely broken."
+        },
+        {
+          "id": "opt-b",
+          "text": "The difference needs explanation through skipped/deleted records, backfill scope, retention, and ingestion status."
+        },
+        {
+          "id": "opt-c",
+          "text": "The missing records are all duplicates."
+        },
+        {
+          "id": "opt-d",
+          "text": "The Data View filters removed the source records."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "A raw count comparison alone is not enough. Reconcile identical time windows and review Connection-level record status and settings.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-048",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A schema field used as the Person ID is renamed or its identity descriptor is removed upstream. What should be done?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Assume CJA continues unaffected forever."
+        },
+        {
+          "id": "opt-b",
+          "text": "Assess schema compatibility, identity configuration, ingestion impact, and update dependent Connection/stitching configuration carefully."
+        },
+        {
+          "id": "opt-c",
+          "text": "Change the Workspace visualization."
+        },
+        {
+          "id": "opt-d",
+          "text": "Delete the identity graph."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Identity and schema changes can affect Connection configuration and stitching. Treat as a controlled schema change and regression-test.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-049",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An analyst sees a lower order count after adding a summary dataset. What should be checked?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Whether summary measures and event measures are being grouped or summed across incompatible grains."
+        },
+        {
+          "id": "opt-b",
+          "text": "Whether the audience has expired."
+        },
+        {
+          "id": "opt-c",
+          "text": "Whether the profile dataset is in another sandbox only."
+        },
+        {
+          "id": "opt-d",
+          "text": "Whether the browser has cookies."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Mixing summary and event data requires correct summary grouping and grain awareness; otherwise metrics may be misrepresented or double counted.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-050",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A QC handoff says 'data looks wrong' but has no sample IDs, SQL, or expected values. What is missing?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A clear test objective, reproducible steps, expected/observed results, evidence, and acceptance criteria."
+        },
+        {
+          "id": "opt-b",
+          "text": "More colorful dashboards."
+        },
+        {
+          "id": "opt-c",
+          "text": "A second sandbox."
+        },
+        {
+          "id": "opt-d",
+          "text": "An extra lookup dataset."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A useful QC handoff must be reproducible and actionable, with concrete examples, queries, thresholds, and ownership.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-086",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A field is labeled with an AEP governance label (for example, a C-series label) and the organization must prevent its use in data extraction. What is the correct governance workflow?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Apply the appropriate governance label/policy in AEP, ensure the policy is enabled/enforced, and verify the corresponding Data View/component export or data-extraction controls; do not rely on a label alone without validating enforcement."
+        },
+        {
+          "id": "opt-b",
+          "text": "Rename the field in Workspace and assume extraction is blocked."
+        },
+        {
+          "id": "opt-c",
+          "text": "Remove the field from a single Freeform table."
+        },
+        {
+          "id": "opt-d",
+          "text": "Set the field's attribution model to Linear."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Governance labels and policies are authored/enforced in AEP, while CJA Data View/component controls determine what can be used or exported in supported workflows. Validate the exact label (such as C8/C12), policy, permissions, and Data View export settings in the current tenant. A label is not a substitute for confirming policy enforcement.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-087",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A user reports that CJA data extraction is still possible after a governance label was applied in AEP. What should be checked next?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Confirm the applicable AEP policy is enabled and enforced, then review the CJA Data View/component data-extraction or export setting and the user's permissions."
+        },
+        {
+          "id": "opt-b",
+          "text": "Change the Connection's event timestamp."
+        },
+        {
+          "id": "opt-c",
+          "text": "Switch the dataset from Event to Lookup."
+        },
+        {
+          "id": "opt-d",
+          "text": "Rename the Workspace project."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A governance label by itself may not complete the enforcement workflow. Check policy activation/enforcement, applicable actions, Data View export controls, and access permissions. The precise control can depend on the extraction method and current product release.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-088",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A filter is intended to identify people who had both a website visit and a mobile-app visit. The analyst places the two conditions in a People container using AND, but the People count is zero. What should be checked?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Whether the same Person ID actually links both channel events and whether the filter's container/AND logic matches the intended sequence and scope."
+        },
+        {
+          "id": "opt-b",
+          "text": "Whether the chart uses a pie visualization."
+        },
+        {
+          "id": "opt-c",
+          "text": "Whether the product catalog is a Summary dataset."
+        },
+        {
+          "id": "opt-d",
+          "text": "Whether the Data View label is uppercase."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A People container with AND requires the person to satisfy both conditions within the defined scope. If web and mobile identities are not stitched or mapped to the same Person ID, no people may qualify. Validate identity coverage and container semantics before changing visualization settings.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-089",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A metric-based filter unexpectedly returns too many people. The filter is configured with a People container, but the intended condition is that a person made at least one purchase. What is the best troubleshooting step?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Inspect the container hierarchy and ensure the purchase metric condition is nested in the intended People container; test the equivalent Session/Event logic on a small date range."
+        },
+        {
+          "id": "opt-b",
+          "text": "Change the metric to a dimension."
+        },
+        {
+          "id": "opt-c",
+          "text": "Delete the purchase dataset."
+        },
+        {
+          "id": "opt-d",
+          "text": "Switch the container to Product."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Container scope changes the meaning of a filter. A People container evaluates people who meet the nested condition at the person level; Session or Event containers answer different questions. Verify nesting and the metric condition, then compare with a small controlled sample.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-090",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An administrator wants to understand whether the Connection is adding, skipping, or deleting records and why records were skipped. Where should they investigate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Open the Connection details/panel, inspect dataset-level metrics and the skipped-record detail view, then reconcile with AEP dataset ingestion and Query Service results."
+        },
+        {
+          "id": "opt-b",
+          "text": "Open only the Workspace project description."
+        },
+        {
+          "id": "opt-c",
+          "text": "Inspect only the Data View component label."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use the Venn diagram to identify ingestion errors."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The Connection interface exposes records added, skipped, deleted, batches, and skipped-record details for selected datasets/date ranges. Query Service can independently validate source rows and timestamps/IDs. Use both sides to isolate ingestion versus reporting issues.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-091",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A CJA account owner asks when over-usage reports are generated and claims it is always the first Friday of every month. What is the safest exam/workplace response?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use the Account Usage/Connections usage reporting in the tenant and confirm the current contractual reporting cadence with Adobe; do not treat 'first Friday' as a universal product rule."
+        },
+        {
+          "id": "opt-b",
+          "text": "Assume the first Friday is guaranteed for every customer and edition."
+        },
+        {
+          "id": "opt-c",
+          "text": "Use the Data View date range to generate the contract report."
+        },
+        {
+          "id": "opt-d",
+          "text": "Wait until the next fiscal year."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Usage reporting and contractual notifications can depend on the customer's product entitlement and Adobe's current operational process. Treat a remembered calendar date as tenant- or period-specific unless current Adobe documentation or the customer's Adobe contact confirms it.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-092",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A team imports Adobe Analytics data into AEP and also connects the same underlying events to CJA through another path. What should be validated before interpreting session metrics?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Whether the same event records are being counted twice, how event identity/primary-key deduplication is configured, and whether timestamps and Person IDs align; do not assume a universal 'less than or equal' outcome."
+        },
+        {
+          "id": "opt-b",
+          "text": "That CJA automatically deduplicates all identical-looking rows."
+        },
+        {
+          "id": "opt-c",
+          "text": "That every duplicate row starts a new session."
+        },
+        {
+          "id": "opt-d",
+          "text": "That lookup datasets remove duplicate events."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Duplicate ingestion paths can inflate event and metric counts unless the data model and supported deduplication behavior prevent it. Session counts depend on timestamps, Person ID, session settings, and duplicate records. Reconcile source row counts and unique event keys; avoid memorizing an unconditional 'less than or equal' rule.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-051",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A report must identify people who used the mobile app and later purchased in store. Which filter scope is appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Event only, because it is always cross-channel."
+        },
+        {
+          "id": "opt-b",
+          "text": "Person-level filter, provided both datasets are in the Connection and share a valid person identity."
+        },
+        {
+          "id": "opt-c",
+          "text": "A summary-only filter."
+        },
+        {
+          "id": "opt-d",
+          "text": "A lookup filter."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The question is about people across their activity. Person scope is appropriate when identity linkage is correct.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-052",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An executive asks for the path from product view to add-to-cart to purchase and where customers abandon. Which visualization is most appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Fallout visualization."
+        },
+        {
+          "id": "opt-b",
+          "text": "A single metric scorecard only."
+        },
+        {
+          "id": "opt-c",
+          "text": "A lookup table."
+        },
+        {
+          "id": "opt-d",
+          "text": "A dataset preview."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Fallout measures progression through ordered steps and identifies drop-off between steps.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-053",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An analyst wants to explore the most common sequences of page and app events. Which visualization is most directly useful?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Flow or Journey Canvas."
+        },
+        {
+          "id": "opt-b",
+          "text": "Only a calculated metric."
+        },
+        {
+          "id": "opt-c",
+          "text": "Only a cohort table."
+        },
+        {
+          "id": "opt-d",
+          "text": "A Query Service batch list."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Flow and Journey Canvas help explore paths, transitions, and branching customer behavior.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-054",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A CJA segment is built for a set of people and must be available in AEP Real-Time Customer Profile. What is the relevant capability?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Publish audience from CJA."
+        },
+        {
+          "id": "opt-b",
+          "text": "Export a Workspace PDF."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a Data View."
+        },
+        {
+          "id": "opt-d",
+          "text": "Enable dataset backfill."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "CJA audience publishing sends qualifying membership to AEP Real-Time Customer Profile. Downstream destination activation remains a separate governed action.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-055",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A user says publishing an audience automatically activates it to every advertising destination. What is the correction?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Correct; publishing and destination activation are identical."
+        },
+        {
+          "id": "opt-b",
+          "text": "No; CJA publishes audience membership to AEP Profile. RT-CDP destination activation, consent, governance, and destination setup are separate."
+        },
+        {
+          "id": "opt-c",
+          "text": "Only Workspace permissions are needed."
+        },
+        {
+          "id": "opt-d",
+          "text": "Audience publishing rewrites the source dataset."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Publishing to AEP Profile is not equivalent to activating to every destination. Destination configuration and governance still apply.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-056",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A calculated metric is Orders divided by Sessions. The denominator can be zero for a segment. What should the analyst do?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Ignore zero handling."
+        },
+        {
+          "id": "opt-b",
+          "text": "Use appropriate zero/null handling and verify numerator/denominator scope and containers."
+        },
+        {
+          "id": "opt-c",
+          "text": "Change Orders to a dimension."
+        },
+        {
+          "id": "opt-d",
+          "text": "Increase the stitching replay."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Calculated metrics require compatible scopes and deliberate handling of zero denominators to avoid misleading or invalid rates.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-057",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A campaign summary dataset has campaign code and cost; web event data has tracking code and revenue. How can the two be reported together?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Configure corresponding dimensions and Summary Data Group using the matching campaign/tracking code."
+        },
+        {
+          "id": "opt-b",
+          "text": "Use Person ID as campaign code."
+        },
+        {
+          "id": "opt-c",
+          "text": "Convert both datasets to profile."
+        },
+        {
+          "id": "opt-d",
+          "text": "Create a separate Connection and assume Workspace joins them."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Summary Data Group configuration aligns summary dimensions with event-side dimensions in the combined Connection.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-058",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A CJA audience is scheduled to refresh daily. Which additional controls should be reviewed?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Lookback period, expiration, identity eligibility, audience status, consent/governance, and AEP availability."
+        },
+        {
+          "id": "opt-b",
+          "text": "Only chart color."
+        },
+        {
+          "id": "opt-c",
+          "text": "Only Workspace project owner."
+        },
+        {
+          "id": "opt-d",
+          "text": "Only the Data View session timeout."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Scheduled audiences require appropriate refresh/retention semantics and valid profile identities, plus governance and monitoring.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-059",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A campaign report needs impressions, spend, click-throughs, and attributed revenue by campaign. Which dataset architecture is appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Summary dataset for aggregate impressions/spend plus event dataset for click-through/revenue, with campaign grouping."
+        },
+        {
+          "id": "opt-b",
+          "text": "Only a Profile dataset."
+        },
+        {
+          "id": "opt-c",
+          "text": "Only a Lookup dataset."
+        },
+        {
+          "id": "opt-d",
+          "text": "A person-based Connection with no event data."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Summary data is designed for aggregate metrics; event data preserves behavioral detail. A shared campaign key and correct grouping supports combined reporting.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-060",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A person-level filter returns unexpectedly few users across web and POS. What should be validated before changing filter logic?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "That both event datasets share the selected Person ID semantics and have adequate identity coverage."
+        },
+        {
+          "id": "opt-b",
+          "text": "That the Workspace project has a title."
+        },
+        {
+          "id": "opt-c",
+          "text": "That the bar chart is horizontal."
+        },
+        {
+          "id": "opt-d",
+          "text": "That the campaign lookup uses daily data."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Cross-dataset person filters depend on correct identity linkage. Fix identity configuration before assuming the segment logic is wrong.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-093",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer places an order, and the business wants that purchase event to start a new session even if the previous session has not timed out. What should be configured?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "In the Data View session settings, enable the option to start a new session when the selected purchase metric/event occurs."
+        },
+        {
+          "id": "opt-b",
+          "text": "Set the Connection rolling retention to one day."
+        },
+        {
+          "id": "opt-c",
+          "text": "Change the Person ID to the order ID."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use a Venn visualization."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "CJA sessionization can use a configured metric/event to start a new session, in addition to timeout and other session rules. Configure this in the Data View's session settings and validate with ordered event sequences around the purchase event.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-094",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A team wants to understand the sequence of product views and purchases, where users enter and exit a journey, and how many people overlap between two segments. Which Workspace visualizations best match these questions?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Flow for paths/sequences, Fallout for step completion/drop-off, and Venn for overlap between segments."
+        },
+        {
+          "id": "opt-b",
+          "text": "Venn for paths, Flow for overlap, and Fallout for revenue attribution."
+        },
+        {
+          "id": "opt-c",
+          "text": "Freeform table only for all three questions."
+        },
+        {
+          "id": "opt-d",
+          "text": "Map for paths, Histogram for segment overlap, and Summary Number for drop-off."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Flow visualizes paths between dimension values; Fallout measures progression and drop-off across defined steps; Venn compares overlap among segments. Select the visualization based on the analytical question, not simply the data source.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-095",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A marketer builds a CJA segment for people who viewed a product but did not purchase. They want to activate the audience in RT-CDP. What is the correct high-level process?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Build and validate the segment in a supported CJA Data View/Workspace workflow, publish/share it to the appropriate AEP/RT-CDP destination, then verify identity eligibility, permissions, governance, and audience availability in AEP."
+        },
+        {
+          "id": "opt-b",
+          "text": "Export a screenshot of the Venn diagram and upload it as a profile."
+        },
+        {
+          "id": "opt-c",
+          "text": "Change the segment to a Lookup dataset."
+        },
+        {
+          "id": "opt-d",
+          "text": "Assume every CJA segment is automatically available in RT-CDP without configuration."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Audience publishing requires a supported sharing workflow and the appropriate permissions, identities, governance, and destination configuration. Validate that the audience appears and is usable in AEP/RT-CDP; do not assume that creating a Workspace segment alone activates it.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-096",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An analyst needs an hour-of-day report based on event timestamps. What should be verified before selecting an Hour dimension?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "That the Data View exposes the appropriate timestamp-derived date/time component and that timezone settings are understood, so the hour is interpreted in the intended reporting timezone."
+        },
+        {
+          "id": "opt-b",
+          "text": "That the dataset has a product lookup key."
+        },
+        {
+          "id": "opt-c",
+          "text": "That the Connection is account-based."
+        },
+        {
+          "id": "opt-d",
+          "text": "That the People metric is renamed."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Hour-of-day reporting depends on the event timestamp and timezone interpretation. Validate whether the desired hour is derived from the event timestamp, the Data View's date/time component behavior, and the intended timezone. Test events near midnight and daylight-saving transitions.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-097",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A team wants to compare sessions that contain both a web visit and a mobile visit. Which approach is most appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use a Session-scoped segment/filter with the two channel conditions combined as required, and verify that the session definition and shared Person ID support the intended cross-channel scope."
+        },
+        {
+          "id": "opt-b",
+          "text": "Use a People metric renamed to Sessions and ignore identity."
+        },
+        {
+          "id": "opt-c",
+          "text": "Use a Lookup dataset as the session container."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use only the Connection record count."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Person, Session, and Event containers answer different questions. If the intent is that both channel behaviors occur in the same session, use session-level logic and ensure the underlying identity/session model can link them. A People-level AND may instead test across the person's broader history.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-098",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A product path value is stored as 'category.subcategory.product'. The analyst needs the final segment after the last period, regardless of how many earlier periods exist. Which transformation is best?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use a delimiter-based substring/extraction from the right (last occurrence) and test values with no delimiter or a trailing delimiter."
+        },
+        {
+          "id": "opt-b",
+          "text": "Use a fixed substring starting at character 1."
+        },
+        {
+          "id": "opt-c",
+          "text": "Use First Touch attribution."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use a numeric metric bucket."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A right-to-left delimiter extraction is safer when the number of preceding segments varies. Confirm how the derived-field function handles the final delimiter, empty strings, nulls, and values with no delimiter.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-099",
+      "chapterId": "reporting",
+      "domainId": "domain-4",
+      "topic": "Reporting and Activation",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A CJA analyst needs to use a Flow visualization to explore product paths and then activate a related audience. What should happen before publishing?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Define the intended segment from the relevant product-path behavior, validate its container and identity scope, then use the supported audience publishing/sharing workflow and verify it in AEP/RT-CDP."
+        },
+        {
+          "id": "opt-b",
+          "text": "Publish the Flow visualization itself as an audience without defining a segment."
+        },
+        {
+          "id": "opt-c",
+          "text": "Use the Flow node labels as Person IDs."
+        },
+        {
+          "id": "opt-d",
+          "text": "Create a new Connection for every audience."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A visualization is an exploration tool; it is not itself an audience definition. Build a segment that expresses the desired behavior, validate scope and identities, and then use the supported audience sharing/publishing workflow.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-100",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A mobile SDK sends a transient identifier that can change or reset, while the event dataset also contains a stable account/customer identifier. Which statement best describes the design choice?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use a stable, consistently populated persistent identifier for durable cross-event linkage where appropriate; transient identifiers are useful for temporary/session-level context but may not reliably connect records over time."
+        },
+        {
+          "id": "opt-b",
+          "text": "Always use the transient identifier as the only Person ID because it never changes."
+        },
+        {
+          "id": "opt-c",
+          "text": "Use the event timestamp as the Person ID."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use the product SKU as the persistent identity."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A persistent ID is intended to provide a durable key for linking events over time. A transient ID is temporary and may be regenerated or scoped to a limited context. The correct choice depends on identity strategy, privacy/consent, namespace, and whether the use case needs durable person-level analysis. Do not confuse a persistent ID used for stitching with a browser cookie that is guaranteed to exist forever.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-101",
+      "chapterId": "connections",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An administrator removes one event dataset from an existing Connection. What should they expect and verify before changing production reporting?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "That dataset's contribution is no longer available through the Connection; review dependent Data Views, components, and Workspace projects, and validate whether they need adjustment or recreation."
+        },
+        {
+          "id": "opt-b",
+          "text": "All other datasets in the Connection are automatically deleted."
+        },
+        {
+          "id": "opt-c",
+          "text": "The AEP source dataset is permanently deleted from AEP."
+        },
+        {
+          "id": "opt-d",
+          "text": "Every Data View is automatically recreated with replacement fields."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Removing a dataset from a Connection is not the same as deleting the source dataset in AEP. It can affect fields and components used by Data Views and Workspace projects. Review dependencies and validate the current UI behavior before assuming every Data View must be recreated.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    },
+    {
+      "id": "ad0-e604-practice-102",
+      "chapterId": "validation",
+      "domainId": "domain-3",
+      "topic": "Data Validation and Troubleshooting",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A dataset exists in the selected sandbox, but the analyst cannot bind it as expected during Connection setup. Which diagnostic sequence is best?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Check that the Connection uses the correct sandbox, confirm dataset type/schema and supported join fields, then inspect the Connection preview and dataset configuration for identity/key mismatches."
+        },
+        {
+          "id": "opt-b",
+          "text": "Rename the Workspace project and retry."
+        },
+        {
+          "id": "opt-c",
+          "text": "Change the Data View attribution model to First Touch."
+        },
+        {
+          "id": "opt-d",
+          "text": "Delete the dataset and recreate it in a different sandbox without checking dependencies."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The wrong sandbox is a common reason a dataset is unavailable. If the dataset is visible but cannot be configured/bound as expected, inspect dataset type, schema, compatible identity/key fields, and the Connection preview/configuration. A matching display name is not enough to establish a valid join.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Developer_Expert_102_Scenario_Practice_Exam.html"
+    }
+  ]
+}

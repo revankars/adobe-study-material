@@ -1,0 +1,120 @@
+{
+  "certificationId": "ad0-e613",
+  "guide": "Complete_Study_Guide_AD0-E613.html",
+  "parts": [
+    {
+      "id": "section-1-segmentation-and-buying-group-creation-30",
+      "title": "Section 1: Segmentation and Buying Group Creation (30%)",
+      "points": [
+        {
+          "text": "Account audience: a set of accounts that share behaviors or characteristics.",
+          "anchor": "create-account-segments"
+        },
+        {
+          "text": "A role template groups role definitions for one product offering type or account use case.",
+          "anchor": "create-roles-and-role-templates"
+        },
+        {
+          "text": "A solution interest answers \"what are we selling?\" Define it before buying groups, and align marketing and sales on it ( Solution interests ).",
+          "anchor": "build-a-solution-interest"
+        },
+        {
+          "text": "Create buying groups by selecting a solution interest and an account audience, then monitor the creation jobs on the Solution interests tab.",
+          "anchor": "build-buying-groups"
+        },
+        {
+          "text": "Stages track a buying group's progress from opportunity to customer ( Buying group stages ).",
+          "anchor": "buying-group-stages"
+        },
+        {
+          "text": "Template status: a Draft template cannot be chosen for a solution interest.",
+          "anchor": "common-traps"
+        }
+      ]
+    },
+    {
+      "id": "section-2-journey-construction-30",
+      "title": "Section 2: Journey Construction (30%)",
+      "points": [
+        {
+          "text": "Account journey: input is an account audience node, which accepts an account audience or an account list.",
+          "anchor": "journey-types-and-start-node"
+        },
+        {
+          "text": "Account actions: Update Buying Group Stage, Update Buying Group Status, Update account profile, Add to or remove from an account list, Add or remove an account from another journey, Account…",
+          "anchor": "take-an-action-what-to-remember"
+        },
+        {
+          "text": "Buying group depth: the Account has matched buying group filter includes Number of people in buying group role, for example at least 3 Decision Makers and at least 2 Influencers.",
+          "anchor": "split-and-merge-paths"
+        },
+        {
+          "text": "Account events: Account had interesting moment, Change in Account Data Value, Change in Buying Group Stage, Change in Buying Group Status, Change in Completeness Score, Change in Engagement…",
+          "anchor": "listen-for-an-event"
+        },
+        {
+          "text": "An account can requalify when it is within the allowed number of re-entries, has met the wait threshold, and is not currently in the journey.",
+          "anchor": "journey-re-entry-account-journeys-only"
+        },
+        {
+          "text": "Start: Immediately, or On a specific date.",
+          "anchor": "schedule-and-publish"
+        }
+      ]
+    },
+    {
+      "id": "section-3-asset-management-12",
+      "title": "Section 3: Asset Management (12%)",
+      "points": [
+        {
+          "text": "Add an email to a journey: create, personalize and preview the message in the email design space, or send an email already defined in the connected Marketo Engage instance.",
+          "anchor": "create-email-assets"
+        },
+        {
+          "text": "Simulate content: previews email content and sends test deliveries to specific recipients.",
+          "anchor": "preview-and-test"
+        },
+        {
+          "text": "Where it starts: add a Take an action node, choose People as the target, choose Send SMS, then click Create SMS.",
+          "anchor": "author-and-manage-sms-messages"
+        }
+      ]
+    },
+    {
+      "id": "section-4-analytics-and-intelligent-dashboards-16",
+      "title": "Section 4: Analytics and Intelligent Dashboards (16%)",
+      "points": [
+        {
+          "text": "Account progression: on a published account journey the map shows, per node, how many accounts reached it and, for live journeys, how many are there now.",
+          "anchor": "monitor-and-analyze-journey-performance"
+        },
+        {
+          "text": "Intent detection: the model predicts a solution or product of interest with high enough confidence from a lead's activity, other account co-members' activity and tagged content.",
+          "anchor": "scores"
+        }
+      ]
+    },
+    {
+      "id": "section-5-administration-12",
+      "title": "Section 5: Administration (12%)",
+      "points": [
+        {
+          "text": "Architecture: Journey Optimizer B2B Edition is built on Adobe Experience Platform.",
+          "anchor": "interpret-platform-configuration"
+        },
+        {
+          "text": "Intent data: supports the Intent Detection model, which predicts a product of interest from a lead's activity, other account members' activity and tagged content.",
+          "anchor": "configuration-settings"
+        },
+        {
+          "text": "SMS: configure the SMS service provider (SMS gateway) from Administrator settings before creating messages.",
+          "anchor": "channel-settings"
+        },
+        {
+          "text": "Person: base class XDM Individual Profile.",
+          "anchor": "identity-types"
+        }
+      ]
+    }
+  ]
+}

@@ -17,7 +17,7 @@ JS = ROOT / "assets" / "js"
 
 # Dependency order: every module appears after the modules it imports.
 ORDER = ["data", "study", "storage", "dashboard", "quiz", "practice-tests",
-         "mock-tests", "study-selection", "quick-revision", "app"]
+         "mock-tests", "study-selection", "quick-revision", "search", "app"]
 
 IMPORT_RE = re.compile(r'^import\s+\{([^}]*)\}\s+from\s+"\./([\w-]+)\.js";\s*$')
 EXPORT_RE = re.compile(r'^export\s+((?:async\s+)?function\s+(\w+)|(?:const|let|var)\s+(\w+))')

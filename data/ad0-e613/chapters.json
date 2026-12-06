@@ -1,0 +1,79 @@
+{
+  "certificationId": "ad0-e613",
+  "chapters": [
+    {
+      "id": "section-1-segmentation-and-buying-group-creation-30",
+      "title": "Segmentation and Buying Group Creation",
+      "domain": "Segmentation and Buying Group Creation",
+      "weight": 30,
+      "overview": "A buying group is built from four parts: an account audience (who you sell to), a solution interest (what you sell), a roles template (who must be involved) and, optionally, a stages model (how far the deal has progressed). Each buying group is one solution interest in one account, so an audience of 39 accounts paired with one solution interest produces 39 buying groups ( Buying groups overview ; Create a buying group tutorial ).",
+      "topics": [
+        "Create account segments",
+        "Create roles and role templates",
+        "Build a solution interest",
+        "Build buying groups",
+        "Buying group stages",
+        "Common traps"
+      ],
+      "content": ""
+    },
+    {
+      "id": "section-2-journey-construction-30",
+      "title": "Journey Construction",
+      "domain": "Journey Construction",
+      "weight": 30,
+      "overview": "A journey is an automated, multistep marketing plan that orchestrates personalized experiences across channels in response to engagement, business events or scheduled campaigns. It always starts with an audience node and is built on the journey map by adding nodes with the plus icon ( Build and publish a journey ).",
+      "topics": [
+        "Journey types and start node",
+        "Node types",
+        "Take an action: what to remember",
+        "Split and merge paths",
+        "Listen for an event",
+        "Journey re-entry (account journeys only)",
+        "Schedule and publish"
+      ],
+      "content": ""
+    },
+    {
+      "id": "section-3-asset-management-12",
+      "title": "Asset Management",
+      "domain": "Asset Management",
+      "weight": 12,
+      "overview": "This section covers building email assets, personalizing them with tokens, fragments and conditional content, and authoring SMS messages. Emails and SMS messages are created from a Take an action node in a journey, and emails can also be edited later from the Emails list.",
+      "topics": [
+        "Create email assets",
+        "Personalize messaging assets",
+        "Preview and test",
+        "Author and manage SMS messages"
+      ],
+      "content": ""
+    },
+    {
+      "id": "section-4-analytics-and-intelligent-dashboards-16",
+      "title": "Analytics and Intelligent Dashboards",
+      "domain": "Analytics and Intelligent Dashboards",
+      "weight": 16,
+      "overview": "This section tests whether you can read journey performance and use the dashboards and scores that tell sales and marketing which buying groups are ready.",
+      "topics": [
+        "Monitor and analyze journey performance",
+        "Intelligent dashboards",
+        "Scores"
+      ],
+      "content": ""
+    },
+    {
+      "id": "section-5-administration-12",
+      "title": "Administration",
+      "domain": "Administration",
+      "weight": 12,
+      "overview": "Administration covers how the platform is set up, which data and events are available to marketers, how users get access, how channels are configured, and which identity types the data model uses.",
+      "topics": [
+        "Interpret platform configuration",
+        "Configuration settings",
+        "Channel settings",
+        "Identity types"
+      ],
+      "content": ""
+    }
+  ]
+}

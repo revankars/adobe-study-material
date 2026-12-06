@@ -1,0 +1,134 @@
+{
+  "certificationId": "ad0-e604",
+  "guide": "Complete_Study_Guide_AD0-E604.html",
+  "parts": [
+    {
+      "id": "xdm",
+      "title": "Foundation: XDM schemas, classes, and identities",
+      "points": [
+        {
+          "text": "A schema is built from a class plus field groups and custom fields.",
+          "anchor": "understand-the-class-before-selecting-the-dataset"
+        },
+        {
+          "text": "This is illustrative only.",
+          "anchor": "example-identitymap-shape"
+        }
+      ]
+    },
+    {
+      "id": "stitching",
+      "title": "Advanced topic — Identity stitching: field-based and graph-based",
+      "points": [
+        {
+          "text": "Events older than the configured lookback window are not replayed.",
+          "anchor": "how-graph-based-stitching-works"
+        },
+        {
+          "text": "Adobe's enablement guidance recommends checking a seven-day sample.",
+          "anchor": "preflight-data-quality-checks"
+        }
+      ]
+    },
+    {
+      "id": "summarydata",
+      "title": "Advanced topic — Summary-level data sources",
+      "points": [
+        {
+          "text": "Here, campaign cost and impressions arrive as summary metrics while click-throughs and revenue come from event records.",
+          "anchor": "combining-summary-and-event-data-campaign-roas-example"
+        },
+        {
+          "text": "If a separate lookup dataset maps campaign code to campaign name, create a derived field using the Lookup function to match the summary/event campaign code to the lookup key.",
+          "anchor": "using-lookup-data-for-campaign-names"
+        }
+      ]
+    },
+    {
+      "id": "connections",
+      "title": "Section 1 — Connections (22%)",
+      "points": [
+        {
+          "text": "For standard person-based Connections, include at least one Event or Summary dataset.",
+          "anchor": "1-2-dataset-types-and-configuration"
+        },
+        {
+          "text": "Backfill is not the same as ongoing ingestion.",
+          "anchor": "1-4-import-new-data-versus-backfill"
+        }
+      ]
+    },
+    {
+      "id": "dataviews",
+      "title": "Section 2 — Data Views (30%)",
+      "points": [
+        {
+          "text": "A Data View is the reporting layer on top of a Connection.",
+          "anchor": "2-1-purpose-and-behavior"
+        },
+        {
+          "text": "One schema field can be used more than once and configured differently.",
+          "anchor": "2-3-metrics-versus-dimensions"
+        },
+        {
+          "text": "Expiration choices include session, person reporting window, custom time (up to the documented maximum), or a metric event that ends persistence.",
+          "anchor": "2-5-persistence-allocation-expiration"
+        },
+        {
+          "text": "Attribution distributes conversion credit among dimension items that occurred before a success event.",
+          "anchor": "2-6-attribution"
+        },
+        {
+          "text": "Derived fields apply rule-based transformations to available fields inside CJA, and can be exposed as metrics or dimensions.",
+          "anchor": "2-8-derived-fields-and-transformations"
+        }
+      ]
+    },
+    {
+      "id": "validation",
+      "title": "Section 3 — Data Validation and Troubleshooting (34%)",
+      "points": [
+        {
+          "text": "Use Query Service to validate the dataset independently of CJA.",
+          "anchor": "3-2-query-service-prove-the-data-exists"
+        },
+        {
+          "text": "Use the Connections Usage interface to monitor ingested and reportable rows across Connections.",
+          "anchor": "3-5-monitor-usage-and-licensing"
+        }
+      ]
+    },
+    {
+      "id": "reporting",
+      "title": "Section 4 — Reporting and Activation (14%)",
+      "points": [
+        {
+          "text": "Workspace projects are built on a selected Data View.",
+          "anchor": "4-1-analysis-workspace-fundamentals"
+        },
+        {
+          "text": "Filters (segments) define a subset of data.",
+          "anchor": "4-3-filters-and-containers"
+        }
+      ]
+    },
+    {
+      "id": "permissions",
+      "title": "Platform interface, sandboxes, permissions, and governance",
+      "points": [
+        {
+          "text": "A sandbox is a logical partition of an Experience Platform instance.",
+          "anchor": "sandboxes"
+        },
+        {
+          "text": "Permissions are granular.",
+          "anchor": "cja-access-control-roles"
+        },
+        {
+          "text": "Do not confuse DULE policy enforcement with access control.",
+          "anchor": "dule-data-governance"
+        }
+      ]
+    }
+  ]
+}

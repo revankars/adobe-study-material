@@ -1,0 +1,80 @@
+{
+  "certificationId": "ad0-e613",
+  "code": "AD0-E613",
+  "name": "Adobe Journey Optimizer B2B Edition Business Practitioner Professional",
+  "specifications": {
+    "totalQuestions": 50,
+    "timeLimit": 100,
+    "passingScore": 31,
+    "delivery": "Online proctored",
+    "unscoredQuestions": "Up to 5"
+  },
+  "passingThreshold": 0.62,
+  "passingThresholdNeedsVerification": false,
+  "domains": [
+    {
+      "id": "domain-1",
+      "name": "Segmentation and Buying Group Creation",
+      "weight": 30,
+      "estimatedQuestions": 15,
+      "keyTopics": [
+        "Create account segments",
+        "Create roles and role templates",
+        "Build a solution interest",
+        "Build buying groups",
+        "Buying group stages",
+        "Common traps"
+      ]
+    },
+    {
+      "id": "domain-2",
+      "name": "Journey Construction",
+      "weight": 30,
+      "estimatedQuestions": 15,
+      "keyTopics": [
+        "Journey types and start node",
+        "Node types",
+        "Take an action: what to remember",
+        "Split and merge paths",
+        "Listen for an event",
+        "Journey re-entry (account journeys only)",
+        "Schedule and publish"
+      ]
+    },
+    {
+      "id": "domain-3",
+      "name": "Asset Management",
+      "weight": 12,
+      "estimatedQuestions": 6,
+      "keyTopics": [
+        "Create email assets",
+        "Personalize messaging assets",
+        "Preview and test",
+        "Author and manage SMS messages"
+      ]
+    },
+    {
+      "id": "domain-4",
+      "name": "Analytics and Intelligent Dashboards",
+      "weight": 16,
+      "estimatedQuestions": 8,
+      "keyTopics": [
+        "Monitor and analyze journey performance",
+        "Intelligent dashboards",
+        "Scores"
+      ]
+    },
+    {
+      "id": "domain-5",
+      "name": "Administration",
+      "weight": 12,
+      "estimatedQuestions": 6,
+      "keyTopics": [
+        "Interpret platform configuration",
+        "Configuration settings",
+        "Channel settings",
+        "Identity types"
+      ]
+    }
+  ]
+}

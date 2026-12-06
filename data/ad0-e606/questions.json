@@ -495,6 +495,1481 @@
       "explanation": "Capping/frequency controls limit exposure within a defined scope and period.",
       "incorrectExplanations": {},
       "explanationSource": "Complete_Study_Guide_AD0-E606.html (practice questions)"
+    },
+    {
+      "id": "ad0-e606-pdf-001",
+      "chapterId": "admin",
+      "domainId": "domain-1",
+      "topic": "Administration and Configuration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A Journey Optimizer Developer finishes testing a journey in the development environment. When the developer tries to copy the journey to the production environment, the production sandbox is not available in the dropdown list.\n\nWhat is causing this issue?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A journey can not be copied from a development to a production environment."
+        },
+        {
+          "id": "opt-b",
+          "text": "The sandbox is temporarily disabled for maintenance."
+        },
+        {
+          "id": "opt-c",
+          "text": "The administrator must edit the developer Role in AEP and assign the desired sandbox."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-002",
+      "chapterId": "admin",
+      "domainId": "domain-1",
+      "topic": "Administration and Configuration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An administrator sets up SMS channel and configures an SMS surface that uses SMS API Credentials and SMS Subdomain.\n\nWhat functionalities can be achieved with this configuration?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Sending SMS, Click tracking, and Link shortening"
+        },
+        {
+          "id": "opt-b",
+          "text": "Sending SMS, Click tracking, and Open tracking"
+        },
+        {
+          "id": "opt-c",
+          "text": "Sending SMS, Open tracking, and Link shortening"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-003",
+      "chapterId": "admin",
+      "domainId": "domain-1",
+      "topic": "Administration and Configuration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "When the allowed list is active, which scenario will result in an email being sent to the corresponding email?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The email is on the allowed list and not on the suppression list."
+        },
+        {
+          "id": "opt-b",
+          "text": "The email is on the suppression list but not on the allowed list."
+        },
+        {
+          "id": "opt-c",
+          "text": "The email is on the allowed list and on the suppression list."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-004",
+      "chapterId": "admin",
+      "domainId": "domain-1",
+      "topic": "Administration and Configuration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "How is sandbox defined in the Adobe Experience Platform?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Sandboxes are physical instances, created alongside the main instance of the Experience Platform, which allow for seamless integration with the development process of your digital experience applications. Each sandbox instance content and actions are confined to only that sandbox and do not affect other Experience Platform instances. There are two kinds of sandboxes: Staging and Development."
+        },
+        {
+          "id": "opt-b",
+          "text": "Sandboxes are virtual partitions within a single instance of the Experience Platform, which allow for seamless integration with the development process of your digital experience applications. Each sandbox shares a common set of content and actions but changes to an individual sandboxes do not affect other sandboxes. There are three kinds of sandboxes: Production, Staging and Development."
+        },
+        {
+          "id": "opt-c",
+          "text": "Sandboxes are virtual partitions within a single instance of the Experience Platform, which allow for seamless integration with the development process of your digital experience applications. All content and actions taken within a sandbox are confined to only that sandbox and do not affect any other sandboxes or applications. There are two kinds of sandboxes: Production and Development."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-005",
+      "chapterId": "admin",
+      "domainId": "domain-1",
+      "topic": "Administration and Configuration",
+      "difficulty": "expert",
+      "type": "multi",
+      "question": "A developer needs to create a Landing Page to send customers to register for a future webinar. However, when going to Landing Pages in Adobe Journey Optimizer, the \"Create Landing Page\" button is grayed out.\n\nWhat are two reasons for this issue? (Choose two.)",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The Landing Page presets have not been set up."
+        },
+        {
+          "id": "opt-b",
+          "text": "The system admin has not added the PTR record for the Landing Page subdomain."
+        },
+        {
+          "id": "opt-c",
+          "text": "Under channel administration, the user should select their own domain first."
+        },
+        {
+          "id": "opt-d",
+          "text": "The Landing Page subdomains have not been set up."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a",
+        "opt-d"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-006",
+      "chapterId": "admin",
+      "domainId": "domain-1",
+      "topic": "Administration and Configuration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A marketer is preparing a new journey for their warmup plan. When trying to send proofs to a test audience consisting of multiple domains, some emails fail to send. Users within the organization receive the proofs as expected in their corporate email.\n\nWhat is a possible reason for this behavior?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Allowed list is activated in domain level for the organization's domain only."
+        },
+        {
+          "id": "opt-b",
+          "text": "New email sender domains must first be registered and authorized by ISPs in the organization's region."
+        },
+        {
+          "id": "opt-c",
+          "text": "Proofs cannot be sent to users outside of the organization because it characterizes spamming."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-007",
+      "chapterId": "journeys",
+      "domainId": "domain-2",
+      "topic": "Journey Orchestration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A company has a mobile app for its customers for iOS and Android devices. They currently use a third-party mobile messaging solution to deliver notifications to all app users across platforms. They want to configure a journey in Adobe Journey Optimizer to orchestrate the delivery of these notifications.\n\nHow can this use case be implemented?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create a new trigger Event to push data to the third-party solution."
+        },
+        {
+          "id": "opt-b",
+          "text": "Create an App Surface to push data to the third-party solution."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a new Custom Action to push data to the third-party solution."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-008",
+      "chapterId": "admin",
+      "domainId": "domain-1",
+      "topic": "Administration and Configuration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "Which functionalities are common across all sandboxes?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Subdomains, Landing page Subdomains, PTR records and IP pool configurations"
+        },
+        {
+          "id": "opt-b",
+          "text": "Allow lists, suppression lists, PTR records and IP pool configurations"
+        },
+        {
+          "id": "opt-c",
+          "text": "Channel surfaces, Subdomains, Landing page Subdomains, PTR records and IP pool configurations"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-009",
+      "chapterId": "journeys",
+      "domainId": "domain-2",
+      "topic": "Journey Orchestration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A hotel client has recently deployed a beacon to enable customers to enter rooms using keyless entry via smartphone app. The marketing department is required to notify customers to make use of the keyless entry feature when they enter the hotel. A customer journey specialist has to set up an event to meet the requirements.\n\nWhich components are essential to set up the event?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Schema with eventID, Orchestration field group, and Rule Based Business event"
+        },
+        {
+          "id": "opt-b",
+          "text": "Schema with eventID, Orchestration field group, and System Generated Unitary event"
+        },
+        {
+          "id": "opt-c",
+          "text": "Schema with eventID, Orchestration field group, and System Generated Business event"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-010",
+      "chapterId": "admin",
+      "domainId": "domain-1",
+      "topic": "Administration and Configuration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "In a net new AJO implementation, a journey channel administrator wants to avoid certain email addresses to be targeted from an AJO email delivery. A file that contains all known addresses from the previous third-party marketing automation tool emails must be onboarded into AJO. The journey channel administrator wants to automate loading these files.\n\nWhich option will achieve this goal?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Access AJO channel administration UI and exclude manually all the required email addresses contained in the CSV file"
+        },
+        {
+          "id": "opt-b",
+          "text": "Use Suppression API to process the CSV file and stream requests with multiple calls to the API"
+        },
+        {
+          "id": "opt-c",
+          "text": "Use Suppression API to bulk upload the CSV file formatted to AJO suppression API format"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-011",
+      "chapterId": "journeys",
+      "domainId": "domain-2",
+      "topic": "Journey Orchestration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A developer has published a journey and then realized some modifications are needed.\n\nHow can the developer make these modifications?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Close to new entrances of the journey, duplicate the journey, start modifying & testing, and publish the journey."
+        },
+        {
+          "id": "opt-b",
+          "text": "Create a new version of the journey, start modifying & testing, and publish the journey."
+        },
+        {
+          "id": "opt-c",
+          "text": "Stop the journey, create a new version, start modifying & testing, and publish the journey."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-012",
+      "chapterId": "journeys",
+      "domainId": "domain-2",
+      "topic": "Journey Orchestration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A journey is already published and running in production. The customer has recently reviewed terms and conditions for the campaign, and they requested that the journey stop accepting new profiles while the terms are adjusted. They want to allow the existing profiles to proceed and keep reporting metrics up to date.\n\nWhat would the journey specialist do to meet these requirements?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Close the journey to new entrances"
+        },
+        {
+          "id": "opt-b",
+          "text": "Stop the journey and new entrances"
+        },
+        {
+          "id": "opt-c",
+          "text": "Close the segment to new entrances"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-013",
+      "chapterId": "journeys",
+      "domainId": "domain-2",
+      "topic": "Journey Orchestration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An Adobe Journey Optimizer developer was checking the Report dashboard and the Journey Performance Widget was missing.\n\nHow can the developer restore the Journey Performance Widget back into the Report?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Revisit the Journey Performance Widget when there is data visible"
+        },
+        {
+          "id": "opt-b",
+          "text": "Click on the Modify icon, then click the \"Reset\" button"
+        },
+        {
+          "id": "opt-c",
+          "text": "Refresh the page to get the latest data"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-014",
+      "chapterId": "journeys",
+      "domainId": "domain-2",
+      "topic": "Journey Orchestration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist decides to publish a new version of a journey but needs to ensure no entries are allowed to the previous version.\n\nWhat should the customer journey specialist be aware of in this circumstance?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "As soon as the new version is published, the previous version will automatically switch to the \"Closed\" status."
+        },
+        {
+          "id": "opt-b",
+          "text": "As soon as the new version is published, the previous version will automatically switch to the \"Closed to new entrances\" status."
+        },
+        {
+          "id": "opt-c",
+          "text": "As soon as the new version is published, the previous version will automatically switch to the \"Pending\" status."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-015",
+      "chapterId": "journeys",
+      "domainId": "domain-2",
+      "topic": "Journey Orchestration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist is tasked with IP warming.\n\nWhat would the journey look like in AJO to ramp up deliveries?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Start with the business event with and add a Jump activity to move journey entrants to a different journey"
+        },
+        {
+          "id": "opt-b",
+          "text": "Start with the segment qualification and add a Wait activity to stagger the message send"
+        },
+        {
+          "id": "opt-c",
+          "text": "Start with the segment read and use condition activity to limit the maximum number of recipients"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-016",
+      "chapterId": "journeys",
+      "domainId": "domain-2",
+      "topic": "Journey Orchestration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist is setting up a journey that sends email and push notifications to customers every day at 1pm. However the journey needs to check if the product is still in stock before sending the message.\n\nHow does the customer journey specialist accomplish this requirement?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use a unitary event to trigger the journey"
+        },
+        {
+          "id": "opt-b",
+          "text": "Use a jump action to invoke external API"
+        },
+        {
+          "id": "opt-c",
+          "text": "Use the external data source as a condition in the journey"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-017",
+      "chapterId": "journeys",
+      "domainId": "domain-2",
+      "topic": "Journey Orchestration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist is checking the journey report and the number next to \"Failed individual journey\" is zero. A check of the journey's performance report shows that there are three customers in the timeout or error path of the journey.\n\nWhich statement explains why the metric is zero?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The failed activity has the \"add an alternative path in case of a timeout or an error\" setting configured"
+        },
+        {
+          "id": "opt-b",
+          "text": "The specialist needs to switch the report to \"All time\" mode in order to view the correct report statistics"
+        },
+        {
+          "id": "opt-c",
+          "text": "The customers are still in the journey and the reports will be updated correctly once the 30 day journey timeout has expired"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-018",
+      "chapterId": "journeys",
+      "domainId": "domain-2",
+      "topic": "Journey Orchestration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A telecoms company is planning a promotional event in Germany to promote their new 2-year mobile phone plans. A month prior to the event, they decide to create a journey to advertise their event via email to German residents when they are visiting the mobile plans webpage.\n\nWhat type of journey should the company create to meet this use case?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create a unitary, rule-based event with the attribute \"Country of Residence\" = Germany and look for a \"Visited mobile plans webpage\" event in the past hour\nCreate a Unitary Event journey using that event, with Allow re-entrance = false\nAdd the promotional email and publish the journey"
+        },
+        {
+          "id": "opt-b",
+          "text": "Create a streaming audience with the attribute \"Country of Residence\" = Germany and look for a \"Visited mobile plans webpage\" event in the past hour\nCreate Read Audience Journey targeting that audience and scheduled to run every hour\nAdd the promotional email and publish the journey"
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a streaming audience with the attribute \"Country of Residence\" = Germany and look for a \"Visited mobile plans webpage\" event in the past hour\nCreate an Audience Qualification Journey targeting that segment with behavior = Enter\nAdd the promotional email and publish the journey"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-019",
+      "chapterId": "journeys",
+      "domainId": "domain-2",
+      "topic": "Journey Orchestration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An Adobe Journey Optimizer team member wants to analyze the latest information of a specific Journey, without the test events that could give a different interpretation of the report.\n\nHow can the team member access the latest information of the journey performance without the test events?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Disable the usage of test events in the Reporting menu options"
+        },
+        {
+          "id": "opt-b",
+          "text": "In the Live Report of that specific Journey, press \"Modify\" button, then press \"Remove test events\" and save"
+        },
+        {
+          "id": "opt-c",
+          "text": "In the Live Report of that specific Journey, enable the toggle \"Exclude test events\""
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-020",
+      "chapterId": "journeys",
+      "domainId": "domain-2",
+      "topic": "Journey Orchestration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist is working on a recurring read audience journey. Customers should restart the journey if they re-qualify, regardless of whether they have completed the journey.\n\nHow can they enable this behavior?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Update the Re-entrance wait period to 1 minute"
+        },
+        {
+          "id": "opt-b",
+          "text": "Activate the Force re-entrance on recurrence option"
+        },
+        {
+          "id": "opt-c",
+          "text": "Update the Timeout to a very short value"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-021",
+      "chapterId": "offers",
+      "domainId": "domain-3",
+      "topic": "Offer Decisioning",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist needs to send the next best offer to a customer in a event triggered campaign. If the customer did not provide consent to be contacted by email, then the offer will be sent via SMS.\n\nHow should the offers be configured?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Each offer needs to have one representation with two channels and a placement per channel"
+        },
+        {
+          "id": "opt-b",
+          "text": "Each offer needs to have a representation for each channel with a placement per channel"
+        },
+        {
+          "id": "opt-c",
+          "text": "Each offer needs to have a representation for each channel and use the same placement"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-022",
+      "chapterId": "offers",
+      "domainId": "domain-3",
+      "topic": "Offer Decisioning",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A developer would like to export offer decision event data from Adobe Journey Optimizer and import into an external analytics platform.\n\nHow would they go about accomplishing this task?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Decision events data can be found and exported from the schemas available within Data Management."
+        },
+        {
+          "id": "opt-b",
+          "text": "Offer decision event data can be found and exported from the Data Management Monitoring dashboard."
+        },
+        {
+          "id": "opt-c",
+          "text": "Datasets containing Decision Management events can be found and exported from the Datasets menu."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-023",
+      "chapterId": "offers",
+      "domainId": "domain-3",
+      "topic": "Offer Decisioning",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist needs to include the metadata and characteristics of an offer in the response payload of an offer delivery API request.\n\nWhich offer delivery API should be used?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Decisioning API"
+        },
+        {
+          "id": "opt-b",
+          "text": "Batch Decisioning API"
+        },
+        {
+          "id": "opt-c",
+          "text": "Edge Decisioning API"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-024",
+      "chapterId": "offers",
+      "domainId": "domain-3",
+      "topic": "Offer Decisioning",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A developer has created all of the Offers they want to use for their Email Message Journey. They would like to test the Offer Decisions, to make sure that they are rendering correctly for the different segments they are targeting in their Journey.\n\nHow would this be accomplished?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use a test profile in the Journey and trigger a send to a person in each segment."
+        },
+        {
+          "id": "opt-b",
+          "text": "From the Customer - Profiles Menu, select the Rendering Tab. From the list of eligible offers, select \"Run Simulation\". Repeat these steps for each segment."
+        },
+        {
+          "id": "opt-c",
+          "text": "From the Offers – Simulation Menu, select the Placement, add a Test Profile, add a Decision Scope, and then click \"View Results\"."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-025",
+      "chapterId": "offers",
+      "domainId": "domain-3",
+      "topic": "Offer Decisioning",
+      "difficulty": "expert",
+      "type": "multi",
+      "question": "A customer journey specialist has created a collection of offers called \"Fall Coupons\". When the collection is checked, only 3 of the 4 offers created are included.\n\nWhat are two possible causes for this behavior? (Choose two.)",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The fallback offer is missing"
+        },
+        {
+          "id": "opt-b",
+          "text": "The required tags are missing"
+        },
+        {
+          "id": "opt-c",
+          "text": "There is no image placement on the offer"
+        },
+        {
+          "id": "opt-d",
+          "text": "The offer was not added to the collection"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b",
+        "opt-d"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-026",
+      "chapterId": "offers",
+      "domainId": "domain-3",
+      "topic": "Offer Decisioning",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist wants to troubleshoot issues with an Offer Simulation for a marketing campaign.\n\nHow can the specialist accomplish this?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use the \"Preview\" button to review the Offer Simulation settings."
+        },
+        {
+          "id": "opt-b",
+          "text": "Use the \"Code View\" button to see Request and Response payloads for an Offer Simulation."
+        },
+        {
+          "id": "opt-c",
+          "text": "Use \"Offer Reports\" to generate a report showing simulation results."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-027",
+      "chapterId": "offers",
+      "domainId": "domain-3",
+      "topic": "Offer Decisioning",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist needs to display dynamic offer decisions via email channel and make ensure that the best offer is presented. During validation, the specialist realizes that the right offer is not being presented to customers.\n\nWhat should the developer do to fix this issue?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Edit the collection to modify the Eligibility criteria"
+        },
+        {
+          "id": "opt-b",
+          "text": "Edit offer decision scope to change the Ranking method"
+        },
+        {
+          "id": "opt-c",
+          "text": "Edit the placement of the decision scope"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-028",
+      "chapterId": "offers",
+      "domainId": "domain-3",
+      "topic": "Offer Decisioning",
+      "difficulty": "expert",
+      "type": "multi",
+      "question": "An Offer decisioning administrator wants to setup a decision, to evaluate two offer collections in a certain order. The administrator would like one collection evaluated completely before another collection is evaluated.\n\nWhich two steps must be completed it setup this decision? (Choose two.)",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Apply specific ranking formulas boosting priority on offers from collection 1"
+        },
+        {
+          "id": "opt-b",
+          "text": "Create two eligibility criteria"
+        },
+        {
+          "id": "opt-c",
+          "text": "Create one eligibility criteria with both collections"
+        },
+        {
+          "id": "opt-d",
+          "text": "Add first the collection with more priority and then the collection with less priority"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b",
+        "opt-d"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-029",
+      "chapterId": "offers",
+      "domainId": "domain-3",
+      "topic": "Offer Decisioning",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer is not able to assign an eligibility rule in an offer.\n\nWhy is the eligibility rule not available?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Customer is creating a fallback offer."
+        },
+        {
+          "id": "opt-b",
+          "text": "Customer has already ranked the offer."
+        },
+        {
+          "id": "opt-c",
+          "text": "Customer is creating a personalized offer."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-030",
+      "chapterId": "offers",
+      "domainId": "domain-3",
+      "topic": "Offer Decisioning",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist has been tasked with testing and validating Offer Decisioning logic for a marketing campaign.\n\nWhich steps should the specialist take to accomplish this?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Within an Offer Decision, add offers to a decision group, then include the decision group in an email message, and preview the email to confirm offers are visible."
+        },
+        {
+          "id": "opt-b",
+          "text": "Within an Offer Collection, setup a new collection, add offers to the collection and use them within a decision scope, then choose a test profile to validate."
+        },
+        {
+          "id": "opt-c",
+          "text": "Within an Offer Simulation, select test profiles, add decision scopes and choose desired placements, then run the simulation to see results for each of the test profiles."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-031",
+      "chapterId": "content",
+      "domainId": "domain-4",
+      "topic": "Content Authoring and Channels",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A client has a requirement to include a current date with the format: MMM DD, YYYY (Example: Jan 11, 2012). The customer journey specialist created a journey with an email message using the function available in AJO to display the date format to meet the requirements. While testing found that the date format displayed as 01/11/2012.\n\nWhich code should be used to display the date format as expected?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "{% let d=now %}\n{% let m=now.getMonth(d)%}\n{% let dispMonth=\"\"%}\n{%#if m=1 %}\n{% let dispMonth=\"Jan\"%}\n{% else if m=2 %}\n{% let dispMonth=\"Feb\"%}\n...\n{% let dispMonth=\"Nov\"%}\n{% else if m=12 %}\n{% let dispMonth=\"Dec\"%}\n{%/if%}\n{%= dispMonth %} {%= formatDate(d, \"dd, YYYY\") %}"
+        },
+        {
+          "id": "opt-b",
+          "text": "{% let d=now() %}\n{% let m=getMonth(d)%}\n{% let dispMonth=\"\"%}\n{%#if m=1 %}\n{% let dispMonth=\"Jan\"%}\n{% else if m=2 %}\n{% let dispMonth=\"Feb\"%}\n...\n{% let dispMonth=\"Nov\"%}\n{% else if m=12 %}\n{% let dispMonth=\"Dec\"%}\n{%/if%}\n{%= dispMonth %} {%= formatDate(d, \"dd, YYYY\") %}"
+        },
+        {
+          "id": "opt-c",
+          "text": "{% let d=now %}\n{% let m=getMonth(d)%}\n{% let dispMonth=\"\"%}\n{%#if m=1 %}\n{% let dispMonth=\"Jan\"%}\n{% else if m=2 %}\n{% let dispMonth=\"Feb\"%}\n...\n{% let dispMonth=\"Nov\"%}\n{% else if m=12 %}\n{% let dispMonth=\"Dec\"%}\n{%/if%}\n{%= formatDate(d, \"dd, YYYY\") %}"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html",
+      "verification": "This is the answer shown in your PDF. As transcribed, option C does not output the dispMonth variable it builds, so it would print only the day and year. Check this question against the original PDF before relying on it.",
+      "codeOptions": true
+    },
+    {
+      "id": "ad0-e606-pdf-032",
+      "chapterId": "content",
+      "domainId": "domain-4",
+      "topic": "Content Authoring and Channels",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A marketer wants to send an urgent push notification to all subscribed profiles.\n\nWhich configuration will allow the customer journey specialist to send the notification?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create a campaign with the push notification action, select the burst push notification surface and fast delivery mode."
+        },
+        {
+          "id": "opt-b",
+          "text": "Create a campaign with the push notification action, select the push notification surface and enable rapid delivery mode."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a journey starting with audience qualification and use burst mode so the profiles will receive the notification in real time."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-033",
+      "chapterId": "content",
+      "domainId": "domain-4",
+      "topic": "Content Authoring and Channels",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A global customer wants to send an email to all its users to announce new products. The project manager is aware these users are in different time zones and requested the email to be sent when the users are most prone to open the message.\n\nHow can this journey be configured to fulfill this requirement?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Enable \"Use profile time zone in waits and conditions\" in journey properties."
+        },
+        {
+          "id": "opt-b",
+          "text": "Enable \"Send-Time Optimization\" in the email properties."
+        },
+        {
+          "id": "opt-c",
+          "text": "Enable \"Profile time zones\" in email properties."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-034",
+      "chapterId": "content",
+      "domainId": "domain-4",
+      "topic": "Content Authoring and Channels",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist is sending a SMS message with order information to customers who completed a purchase. However, when the SMS is received, the contextual data appears blank:\n\"You purchased <BLANK> for a total cost of $ <BLANK>. Click to see your purchased product here: <BLANK>.\"\n\nHow should the code be corrected?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "You purchased {{#each context.journey.events.123456789.productListItems as product}}\n• {{products.quantity}} of {{products.name}} for a cost of ${{products.priceTotal}}\nClick to see your purchased product here: {{products.product}}\n{{/each}}"
+        },
+        {
+          "id": "opt-b",
+          "text": "You purchased {{#each context.journey.events.123456789.productListItems as product}}\n• {{quantity}} of {{name}} for a cost of ${{priceTotal}}\nClick to see your purchased product here: {{product}}\n{{/each}}"
+        },
+        {
+          "id": "opt-c",
+          "text": "You purchased {{#each context.journey.events.123456789.productListItems as product}}\n• {{product.quantity}} of {{product.name}} for a cost of ${{product.priceTotal}}\nClick to see your purchased product here: {{product.product}}\n{{/each}}"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html",
+      "codeOptions": true
+    },
+    {
+      "id": "ad0-e606-pdf-035",
+      "chapterId": "content",
+      "domainId": "domain-4",
+      "topic": "Content Authoring and Channels",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An Adobe Journey Optimizer user added ten recipient emails and selected five test profiles.\n\nHow many proof messages will each recipient receive?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "5"
+        },
+        {
+          "id": "opt-b",
+          "text": "10"
+        },
+        {
+          "id": "opt-c",
+          "text": "50"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-036",
+      "chapterId": "content",
+      "domainId": "domain-4",
+      "topic": "Content Authoring and Channels",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist wants to check if the pattern \"es\" exist in the attribute \"profile.homeAddress.city\". The helper function the specialist is considering need to be able to determine if a string matches a specified pattern. It is known that % can be used to represent zero or more characters in a string.\n\nWhich expression meets the requirements?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "{%= matches(profile.homeAddress.city,\"%es%\") %}"
+        },
+        {
+          "id": "opt-b",
+          "text": "{%= like(profile.homeAddress.city, \"%es%\")%}"
+        },
+        {
+          "id": "opt-c",
+          "text": "{%= contains(profile.homeAddress.city,\"%es%\") %}"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html",
+      "codeOptions": true
+    },
+    {
+      "id": "ad0-e606-pdf-037",
+      "chapterId": "content",
+      "domainId": "domain-4",
+      "topic": "Content Authoring and Channels",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist wants to send a proof of an email they created. For this, they use a single profile and their personal email address. Despite waiting for several minutes, they do not receive the email. When reviewing the \"View proofs\" report, they notice \"Targeted = 1\" and \"Excluded = 1\".\n\nWhat is causing this issue?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "There are syntax errors in the email."
+        },
+        {
+          "id": "opt-b",
+          "text": "The profile they used has email consent set to \"no\"."
+        },
+        {
+          "id": "opt-c",
+          "text": "The profile they used is not a test profile."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-038",
+      "chapterId": "content",
+      "domainId": "domain-4",
+      "topic": "Content Authoring and Channels",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A retail client has a use case to send a personalized promotional email to all the customers. The requirement is to add a fallback text in case the first name is not available for the profile. The customer journey specialist received a validation error when using the personalization function below:\n\n{%#if contains(profile.personalEmail.name.firstName IS NULL), \"there\")%}\n\nWhich syntax should the AJO specialist use to fix the validation error?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Hello {% profile.personalEmail.name.firstName ? profile.personalEmail.name.firstName : \"there\" %}"
+        },
+        {
+          "id": "opt-b",
+          "text": "Hello {%=profile.personalEmail.name.firstName ?: \"there\" %}"
+        },
+        {
+          "id": "opt-c",
+          "text": "Hello {%= if(profile.personalEmail.name.firstName=='') { profile.personalEmail.name.firstName} else{ \"there\"} %}"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html",
+      "codeOptions": true
+    },
+    {
+      "id": "ad0-e606-pdf-039",
+      "chapterId": "content",
+      "domainId": "domain-4",
+      "topic": "Content Authoring and Channels",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist creates a journey with two branches to send an email in German to their German-speaking customers and in English to those customers who do not have German as their preferred language. After placing the journey live, the specialist reviews the report and notices that the German version of the email was not sent to any profiles. Upon closer inspection, they notice that the email in German failed with \"No email address found in profile\".\n\nWhat is causing this issue?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The condition to check for preferred language contains syntax errors."
+        },
+        {
+          "id": "opt-b",
+          "text": "The wrong attribute has been configured on the email for Email Parameters."
+        },
+        {
+          "id": "opt-c",
+          "text": "They did not choose the Email namespace on the Email node."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-040",
+      "chapterId": "journeys",
+      "domainId": "domain-2",
+      "topic": "Journey Orchestration",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A developer is testing a journey that contains a split.\n\nHow can they test the bottom branch of the journey?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The developer can reorganize the position of the branches in a subsequent test."
+        },
+        {
+          "id": "opt-b",
+          "text": "The developer can specify the percentage of profiles that will follow each branch."
+        },
+        {
+          "id": "opt-c",
+          "text": "The test mode always sends an equal number of profiles into each branch."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-041",
+      "chapterId": "content",
+      "domainId": "domain-4",
+      "topic": "Content Authoring and Channels",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist is given the html, css, and images for an email that needs to be created.\n\nHow should the customer journey specialist import these assets into AJO?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Upload the images into another system and add absolute references in the HTML."
+        },
+        {
+          "id": "opt-b",
+          "text": "Import each file individually into the Assets section."
+        },
+        {
+          "id": "opt-c",
+          "text": "Compress all assets into a .zip folder and import the folder."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-042",
+      "chapterId": "data",
+      "domainId": "domain-5",
+      "topic": "Data Modeling and Platform",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist is checking why different customer email addresses are stitched together in a profile.\n\nWhich area should the customer journey specialist check first in order to troubleshoot the issue?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Data sources of different identities in the Identity Graph"
+        },
+        {
+          "id": "opt-b",
+          "text": "The email address fields in the Union Schema"
+        },
+        {
+          "id": "opt-c",
+          "text": "Ingestion process for the Unified Profile and Unified Identity"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-043",
+      "chapterId": "data",
+      "domainId": "domain-5",
+      "topic": "Data Modeling and Platform",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist will use the CRM ID as one of the identities of the Profile Schema, and the identity namespace is already created. In the CRM system, the ID has a numeric value.\n\nWhat is the correct approach to defining a field as identity?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The field must be defined as a string to be selected as identity."
+        },
+        {
+          "id": "opt-b",
+          "text": "The field data type must match the identity namespace data type."
+        },
+        {
+          "id": "opt-c",
+          "text": "Any field type, other than array and map, can be used as an identity."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-044",
+      "chapterId": "data",
+      "domainId": "domain-5",
+      "topic": "Data Modeling and Platform",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An online retail company has data from multiple sources like Online, Offline, CRM and Third party ingested in to Adobe Experience Platform.\n\nThey want to combine the data from these sources to see a unified profile view of an individual customer. However if conflicting data exists in these sources, the CRM data should be considered the source-of-truth.\n\nWhich feature can a specialist use to accomplish this?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Union Schema"
+        },
+        {
+          "id": "opt-b",
+          "text": "Merge policies"
+        },
+        {
+          "id": "opt-c",
+          "text": "Identity Service"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-045",
+      "chapterId": "data",
+      "domainId": "domain-5",
+      "topic": "Data Modeling and Platform",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A customer journey specialist is creating a segment using real-time data. The requirement is to create a segment to target all users who bought red sneakers in the last three hours.\n\nWhich query type should the customer use to create the segment?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Combination of a single event and an inSegment with a non-profile event."
+        },
+        {
+          "id": "opt-b",
+          "text": "Single event with a time window and Streaming segment."
+        },
+        {
+          "id": "opt-c",
+          "text": "Business event with a time window and Streaming segment."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-046",
+      "chapterId": "data",
+      "domainId": "domain-5",
+      "topic": "Data Modeling and Platform",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A bank wants to send a \"Thank you for choosing us!\" email to their customers, at 9 AM, on the day after the customer opens their first account and one day after the anniversary date of when they opened the account.\n\nThe account creation process is done in the branch during business hours and data is streamed immediately via HTTP API to Platform. The bank's daily segment job is scheduled to run every night at 8 PM and it cannot be changed because other processes depend on this timing.\n\nFor this use case, what segment type should the bank use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A batch segment filtering on Account Creation Date = today (ignore year)"
+        },
+        {
+          "id": "opt-b",
+          "text": "A streaming segment filtering on Account Creation Date = yesterday (ignore year)"
+        },
+        {
+          "id": "opt-c",
+          "text": "A batch segment filtering on Account Creation Date = yesterday (ignore year)"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-047",
+      "chapterId": "data",
+      "domainId": "domain-5",
+      "topic": "Data Modeling and Platform",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "An AJO Expert uses Mobile SDK to Ingest data from a mobile app to the platform. The requirement is to capture all the link clicks activity on the page and save it in the platform.\n\nWhich schema class would be used for data ingestion in this scenario?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "XDM ExperienceEvent"
+        },
+        {
+          "id": "opt-b",
+          "text": "XDM WebEvent"
+        },
+        {
+          "id": "opt-c",
+          "text": "XDM Individual Profile"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-048",
+      "chapterId": "data",
+      "domainId": "domain-5",
+      "topic": "Data Modeling and Platform",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A data architect has designed three schemas and enabled them for profile:\n\n1. \"Personal Information Schema\" with the attributes \"First Name\", \"Last Name\" and \"Personal Email Address\", with \"Personal Email Address\" being marked as an identity on the Email namespace\n2. \"Company Information Schema\" with attributes \"Employee ID\", \"Job Title\" and \"Work Email Address\", with \"Work Email Address\" being marked as an identity on the Email namespace\n3. \"Account Information Schema\" with attributes: \"Account Number\", \"Account Creation Date\" and \"Personal Email Address\", with \"Account Number\" as an identity on the CRMID namespace\n\nThey have also created three datasets, one corresponding to each schema above: \"Personal Information Dataset\", \"Company Information Dataset\" and \"Account Information Dataset\" and enabled them for profile.\n\nDuring testing, they are ingesting the following data in the corresponding datasets:\n\n1. Personal Information Dataset: First Name = Test; Last Name = Test; Personal Email Address = test@gmail.com\n2. Company Information Dataset: Employee ID = 12345; Job Title = Director; Work Email Address = test@companydomain.com\n3. Account Information Dataset: Account Number = 12345; Account Creation Date = 2023-05-19; Personal Email Address = test@gmail.com\n\nHow many profiles will be created after the ingestion completes?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "1"
+        },
+        {
+          "id": "opt-b",
+          "text": "3"
+        },
+        {
+          "id": "opt-c",
+          "text": "2"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-049",
+      "chapterId": "data",
+      "domainId": "domain-5",
+      "topic": "Data Modeling and Platform",
+      "difficulty": "expert",
+      "type": "single",
+      "question": "A client has a subscription list in AJO to maintain weekly newsletter opt-ins. The data engineer wants to see how many subscribers are on the list. Which reporting dataset should be used to find this information?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "inbound activity event dataset"
+        },
+        {
+          "id": "opt-b",
+          "text": "email tracking event dataset"
+        },
+        {
+          "id": "opt-c",
+          "text": "message feedback event dataset"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+    },
+    {
+      "id": "ad0-e606-pdf-050",
+      "chapterId": "data",
+      "domainId": "domain-5",
+      "topic": "Data Modeling and Platform",
+      "difficulty": "expert",
+      "type": "multi",
+      "question": "At the end of an Adobe Journey Optimizer implementation project, a developer is preparing to do an initial load of 100GB of customer data into their configured production environment. The data is currently located in a cloud storage environment.\n\nWhich two would be appropriate approaches to use? (Choose two.)",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use the corresponding source connector for the cloud storage environment, then create a streaming dataflow."
+        },
+        {
+          "id": "opt-b",
+          "text": "Create an HTTP API streaming connection to the cloud storage environment."
+        },
+        {
+          "id": "opt-c",
+          "text": "Extract the desired data from the cloud storage environment to an SFTP site, use the SFTP source connector to create an SFTP connection, then create a batch dataflow."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use the corresponding source connector for the cloud storage environment, then create a batch dataflow."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c",
+        "opt-d"
+      ],
+      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "incorrectExplanations": {},
+      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
     }
   ]
 }

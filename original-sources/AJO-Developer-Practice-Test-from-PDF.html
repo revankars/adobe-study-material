@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AJO Developer Practice Test (from PDF): 50 Questions</title>
+<style>
+:root{--bg:#fafaf8;--fg:#1f2328;--muted:#59636e;--line:#d8dce0;--accent:#b4232a;--card:#fff;--soft:#f1f2f0;--ok:#1a7f37;--okbg:#e6f4ea;--bad:#cf222e;--badbg:#fdecea;--sel:#fff1f1;--warn:#fff4e5;--warnline:#e8a33d}
+@media (prefers-color-scheme:dark){:root{--bg:#16181a;--fg:#e6e8ea;--muted:#9aa4ad;--line:#33383d;--accent:#ff6b72;--card:#1d2023;--soft:#23272b;--ok:#56d364;--okbg:#14301c;--bad:#ff7b72;--badbg:#3a1b1b;--sel:#2e1f20;--warn:#2b2417;--warnline:#c58a2c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Georgia,'Times New Roman',serif}
+.wrap{max-width:880px;margin:0 auto;padding:28px 20px 80px}
+h1{font-size:1.8rem;line-height:1.2;margin:0 0 6px}
+.sub{color:var(--muted);font:14px system-ui,sans-serif;margin:0 0 18px}
+header{border-bottom:3px solid var(--accent);margin-bottom:16px}
+.note{background:var(--soft);border-left:4px solid var(--accent);padding:10px 14px;border-radius:4px;font:14px/1.5 system-ui,sans-serif;margin:14px 0}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line);font:14px system-ui,sans-serif;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.prog{flex:1;min-width:120px;height:8px;background:var(--soft);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
+.mode{display:flex;gap:6px;align-items:center;font:14px system-ui,sans-serif;margin:12px 0;flex-wrap:wrap}
+.mode label{padding:6px 12px;border:1px solid var(--line);border-radius:99px;cursor:pointer}
+.mode input{display:none}
+.mode label:has(input:checked){border-color:var(--accent);background:var(--sel);font-weight:700;color:var(--accent)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0}
+.q h3{margin:0 0 6px;font:600 .8rem system-ui,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.q h3 em{color:var(--accent);font-style:normal}
+.q h3 small{float:right;font-weight:500;text-transform:none;letter-spacing:0}
+.q p{margin:0 0 6px;white-space:pre-line}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid var(--line);border-radius:8px;margin:6px 0;cursor:pointer;font:15px/1.45 system-ui,sans-serif}
+.opt span{white-space:pre-wrap;min-width:0;overflow-wrap:anywhere}
+.opt.code span{font-family:ui-monospace,Menlo,monospace;font-size:13px}
+.opt:hover{border-color:var(--accent)}
+.opt input{margin-top:3px}
+.opt.sel{background:var(--sel);border-color:var(--accent)}
+.locked .opt{cursor:default}
+.locked .opt:hover{border-color:var(--line)}
+.opt.right{background:var(--okbg);border-color:var(--ok)}
+.opt.wrong{background:var(--badbg);border-color:var(--bad)}
+.fb{margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--soft);font:14px/1.5 system-ui,sans-serif;display:none}
+.locked .fb{display:block}
+.fb .ok{color:var(--ok);font-weight:700}.fb .no{color:var(--bad);font-weight:700}
+.flag{margin-top:8px;padding:8px 12px;border-left:4px solid var(--warnline);background:var(--warn);border-radius:4px;font:13px/1.5 system-ui,sans-serif}
+button{font:600 15px system-ui,sans-serif;padding:10px 18px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}
+button.alt{background:transparent;color:var(--accent)}
+button.sm{padding:6px 12px;font-size:13px;margin-top:8px}
+button:disabled{opacity:.5;cursor:not-allowed}
+.actions{display:flex;gap:10px;margin:26px 0;flex-wrap:wrap}
+#report{display:none;border:2px solid var(--accent);border-radius:12px;padding:20px;background:var(--card);margin:26px 0}
+.big{font:700 2.6rem system-ui,sans-serif;margin:4px 0}
+.pass{color:var(--ok)}.fail{color:var(--bad)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;margin:12px 0}
+table{border-collapse:collapse;width:100%;font:14px/1.45 system-ui,sans-serif}
+th,td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--soft)}tr:last-child td{border-bottom:0}
+.meter{height:10px;background:var(--soft);border-radius:99px;overflow:hidden;min-width:90px}
+.meter i{display:block;height:100%;background:var(--accent)}
+.hide-check .chk{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>AJO Developer Practice Test</h1>
+<p class="sub">50 questions converted from your PDF screenshots &middot; Adobe Journey Optimizer</p>
+</header>
+
+<div class="note"><b>How the answers were taken from the PDF.</b> Where a screenshot showed a Correct Response column, that is the answer key used. Where it showed only your response with a score of 100%, your selected answer is treated as correct. The PDF had no explanations, so none are invented. The answers are the PDF's, and I have not checked them against current Adobe documentation. Section labels in the results report are my grouping by topic. Questions keep their original PDF numbers.</div>
+
+<div class="mode"><b>Mode:</b>
+<label><input type="radio" name="mode" value="exam" checked><span>Exam (answers after submit)</span></label>
+<label><input type="radio" name="mode" value="study"><span>Study (check each answer)</span></label>
+</div>
+
+<div class="bar"><span id="count">0 / 50 answered</span><div class="prog"><i id="pbar"></i></div><span id="timer">00:00</span></div>
+
+<div id="exam" class="hide-check"></div>
+
+<div class="actions">
+<button id="submit" disabled>Submit test</button>
+<button id="reset" class="alt">Reset</button>
+</div>
+<section id="report"></section>
+</div>
+
+<script>
+const SECTIONS=["Administration and Configuration","Journey Orchestration","Offer Decisioning","Content Authoring and Channels","Data Modeling and Platform"];
+const dateCode=(nowExpr,monthExpr,lastLine)=>`{% let d=${nowExpr} %}
+{% let m=${monthExpr}%}
+{% let dispMonth=""%}
+{%#if m=1 %}
+{% let dispMonth="Jan"%}
+{% else if m=2 %}
+{% let dispMonth="Feb"%}
+...
+{% let dispMonth="Nov"%}
+{% else if m=12 %}
+{% let dispMonth="Dec"%}
+{%/if%}
+${lastLine}`;
+const smsCode=(p,fields)=>`You purchased {{#each context.journey.events.123456789.productListItems as product}}
+• {{${fields[0]}}} of {{${fields[1]}}} for a cost of \${{${fields[2]}}}
+Click to see your purchased product here: {{${fields[3]}}}
+{{/each}}`;
+
+// [section, question, options, correctIndices, optionalFlag, codeOptions?]
+const Q=[
+[0,`A Journey Optimizer Developer finishes testing a journey in the development environment. When the developer tries to copy the journey to the production environment, the production sandbox is not available in the dropdown list.\n\nWhat is causing this issue?`,[`A journey can not be copied from a development to a production environment.`,`The sandbox is temporarily disabled for maintenance.`,`The administrator must edit the developer Role in AEP and assign the desired sandbox.`],[2]],
+[0,`An administrator sets up SMS channel and configures an SMS surface that uses SMS API Credentials and SMS Subdomain.\n\nWhat functionalities can be achieved with this configuration?`,[`Sending SMS, Click tracking, and Link shortening`,`Sending SMS, Click tracking, and Open tracking`,`Sending SMS, Open tracking, and Link shortening`],[0]],
+[0,`When the allowed list is active, which scenario will result in an email being sent to the corresponding email?`,[`The email is on the allowed list and not on the suppression list.`,`The email is on the suppression list but not on the allowed list.`,`The email is on the allowed list and on the suppression list.`],[0]],
+[0,`How is sandbox defined in the Adobe Experience Platform?`,[`Sandboxes are physical instances, created alongside the main instance of the Experience Platform, which allow for seamless integration with the development process of your digital experience applications. Each sandbox instance content and actions are confined to only that sandbox and do not affect other Experience Platform instances. There are two kinds of sandboxes: Staging and Development.`,`Sandboxes are virtual partitions within a single instance of the Experience Platform, which allow for seamless integration with the development process of your digital experience applications. Each sandbox shares a common set of content and actions but changes to an individual sandboxes do not affect other sandboxes. There are three kinds of sandboxes: Production, Staging and Development.`,`Sandboxes are virtual partitions within a single instance of the Experience Platform, which allow for seamless integration with the development process of your digital experience applications. All content and actions taken within a sandbox are confined to only that sandbox and do not affect any other sandboxes or applications. There are two kinds of sandboxes: Production and Development.`],[2]],
+[0,`A developer needs to create a Landing Page to send customers to register for a future webinar. However, when going to Landing Pages in Adobe Journey Optimizer, the "Create Landing Page" button is grayed out.\n\nWhat are two reasons for this issue? (Choose two.)`,[`The Landing Page presets have not been set up.`,`The system admin has not added the PTR record for the Landing Page subdomain.`,`Under channel administration, the user should select their own domain first.`,`The Landing Page subdomains have not been set up.`],[0,3]],
+[0,`A marketer is preparing a new journey for their warmup plan. When trying to send proofs to a test audience consisting of multiple domains, some emails fail to send. Users within the organization receive the proofs as expected in their corporate email.\n\nWhat is a possible reason for this behavior?`,[`Allowed list is activated in domain level for the organization's domain only.`,`New email sender domains must first be registered and authorized by ISPs in the organization's region.`,`Proofs cannot be sent to users outside of the organization because it characterizes spamming.`],[0]],
+[1,`A company has a mobile app for its customers for iOS and Android devices. They currently use a third-party mobile messaging solution to deliver notifications to all app users across platforms. They want to configure a journey in Adobe Journey Optimizer to orchestrate the delivery of these notifications.\n\nHow can this use case be implemented?`,[`Create a new trigger Event to push data to the third-party solution.`,`Create an App Surface to push data to the third-party solution.`,`Create a new Custom Action to push data to the third-party solution.`],[2]],
+[0,`Which functionalities are common across all sandboxes?`,[`Subdomains, Landing page Subdomains, PTR records and IP pool configurations`,`Allow lists, suppression lists, PTR records and IP pool configurations`,`Channel surfaces, Subdomains, Landing page Subdomains, PTR records and IP pool configurations`],[0]],
+[1,`A hotel client has recently deployed a beacon to enable customers to enter rooms using keyless entry via smartphone app. The marketing department is required to notify customers to make use of the keyless entry feature when they enter the hotel. A customer journey specialist has to set up an event to meet the requirements.\n\nWhich components are essential to set up the event?`,[`Schema with eventID, Orchestration field group, and Rule Based Business event`,`Schema with eventID, Orchestration field group, and System Generated Unitary event`,`Schema with eventID, Orchestration field group, and System Generated Business event`],[1]],
+[0,`In a net new AJO implementation, a journey channel administrator wants to avoid certain email addresses to be targeted from an AJO email delivery. A file that contains all known addresses from the previous third-party marketing automation tool emails must be onboarded into AJO. The journey channel administrator wants to automate loading these files.\n\nWhich option will achieve this goal?`,[`Access AJO channel administration UI and exclude manually all the required email addresses contained in the CSV file`,`Use Suppression API to process the CSV file and stream requests with multiple calls to the API`,`Use Suppression API to bulk upload the CSV file formatted to AJO suppression API format`],[2]],
+[1,`A developer has published a journey and then realized some modifications are needed.\n\nHow can the developer make these modifications?`,[`Close to new entrances of the journey, duplicate the journey, start modifying & testing, and publish the journey.`,`Create a new version of the journey, start modifying & testing, and publish the journey.`,`Stop the journey, create a new version, start modifying & testing, and publish the journey.`],[1]],
+[1,`A journey is already published and running in production. The customer has recently reviewed terms and conditions for the campaign, and they requested that the journey stop accepting new profiles while the terms are adjusted. They want to allow the existing profiles to proceed and keep reporting metrics up to date.\n\nWhat would the journey specialist do to meet these requirements?`,[`Close the journey to new entrances`,`Stop the journey and new entrances`,`Close the segment to new entrances`],[0]],
+[1,`An Adobe Journey Optimizer developer was checking the Report dashboard and the Journey Performance Widget was missing.\n\nHow can the developer restore the Journey Performance Widget back into the Report?`,[`Revisit the Journey Performance Widget when there is data visible`,`Click on the Modify icon, then click the "Reset" button`,`Refresh the page to get the latest data`],[1]],
+[1,`A customer journey specialist decides to publish a new version of a journey but needs to ensure no entries are allowed to the previous version.\n\nWhat should the customer journey specialist be aware of in this circumstance?`,[`As soon as the new version is published, the previous version will automatically switch to the "Closed" status.`,`As soon as the new version is published, the previous version will automatically switch to the "Closed to new entrances" status.`,`As soon as the new version is published, the previous version will automatically switch to the "Pending" status.`],[0]],
+[1,`A customer journey specialist is tasked with IP warming.\n\nWhat would the journey look like in AJO to ramp up deliveries?`,[`Start with the business event with and add a Jump activity to move journey entrants to a different journey`,`Start with the segment qualification and add a Wait activity to stagger the message send`,`Start with the segment read and use condition activity to limit the maximum number of recipients`],[2]],
+[1,`A customer journey specialist is setting up a journey that sends email and push notifications to customers every day at 1pm. However the journey needs to check if the product is still in stock before sending the message.\n\nHow does the customer journey specialist accomplish this requirement?`,[`Use a unitary event to trigger the journey`,`Use a jump action to invoke external API`,`Use the external data source as a condition in the journey`],[2]],
+[1,`A customer journey specialist is checking the journey report and the number next to "Failed individual journey" is zero. A check of the journey's performance report shows that there are three customers in the timeout or error path of the journey.\n\nWhich statement explains why the metric is zero?`,[`The failed activity has the "add an alternative path in case of a timeout or an error" setting configured`,`The specialist needs to switch the report to "All time" mode in order to view the correct report statistics`,`The customers are still in the journey and the reports will be updated correctly once the 30 day journey timeout has expired`],[0]],
+[1,`A telecoms company is planning a promotional event in Germany to promote their new 2-year mobile phone plans. A month prior to the event, they decide to create a journey to advertise their event via email to German residents when they are visiting the mobile plans webpage.\n\nWhat type of journey should the company create to meet this use case?`,[`Create a unitary, rule-based event with the attribute "Country of Residence" = Germany and look for a "Visited mobile plans webpage" event in the past hour\nCreate a Unitary Event journey using that event, with Allow re-entrance = false\nAdd the promotional email and publish the journey`,`Create a streaming audience with the attribute "Country of Residence" = Germany and look for a "Visited mobile plans webpage" event in the past hour\nCreate Read Audience Journey targeting that audience and scheduled to run every hour\nAdd the promotional email and publish the journey`,`Create a streaming audience with the attribute "Country of Residence" = Germany and look for a "Visited mobile plans webpage" event in the past hour\nCreate an Audience Qualification Journey targeting that segment with behavior = Enter\nAdd the promotional email and publish the journey`],[2]],
+[1,`An Adobe Journey Optimizer team member wants to analyze the latest information of a specific Journey, without the test events that could give a different interpretation of the report.\n\nHow can the team member access the latest information of the journey performance without the test events?`,[`Disable the usage of test events in the Reporting menu options`,`In the Live Report of that specific Journey, press "Modify" button, then press "Remove test events" and save`,`In the Live Report of that specific Journey, enable the toggle "Exclude test events"`],[2]],
+[1,`A customer journey specialist is working on a recurring read audience journey. Customers should restart the journey if they re-qualify, regardless of whether they have completed the journey.\n\nHow can they enable this behavior?`,[`Update the Re-entrance wait period to 1 minute`,`Activate the Force re-entrance on recurrence option`,`Update the Timeout to a very short value`],[1]],
+
+[2,`A customer journey specialist needs to send the next best offer to a customer in a event triggered campaign. If the customer did not provide consent to be contacted by email, then the offer will be sent via SMS.\n\nHow should the offers be configured?`,[`Each offer needs to have one representation with two channels and a placement per channel`,`Each offer needs to have a representation for each channel with a placement per channel`,`Each offer needs to have a representation for each channel and use the same placement`],[1]],
+[2,`A developer would like to export offer decision event data from Adobe Journey Optimizer and import into an external analytics platform.\n\nHow would they go about accomplishing this task?`,[`Decision events data can be found and exported from the schemas available within Data Management.`,`Offer decision event data can be found and exported from the Data Management Monitoring dashboard.`,`Datasets containing Decision Management events can be found and exported from the Datasets menu.`],[2]],
+[2,`A customer journey specialist needs to include the metadata and characteristics of an offer in the response payload of an offer delivery API request.\n\nWhich offer delivery API should be used?`,[`Decisioning API`,`Batch Decisioning API`,`Edge Decisioning API`],[0]],
+[2,`A developer has created all of the Offers they want to use for their Email Message Journey. They would like to test the Offer Decisions, to make sure that they are rendering correctly for the different segments they are targeting in their Journey.\n\nHow would this be accomplished?`,[`Use a test profile in the Journey and trigger a send to a person in each segment.`,`From the Customer - Profiles Menu, select the Rendering Tab. From the list of eligible offers, select "Run Simulation". Repeat these steps for each segment.`,`From the Offers – Simulation Menu, select the Placement, add a Test Profile, add a Decision Scope, and then click "View Results".`],[2]],
+[2,`A customer journey specialist has created a collection of offers called "Fall Coupons". When the collection is checked, only 3 of the 4 offers created are included.\n\nWhat are two possible causes for this behavior? (Choose two.)`,[`The fallback offer is missing`,`The required tags are missing`,`There is no image placement on the offer`,`The offer was not added to the collection`],[1,3]],
+[2,`A customer journey specialist wants to troubleshoot issues with an Offer Simulation for a marketing campaign.\n\nHow can the specialist accomplish this?`,[`Use the "Preview" button to review the Offer Simulation settings.`,`Use the "Code View" button to see Request and Response payloads for an Offer Simulation.`,`Use "Offer Reports" to generate a report showing simulation results.`],[1]],
+[2,`A customer journey specialist needs to display dynamic offer decisions via email channel and make ensure that the best offer is presented. During validation, the specialist realizes that the right offer is not being presented to customers.\n\nWhat should the developer do to fix this issue?`,[`Edit the collection to modify the Eligibility criteria`,`Edit offer decision scope to change the Ranking method`,`Edit the placement of the decision scope`],[1]],
+[2,`An Offer decisioning administrator wants to setup a decision, to evaluate two offer collections in a certain order. The administrator would like one collection evaluated completely before another collection is evaluated.\n\nWhich two steps must be completed it setup this decision? (Choose two.)`,[`Apply specific ranking formulas boosting priority on offers from collection 1`,`Create two eligibility criteria`,`Create one eligibility criteria with both collections`,`Add first the collection with more priority and then the collection with less priority`],[1,3]],
+[2,`A customer is not able to assign an eligibility rule in an offer.\n\nWhy is the eligibility rule not available?`,[`Customer is creating a fallback offer.`,`Customer has already ranked the offer.`,`Customer is creating a personalized offer.`],[0]],
+[2,`A customer journey specialist has been tasked with testing and validating Offer Decisioning logic for a marketing campaign.\n\nWhich steps should the specialist take to accomplish this?`,[`Within an Offer Decision, add offers to a decision group, then include the decision group in an email message, and preview the email to confirm offers are visible.`,`Within an Offer Collection, setup a new collection, add offers to the collection and use them within a decision scope, then choose a test profile to validate.`,`Within an Offer Simulation, select test profiles, add decision scopes and choose desired placements, then run the simulation to see results for each of the test profiles.`],[2]],
+
+[3,`A client has a requirement to include a current date with the format: MMM DD, YYYY (Example: Jan 11, 2012). The customer journey specialist created a journey with an email message using the function available in AJO to display the date format to meet the requirements. While testing found that the date format displayed as 01/11/2012.\n\nWhich code should be used to display the date format as expected?`,[dateCode('now','now.getMonth(d)','{%= dispMonth %} {%= formatDate(d, "dd, YYYY") %}'),dateCode('now()','getMonth(d)','{%= dispMonth %} {%= formatDate(d, "dd, YYYY") %}'),dateCode('now','getMonth(d)','{%= formatDate(d, "dd, YYYY") %}')],[2],`This is the answer shown in your PDF. As transcribed, option C does not output the dispMonth variable it builds, so it would print only the day and year. Check this question against the original PDF before relying on it.`,true],
+[3,`A marketer wants to send an urgent push notification to all subscribed profiles.\n\nWhich configuration will allow the customer journey specialist to send the notification?`,[`Create a campaign with the push notification action, select the burst push notification surface and fast delivery mode.`,`Create a campaign with the push notification action, select the push notification surface and enable rapid delivery mode.`,`Create a journey starting with audience qualification and use burst mode so the profiles will receive the notification in real time.`],[1]],
+[3,`A global customer wants to send an email to all its users to announce new products. The project manager is aware these users are in different time zones and requested the email to be sent when the users are most prone to open the message.\n\nHow can this journey be configured to fulfill this requirement?`,[`Enable "Use profile time zone in waits and conditions" in journey properties.`,`Enable "Send-Time Optimization" in the email properties.`,`Enable "Profile time zones" in email properties.`],[1]],
+[3,`A customer journey specialist is sending a SMS message with order information to customers who completed a purchase. However, when the SMS is received, the contextual data appears blank:\n"You purchased <BLANK> for a total cost of $ <BLANK>. Click to see your purchased product here: <BLANK>."\n\nHow should the code be corrected?`,[smsCode('p',['products.quantity','products.name','products.priceTotal','products.product']),smsCode('p',['quantity','name','priceTotal','product']),smsCode('p',['product.quantity','product.name','product.priceTotal','product.product'])],[2],null,true],
+[3,`An Adobe Journey Optimizer user added ten recipient emails and selected five test profiles.\n\nHow many proof messages will each recipient receive?`,[`5`,`10`,`50`],[0]],
+[3,`A customer journey specialist wants to check if the pattern "es" exist in the attribute "profile.homeAddress.city". The helper function the specialist is considering need to be able to determine if a string matches a specified pattern. It is known that % can be used to represent zero or more characters in a string.\n\nWhich expression meets the requirements?`,[`{%= matches(profile.homeAddress.city,"%es%") %}`,`{%= like(profile.homeAddress.city, "%es%")%}`,`{%= contains(profile.homeAddress.city,"%es%") %}`],[1],null,true],
+[3,`A customer journey specialist wants to send a proof of an email they created. For this, they use a single profile and their personal email address. Despite waiting for several minutes, they do not receive the email. When reviewing the "View proofs" report, they notice "Targeted = 1" and "Excluded = 1".\n\nWhat is causing this issue?`,[`There are syntax errors in the email.`,`The profile they used has email consent set to "no".`,`The profile they used is not a test profile.`],[1]],
+[3,`A retail client has a use case to send a personalized promotional email to all the customers. The requirement is to add a fallback text in case the first name is not available for the profile. The customer journey specialist received a validation error when using the personalization function below:\n\n{%#if contains(profile.personalEmail.name.firstName IS NULL), "there")%}\n\nWhich syntax should the AJO specialist use to fix the validation error?`,[`Hello {% profile.personalEmail.name.firstName ? profile.personalEmail.name.firstName : "there" %}`,`Hello {%=profile.personalEmail.name.firstName ?: "there" %}`,`Hello {%= if(profile.personalEmail.name.firstName=='') { profile.personalEmail.name.firstName} else{ "there"} %}`],[1],null,true],
+[3,`A customer journey specialist creates a journey with two branches to send an email in German to their German-speaking customers and in English to those customers who do not have German as their preferred language. After placing the journey live, the specialist reviews the report and notices that the German version of the email was not sent to any profiles. Upon closer inspection, they notice that the email in German failed with "No email address found in profile".\n\nWhat is causing this issue?`,[`The condition to check for preferred language contains syntax errors.`,`The wrong attribute has been configured on the email for Email Parameters.`,`They did not choose the Email namespace on the Email node.`],[1]],
+[1,`A developer is testing a journey that contains a split.\n\nHow can they test the bottom branch of the journey?`,[`The developer can reorganize the position of the branches in a subsequent test.`,`The developer can specify the percentage of profiles that will follow each branch.`,`The test mode always sends an equal number of profiles into each branch.`],[0]],
+[3,`A customer journey specialist is given the html, css, and images for an email that needs to be created.\n\nHow should the customer journey specialist import these assets into AJO?`,[`Upload the images into another system and add absolute references in the HTML.`,`Import each file individually into the Assets section.`,`Compress all assets into a .zip folder and import the folder.`],[2]],
+
+[4,`A customer journey specialist is checking why different customer email addresses are stitched together in a profile.\n\nWhich area should the customer journey specialist check first in order to troubleshoot the issue?`,[`Data sources of different identities in the Identity Graph`,`The email address fields in the Union Schema`,`Ingestion process for the Unified Profile and Unified Identity`],[0]],
+[4,`A customer journey specialist will use the CRM ID as one of the identities of the Profile Schema, and the identity namespace is already created. In the CRM system, the ID has a numeric value.\n\nWhat is the correct approach to defining a field as identity?`,[`The field must be defined as a string to be selected as identity.`,`The field data type must match the identity namespace data type.`,`Any field type, other than array and map, can be used as an identity.`],[0]],
+[4,`An online retail company has data from multiple sources like Online, Offline, CRM and Third party ingested in to Adobe Experience Platform.\n\nThey want to combine the data from these sources to see a unified profile view of an individual customer. However if conflicting data exists in these sources, the CRM data should be considered the source-of-truth.\n\nWhich feature can a specialist use to accomplish this?`,[`Union Schema`,`Merge policies`,`Identity Service`],[1]],
+[4,`A customer journey specialist is creating a segment using real-time data. The requirement is to create a segment to target all users who bought red sneakers in the last three hours.\n\nWhich query type should the customer use to create the segment?`,[`Combination of a single event and an inSegment with a non-profile event.`,`Single event with a time window and Streaming segment.`,`Business event with a time window and Streaming segment.`],[1]],
+[4,`A bank wants to send a "Thank you for choosing us!" email to their customers, at 9 AM, on the day after the customer opens their first account and one day after the anniversary date of when they opened the account.\n\nThe account creation process is done in the branch during business hours and data is streamed immediately via HTTP API to Platform. The bank's daily segment job is scheduled to run every night at 8 PM and it cannot be changed because other processes depend on this timing.\n\nFor this use case, what segment type should the bank use?`,[`A batch segment filtering on Account Creation Date = today (ignore year)`,`A streaming segment filtering on Account Creation Date = yesterday (ignore year)`,`A batch segment filtering on Account Creation Date = yesterday (ignore year)`],[0]],
+[4,`An AJO Expert uses Mobile SDK to Ingest data from a mobile app to the platform. The requirement is to capture all the link clicks activity on the page and save it in the platform.\n\nWhich schema class would be used for data ingestion in this scenario?`,[`XDM ExperienceEvent`,`XDM WebEvent`,`XDM Individual Profile`],[0]],
+[4,`A data architect has designed three schemas and enabled them for profile:\n\n1. "Personal Information Schema" with the attributes "First Name", "Last Name" and "Personal Email Address", with "Personal Email Address" being marked as an identity on the Email namespace\n2. "Company Information Schema" with attributes "Employee ID", "Job Title" and "Work Email Address", with "Work Email Address" being marked as an identity on the Email namespace\n3. "Account Information Schema" with attributes: "Account Number", "Account Creation Date" and "Personal Email Address", with "Account Number" as an identity on the CRMID namespace\n\nThey have also created three datasets, one corresponding to each schema above: "Personal Information Dataset", "Company Information Dataset" and "Account Information Dataset" and enabled them for profile.\n\nDuring testing, they are ingesting the following data in the corresponding datasets:\n\n1. Personal Information Dataset: First Name = Test; Last Name = Test; Personal Email Address = test@gmail.com\n2. Company Information Dataset: Employee ID = 12345; Job Title = Director; Work Email Address = test@companydomain.com\n3. Account Information Dataset: Account Number = 12345; Account Creation Date = 2023-05-19; Personal Email Address = test@gmail.com\n\nHow many profiles will be created after the ingestion completes?`,[`1`,`3`,`2`],[1]],
+[4,`A client has a subscription list in AJO to maintain weekly newsletter opt-ins. The data engineer wants to see how many subscribers are on the list. Which reporting dataset should be used to find this information?`,[`inbound activity event dataset`,`email tracking event dataset`,`message feedback event dataset`],[1]],
+[4,`At the end of an Adobe Journey Optimizer implementation project, a developer is preparing to do an initial load of 100GB of customer data into their configured production environment. The data is currently located in a cloud storage environment.\n\nWhich two would be appropriate approaches to use? (Choose two.)`,[`Use the corresponding source connector for the cloud storage environment, then create a streaming dataflow.`,`Create an HTTP API streaming connection to the cloud storage environment.`,`Extract the desired data from the cloud storage environment to an SFTP site, use the SFTP source connector to create an SFTP connection, then create a batch dataflow.`,`Use the corresponding source connector for the cloud storage environment, then create a batch dataflow.`],[2,3]]
+];
+
+const exam=document.getElementById('exam');
+const L='ABCDE';
+let answers=Q.map(()=>[]),locked=Q.map(()=>false),submitted=false,start=Date.now(),tick;
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+let html='';
+Q.forEach((q,i)=>{
+  const multi=q[3].length>1,type=multi?'checkbox':'radio';
+  html+=`<div class="q" id="q${i}"><h3>Question ${i+1}${multi?` <em>· Choose ${q[3].length}</em>`:''}<small>${SECTIONS[q[0]]}</small></h3><p>${esc(q[1])}</p>`;
+  q[2].forEach((o,j)=>{html+=`<label class="opt${q[5]?' code':''}" data-o="${j}"><input type="${type}" name="q${i}" value="${j}"><b>${L[j]}.</b><span>${esc(o)}</span></label>`});
+  html+=`<button class="alt sm chk" data-check="${i}">Check answer</button><div class="fb"></div></div>`;
+});
+exam.innerHTML=html;
+function update(){
+  const n=answers.filter(a=>a.length).length;
+  document.getElementById('count').textContent=n+' / '+Q.length+' answered';
+  document.getElementById('pbar').style.width=(n/Q.length*100)+'%';
+  document.getElementById('submit').disabled=submitted||n===0;
+}
+function isRight(i){return [...answers[i]].sort().join()===[...Q[i][3]].sort().join()}
+function lock(i){
+  locked[i]=true;
+  const card=document.getElementById('q'+i);card.classList.add('locked');
+  card.querySelectorAll('.opt').forEach(o=>{
+    const j=+o.dataset.o;o.querySelector('input').disabled=true;
+    if(Q[i][3].includes(j))o.classList.add('right');
+    else if(answers[i].includes(j))o.classList.add('wrong');
+  });
+  const v=!answers[i].length?'<span class="no">Not answered.</span>':isRight(i)?'<span class="ok">Correct.</span>':'<span class="no">Incorrect.</span>';
+  let h=`${v} Correct answer: <b>${Q[i][3].map(j=>L[j]).join(' and ')}</b>.`;
+  if(Q[i][4])h+=`<div class="flag">${esc(Q[i][4])}</div>`;
+  card.querySelector('.fb').innerHTML=h;
+  card.querySelector('.chk').style.display='none';
+}
+exam.addEventListener('change',e=>{
+  if(submitted||e.target.tagName!=='INPUT')return;
+  const i=+e.target.name.slice(1);if(locked[i])return;
+  answers[i]=[...document.querySelectorAll(`#q${i} input:checked`)].map(x=>+x.value);
+  document.querySelectorAll(`#q${i} .opt`).forEach(o=>o.classList.toggle('sel',answers[i].includes(+o.dataset.o)));
+  update();
+});
+exam.addEventListener('click',e=>{const b=e.target.closest('[data-check]');if(b&&!submitted)lock(+b.dataset.check)});
+document.querySelectorAll('input[name=mode]').forEach(r=>r.addEventListener('change',()=>{
+  exam.classList.toggle('hide-check',document.querySelector('input[name=mode]:checked').value==='exam');
+}));
+function fmt(ms){const s=Math.floor(ms/1000);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+tick=setInterval(()=>{document.getElementById('timer').textContent=fmt(Date.now()-start)},1000);
+document.getElementById('submit').onclick=()=>{
+  const un=answers.filter(a=>!a.length).length;
+  if(un&&!confirm(un+' question(s) are unanswered and will count as incorrect. Submit anyway?'))return;
+  submitted=true;clearInterval(tick);
+  const elapsed=fmt(Date.now()-start);
+  const ds=SECTIONS.map(()=>0),dt=SECTIONS.map(()=>0),miss=[];let correct=0;
+  Q.forEach((q,i)=>{dt[q[0]]++;if(isRight(i)){correct++;ds[q[0]]++}else miss.push(i+1);lock(i)});
+  const pct=Math.round(correct/Q.length*100),passed=pct>=70;
+  let rows='';
+  SECTIONS.forEach((d,k)=>{const p=Math.round(ds[k]/dt[k]*100);rows+=`<tr><td>${d}</td><td>${ds[k]} / ${dt[k]}</td><td><div class="meter"><i style="width:${p}%"></i></div></td><td>${p}%</td></tr>`});
+  const weak=SECTIONS.map((d,k)=>({d,p:ds[k]/dt[k]})).sort((a,b)=>a.p-b.p).slice(0,2).filter(x=>x.p<1);
+  const rep=document.getElementById('report');rep.style.display='block';
+  rep.innerHTML=`<h2 style="margin:0 0 6px">Your results</h2>
+  <div class="big ${passed?'pass':'fail'}">${correct} / ${Q.length} (${pct}%)</div>
+  <p>Time: ${elapsed}. The 70% practice target (35 correct) is a benchmark I chose, not Adobe's passing score. This attempt is <b class="${passed?'pass':'fail'}">${passed?'at or above':'below'}</b> it.</p>
+  <div class="tw"><table><tr><th>Section (my grouping)</th><th>Score</th><th>Progress</th><th>%</th></tr>${rows}</table></div>
+  <p><b>Focus next:</b> ${weak.length?weak.map(w=>w.d).join('; ')+'.':'No weak sections. Retake in a few days to confirm.'}</p>
+  <p><b>Questions to review:</b> ${miss.length?miss.join(', '):'none'}.</p>
+  <div class="actions"><button onclick="document.getElementById('q'+${(miss[0]||1)-1}).scrollIntoView({behavior:'smooth'})">Jump to first miss</button><button class="alt" onclick="location.reload()">Retake</button></div>`;
+  document.getElementById('submit').disabled=true;
+  rep.scrollIntoView({behavior:'smooth'});
+};
+document.getElementById('reset').onclick=()=>{if(!answers.some(a=>a.length)||confirm('Clear all answers and start over?'))location.reload()};
+update();
+</script>
+</body>
+</html>
