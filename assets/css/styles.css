@@ -2536,6 +2536,15 @@ main { max-width: 72rem; padding: clamp(1rem, 3.5vw, 3rem); }
 .disclaimer-section { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: .8rem; padding: 18px 20px; margin: 28px 0; }
 .disclaimer-section h3 { margin: 0 0 8px; font-size: 14px; }
 .disclaimer-section p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
+.author-section { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 28px 0; padding: 20px; border: 1px solid var(--line); border-left: 4px solid var(--forest); border-radius: .8rem; background: var(--surface); }
+.author-section h2 { margin: 0 0 6px; font-size: 18px; }
+.author-section p:not(.eyebrow) { max-width: 760px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
+.author-section .eyebrow { margin-bottom: 7px; }
+.author-section .button { flex: 0 0 auto; text-decoration: none; }
+@media (max-width: 760px) {
+  .author-section { align-items: flex-start; flex-direction: column; gap: 16px; }
+  .author-section .button { width: 100%; }
+}
 .course-sections { margin: 0 0 12px; color: var(--muted); font-size: 11px; line-height: 1.5; }
 .course-sections summary { cursor: pointer; color: var(--link); font-weight: 700; }
 .course-sections ol { padding-left: 20px; margin: 8px 0; }

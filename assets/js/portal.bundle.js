@@ -215,6 +215,14 @@ function renderDashboard(certifications, chapters, questions, state, exam) {
       <h3>📋 Educational Disclaimer</h3>
       <p>This study material is based on personal learning and preparation for Adobe certification examinations. It is an independent study resource and is not official Adobe training or examination content. Practice questions are independently created for learning and self-assessment and do not represent actual Adobe exam questions. I strongly recommend referring to the latest official Adobe exam guides and Adobe Experience League documentation as your primary study references. This project is not affiliated with or endorsed by Adobe Inc.</p>
     </div>
+    <section class="author-section" aria-labelledby="author-heading">
+      <div>
+        <p class="eyebrow">About the author</p>
+        <h2 id="author-heading">Created by Sainath Revankar</h2>
+        <p>This independent study portal is created and maintained by Sainath Revankar to share learning resources and certification preparation materials.</p>
+      </div>
+      <a class="button primary" href="https://revankars.github.io/sainath-revankar-journal/certifications.html" target="_blank" rel="noopener noreferrer">Visit my portfolio <span aria-hidden="true">↗</span></a>
+    </section>
     <div class="section-title"><h2>Your certification tracks</h2><span>${certifications.length} learning paths</span></div>
     <div class="course-grid" id="course-grid">${certifications.map((cert) => {
       const current = cert.id === exam?.certificationId;
