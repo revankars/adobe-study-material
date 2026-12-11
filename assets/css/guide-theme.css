@@ -72,6 +72,15 @@ nav a:hover, nav a.active, .toc a.active { color: var(--accent); background: var
 .flow b { color: var(--muted); }
 .good { color: var(--accent); }
 .bad { color: #8d4d0b; }
+.cx-guide .hero { background: var(--forest); color: #fff; }
+.cx-guide .hero p { color: #fff; }
+.cx-guide section { background: var(--surface); border-color: var(--border); box-shadow: none; }
+.cx-guide h2, .cx-guide h3, .cx-guide a { color: var(--accent); }
+.cx-guide .domain, .cx-guide .step, .cx-guide .note, .cx-guide .remember {
+  background: var(--surface-2); color: var(--ink); border-color: var(--accent);
+}
+.cx-guide .step b { color: var(--accent); }
+.cx-guide .caution { background: var(--warn-bg); border-color: var(--warn-bd); }
 :is(a, button, summary, input):focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 .prose li, main li { overflow-wrap: anywhere; }
 @media (prefers-color-scheme: dark) {

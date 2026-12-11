@@ -1,0 +1,63 @@
+{
+  "certificationId": "ad2-e905",
+  "code": "AD2-E905",
+  "name": "Adobe CX Coworker Qualified Credential",
+  "specifications": {},
+  "domains": [
+    {
+      "id": "domain-1",
+      "name": "The Agentic Architecture",
+      "keyTopics": [
+        "Assistive AI versus agentic AI",
+        "Coworker Chat versus Coworker Projects",
+        "Coworker consumption and access models",
+        "Business context",
+        "Skills and Markdown",
+        "How the Adobe architecture fits together"
+      ]
+    },
+    {
+      "id": "domain-2",
+      "name": "From Insight to Action",
+      "keyTopics": [
+        "Applying Coworker to customer and journey analysis",
+        "Organization, sandbox, and data view",
+        "From insight to audience and journey",
+        "Business context, instructions, and precedence",
+        "Practical limits and human checkpoints"
+      ]
+    },
+    {
+      "id": "domain-3",
+      "name": "CX Enterprise Coworker + AEM",
+      "keyTopics": [
+        "AEM content workflows",
+        "Translation versus localization",
+        "Localization Profiles",
+        "Human-in-the-loop, approvals, and permissions"
+      ]
+    },
+    {
+      "id": "domain-4",
+      "name": "Coworker Beyond Adobe Applications",
+      "keyTopics": [
+        "Model Context Protocol (MCP)",
+        "Platform connection patterns",
+        "Customer-owned harness",
+        "Identity and governance"
+      ]
+    },
+    {
+      "id": "domain-5",
+      "name": "Brand Concierge + Commerce + AEM",
+      "keyTopics": [
+        "What is Brand Concierge?",
+        "Knowledge sources, integrations, skills, and guardrails",
+        "Skills and integrations",
+        "Commerce integration",
+        "Datastream configuration",
+        "End-to-end example"
+      ]
+    }
+  ]
+}

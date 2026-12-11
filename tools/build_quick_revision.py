@@ -19,6 +19,7 @@ GUIDES = {
     "ad0-e606": "Complete_Study_Guide_AD0-E606.html",
     "ad0-e613": "Complete_Study_Guide_AD0-E613.html",
     "ad0-e604": "Complete_Study_Guide_AD0-E604.html",
+    "ad2-e905": "Complete_Study_Guide_AD2-E905.html",
 }
 MAX_POINT = 190
 

@@ -89,4 +89,8 @@ The AD0-E604 track uses the supplied CJA guide and 102 scenario questions with t
 
 After updating the AD0-E604 sources, run `python3 tools/import_cja_developer.py` before rebuilding guide stats, quick revision and bundles.
 
+The AD2-E905 track contains the supplied CX Coworker guide and 30 independent practice questions. The source's 80% target is a preparation target, not an official passing score. The portal's mock uses all 30 questions with its default 50-minute practice timer; the source suggests 35–40 minutes.
+
+After updating the AD2-E905 sources, run `python3 tools/import_cx_coworker.py` before rebuilding guide stats, quick revision and bundles.
+
 Run `python3 tools/import_new_tracks.py`, `python3 tools/build_study_stats.py`, `python3 tools/build_quick_revision.py` and `python3 tools/build_bundle.py` after changing these files.

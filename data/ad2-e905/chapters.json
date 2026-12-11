@@ -1,0 +1,75 @@
+{
+  "certificationId": "ad2-e905",
+  "chapters": [
+    {
+      "id": "domain1",
+      "title": "The Agentic Architecture",
+      "domain": "The Agentic Architecture",
+      "overview": "",
+      "topics": [
+        "Assistive AI versus agentic AI",
+        "Coworker Chat versus Coworker Projects",
+        "Coworker consumption and access models",
+        "Business context",
+        "Skills and Markdown",
+        "How the Adobe architecture fits together"
+      ],
+      "content": ""
+    },
+    {
+      "id": "domain2",
+      "title": "From Insight to Action",
+      "domain": "From Insight to Action",
+      "overview": "",
+      "topics": [
+        "Applying Coworker to customer and journey analysis",
+        "Organization, sandbox, and data view",
+        "From insight to audience and journey",
+        "Business context, instructions, and precedence",
+        "Practical limits and human checkpoints"
+      ],
+      "content": ""
+    },
+    {
+      "id": "domain3",
+      "title": "CX Enterprise Coworker + AEM",
+      "domain": "CX Enterprise Coworker + AEM",
+      "overview": "",
+      "topics": [
+        "AEM content workflows",
+        "Translation versus localization",
+        "Localization Profiles",
+        "Human-in-the-loop, approvals, and permissions"
+      ],
+      "content": ""
+    },
+    {
+      "id": "domain4",
+      "title": "Coworker Beyond Adobe Applications",
+      "domain": "Coworker Beyond Adobe Applications",
+      "overview": "",
+      "topics": [
+        "Model Context Protocol (MCP)",
+        "Platform connection patterns",
+        "Customer-owned harness",
+        "Identity and governance"
+      ],
+      "content": ""
+    },
+    {
+      "id": "domain5",
+      "title": "Brand Concierge + Commerce + AEM",
+      "domain": "Brand Concierge + Commerce + AEM",
+      "overview": "",
+      "topics": [
+        "What is Brand Concierge?",
+        "Knowledge sources, integrations, skills, and guardrails",
+        "Skills and integrations",
+        "Commerce integration",
+        "Datastream configuration",
+        "End-to-end example"
+      ],
+      "content": ""
+    }
+  ]
+}

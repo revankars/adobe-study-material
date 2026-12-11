@@ -1,0 +1,995 @@
+{
+  "certificationId": "ad2-e905",
+  "questions": [
+    {
+      "id": "ad2-e905-practice-001",
+      "chapterId": "domain1",
+      "domainId": "domain-1",
+      "topic": "The Agentic Architecture",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "What is the primary difference between assistive AI and agentic AI in the context of CX Enterprise Coworker?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Assistive AI works only with structured data, while agentic AI works only with unstructured data."
+        },
+        {
+          "id": "opt-b",
+          "text": "Assistive AI primarily provides answers or recommendations, while agentic AI can plan and execute multi-step tasks toward a goal."
+        },
+        {
+          "id": "opt-c",
+          "text": "Assistive AI requires Adobe applications, while agentic AI operates exclusively outside Adobe."
+        },
+        {
+          "id": "opt-d",
+          "text": "There is no meaningful difference."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Agentic AI moves beyond recommendations. It can plan, coordinate tools, execute actions, and validate outcomes.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-002",
+      "chapterId": "domain1",
+      "domainId": "domain-1",
+      "topic": "The Agentic Architecture",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "A marketing manager wants to coordinate a product launch involving multiple teams, reusable workflows, tasks, and approval gates. Which Coworker experience is most appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Coworker Chat"
+        },
+        {
+          "id": "opt-b",
+          "text": "Coworker Projects"
+        },
+        {
+          "id": "opt-c",
+          "text": "Customer Journey Analytics"
+        },
+        {
+          "id": "opt-d",
+          "text": "Adobe Analytics Workspace"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Coworker Projects is intended for shared, end-to-end workflow coordination.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-003",
+      "chapterId": "domain1",
+      "domainId": "domain-1",
+      "topic": "The Agentic Architecture",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "A user asks Coworker to investigate why an audience declined and explain possible causes. Which experience is the most natural starting point?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Coworker Chat"
+        },
+        {
+          "id": "opt-b",
+          "text": "Coworker Projects exclusively"
+        },
+        {
+          "id": "opt-c",
+          "text": "Adobe Commerce Admin"
+        },
+        {
+          "id": "opt-d",
+          "text": "AEM Assets"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Coworker Chat supports conversational analysis and task execution.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-004",
+      "chapterId": "domain1",
+      "domainId": "domain-1",
+      "topic": "The Agentic Architecture",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "Which statement best describes business context?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "It automatically grants users additional Adobe permissions."
+        },
+        {
+          "id": "opt-b",
+          "text": "It replaces the need for customer datasets."
+        },
+        {
+          "id": "opt-c",
+          "text": "It provides organizational knowledge, terminology, policies, and business rules that ground execution."
+        },
+        {
+          "id": "opt-d",
+          "text": "It is a storage location for all customer profiles."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Business context grounds execution in organizational knowledge; it does not replace permissions or governance.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-005",
+      "chapterId": "domain1",
+      "domainId": "domain-1",
+      "topic": "The Agentic Architecture",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "What is the primary purpose of a reusable Coworker skill?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "To store all customer profile records."
+        },
+        {
+          "id": "opt-b",
+          "text": "To provide repeatable instructions, steps, data sources, and expected outputs for a task."
+        },
+        {
+          "id": "opt-c",
+          "text": "To bypass Adobe authentication."
+        },
+        {
+          "id": "opt-d",
+          "text": "To replace every Adobe application API."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Skills are reusable playbooks that standardize how specific tasks should be performed.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-006",
+      "chapterId": "domain1",
+      "domainId": "domain-1",
+      "topic": "The Agentic Architecture",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "An organization connects an external AI platform to Adobe Coworker using MCP. What does MCP primarily provide?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A replacement for Adobe Experience Platform."
+        },
+        {
+          "id": "opt-b",
+          "text": "A standardized way for AI applications to discover and use external tools and capabilities."
+        },
+        {
+          "id": "opt-c",
+          "text": "A customer identity namespace."
+        },
+        {
+          "id": "opt-d",
+          "text": "A method for storing AEM Content Fragments."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "MCP standardizes connectivity between AI clients and tools or services.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-007",
+      "chapterId": "domain1",
+      "domainId": "domain-1",
+      "topic": "The Agentic Architecture",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "Which statement best describes the relationship between Coworker and Adobe Experience Platform, GenStudio, AEM, and other CX applications?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Coworker replaces all these applications with one database."
+        },
+        {
+          "id": "opt-b",
+          "text": "Each application must independently implement its own AI model and cannot be coordinated."
+        },
+        {
+          "id": "opt-c",
+          "text": "Coworker coordinates capabilities across connected applications, while those applications continue to provide their specialized functions."
+        },
+        {
+          "id": "opt-d",
+          "text": "Coworker only accesses Adobe Analytics."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Coworker is an orchestration layer, not a replacement for specialized Adobe products.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-008",
+      "chapterId": "domain2",
+      "domainId": "domain-2",
+      "topic": "From Insight to Action",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "A user requests campaign performance analysis, but Coworker returns results from the wrong reporting configuration. What should be checked first?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The AEM page template."
+        },
+        {
+          "id": "opt-b",
+          "text": "The CJA data view and active session context."
+        },
+        {
+          "id": "opt-c",
+          "text": "The Adobe Commerce product catalog."
+        },
+        {
+          "id": "opt-d",
+          "text": "The external AI platform's theme."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The CJA data view determines the analytics configuration, including available metrics and dimensions.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-009",
+      "chapterId": "domain2",
+      "domainId": "domain-2",
+      "topic": "From Insight to Action",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "Which sequence best represents a common insight-to-action workflow?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "AJO analysis → AEM Forms → CJA audience creation."
+        },
+        {
+          "id": "opt-b",
+          "text": "CJA analysis → RT-CDP audience creation and activation → AJO journey orchestration."
+        },
+        {
+          "id": "opt-c",
+          "text": "RT-CDP analysis → AEM publishing → Workfront reporting."
+        },
+        {
+          "id": "opt-d",
+          "text": "Commerce catalog → AEM Assets → Adobe Analytics."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "CJA identifies opportunities, RT-CDP builds and activates audiences, and AJO orchestrates engagement.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-010",
+      "chapterId": "domain2",
+      "domainId": "domain-2",
+      "topic": "From Insight to Action",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "A user has selected the wrong Experience Platform environment. Which setting should be corrected?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "CJA metric formatting."
+        },
+        {
+          "id": "opt-b",
+          "text": "The Experience Platform sandbox."
+        },
+        {
+          "id": "opt-c",
+          "text": "The AEM language root."
+        },
+        {
+          "id": "opt-d",
+          "text": "The Commerce website code."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The sandbox determines which isolated Experience Platform environment is accessed.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-011",
+      "chapterId": "domain2",
+      "domainId": "domain-2",
+      "topic": "From Insight to Action",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "Coworker is asked to target all customers who purchased recently, including those who opted out of promotional communications. The organization's policies prohibit marketing to opted-out customers. What is appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Follow the user's request because it is the latest instruction."
+        },
+        {
+          "id": "opt-b",
+          "text": "Ignore consent rules because Coworker is an administrator."
+        },
+        {
+          "id": "opt-c",
+          "text": "Respect applicable consent and governance restrictions and exclude ineligible customers."
+        },
+        {
+          "id": "opt-d",
+          "text": "Export opted-out profiles to a different destination."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "User instructions do not authorize bypassing consent and organizational governance.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-012",
+      "chapterId": "domain2",
+      "domainId": "domain-2",
+      "topic": "From Insight to Action",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "Which Adobe product is primarily responsible for building and activating customer audiences?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Adobe Experience Manager"
+        },
+        {
+          "id": "opt-b",
+          "text": "Adobe Real-Time CDP"
+        },
+        {
+          "id": "opt-c",
+          "text": "Adobe Journey Optimizer"
+        },
+        {
+          "id": "opt-d",
+          "text": "Adobe GenStudio"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Real-Time CDP provides audience management and activation capabilities.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-013",
+      "chapterId": "domain2",
+      "domainId": "domain-2",
+      "topic": "From Insight to Action",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "Coworker identifies a useful customer segment and prepares an AJO journey. What should happen before a production launch?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Automatically send communications without review."
+        },
+        {
+          "id": "opt-b",
+          "text": "Remove suppression rules to simplify execution."
+        },
+        {
+          "id": "opt-c",
+          "text": "Validate the audience, consent, journey configuration, content, and required approvals."
+        },
+        {
+          "id": "opt-d",
+          "text": "Switch to a different IMS organization."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Production activation should follow validation and appropriate human approval checkpoints.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-014",
+      "chapterId": "domain2",
+      "domainId": "domain-2",
+      "topic": "From Insight to Action",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "An analysis returns unexpected campaign results even though the correct CJA data view is selected. What is another important troubleshooting step?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Check the reporting date range, filters, dimensions, and metrics."
+        },
+        {
+          "id": "opt-b",
+          "text": "Delete the sandbox."
+        },
+        {
+          "id": "opt-c",
+          "text": "Change the Commerce catalog."
+        },
+        {
+          "id": "opt-d",
+          "text": "Reinstall Coworker."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Date ranges, filters, and metric definitions can materially change analytical results.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-015",
+      "chapterId": "domain3",
+      "domainId": "domain-3",
+      "topic": "CX Enterprise Coworker + AEM",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "Which AEM capability is particularly suitable for reusable structured content delivered across different channels?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "AEM Content Fragments"
+        },
+        {
+          "id": "opt-b",
+          "text": "Adobe Analytics calculated metrics"
+        },
+        {
+          "id": "opt-c",
+          "text": "RT-CDP destinations"
+        },
+        {
+          "id": "opt-d",
+          "text": "AJO decision policies"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Content Fragments are structured content assets suitable for reusable and headless content delivery.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-016",
+      "chapterId": "domain3",
+      "domainId": "domain-3",
+      "topic": "CX Enterprise Coworker + AEM",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "A marketing team wants Coworker to create or update an AEM Sites landing page using approved campaign messaging. Which capability is relevant?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "AEM content creation and update skills"
+        },
+        {
+          "id": "opt-b",
+          "text": "CJA data view management only"
+        },
+        {
+          "id": "opt-c",
+          "text": "Commerce product comparison only"
+        },
+        {
+          "id": "opt-d",
+          "text": "Experience Platform identity namespaces"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "AEM agentic capabilities can support page authoring, content updates, and content production.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-017",
+      "chapterId": "domain3",
+      "domainId": "domain-3",
+      "topic": "CX Enterprise Coworker + AEM",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "What is the difference between translation and localization?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "They are identical processes."
+        },
+        {
+          "id": "opt-b",
+          "text": "Translation converts language, while localization also adapts content for regional terminology, culture, brand, and market requirements."
+        },
+        {
+          "id": "opt-c",
+          "text": "Localization only changes image dimensions."
+        },
+        {
+          "id": "opt-d",
+          "text": "Translation automatically changes customer identities."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Localization includes broader market adaptation beyond converting words between languages.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-018",
+      "chapterId": "domain3",
+      "domainId": "domain-3",
+      "topic": "CX Enterprise Coworker + AEM",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "What is the purpose of a Localization Profile in Coworker?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "To assign AEM administrator permissions."
+        },
+        {
+          "id": "opt-b",
+          "text": "To define reusable translation terminology and language-specific style guidelines."
+        },
+        {
+          "id": "opt-c",
+          "text": "To create customer profile datasets."
+        },
+        {
+          "id": "opt-d",
+          "text": "To change the Experience Platform sandbox."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Localization Profiles help maintain consistent terminology and brand-aligned language.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-019",
+      "chapterId": "domain3",
+      "domainId": "domain-3",
+      "topic": "CX Enterprise Coworker + AEM",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "A user asks Coworker to publish an AEM page, but that user does not have the required publishing permission. What should happen?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Coworker should publish it using its own unrestricted administrator account."
+        },
+        {
+          "id": "opt-b",
+          "text": "The request should bypass AEM permissions."
+        },
+        {
+          "id": "opt-c",
+          "text": "Coworker must respect the user's existing permissions and cannot grant itself publishing authority."
+        },
+        {
+          "id": "opt-d",
+          "text": "Coworker should publish the page through Commerce."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Coworker actions remain governed by existing application roles and permissions.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-020",
+      "chapterId": "domain3",
+      "domainId": "domain-3",
+      "topic": "CX Enterprise Coworker + AEM",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "A translation is generated for a new market. What is the appropriate next step before considering it final?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Automatically publish all translations."
+        },
+        {
+          "id": "opt-b",
+          "text": "Review the translation, quality information, and business requirements, then explicitly accept or request a retranslation."
+        },
+        {
+          "id": "opt-c",
+          "text": "Delete the original-language content."
+        },
+        {
+          "id": "opt-d",
+          "text": "Change the Adobe IMS organization."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Human review and acceptance are important parts of a localization workflow.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-021",
+      "chapterId": "domain3",
+      "domainId": "domain-3",
+      "topic": "CX Enterprise Coworker + AEM",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "Which statement best describes human-in-the-loop execution?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Humans are removed from every workflow."
+        },
+        {
+          "id": "opt-b",
+          "text": "Coworker executes every action without showing the result."
+        },
+        {
+          "id": "opt-c",
+          "text": "Coworker can prepare and execute work while keeping people involved in review, decisions, and approval gates."
+        },
+        {
+          "id": "opt-d",
+          "text": "Humans only monitor storage usage."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Human oversight keeps people involved in business decisions and sensitive actions.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-022",
+      "chapterId": "domain4",
+      "domainId": "domain-4",
+      "topic": "Coworker Beyond Adobe Applications",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "What is the role of Adobe CX Coworker Gateway in external AI integrations?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "It replaces the Adobe IMS authentication service."
+        },
+        {
+          "id": "opt-b",
+          "text": "It exposes Coworker capabilities through supported MCP connectivity."
+        },
+        {
+          "id": "opt-c",
+          "text": "It stores all AEM pages."
+        },
+        {
+          "id": "opt-d",
+          "text": "It creates Experience Platform sandboxes."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Coworker Gateway provides MCP connectivity for supported external environments.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-023",
+      "chapterId": "domain4",
+      "domainId": "domain-4",
+      "topic": "Coworker Beyond Adobe Applications",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "Two users connect to Coworker through the same external AI platform. One has Production access and the other has only Development access. What should determine their Adobe data access?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The external AI platform's subscription tier only."
+        },
+        {
+          "id": "opt-b",
+          "text": "The browser they use."
+        },
+        {
+          "id": "opt-c",
+          "text": "Their authenticated Adobe identity and associated application permissions."
+        },
+        {
+          "id": "opt-d",
+          "text": "The number of MCP tools installed."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Adobe identity and application permissions govern access regardless of the conversational platform.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-024",
+      "chapterId": "domain4",
+      "domainId": "domain-4",
+      "topic": "Coworker Beyond Adobe Applications",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "Which statement about connecting Coworker to external AI platforms is most accurate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Every platform uses exactly the same setup and authentication steps."
+        },
+        {
+          "id": "opt-b",
+          "text": "Supported platforms can have different connection, registration, and authentication procedures."
+        },
+        {
+          "id": "opt-c",
+          "text": "MCP eliminates the need for Adobe authentication."
+        },
+        {
+          "id": "opt-d",
+          "text": "Only Adobe's own chat interface can use Coworker."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The integration concept is shared, but platform-specific setup patterns differ.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-025",
+      "chapterId": "domain4",
+      "domainId": "domain-4",
+      "topic": "Coworker Beyond Adobe Applications",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "An enterprise wants to build its own agentic application and orchestrate Adobe capabilities using MCP. Which architecture is most appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use a customer-owned harness with supported Adobe MCP capabilities and appropriate authentication."
+        },
+        {
+          "id": "opt-b",
+          "text": "Disable Adobe permissions and access data directly."
+        },
+        {
+          "id": "opt-c",
+          "text": "Replace all Adobe APIs with CSV exports."
+        },
+        {
+          "id": "opt-d",
+          "text": "Use AEM Forms as the agentic harness."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A customer-owned harness can manage orchestration while using supported, governed Adobe capabilities.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-026",
+      "chapterId": "domain4",
+      "domainId": "domain-4",
+      "topic": "Coworker Beyond Adobe Applications",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "What is the most important governance principle when Coworker is accessed through Claude, ChatGPT, or Microsoft 365 Copilot?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The external AI platform automatically inherits administrator access."
+        },
+        {
+          "id": "opt-b",
+          "text": "Adobe permissions are no longer applicable."
+        },
+        {
+          "id": "opt-c",
+          "text": "The connected experience remains scoped by the authenticated user's Adobe identity, access, and permissions."
+        },
+        {
+          "id": "opt-d",
+          "text": "All users receive access to every sandbox."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "External platforms do not bypass Adobe authentication, authorization, or governance.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-027",
+      "chapterId": "domain5",
+      "domainId": "domain-5",
+      "topic": "Brand Concierge + Commerce + AEM",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "What is Adobe Brand Concierge primarily designed to provide?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A replacement for Adobe Commerce."
+        },
+        {
+          "id": "opt-b",
+          "text": "A branded conversational customer experience that connects customer intent with governed brand and product information."
+        },
+        {
+          "id": "opt-c",
+          "text": "A replacement for CJA data views."
+        },
+        {
+          "id": "opt-d",
+          "text": "A tool exclusively for creating AEM Forms."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Brand Concierge supports branded conversational discovery and customer experiences.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-028",
+      "chapterId": "domain5",
+      "domainId": "domain-5",
+      "topic": "Brand Concierge + Commerce + AEM",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "What is the primary difference between an integration and a skill in Brand Concierge?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "An integration connects to a source or system, while a skill defines the behavior and task the concierge performs."
+        },
+        {
+          "id": "opt-b",
+          "text": "An integration stores customer consent, while a skill stores product images."
+        },
+        {
+          "id": "opt-c",
+          "text": "Both terms describe the same configuration."
+        },
+        {
+          "id": "opt-d",
+          "text": "A skill is the datastream, while an integration is the sandbox."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Integrations provide access to information or capabilities; skills determine how they are used.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-029",
+      "chapterId": "domain5",
+      "domainId": "domain-5",
+      "topic": "Brand Concierge + Commerce + AEM",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "A retailer wants Brand Concierge to search live Adobe Commerce products and compare product specifications. Which integration is most relevant?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Knowledge Base Search only"
+        },
+        {
+          "id": "opt-b",
+          "text": "Commerce MCP through the Shopper MCP Server"
+        },
+        {
+          "id": "opt-c",
+          "text": "A CJA data view"
+        },
+        {
+          "id": "opt-d",
+          "text": "AEM translation configuration"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Commerce MCP provides supported catalog discovery and product-data capabilities through the Shopper MCP Server.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    },
+    {
+      "id": "ad2-e905-practice-030",
+      "chapterId": "domain5",
+      "domainId": "domain-5",
+      "topic": "Brand Concierge + Commerce + AEM",
+      "difficulty": "qualified",
+      "type": "single",
+      "question": "What is the primary purpose of the datastream in a Brand Concierge deployment?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "To assign Adobe IMS roles."
+        },
+        {
+          "id": "opt-b",
+          "text": "To configure the routing and processing of conversational engagement and related experience data through Adobe's data collection infrastructure."
+        },
+        {
+          "id": "opt-c",
+          "text": "To store product catalog images."
+        },
+        {
+          "id": "opt-d",
+          "text": "To create an AEM Content Fragment."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The datastream connects the deployed conversational experience to Adobe data collection and configured services.",
+      "incorrectExplanations": {},
+      "explanationSource": "AD2-E905_Practice_Test.html"
+    }
+  ]
+}

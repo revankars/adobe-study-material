@@ -1673,5 +1673,174 @@
     ],
     "studyChapters": 14,
     "studyTopics": 51
+  },
+  {
+    "id": "ad2-e905",
+    "name": "Adobe CX Coworker Qualified Credential",
+    "code": "AD2-E905",
+    "description": "Study agentic architecture, insight-to-action workflows, AEM, external AI platforms and Brand Concierge.",
+    "contentAvailable": true,
+    "examFile": "data/ad2-e905/exam.json",
+    "chaptersFile": "data/ad2-e905/chapters.json",
+    "questionsFile": "data/ad2-e905/questions.json",
+    "icon": "✦",
+    "questionCount": 30,
+    "officialLinks": {
+      "certificationPortal": "https://certification.adobe.com/"
+    },
+    "studySections": [
+      {
+        "id": "domain1",
+        "title": "1. The Agentic Architecture",
+        "topics": [
+          {
+            "id": "assistive-ai-versus-agentic-ai",
+            "title": "Assistive AI versus agentic AI"
+          },
+          {
+            "id": "coworker-chat-versus-coworker-projects",
+            "title": "Coworker Chat versus Coworker Projects"
+          },
+          {
+            "id": "coworker-consumption-and-access-models",
+            "title": "Coworker consumption and access models"
+          },
+          {
+            "id": "business-context",
+            "title": "Business context"
+          },
+          {
+            "id": "skills-and-markdown",
+            "title": "Skills and Markdown"
+          },
+          {
+            "id": "how-the-adobe-architecture-fits-together",
+            "title": "How the Adobe architecture fits together"
+          }
+        ]
+      },
+      {
+        "id": "domain2",
+        "title": "2. From Insight to Action",
+        "topics": [
+          {
+            "id": "applying-coworker-to-customer-and-journey-analysis",
+            "title": "Applying Coworker to customer and journey analysis"
+          },
+          {
+            "id": "organization-sandbox-and-data-view",
+            "title": "Organization, sandbox, and data view"
+          },
+          {
+            "id": "from-insight-to-audience-and-journey",
+            "title": "From insight to audience and journey"
+          },
+          {
+            "id": "business-context-instructions-and-precedence",
+            "title": "Business context, instructions, and precedence"
+          },
+          {
+            "id": "practical-limits-and-human-checkpoints",
+            "title": "Practical limits and human checkpoints"
+          }
+        ]
+      },
+      {
+        "id": "domain3",
+        "title": "3. CX Enterprise Coworker + AEM",
+        "topics": [
+          {
+            "id": "aem-content-workflows",
+            "title": "AEM content workflows"
+          },
+          {
+            "id": "translation-versus-localization",
+            "title": "Translation versus localization"
+          },
+          {
+            "id": "localization-profiles",
+            "title": "Localization Profiles"
+          },
+          {
+            "id": "human-in-the-loop-approvals-and-permissions",
+            "title": "Human-in-the-loop, approvals, and permissions"
+          }
+        ]
+      },
+      {
+        "id": "domain4",
+        "title": "4. Coworker Beyond Adobe Applications",
+        "topics": [
+          {
+            "id": "model-context-protocol-mcp",
+            "title": "Model Context Protocol (MCP)"
+          },
+          {
+            "id": "platform-connection-patterns",
+            "title": "Platform connection patterns"
+          },
+          {
+            "id": "customer-owned-harness",
+            "title": "Customer-owned harness"
+          },
+          {
+            "id": "identity-and-governance",
+            "title": "Identity and governance"
+          }
+        ]
+      },
+      {
+        "id": "domain5",
+        "title": "5. Brand Concierge + Commerce + AEM",
+        "topics": [
+          {
+            "id": "what-is-brand-concierge",
+            "title": "What is Brand Concierge?"
+          },
+          {
+            "id": "knowledge-sources-integrations-skills-and-guardrails",
+            "title": "Knowledge sources, integrations, skills, and guardrails"
+          },
+          {
+            "id": "skills-and-integrations",
+            "title": "Skills and integrations"
+          },
+          {
+            "id": "commerce-integration",
+            "title": "Commerce integration"
+          },
+          {
+            "id": "datastream-configuration",
+            "title": "Datastream configuration"
+          },
+          {
+            "id": "end-to-end-example",
+            "title": "End-to-end example"
+          }
+        ]
+      },
+      {
+        "id": "revision",
+        "title": "6. High-priority revision sheet",
+        "topics": []
+      },
+      {
+        "id": "study-plan",
+        "title": "7. Suggested four-session study plan",
+        "topics": [
+          {
+            "id": "scenario-checklist",
+            "title": "Scenario checklist"
+          }
+        ]
+      },
+      {
+        "id": "resources",
+        "title": "8. Further study and official resources",
+        "topics": []
+      }
+    ],
+    "studyChapters": 8,
+    "studyTopics": 26
   }
 ]

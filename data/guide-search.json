@@ -2414,5 +2414,295 @@
       "section": "Official Adobe references",
       "text": "Official Adobe references Use these Experience League pages as the authoritative reference set. Adobe documentation and product interfaces evolve; check the latest page before applying a setting in a live implementation. Connections overview Create or edit a Connection Manage Connections and inspect records Manage CJA usage and retention Data Views overview Create or edit a Data View Session settings Persistence component settings Attribution component settings Derived fields XDM ExperienceEvent class XDM Individual Profile class IdentityMap field group Sandboxes troubleshooting guide CJA access control Query Service UI guide Query Service data governance and permissions Data governance end-to-end guide Data usage policies overview Audience publishing overview Create and publish audiences Analysis Workspace panels Graph-based stitching Stitching overview Request stitching — deprecated; read for legacy context only Enable stitching in Connections UI Stitching FAQ Create summary-level data sources tutorial Summary data documentation Use summary data with event and lookup data Adobe Community: How Summary Data Enhances CJA Datasets Study guide maintenance note: Product names, settings, supported options, permissions, and licensing entitlements can change. Verify current Experience League documentation and the organization's Adobe contract. The exam weighting in this guide follows the outline supplied for this preparation plan."
     }
+  ],
+  "ad2-e905": [
+    {
+      "id": "how-to-use-this-guide",
+      "title": "How to use this guide",
+      "section": "How to use this guide",
+      "text": "How to use this guide This guide is organized around the five domains in the exam outline supplied for this study plan. It explains the main concepts, shows how Adobe products work together, and highlights common scenario-based distinctions. Exam scope note: The domain descriptions and objectives are based on the supplied outline. This is independent study material, not an Adobe-authored exam guide. Product capabilities, availability, and integration procedures can change; verify implementation details in current Adobe documentation and the live training."
+    },
+    {
+      "id": "suggested-study-allocation",
+      "title": "Suggested study allocation",
+      "section": "How to use this guide",
+      "text": "Suggested study allocation Domain Focus Suggested review 1. Agentic Architecture Coworker, skills, context, MCP, architecture 25% 2. From Insight to Action CJA, RT-CDP, AJO, data-view and session context 25% 3. Coworker + AEM Pages, forms, Content Fragments, localization, permissions 15% 4. Beyond Adobe Applications External AI platforms, Gateway, MCP, identity 15% 5. Brand Concierge + Commerce + AEM Knowledge, skills, Commerce, datastreams 20%"
+    },
+    {
+      "id": "domain1",
+      "title": "1. The Agentic Architecture",
+      "section": "1. The Agentic Architecture",
+      "text": "DOMAIN 1"
+    },
+    {
+      "id": "1-the-agentic-architecture",
+      "title": "1. The Agentic Architecture",
+      "section": "1. The Agentic Architecture",
+      "text": "1. The Agentic Architecture"
+    },
+    {
+      "id": "assistive-ai-versus-agentic-ai",
+      "title": "Assistive AI versus agentic AI",
+      "section": "1. The Agentic Architecture",
+      "text": "Assistive AI versus agentic AI Assistive AI primarily helps a person with an individual task: answering a question, summarizing information, generating content, or recommending an action. The person typically decides what to do next and performs the follow-on work. Agentic AI is oriented toward achieving a goal. It can interpret an objective, plan multiple steps, select tools or skills, coordinate actions across systems, evaluate results, and return outcomes for review. Assistive AI Agentic AI Answers and explains Plans and coordinates Generates recommendations or content Executes supported multi-step tasks Often leaves follow-up actions to the user Can move a task toward a defined business outcome Human directs each next step Human sets goals and retains oversight Remember: Coworker is not simply a chatbot. Its agentic value is coordinating skills, context, and application capabilities to help accomplish business outcomes. It does not eliminate governance or human responsibility."
+    },
+    {
+      "id": "coworker-chat-versus-coworker-projects",
+      "title": "Coworker Chat versus Coworker Projects",
+      "section": "1. The Agentic Architecture",
+      "text": "Coworker Chat versus Coworker Projects Coworker Chat Coworker Projects Conversational interface for asking questions and delegating tasks. Workspace for coordinating broader, ongoing or repeatable work. Suitable for a focused analysis, request, or multi-step task. Suitable for an initiative involving multiple tasks, contributors, workflows, and review points. Example: investigate a campaign conversion decline. Example: coordinate a product launch across planning, content, approvals, and execution."
+    },
+    {
+      "id": "coworker-consumption-and-access-models",
+      "title": "Coworker consumption and access models",
+      "section": "1. The Agentic Architecture",
+      "text": "Coworker consumption and access models Full-stack Adobe experience: Users work in the Adobe-provided Coworker experience, with Adobe applications and services supplying specialized capabilities. External AI platform: Users interact through a supported platform such as ChatGPT, Claude, or Microsoft 365 Copilot, with Adobe capabilities exposed through the supported connection pattern. Customer-owned harness: An organization operates its own agentic application or orchestration layer and connects to supported Adobe capabilities through MCP or other documented interfaces. The customer owns the harness and orchestration. Do not assume every external platform uses identical setup steps or that every custom harness is automatically supported. Follow Adobe's current platform-specific documentation."
+    },
+    {
+      "id": "business-context",
+      "title": "Business context",
+      "section": "1. The Agentic Architecture",
+      "text": "Business context Business context grounds Coworker in the organization's operating environment. It may include brand guidelines, approved terminology, campaign objectives, audience definitions, product information, legal constraints, compliance requirements, and internal processes. For example, the request “build an audience for our premium retention campaign” is ambiguous without an agreed definition of “premium,” eligible products, exclusions, and the campaign objective. Business context helps Coworker interpret those terms consistently."
+    },
+    {
+      "id": "skills-and-markdown",
+      "title": "Skills and Markdown",
+      "section": "1. The Agentic Architecture",
+      "text": "Skills and Markdown A skill is a reusable playbook that guides how a task should be performed. It can describe the task, the steps to follow, tools or data sources to use, constraints, and the expected output. Markdown is a readable text format often used to author structured instructions and skill content. Skills make repeatable tasks more consistent. Skills can encode domain-specific procedures and output expectations. Skills do not independently grant access to data or applications. Permissions and governance remain enforced by the connected systems."
+    },
+    {
+      "id": "how-the-adobe-architecture-fits-together",
+      "title": "How the Adobe architecture fits together",
+      "section": "1. The Agentic Architecture",
+      "text": "How the Adobe architecture fits together Component Primary responsibility CX Enterprise Coworker Agentic coordination and task execution. Adobe Experience Platform (AEP) Customer data foundation, datasets, profiles, and related platform services. Real-Time CDP Audience management and activation. Journey Optimizer (AJO) Customer journey and campaign orchestration. Customer Journey Analytics (CJA) Analysis of customer behavior and journeys. Adobe Experience Manager (AEM) Digital content and experience management, including pages and Content Fragments. GenStudio Marketing content workflows and activation capabilities. Storage and knowledge sources Organizational documents, content, and context that can inform tasks. MCP Standardized connectivity between AI clients and tools or services. Exam takeaway: Coworker coordinates specialized Adobe capabilities; it does not replace AEP, CJA, RT-CDP, AJO, AEM, or GenStudio."
+    },
+    {
+      "id": "domain2",
+      "title": "2. From Insight to Action",
+      "section": "2. From Insight to Action",
+      "text": "DOMAIN 2"
+    },
+    {
+      "id": "2-from-insight-to-action",
+      "title": "2. From Insight to Action",
+      "section": "2. From Insight to Action",
+      "text": "2. From Insight to Action"
+    },
+    {
+      "id": "applying-coworker-to-customer-and-journey-analysis",
+      "title": "Applying Coworker to customer and journey analysis",
+      "section": "2. From Insight to Action",
+      "text": "Applying Coworker to customer and journey analysis A business request might be: “Our loyalty campaign generated fewer conversions this month. Identify potential causes and recommend a follow-up audience.” A sound workflow begins by establishing the objective and analysis context, then analyzing behavior, translating findings into audience criteria, and preparing activation or journey work where supported. Clarify the business objective and measurement question. Confirm the Adobe organization and relevant environment. Select the correct CJA data view and reporting context. Check the date range, dimensions, metrics, filters, and relevant datasets. Analyze trends, customer behavior, and journey drop-offs. Define and validate a proposed audience. Prepare audience activation and any relevant AJO journey. Review the configuration and obtain required approval before production activation."
+    },
+    {
+      "id": "organization-sandbox-and-data-view",
+      "title": "Organization, sandbox, and data view",
+      "section": "2. From Insight to Action",
+      "text": "Organization, sandbox, and data view Context What it determines IMS Organization The Adobe organization under which the user is authenticated and working. Experience Platform Sandbox The isolated AEP environment being accessed, such as development or production. CJA Data View The analytics reporting configuration, including available components and reporting behavior. A wrong sandbox can expose a different environment. A wrong data view can produce results based on a different component configuration or dataset scope. A correct data view can still produce unexpected results if the date range, filters, dimensions, or metrics are wrong."
+    },
+    {
+      "id": "troubleshooting-checklist",
+      "title": "Troubleshooting checklist",
+      "section": "2. From Insight to Action",
+      "text": "Troubleshooting checklist Confirm the signed-in Adobe organization. Confirm the selected sandbox. Confirm the CJA data view. Verify that required dimensions and metrics exist in that data view. Check date range, filters, segment definitions, and reporting context. Repeat the analysis and compare results. Where supported by the external-platform workflow, context-switching instructions may use a form such as switch sandbox to <sandbox_name> or switch dataview to <dataview_name> . Verify the exact syntax and availability in current Adobe documentation."
+    },
+    {
+      "id": "from-insight-to-audience-and-journey",
+      "title": "From insight to audience and journey",
+      "section": "2. From Insight to Action",
+      "text": "From insight to audience and journey 1. CJA Analyze customer behavior and identify an opportunity. 2. RT-CDP Define, evaluate, and activate the audience. 3. AJO Orchestrate the relevant customer journey or campaign. 4. Human review Validate business rules and authorize launch. Product Question it helps answer CJA What happened? Where did customers drop off? Which behaviors or trends matter? RT-CDP Which customers qualify? How should the audience be managed and activated? AJO How and when should eligible customers be engaged? This is a common pattern, not a mandatory sequence for every implementation. Some workflows begin with an audience or journey requirement rather than a CJA analysis."
+    },
+    {
+      "id": "business-context-instructions-and-precedence",
+      "title": "Business context, instructions, and precedence",
+      "section": "2. From Insight to Action",
+      "text": "Business context, instructions, and precedence User instructions describe the immediate task. Business context provides organizational definitions and constraints. Application roles and permissions determine which operations the user can perform. Governance, consent, and policy restrictions continue to apply. Scenario: If a user asks to include customers who opted out of marketing, but the organization's consent rules prohibit promotional targeting of those customers, Coworker must respect the applicable restrictions. A user instruction is not permission to bypass governance."
+    },
+    {
+      "id": "practical-limits-and-human-checkpoints",
+      "title": "Practical limits and human checkpoints",
+      "section": "2. From Insight to Action",
+      "text": "Practical limits and human checkpoints Validate audience definitions and exclusions. Check consent, suppression rules, and data-use governance. Confirm destination and activation configuration. Validate journey entry criteria, branches, channels, and message content. Obtain required approval before production activation. Remember that available actions depend on product support, skills, connections, and user permissions."
+    },
+    {
+      "id": "domain3",
+      "title": "3. CX Enterprise Coworker + AEM",
+      "section": "3. CX Enterprise Coworker + AEM",
+      "text": "DOMAIN 3"
+    },
+    {
+      "id": "3-cx-enterprise-coworker-aem",
+      "title": "3. CX Enterprise Coworker + AEM",
+      "section": "3. CX Enterprise Coworker + AEM",
+      "text": "3. CX Enterprise Coworker + AEM"
+    },
+    {
+      "id": "aem-content-workflows",
+      "title": "AEM content workflows",
+      "section": "3. CX Enterprise Coworker + AEM",
+      "text": "AEM content workflows Coworker can assist with AEM content operations through supported skills and application capabilities. The exam outline emphasizes forms, pages, and Content Fragments."
+    },
+    {
+      "id": "aem-sites-pages",
+      "title": "AEM Sites pages",
+      "section": "3. CX Enterprise Coworker + AEM",
+      "text": "AEM Sites pages Prepare or update page content based on a business request. Use approved campaign messaging and brand context. Support page-content review and optimization."
+    },
+    {
+      "id": "content-fragments",
+      "title": "Content Fragments",
+      "section": "3. CX Enterprise Coworker + AEM",
+      "text": "Content Fragments Content Fragments are structured, reusable content assets. They are useful for headless CMS implementations, reusable product or marketing information, and content delivered across multiple channels."
+    },
+    {
+      "id": "aem-forms",
+      "title": "AEM Forms",
+      "section": "3. CX Enterprise Coworker + AEM",
+      "text": "AEM Forms Form-related workflows can include preparing or updating form experiences through supported AEM capabilities. The precise operations depend on the available skill, product configuration, and permissions."
+    },
+    {
+      "id": "translation-versus-localization",
+      "title": "Translation versus localization",
+      "section": "3. CX Enterprise Coworker + AEM",
+      "text": "Translation versus localization Translation converts content from one language to another. Localization adapts content for a specific market, including regional terminology, cultural expectations, brand voice, legal requirements, and market-specific product information. For a campaign launching in the United States, Germany, and France, translation produces German and French language versions. Localization also considers market terminology, appropriate tone, local brand requirements, and regulatory constraints."
+    },
+    {
+      "id": "localization-profiles",
+      "title": "Localization Profiles",
+      "section": "3. CX Enterprise Coworker + AEM",
+      "text": "Localization Profiles Reusable Localization Profiles can capture language-specific terminology, glossaries, and style guidance. They help maintain consistency across translated content. A generated translation should be reviewed against quality, brand, and business requirements; do not assume it is automatically approved for publication."
+    },
+    {
+      "id": "human-in-the-loop-approvals-and-permissions",
+      "title": "Human-in-the-loop, approvals, and permissions",
+      "section": "3. CX Enterprise Coworker + AEM",
+      "text": "Human-in-the-loop, approvals, and permissions A user requests an AEM content change. Coworker identifies the relevant content and prepares the change using supported capabilities. The proposed result is reviewed as appropriate. Required acceptance, approval, or publishing actions follow the organization's workflow. Security principle: Coworker does not automatically grant extra AEM privileges. A user who lacks publishing permission does not gain it simply by asking Coworker to publish a page."
+    },
+    {
+      "id": "domain4",
+      "title": "4. Coworker Beyond Adobe Applications",
+      "section": "4. Coworker Beyond Adobe Applications",
+      "text": "DOMAIN 4"
+    },
+    {
+      "id": "4-coworker-beyond-adobe-applications",
+      "title": "4. Coworker Beyond Adobe Applications",
+      "section": "4. Coworker Beyond Adobe Applications",
+      "text": "4. Coworker Beyond Adobe Applications"
+    },
+    {
+      "id": "model-context-protocol-mcp",
+      "title": "Model Context Protocol (MCP)",
+      "section": "4. Coworker Beyond Adobe Applications",
+      "text": "Model Context Protocol (MCP) MCP stands for Model Context Protocol . It is a standardized protocol through which AI applications can connect to external systems and discover or use available tools and capabilities. In the Coworker scenario, supported external AI platforms connect to Adobe capabilities through the Coworker Gateway and MCP-based integration patterns. External AI client ChatGPT, Claude, or a supported Copilot experience Coworker Gateway Supported MCP connectivity and Adobe capabilities Adobe applications AEP, RT-CDP, AJO, CJA, and other supported services"
+    },
+    {
+      "id": "platform-connection-patterns",
+      "title": "Platform connection patterns",
+      "section": "4. Coworker Beyond Adobe Applications",
+      "text": "Platform connection patterns Platform What to understand ChatGPT Uses supported app/connector and MCP connection capabilities; follow the documented setup and authentication flow. Claude Uses a supported MCP server connection and Adobe authentication configuration. Microsoft 365 Copilot Uses supported Copilot agent and connector mechanisms; setup differs from other platforms. The underlying idea is shared, but registration, authentication, configuration, and available features can differ by platform. Do not assume every platform has identical setup steps or feature parity."
+    },
+    {
+      "id": "customer-owned-harness",
+      "title": "Customer-owned harness",
+      "section": "4. Coworker Beyond Adobe Applications",
+      "text": "Customer-owned harness An enterprise may build its own agentic application and orchestration environment, then connect to supported Adobe capabilities. In this pattern, the customer owns the harness and orchestration logic. Adobe identity, permissions, and supported interfaces still govern access to Adobe services."
+    },
+    {
+      "id": "identity-and-governance",
+      "title": "Identity and governance",
+      "section": "4. Coworker Beyond Adobe Applications",
+      "text": "Identity and governance Suppose two users access Coworker from the same external AI platform. One has Production access; the other has only Development access. Their Adobe data access should remain scoped to their respective authenticated identities and permissions. Exam takeaway: MCP provides connectivity; it does not bypass Adobe authentication, authorization, application roles, or data governance. The external platform is an interaction layer, not a grant of unrestricted Adobe access."
+    },
+    {
+      "id": "domain5",
+      "title": "5. Brand Concierge + Commerce + AEM",
+      "section": "5. Brand Concierge + Commerce + AEM",
+      "text": "DOMAIN 5"
+    },
+    {
+      "id": "5-brand-concierge-commerce-aem",
+      "title": "5. Brand Concierge + Commerce + AEM",
+      "section": "5. Brand Concierge + Commerce + AEM",
+      "text": "5. Brand Concierge + Commerce + AEM"
+    },
+    {
+      "id": "what-is-brand-concierge",
+      "title": "What is Brand Concierge?",
+      "section": "5. Brand Concierge + Commerce + AEM",
+      "text": "What is Brand Concierge? Adobe Brand Concierge supports branded conversational customer experiences on digital properties. Customers can ask questions, explore products, compare options, and receive relevant answers grounded in brand-approved information and connected product or knowledge sources. For example, a customer might ask for a laptop suitable for software development, with at least 32 GB of RAM and strong battery life. The concierge can interpret the intent and use connected knowledge and commerce information to help identify relevant products."
+    },
+    {
+      "id": "knowledge-sources-integrations-skills-and-guardrails",
+      "title": "Knowledge sources, integrations, skills, and guardrails",
+      "section": "5. Brand Concierge + Commerce + AEM",
+      "text": "Knowledge sources, integrations, skills, and guardrails Concept Meaning Example Knowledge source Information available to the concierge. Website content, AEM content, product information, knowledge base. Integration Connection to an information source or system. Commerce MCP or a supported API. Skill Defines a task or behavior the concierge performs. Product Advisory or Product Comparison. Guardrails Constraints on responses and actions. Do not make unsupported product claims. Brand expression How the brand should communicate. Tone, voice, and style. Potential knowledge and context sources in a configured solution may include website content, AEM Sites content, product catalogs, inventory information, knowledge bases, and connected customer or analytics data. Exact source availability depends on the implementation and product configuration."
+    },
+    {
+      "id": "skills-and-integrations",
+      "title": "Skills and integrations",
+      "section": "5. Brand Concierge + Commerce + AEM",
+      "text": "Skills and integrations Examples of concierge skills include site advisory, product advisory, commerce catalog discovery, product comparison, and handoff to sales. A skill defines what the concierge should do; an integration provides access to the system or information needed to do it. Remember this distinction: Commerce MCP is an integration; Product Comparison is a skill; the product catalog is an information source."
+    },
+    {
+      "id": "commerce-integration",
+      "title": "Commerce integration",
+      "section": "5. Brand Concierge + Commerce + AEM",
+      "text": "Commerce integration Brand Concierge can connect to Adobe Commerce through supported Commerce MCP capabilities, including the Shopper MCP Server. Depending on the configuration, this can support product discovery, retrieval of product details, variant discovery, and comparisons. The exact prerequisites and capabilities should be checked in current Adobe Commerce and Brand Concierge documentation. Do not assume catalog discovery means the entire checkout process happens inside the conversation. Confirm current documented commerce capabilities and the configured storefront handoff."
+    },
+    {
+      "id": "datastream-configuration",
+      "title": "Datastream configuration",
+      "section": "5. Brand Concierge + Commerce + AEM",
+      "text": "Datastream configuration A datastream is an Experience Platform Edge Network configuration that determines how incoming experience data is routed and processed by configured Adobe services. In a Brand Concierge deployment, the datastream configuration supports the collection and routing of conversational engagement signals and relevant experience context according to the implementation. Configure the relevant data collection/datastream setup. Use the required datastream identifier in the deployment configuration. Deploy the concierge experience on the website using the supported installation method. Configure the appropriate surface and placement. Validate that expected engagement and page-context data is collected. Use supported Adobe analytics capabilities to measure the experience. Term Purpose Datastream Configures routing and processing of incoming experience data. Dataset Stores collected data in Experience Platform. CJA Analyzes conversational engagement and customer behavior when the required data is available and modeled."
+    },
+    {
+      "id": "end-to-end-example",
+      "title": "End-to-end example",
+      "section": "5. Brand Concierge + Commerce + AEM",
+      "text": "End-to-end example A customer asks Brand Concierge to recommend running shoes for long-distance running. The concierge interprets the customer's intent. A Product Advisory or Product Comparison skill guides the task. Connected knowledge sources and Commerce MCP provide relevant product information. The concierge presents suitable products and supporting information. The customer can continue to the relevant product page or storefront experience. Configured data collection captures supported engagement signals. Analytics tools can be used to evaluate conversational performance."
+    },
+    {
+      "id": "revision",
+      "title": "6. High-priority revision sheet",
+      "section": "6. High-priority revision sheet",
+      "text": ""
+    },
+    {
+      "id": "6-high-priority-revision-sheet",
+      "title": "6. High-priority revision sheet",
+      "section": "6. High-priority revision sheet",
+      "text": "6. High-priority revision sheet Concept What to remember Agentic AI Goal-oriented planning, coordination, and execution. Assistive AI Answers, explanations, recommendations, and generated content. Coworker Chat Conversational task execution. Coworker Projects Shared workflow and initiative coordination. Business context Organizational knowledge, definitions, and rules. Skills Reusable instructions and playbooks. Markdown Readable format for structured skill instructions. MCP Standardized AI-to-tool connectivity. Coworker Gateway Supported connection point for external AI platforms. IMS Organization Adobe organization identity context. Sandbox Isolated Experience Platform environment. CJA Data View Analytics reporting configuration. CJA Analyzes customer behavior and journeys. RT-CDP Builds, manages, and activates audiences. AJO Orchestrates customer journeys and campaigns. AEM Manages digital content and experiences. Localization Profile Reusable terminology and language-style guidance. Human-in-the-loop Human review, decisions, and approvals. Brand Concierge Branded conversational customer experience. Commerce MCP Connects to supported Commerce capabilities. Datastream Routes and processes experience data."
+    },
+    {
+      "id": "study-plan",
+      "title": "7. Suggested four-session study plan",
+      "section": "7. Suggested four-session study plan",
+      "text": ""
+    },
+    {
+      "id": "7-suggested-four-session-study-plan",
+      "title": "7. Suggested four-session study plan",
+      "section": "7. Suggested four-session study plan",
+      "text": "7. Suggested four-session study plan Session 1 — Agentic Architecture: Domains 1 and 4. Focus on agentic AI, Chat versus Projects, skills, business context, MCP, and external AI platforms. Session 2 — Insight to Action: Domain 2. Focus on CJA, RT-CDP, AJO, session context, sandboxes, data views, audiences, and activation. Session 3 — AEM and Brand Concierge: Domains 3 and 5. Focus on pages, Content Fragments, localization, permissions, Commerce MCP, knowledge sources, and datastreams. Session 4 — Practice and revision: Complete the separate 30-question practice test, review explanations, and revisit the related Adobe documentation."
+    },
+    {
+      "id": "scenario-checklist",
+      "title": "Scenario checklist",
+      "section": "7. Suggested four-session study plan",
+      "text": "Scenario checklist Explain how Coworker could investigate a campaign decline and help prepare an audience. Describe what to check when the wrong CJA data view or sandbox is selected. Explain how an external AI platform connects to Adobe capabilities through MCP. Describe how business context guides AEM translation and localization. Explain how Brand Concierge combines customer intent, governed content, and product information. Explain why human approval and existing Adobe permissions remain important."
+    },
+    {
+      "id": "resources",
+      "title": "8. Further study and official resources",
+      "section": "8. Further study and official resources",
+      "text": ""
+    },
+    {
+      "id": "8-further-study-and-official-resources",
+      "title": "8. Further study and official resources",
+      "section": "8. Further study and official resources",
+      "text": "8. Further study and official resources Use Adobe Experience League as the primary documentation source. Search within it for the current Coworker, AEM, Brand Concierge, Commerce MCP, Experience Platform datastream, CJA, RT-CDP, and AJO documentation. Adobe Experience League — documentation and tutorials Adobe Credential and Certification Portal Adobe Developer — APIs and integration references Credential note: The 30-question practice test supplied separately is original practice material based on the five-domain outline. It is not an official Adobe question bank, and its suggested 80% target is not an official passing score. Confirm exam details and product capabilities in the current Adobe training and credential portal. AD2-E905 Study Material · Independent exam preparation resource"
+    }
   ]
 }

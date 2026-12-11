@@ -1,0 +1,112 @@
+{
+  "certificationId": "ad2-e905",
+  "guide": "Complete_Study_Guide_AD2-E905.html",
+  "parts": [
+    {
+      "id": "domain1",
+      "title": "1. The Agentic Architecture",
+      "points": [
+        {
+          "text": "Assistive AI primarily helps a person with an individual task: answering a question, summarizing information, generating content, or recommending an action.",
+          "anchor": "assistive-ai-versus-agentic-ai"
+        },
+        {
+          "text": "Business context grounds Coworker in the organization's operating environment.",
+          "anchor": "business-context"
+        },
+        {
+          "text": "A skill is a reusable playbook that guides how a task should be performed.",
+          "anchor": "skills-and-markdown"
+        }
+      ]
+    },
+    {
+      "id": "domain2",
+      "title": "2. From Insight to Action",
+      "points": [
+        {
+          "text": "A business request might be: “Our loyalty campaign generated fewer conversions this month.",
+          "anchor": "applying-coworker-to-customer-and-journey-analysis"
+        },
+        {
+          "text": "A wrong sandbox can expose a different environment.",
+          "anchor": "organization-sandbox-and-data-view"
+        },
+        {
+          "text": "This is a common pattern, not a mandatory sequence for every implementation.",
+          "anchor": "from-insight-to-audience-and-journey"
+        },
+        {
+          "text": "User instructions describe the immediate task.",
+          "anchor": "business-context-instructions-and-precedence"
+        }
+      ]
+    },
+    {
+      "id": "domain3",
+      "title": "3. CX Enterprise Coworker + AEM",
+      "points": [
+        {
+          "text": "Coworker can assist with AEM content operations through supported skills and application capabilities.",
+          "anchor": "aem-content-workflows"
+        },
+        {
+          "text": "Translation converts content from one language to another.",
+          "anchor": "translation-versus-localization"
+        },
+        {
+          "text": "Reusable Localization Profiles can capture language-specific terminology, glossaries, and style guidance.",
+          "anchor": "localization-profiles"
+        }
+      ]
+    },
+    {
+      "id": "domain4",
+      "title": "4. Coworker Beyond Adobe Applications",
+      "points": [
+        {
+          "text": "MCP stands for Model Context Protocol .",
+          "anchor": "model-context-protocol-mcp"
+        },
+        {
+          "text": "The underlying idea is shared, but registration, authentication, configuration, and available features can differ by platform.",
+          "anchor": "platform-connection-patterns"
+        },
+        {
+          "text": "An enterprise may build its own agentic application and orchestration environment, then connect to supported Adobe capabilities.",
+          "anchor": "customer-owned-harness"
+        },
+        {
+          "text": "Suppose two users access Coworker from the same external AI platform.",
+          "anchor": "identity-and-governance"
+        }
+      ]
+    },
+    {
+      "id": "domain5",
+      "title": "5. Brand Concierge + Commerce + AEM",
+      "points": [
+        {
+          "text": "Adobe Brand Concierge supports branded conversational customer experiences on digital properties.",
+          "anchor": "what-is-brand-concierge"
+        },
+        {
+          "text": "Potential knowledge and context sources in a configured solution may include website content, AEM Sites content, product catalogs, inventory information, knowledge bases, and connected…",
+          "anchor": "knowledge-sources-integrations-skills-and-guardrails"
+        },
+        {
+          "text": "Examples of concierge skills include site advisory, product advisory, commerce catalog discovery, product comparison, and handoff to sales.",
+          "anchor": "skills-and-integrations"
+        },
+        {
+          "text": "Brand Concierge can connect to Adobe Commerce through supported Commerce MCP capabilities, including the Shopper MCP Server.",
+          "anchor": "commerce-integration"
+        },
+        {
+          "text": "A datastream is an Experience Platform Edge Network configuration that determines how incoming experience data is routed and processed by configured Adobe services.",
+          "anchor": "datastream-configuration"
+        }
+      ]
+    }
+  ]
+}

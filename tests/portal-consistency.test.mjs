@@ -159,6 +159,39 @@ test("CJA practice and mock sessions score all supplied questions and support se
   assert.ok(results.some((result) => result.certId === "ad0-e604" && result.questionId));
 });
 
+test("CX Coworker track supports practice, mock, revision and search", () => {
+  const certs = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
+  const index = JSON.parse(readFileSync(new URL("../data/guide-search.json", import.meta.url)));
+  const questions = JSON.parse(readFileSync(new URL("../data/ad2-e905/questions.json", import.meta.url))).questions;
+  const exam = JSON.parse(readFileSync(new URL("../data/ad2-e905/exam.json", import.meta.url)));
+  const revision = JSON.parse(readFileSync(new URL("../data/ad2-e905/quick-revision.json", import.meta.url)));
+  const cert = certs.find((item) => item.id === "ad2-e905");
+  assert.equal(questions.length, 30);
+  assert.equal(cert.questionCount, 30);
+  assert.equal(revision.parts.length, 5);
+  for (const kind of ["practice", "mock"]) {
+    const session = createQuizSession(questions, { kind, mode: kind === "mock" ? "exam" : "learning" });
+    for (let i = 0; i < session.questions.length; i++) {
+      session.index = i;
+      setAnswer(session, session.questions[i].correctAnswers[0]);
+      assert.ok(submitCurrentAnswer(session));
+    }
+    const result = buildResult(session, exam);
+    assert.equal(result.correct, 30);
+    assert.equal(result.threshold, null);
+    assert.equal(result.domainScores.length, 5);
+    assert.equal(result.domainScores.reduce((total, domain) => total + domain.total, 0), 30);
+  }
+  const results = searchPortal("Localization Profile", certs, index,
+    { "ad2-e905": { questions: { questions } } });
+  assert.ok(results.some((result) => result.certId === cert.id && result.type === "guide" && result.anchor));
+  assert.ok(results.some((result) => result.certId === cert.id && result.questionId));
+  assert.match(renderStudyMaterialSelection([cert]), /AD2-E905/);
+  assert.match(renderPracticeTestsSelection([cert]), /AD2-E905/);
+  assert.match(renderMockTestsSelection([cert]), /AD2-E905/);
+  assert.match(renderQuickRevisionSelection([cert], { [cert.id]: revision }), /AD2-E905/);
+});
+
 test("CJA dashboard displays all four official resources", () => {
   const certs = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
   const cert = certs.find((item) => item.id === "ad0-e604");
