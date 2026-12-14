@@ -1,0 +1,172 @@
+{
+  "certificationId": "ad0-e608",
+  "guide": "Complete_Study_Guide_AD0-E608.html",
+  "parts": [
+    {
+      "id": "components",
+      "title": "2. Section 1 — Components 30%",
+      "points": [
+        {
+          "text": "In the CJA component rail, dimensions are commonly orange, metrics green, filters blue, and date ranges purple.",
+          "anchor": "2-2-component-types"
+        },
+        {
+          "text": "The Data Dictionary helps analysts and administrators understand components in the environment.",
+          "anchor": "2-3-data-dictionary"
+        },
+        {
+          "text": "Filters identify subsets of people based on characteristics or interactions.",
+          "anchor": "2-4-filters-and-filter-logic"
+        },
+        {
+          "text": "Metrics quantify activity and are commonly placed in table columns next to dimensions.",
+          "anchor": "2-5-metrics-and-calculated-metrics"
+        },
+        {
+          "text": "Workspace can show dynamic dimension item previews that update as data changes (for example, current top items).",
+          "anchor": "2-6-dimension-preview-dynamic-versus-static"
+        },
+        {
+          "text": "Annotations communicate known context on a date or date range.",
+          "anchor": "2-7-annotations"
+        },
+        {
+          "text": "These settings are configured on components in a data view and affect how values receive credit or remain associated with later events.",
+          "anchor": "2-8-data-view-component-settings-attribution-and-persistence"
+        },
+        {
+          "text": "Standard components are system-generated rather than mapped directly from a dataset schema field.",
+          "anchor": "2-9-standard-components-and-no-value"
+        },
+        {
+          "text": "Identity stitching rekeys identity values within a single event dataset so that more events can be associated with the desired person identity.",
+          "anchor": "2-10-stitching-identity-for-cross-channel-analysis"
+        }
+      ]
+    },
+    {
+      "id": "reporting",
+      "title": "3. Section 2 — Reporting 32%",
+      "points": [
+        {
+          "text": "Multiple data views can be created from the same connection for different reporting needs.",
+          "anchor": "3-1-connections-versus-data-views"
+        },
+        {
+          "text": "A Workspace project combines components, Freeform Tables, panels, and visualizations.",
+          "anchor": "3-2-workspace-projects-and-panels"
+        },
+        {
+          "text": "The Freeform Table is the foundation for interactive analysis.",
+          "anchor": "3-3-freeform-tables"
+        },
+        {
+          "text": "Fallout reports show where people continue through or fall out of a predefined sequence.",
+          "anchor": "3-5-fallout-analysis"
+        },
+        {
+          "text": "Flow visualizes paths through websites or applications.",
+          "anchor": "3-6-flow-analysis-and-inter-dimensional-flow"
+        },
+        {
+          "text": "Anomaly Detection applies statistical methods to identify whether a metric’s change differs from its expected historical behavior.",
+          "anchor": "3-7-anomaly-detection"
+        },
+        {
+          "text": "Date ranges are reusable Workspace components (purple).",
+          "anchor": "3-8-date-ranges-calendars-and-granularity"
+        }
+      ]
+    },
+    {
+      "id": "distribution",
+      "title": "4. Section 3 — Distribution 12%",
+      "points": [
+        {
+          "text": "Workspace projects can be shared with CJA users and groups in the organization, with people in the organization who do not have CJA access (subject to supported sharing options), or with…",
+          "anchor": "4-1-sharing-projects"
+        },
+        {
+          "text": "Exports can be sent ad hoc or scheduled.",
+          "anchor": "4-2-pdf-versus-csv"
+        },
+        {
+          "text": "Curation limits which dimensions, metrics, filters, and date ranges are available to recipients when they open a shared project.",
+          "anchor": "4-3-curation"
+        },
+        {
+          "text": "Folders help categorize and retrieve projects.",
+          "anchor": "4-4-organizing-projects-and-folders"
+        },
+        {
+          "text": "The Adobe Analytics landing page brings Workspace and Reports & Analytics access together under a common entry point, with project management, reports, and learning resources.",
+          "anchor": "4-5-adobe-analytics-landing-page-and-mobile-dashboards"
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "title": "5. Section 4 — Data Analysis 26%",
+      "points": [
+        {
+          "text": "Breakdowns let analysts split a metric by dimension items, filters, or selected time periods and drill into more granular levels.",
+          "anchor": "5-2-breakdowns-and-cross-tabulation"
+        },
+        {
+          "text": "Attribution helps explain how credit for a conversion is distributed across dimension items.",
+          "anchor": "5-3-attribution-models-and-lookback-windows"
+        },
+        {
+          "text": "Publishing can begin from the Published Audiences interface, from supported Workspace visualization context menus, or from the segment builder.",
+          "anchor": "5-4-audience-analysis-versus-audience-publishing"
+        },
+        {
+          "text": "Time-parting dimensions break event timestamps into useful units such as Hour of Day or Day of Week.",
+          "anchor": "5-5-time-parting-dimensions"
+        },
+        {
+          "text": "A cohort is a group of people sharing a common characteristic or starting event within a specified period.",
+          "anchor": "5-6-cohort-analysis"
+        },
+        {
+          "text": "CJA can combine data from different sources in one Workspace project.",
+          "anchor": "5-7-cross-channel-use-case-call-center-web"
+        },
+        {
+          "text": "CJA is built around Experience Platform datasets and XDM schema fields.",
+          "anchor": "5-8-cja-compared-with-adobe-analytics-concepts"
+        }
+      ]
+    },
+    {
+      "id": "scenarios",
+      "title": "6. Integrated exam scenarios",
+      "points": [
+        {
+          "text": "Question: Which channels contributed to revenue during a 30-day person journey?",
+          "anchor": "scenario-a-marketing-channel-credit"
+        },
+        {
+          "text": "Question: At which step do customers leave checkout?",
+          "anchor": "scenario-b-checkout-abandonment"
+        },
+        {
+          "text": "Question: Did a release coincide with a drop in sessions?",
+          "anchor": "scenario-c-traffic-anomaly-after-release"
+        },
+        {
+          "text": "Question: Target people who viewed a product multiple times but did not purchase.",
+          "anchor": "scenario-d-create-an-activation-audience"
+        },
+        {
+          "text": "Question: Send a monthly KPI report to executives who do not work in CJA.",
+          "anchor": "scenario-e-executive-report-delivery"
+        },
+        {
+          "text": "Question: Understand web behavior before a support call.",
+          "anchor": "scenario-f-cross-channel-customer-support"
+        }
+      ]
+    }
+  ]
+}

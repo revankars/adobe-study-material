@@ -1,0 +1,1655 @@
+{
+  "certificationId": "ad0-e610",
+  "questions": [
+    {
+      "id": "ad0-e610-practice-001",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A team needs to analyze events from several AEP datasets together in CJA. What is the primary purpose of a CJA connection?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "To define the components shown in Workspace"
+        },
+        {
+          "id": "opt-b",
+          "text": "To bring selected Experience Platform datasets into CJA for analysis"
+        },
+        {
+          "id": "opt-c",
+          "text": "To create calculated metrics"
+        },
+        {
+          "id": "opt-d",
+          "text": "To publish audiences to destinations"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "A connection selects and configures the Experience Platform datasets that CJA uses as its data foundation. Data views then determine how those data are presented for analysis.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-002",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which sequence best represents the normal setup flow for building a CJA reporting experience?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create a data view, then choose datasets in a connection"
+        },
+        {
+          "id": "opt-b",
+          "text": "Choose datasets and configure a connection, then create a data view"
+        },
+        {
+          "id": "opt-c",
+          "text": "Create calculated metrics, then create a schema"
+        },
+        {
+          "id": "opt-d",
+          "text": "Create a Workspace project, then ingest data"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The connection establishes the datasets available to CJA. A data view is created on top of that connection and configures the analysis components.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-003",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A source dataset is populated through batch ingestion. Which statement best describes when its records become available for CJA analysis?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Immediately when the source file upload begins"
+        },
+        {
+          "id": "opt-b",
+          "text": "After ingestion and downstream processing make the data available to the connection"
+        },
+        {
+          "id": "opt-c",
+          "text": "Only after a Workspace project is published"
+        },
+        {
+          "id": "opt-d",
+          "text": "Only after a calculated metric is created"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Batch data is not available merely because an upload started. Ingestion and processing must complete sufficiently for the data to be available through the connection.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-004",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A business wants near-real-time event data in CJA. Which ingestion pattern is most aligned with that requirement?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Streaming ingestion"
+        },
+        {
+          "id": "opt-b",
+          "text": "A monthly batch upload"
+        },
+        {
+          "id": "opt-c",
+          "text": "A one-time historical backfill only"
+        },
+        {
+          "id": "opt-d",
+          "text": "A manual Workspace CSV export"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Streaming ingestion is designed to deliver records continuously with lower latency than scheduled batch uploads.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-005",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the best reason to include a lookup dataset in a CJA connection?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "To replace all event datasets"
+        },
+        {
+          "id": "opt-b",
+          "text": "To enrich analysis with attributes related to values in another dataset"
+        },
+        {
+          "id": "opt-c",
+          "text": "To create an identity namespace"
+        },
+        {
+          "id": "opt-d",
+          "text": "To control Workspace user permissions"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Lookup datasets can provide descriptive attributes that enrich analysis when their keys relate to values in other connected datasets.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-006",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An analyst wants to use a dataset containing customer profile attributes alongside event data. What should be checked before adding it to a connection?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Whether the dataset type and supported relationship are appropriate for the intended CJA use"
+        },
+        {
+          "id": "opt-b",
+          "text": "Whether the dataset has a Workspace project"
+        },
+        {
+          "id": "opt-c",
+          "text": "Whether every field is a metric"
+        },
+        {
+          "id": "opt-d",
+          "text": "Whether the dataset has been exported to CSV"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Dataset type, supported use, keys, and relationship behavior matter when adding Profile or other lookup-style datasets. Not every dataset behaves like an event dataset.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-007",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What does stitching aim to do in CJA?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Convert every dimension into a metric"
+        },
+        {
+          "id": "opt-b",
+          "text": "Connect activity across identifiers so a person’s journey can be analyzed more cohesively"
+        },
+        {
+          "id": "opt-c",
+          "text": "Delete duplicate rows from the source dataset"
+        },
+        {
+          "id": "opt-d",
+          "text": "Automatically repair invalid XDM schemas"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Stitching links activity associated with different identifiers to support a more continuous person-level journey analysis, subject to the configured method and its limitations.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-008",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A team changes a connection's dataset selection. What is the most important downstream consideration?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The data view and reports may be affected by changes to available fields and data"
+        },
+        {
+          "id": "opt-b",
+          "text": "All calculated metrics are automatically converted to dimensions"
+        },
+        {
+          "id": "opt-c",
+          "text": "The AEP schema is automatically rewritten"
+        },
+        {
+          "id": "opt-d",
+          "text": "Workspace permissions are removed"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Changing datasets can change the fields and data available to data views and therefore affect components, metrics, filters, and reports built on them.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-009",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which statement best distinguishes a connection from a data view?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A connection defines datasets; a data view defines reporting components and behavior"
+        },
+        {
+          "id": "opt-b",
+          "text": "A connection stores Workspace visualizations; a data view stores raw files"
+        },
+        {
+          "id": "opt-c",
+          "text": "A connection creates identities; a data view creates schemas"
+        },
+        {
+          "id": "opt-d",
+          "text": "They are interchangeable names for the same object"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The connection is the dataset layer. The data view is the analysis configuration layer where dimensions, metrics, persistence, formatting, and other component settings are configured.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-010",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A historical batch dataset is added to a connection. The team expects records from several years ago to appear instantly. What should they verify?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The applicable backfill and processing behavior and whether the historical range is supported"
+        },
+        {
+          "id": "opt-b",
+          "text": "Whether a calculated metric has a title"
+        },
+        {
+          "id": "opt-c",
+          "text": "Whether a Workspace panel is locked"
+        },
+        {
+          "id": "opt-d",
+          "text": "Whether the browser cache is cleared"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Historical availability depends on the dataset's ingestion history, backfill rules, connection processing, and product limitations. It should not be assumed that adding a dataset instantly backfills all history.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-011",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Where are CJA dimensions and metrics configured for use in Workspace?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "In the AEP identity graph"
+        },
+        {
+          "id": "opt-b",
+          "text": "In a CJA data view"
+        },
+        {
+          "id": "opt-c",
+          "text": "In the source file name"
+        },
+        {
+          "id": "opt-d",
+          "text": "In a destination connection"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "A data view exposes and configures dimensions and metrics for analysis, including component labels, formats, behavior, and other settings.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-012",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An XDM field contains a product category string. How would it most naturally be exposed for breakdowns in Workspace?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "As a dimension"
+        },
+        {
+          "id": "opt-b",
+          "text": "As a currency metric"
+        },
+        {
+          "id": "opt-c",
+          "text": "As a calculated metric only"
+        },
+        {
+          "id": "opt-d",
+          "text": "As an identity namespace"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Categorical text values are typically dimensions because analysts use them to group, filter, and break down metrics.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-013",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An XDM field contains order revenue. What is its most natural reporting role?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Dimension"
+        },
+        {
+          "id": "opt-b",
+          "text": "Metric"
+        },
+        {
+          "id": "opt-c",
+          "text": "Lookup key only"
+        },
+        {
+          "id": "opt-d",
+          "text": "Workspace annotation"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Revenue is a quantitative value that can be aggregated and analyzed as a metric, subject to the data view's configuration.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-014",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the purpose of a derived field in CJA?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "To change the source AEP schema permanently"
+        },
+        {
+          "id": "opt-b",
+          "text": "To transform or derive a field for analysis without modifying the source dataset"
+        },
+        {
+          "id": "opt-c",
+          "text": "To grant access to a sandbox"
+        },
+        {
+          "id": "opt-d",
+          "text": "To schedule a dataflow"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Derived fields allow supported transformations and logic to be applied within the CJA analysis configuration rather than changing the underlying source data.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-015",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A field contains values such as 'US', 'CA', and 'GB'. An analyst wants the values consistently lowercase in reporting. Which data-view behavior is relevant?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Lowercase dimension values"
+        },
+        {
+          "id": "opt-b",
+          "text": "Metric deduplication"
+        },
+        {
+          "id": "opt-c",
+          "text": "Attribution expiration"
+        },
+        {
+          "id": "opt-d",
+          "text": "Connection stitching"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The lowercase dimension behavior standardizes dimension values for reporting and can help avoid separate values caused only by letter case.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-016",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A data view component is configured to count values. What is the key distinction from counting instances?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Counting values counts occurrences of non-empty values; counting instances counts the event instances"
+        },
+        {
+          "id": "opt-b",
+          "text": "Counting values counts unique people only"
+        },
+        {
+          "id": "opt-c",
+          "text": "Counting instances counts only revenue"
+        },
+        {
+          "id": "opt-d",
+          "text": "There is no distinction"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Count values and count instances are different component behaviors. The former is based on the presence/occurrence of a value, while instances reflect occurrences of the event/component in the data.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-017",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A boolean field is used to indicate whether a customer accepted marketing consent. The analyst wants a count of affirmative values. Which configuration concept is most relevant?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Boolean value-to-count behavior"
+        },
+        {
+          "id": "opt-b",
+          "text": "Attribution model"
+        },
+        {
+          "id": "opt-c",
+          "text": "Lookup dataset expiration"
+        },
+        {
+          "id": "opt-d",
+          "text": "Workspace fallout visualization"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Data view behavior can configure boolean values to be counted, allowing a boolean field to contribute as a countable metric when appropriate.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-018",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Why might an analyst configure a component's format in a data view?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "To control how values such as currency, time, or numeric values are presented and interpreted in analysis"
+        },
+        {
+          "id": "opt-b",
+          "text": "To change the physical data type in the AEP schema"
+        },
+        {
+          "id": "opt-c",
+          "text": "To change the dataset ingestion method"
+        },
+        {
+          "id": "opt-d",
+          "text": "To assign an identity namespace"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Component format settings affect how a component is represented and interpreted in CJA reporting; they do not rewrite the source schema.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-019",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the likely effect of excluding an optional component from a data view?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The source field is deleted from AEP"
+        },
+        {
+          "id": "opt-b",
+          "text": "The component is unavailable in that data view for Workspace analysis"
+        },
+        {
+          "id": "opt-c",
+          "text": "All datasets in the connection are deleted"
+        },
+        {
+          "id": "opt-d",
+          "text": "The field is removed from every other data view"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "A data-view component setting controls availability in that data view. Excluding it does not delete the underlying source field or dataset.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-020",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A team needs a dimension that groups events into custom business categories using logic across fields. Which capability should they investigate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Derived-field functions"
+        },
+        {
+          "id": "opt-b",
+          "text": "Connection deletion"
+        },
+        {
+          "id": "opt-c",
+          "text": "User permissions only"
+        },
+        {
+          "id": "opt-d",
+          "text": "Data export scheduling"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Derived-field functions can combine or transform inputs to create analysis-ready values based on supported logic.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-021",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which statement about data views is most accurate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A data view can define component behavior for a particular analysis context"
+        },
+        {
+          "id": "opt-b",
+          "text": "A data view rewrites all records in the source dataset"
+        },
+        {
+          "id": "opt-c",
+          "text": "A data view is the same thing as an AEP schema"
+        },
+        {
+          "id": "opt-d",
+          "text": "A data view is only a Workspace visualization"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A data view provides a configurable analysis context over a connection, including components and their behavior.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-022",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data Views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A field is present in the AEP schema but not visible in the expected data view. What is a sensible first check?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Check whether the field is available through the connection and included/configured as a component in the data view"
+        },
+        {
+          "id": "opt-b",
+          "text": "Rebuild every Workspace project"
+        },
+        {
+          "id": "opt-c",
+          "text": "Delete and recreate the AEP organization"
+        },
+        {
+          "id": "opt-d",
+          "text": "Change the browser language"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The field must be available from the connected datasets and then be configured appropriately in the data view before analysts can use it as a component.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-023",
+      "chapterId": "section-3-data-validation-and-troubleshooting-16",
+      "domainId": "domain-3",
+      "topic": "Validation & Troubleshooting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A CJA report shows fewer events than the source team expects. What is the best first troubleshooting approach?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Compare source records, ingestion status, connection details, and relevant filters/time ranges"
+        },
+        {
+          "id": "opt-b",
+          "text": "Immediately delete and recreate the connection"
+        },
+        {
+          "id": "opt-c",
+          "text": "Assume Workspace is defective"
+        },
+        {
+          "id": "opt-d",
+          "text": "Change every metric to a calculated metric"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Start by tracing the data path and validating the scope: source records, ingestion, connection status, data view configuration, filters, and reporting time range.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-024",
+      "chapterId": "section-3-data-validation-and-troubleshooting-16",
+      "domainId": "domain-3",
+      "topic": "Validation & Troubleshooting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What can connection details and ingestion status help an administrator investigate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Whether datasets and ingestion processes are progressing and whether records were skipped or deleted"
+        },
+        {
+          "id": "opt-b",
+          "text": "Which color a Workspace chart uses"
+        },
+        {
+          "id": "opt-c",
+          "text": "Which user wrote a calculated metric"
+        },
+        {
+          "id": "opt-d",
+          "text": "The browser's screen resolution"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Connection and ingestion monitoring information helps identify processing state and record-level outcomes such as skipped or deleted records, where exposed.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-025",
+      "chapterId": "section-3-data-validation-and-troubleshooting-16",
+      "domainId": "domain-3",
+      "topic": "Validation & Troubleshooting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A batch load reports successful completion, but record counts differ from the source file. Which evidence is most useful?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Ingestion diagnostics and skipped/deleted record details"
+        },
+        {
+          "id": "opt-b",
+          "text": "The name of the Workspace project"
+        },
+        {
+          "id": "opt-c",
+          "text": "The color palette of the data view"
+        },
+        {
+          "id": "opt-d",
+          "text": "The number of panels in the project"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Skipped or deleted record information can explain why source file row counts do not equal successfully ingested records.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-026",
+      "chapterId": "section-3-data-validation-and-troubleshooting-16",
+      "domainId": "domain-3",
+      "topic": "Validation & Troubleshooting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the purpose of previewing or validating data before relying on it in analysis?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "To check whether expected fields and values are present and shaped as intended"
+        },
+        {
+          "id": "opt-b",
+          "text": "To automatically create a production audience"
+        },
+        {
+          "id": "opt-c",
+          "text": "To change the identity graph"
+        },
+        {
+          "id": "opt-d",
+          "text": "To publish a report to every user"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Preview and validation checks help confirm that data structure and values match expectations before downstream analysis.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-027",
+      "chapterId": "section-3-data-validation-and-troubleshooting-16",
+      "domainId": "domain-3",
+      "topic": "Validation & Troubleshooting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A team suspects an upstream AEP source dataflow is failing. Which place should be investigated first?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The relevant source/dataflow monitoring and ingestion status in AEP"
+        },
+        {
+          "id": "opt-b",
+          "text": "The CJA attribution model menu"
+        },
+        {
+          "id": "opt-c",
+          "text": "The Workspace panel layout"
+        },
+        {
+          "id": "opt-d",
+          "text": "The user's browser bookmarks"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "When the issue may originate upstream, inspect the source and dataflow status in AEP as well as the downstream connection state.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-028",
+      "chapterId": "section-3-data-validation-and-troubleshooting-16",
+      "domainId": "domain-3",
+      "topic": "Validation & Troubleshooting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Why can deleting a component from a data view affect existing reports?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Projects, filters, calculated metrics, or visualizations may depend on that component"
+        },
+        {
+          "id": "opt-b",
+          "text": "The deletion permanently erases the source dataset"
+        },
+        {
+          "id": "opt-c",
+          "text": "It changes every AEP schema field to null"
+        },
+        {
+          "id": "opt-d",
+          "text": "It automatically disables all user accounts"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Workspace assets and derived configurations may reference data-view components. Removing a component can break or change those dependencies even though source data remains.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-029",
+      "chapterId": "section-3-data-validation-and-troubleshooting-16",
+      "domainId": "domain-3",
+      "topic": "Validation & Troubleshooting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A Web SDK implementation is expected to populate ECID, but the field is missing in CJA. What should be checked?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The event payload/identity implementation and upstream collection path"
+        },
+        {
+          "id": "opt-b",
+          "text": "Only the Workspace chart title"
+        },
+        {
+          "id": "opt-c",
+          "text": "The data view's currency format"
+        },
+        {
+          "id": "opt-d",
+          "text": "The CJA project description"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Identity troubleshooting should trace the event payload and collection implementation, including whether the expected identity is actually sent and mapped.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-030",
+      "chapterId": "section-3-data-validation-and-troubleshooting-16",
+      "domainId": "domain-3",
+      "topic": "Validation & Troubleshooting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A report discrepancy appears only after a filter is applied. What is the most direct next step?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Inspect the filter definition, scope, and included/excluded values"
+        },
+        {
+          "id": "opt-b",
+          "text": "Reconfigure the AEP sandbox"
+        },
+        {
+          "id": "opt-c",
+          "text": "Re-ingest every source dataset"
+        },
+        {
+          "id": "opt-d",
+          "text": "Change the connection name"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A discrepancy introduced by a filter should be investigated by validating the filter logic and scope before changing ingestion or connection settings.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-031",
+      "chapterId": "section-4-reporting-and-activation-16",
+      "domainId": "domain-4",
+      "topic": "Reporting & Activation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A calculated metric is needed to express revenue per order. What is the conceptual operation?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Divide revenue by order count"
+        },
+        {
+          "id": "opt-b",
+          "text": "Add revenue to order count"
+        },
+        {
+          "id": "opt-c",
+          "text": "Count product categories"
+        },
+        {
+          "id": "opt-d",
+          "text": "Lowercase the order ID"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Revenue per order is an average-style ratio: total revenue divided by the number of orders, assuming the metric definitions and scopes are appropriate.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-032",
+      "chapterId": "section-4-reporting-and-activation-16",
+      "domainId": "domain-4",
+      "topic": "Reporting & Activation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A business question requires comparing engagement across two connected source datasets. What should the analyst verify before building a calculated metric?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "That the components have compatible definitions, scopes, and data availability in the data view"
+        },
+        {
+          "id": "opt-b",
+          "text": "That both datasets have identical file names"
+        },
+        {
+          "id": "opt-c",
+          "text": "That both datasets use the same ingestion schedule"
+        },
+        {
+          "id": "opt-d",
+          "text": "That all fields are dimensions"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Combining metrics across sources requires understanding their definitions, scope, and availability so the result answers a meaningful business question.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-033",
+      "chapterId": "section-4-reporting-and-activation-16",
+      "domainId": "domain-4",
+      "topic": "Reporting & Activation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the purpose of metric deduplication behavior?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "To avoid counting repeated occurrences according to the configured deduplication rules"
+        },
+        {
+          "id": "opt-b",
+          "text": "To remove duplicate users from the AEP identity graph"
+        },
+        {
+          "id": "opt-c",
+          "text": "To lowercase dimension values"
+        },
+        {
+          "id": "opt-d",
+          "text": "To delete duplicate rows from the source file"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Metric deduplication controls how repeated metric occurrences are counted in CJA reporting; it is not a source-data cleanup operation.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-034",
+      "chapterId": "section-4-reporting-and-activation-16",
+      "domainId": "domain-4",
+      "topic": "Reporting & Activation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An analyst wants to compare revenue by marketing channel and then by campaign. Which Workspace technique is most directly relevant?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Break down the metric by dimensions in sequence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Change the source schema"
+        },
+        {
+          "id": "opt-c",
+          "text": "Delete the data view"
+        },
+        {
+          "id": "opt-d",
+          "text": "Create a new identity namespace"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Workspace breakdowns let analysts examine a metric across a dimension and then further break a dimension item down by another dimension.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-035",
+      "chapterId": "section-4-reporting-and-activation-16",
+      "domainId": "domain-4",
+      "topic": "Reporting & Activation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What does an attribution model determine in a conversion analysis?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "How credit for a success event is distributed across eligible touchpoints"
+        },
+        {
+          "id": "opt-b",
+          "text": "How an XDM schema is versioned"
+        },
+        {
+          "id": "opt-c",
+          "text": "How quickly a batch file uploads"
+        },
+        {
+          "id": "opt-d",
+          "text": "Which users can access a sandbox"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Attribution models define how conversion credit is assigned across touchpoints, such as first touch, last touch, or other supported models.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-036",
+      "chapterId": "section-4-reporting-and-activation-16",
+      "domainId": "domain-4",
+      "topic": "Reporting & Activation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A team wants a reusable condition to include only sessions meeting a set of criteria. Which CJA concept should they use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A filter"
+        },
+        {
+          "id": "opt-b",
+          "text": "A connection"
+        },
+        {
+          "id": "opt-c",
+          "text": "A schema descriptor"
+        },
+        {
+          "id": "opt-d",
+          "text": "A source dataflow"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Filters define criteria for including or excluding data in analysis and can be reused in Workspace and supported calculated metric contexts.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-037",
+      "chapterId": "section-4-reporting-and-activation-16",
+      "domainId": "domain-4",
+      "topic": "Reporting & Activation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the role of a calculated metric template?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Provide a reusable starting point for creating a calculated metric"
+        },
+        {
+          "id": "opt-b",
+          "text": "Define the physical structure of an XDM dataset"
+        },
+        {
+          "id": "opt-c",
+          "text": "Configure an AEP source connector"
+        },
+        {
+          "id": "opt-d",
+          "text": "Set the identity namespace priority"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Templates accelerate metric creation by providing predefined metric logic or structures that can be adapted to a reporting need.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-038",
+      "chapterId": "section-4-reporting-and-activation-16",
+      "domainId": "domain-4",
+      "topic": "Reporting & Activation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An analyst needs a rate expressed as a percentage. Which calculated metric setting should be considered?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The metric's format and appropriate numerator/denominator logic"
+        },
+        {
+          "id": "opt-b",
+          "text": "The connection's dataset display name"
+        },
+        {
+          "id": "opt-c",
+          "text": "The source file delimiter"
+        },
+        {
+          "id": "opt-d",
+          "text": "The schema's primary identity"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A rate requires appropriate calculation logic and a percentage format so the resulting value is interpreted and displayed correctly.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-039",
+      "chapterId": "section-4-reporting-and-activation-16",
+      "domainId": "domain-4",
+      "topic": "Reporting & Activation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the purpose of the summarize behavior for a metric component?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "To control how metric values are summarized for analysis"
+        },
+        {
+          "id": "opt-b",
+          "text": "To rename the underlying AEP dataset"
+        },
+        {
+          "id": "opt-c",
+          "text": "To change event timestamps at ingestion"
+        },
+        {
+          "id": "opt-d",
+          "text": "To create a new profile identity"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Summarization settings influence how a metric component is aggregated or summarized in CJA analysis.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-040",
+      "chapterId": "section-4-reporting-and-activation-16",
+      "domainId": "domain-4",
+      "topic": "Reporting & Activation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A calculated metric appears unexpectedly high when used across multiple datasets. What should be reviewed?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Metric scope, deduplication, persistence, and whether the underlying events are being counted more than once"
+        },
+        {
+          "id": "opt-b",
+          "text": "Only the Workspace theme"
+        },
+        {
+          "id": "opt-c",
+          "text": "The user's operating system"
+        },
+        {
+          "id": "opt-d",
+          "text": "The connection's display label"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Unexpected totals can result from mismatched metric scope, repeated events, persistence settings, or deduplication assumptions. Validate the metric's semantics across the connected data.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-041",
+      "chapterId": "section-5-aep-platform-administration-16",
+      "domainId": "domain-5",
+      "topic": "AEP Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Where are XDM schemas and datasets primarily defined and managed?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Adobe Experience Platform"
+        },
+        {
+          "id": "opt-b",
+          "text": "CJA Workspace"
+        },
+        {
+          "id": "opt-c",
+          "text": "A calculated metric editor"
+        },
+        {
+          "id": "opt-d",
+          "text": "A browser extension"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Schemas and datasets are Platform resources managed in AEP. CJA connections consume selected datasets for analysis.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-042",
+      "chapterId": "section-5-aep-platform-administration-16",
+      "domainId": "domain-5",
+      "topic": "AEP Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What does DULE refer to in the context of Adobe Experience Platform data governance?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Data Usage Labeling and Enforcement"
+        },
+        {
+          "id": "opt-b",
+          "text": "Dataset Upload Latency Estimation"
+        },
+        {
+          "id": "opt-c",
+          "text": "Dimension Usage Logic Engine"
+        },
+        {
+          "id": "opt-d",
+          "text": "Dynamic User Login Encryption"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "DULE refers to Data Usage Labeling and Enforcement, the framework for applying data usage labels and enforcing policies in Experience Platform.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-043",
+      "chapterId": "section-5-aep-platform-administration-16",
+      "domainId": "domain-5",
+      "topic": "AEP Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A developer needs to inspect data usage labels associated with fields or datasets. What should they investigate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Governance labels and the relevant schema/dataset metadata in AEP"
+        },
+        {
+          "id": "opt-b",
+          "text": "Workspace visualization settings"
+        },
+        {
+          "id": "opt-c",
+          "text": "Attribution model settings"
+        },
+        {
+          "id": "opt-d",
+          "text": "Calculated metric templates"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Data usage labels are associated with Platform data assets and can be inspected through the relevant governance and metadata interfaces or APIs.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-044",
+      "chapterId": "section-5-aep-platform-administration-16",
+      "domainId": "domain-5",
+      "topic": "AEP Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Why is understanding the XDM schema path important when troubleshooting a field in CJA?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "It helps identify the field's location and structure in the source data model"
+        },
+        {
+          "id": "opt-b",
+          "text": "It determines the color of a Workspace visualization"
+        },
+        {
+          "id": "opt-c",
+          "text": "It defines the attribution model"
+        },
+        {
+          "id": "opt-d",
+          "text": "It controls the CJA user password"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The schema path identifies where a field resides in the XDM structure and helps trace it through datasets, connections, and data views.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-045",
+      "chapterId": "section-5-aep-platform-administration-16",
+      "domainId": "domain-5",
+      "topic": "AEP Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which statement best describes the relationship between AEP datasets and CJA connections?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "AEP datasets store ingested data; CJA connections select datasets for analysis"
+        },
+        {
+          "id": "opt-b",
+          "text": "CJA connections store the only copy of AEP data"
+        },
+        {
+          "id": "opt-c",
+          "text": "AEP datasets are Workspace panels"
+        },
+        {
+          "id": "opt-d",
+          "text": "They are the same object with different names"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Datasets are Platform data assets. A CJA connection selects and brings supported datasets into the CJA analysis environment.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-046",
+      "chapterId": "section-5-aep-platform-administration-16",
+      "domainId": "domain-5",
+      "topic": "AEP Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A field is available in an AEP schema but not in a CJA report. Which sequence is the most useful to validate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Schema and dataset population, connection inclusion, then data-view component configuration"
+        },
+        {
+          "id": "opt-b",
+          "text": "Workspace project title, then browser cache, then user avatar"
+        },
+        {
+          "id": "opt-c",
+          "text": "Attribution model, then panel color, then export format"
+        },
+        {
+          "id": "opt-d",
+          "text": "Destination activation, then campaign budget, then email template"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Validate the full path: the schema field must be populated in the dataset, included through the connection, and configured as a data-view component.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-047",
+      "chapterId": "section-5-aep-platform-administration-16",
+      "domainId": "domain-5",
+      "topic": "AEP Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the purpose of understanding the taxonomy and semantics of CJA connections and data views?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "To know how datasets, fields, components, and reporting behavior relate across the architecture"
+        },
+        {
+          "id": "opt-b",
+          "text": "To determine the user's physical location"
+        },
+        {
+          "id": "opt-c",
+          "text": "To replace all source schemas with calculated metrics"
+        },
+        {
+          "id": "opt-d",
+          "text": "To bypass AEP data governance"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Understanding the object model clarifies which settings belong to Platform datasets, CJA connections, data views, and Workspace reporting.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-048",
+      "chapterId": "section-5-aep-platform-administration-16",
+      "domainId": "domain-5",
+      "topic": "AEP Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A developer wants to know whether a data usage policy applies to a dataset. What should be examined?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The dataset's labels and applicable governance policies"
+        },
+        {
+          "id": "opt-b",
+          "text": "The Workspace chart type"
+        },
+        {
+          "id": "opt-c",
+          "text": "The data view's component display name only"
+        },
+        {
+          "id": "opt-d",
+          "text": "The browser's local storage"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Policy evaluation depends on data usage labels and the applicable governance policies, not merely the component's display name in CJA.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-049",
+      "chapterId": "section-5-aep-platform-administration-16",
+      "domainId": "domain-5",
+      "topic": "AEP Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which task belongs most naturally to AEP administration rather than CJA data-view configuration?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Managing schemas and datasets"
+        },
+        {
+          "id": "opt-b",
+          "text": "Changing a dimension's display label in a data view"
+        },
+        {
+          "id": "opt-c",
+          "text": "Setting a metric's currency format"
+        },
+        {
+          "id": "opt-d",
+          "text": "Creating a Workspace breakdown"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Schemas and datasets are managed in AEP. Component labels, formats, and reporting behavior are configured in CJA data views.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-practice-050",
+      "chapterId": "section-5-aep-platform-administration-16",
+      "domainId": "domain-5",
+      "topic": "AEP Administration",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A team is documenting the end-to-end analytics architecture. Which mapping is most accurate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "AEP schemas model data; datasets hold records; CJA connections select datasets; data views configure analysis components; Workspace presents reports"
+        },
+        {
+          "id": "opt-b",
+          "text": "Workspace stores schemas; data views ingest files; connections create dashboards; datasets assign attribution"
+        },
+        {
+          "id": "opt-c",
+          "text": "Connections define XDM; schemas store Workspace projects; datasets create calculated metrics; data views activate destinations"
+        },
+        {
+          "id": "opt-d",
+          "text": "Data views store raw files; datasets define filters; schemas create reports; Workspace manages source dataflows"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "This mapping reflects the progression from Platform data modeling and storage to CJA connection, data-view configuration, and Workspace analysis.",
+      "incorrectExplanations": {},
+      "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    }
+  ]
+}

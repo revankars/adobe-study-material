@@ -1,0 +1,74 @@
+{
+  "certificationId": "ad0-e610",
+  "code": "AD0-E610",
+  "name": "Adobe Customer Journey Analytics Developer Professional",
+  "specifications": {
+    "sourcePracticeQuestionCount": 50
+  },
+  "passingThresholdNeedsVerification": true,
+  "domains": [
+    {
+      "id": "domain-1",
+      "name": "Connections",
+      "weight": 18,
+      "estimatedQuestions": null,
+      "keyTopics": [
+        "Dataset configuration",
+        "Ingestion",
+        "Identity and connection workflow"
+      ]
+    },
+    {
+      "id": "domain-2",
+      "name": "Data Views",
+      "weight": 34,
+      "estimatedQuestions": null,
+      "keyTopics": [
+        "Dimensions",
+        "Metrics",
+        "Derived fields",
+        "Persistence",
+        "Sessions",
+        "Component settings"
+      ]
+    },
+    {
+      "id": "domain-3",
+      "name": "Data Validation and Troubleshooting",
+      "weight": 16,
+      "estimatedQuestions": null,
+      "keyTopics": [
+        "Data quality",
+        "Ingestion anomalies",
+        "Previewing",
+        "Diagnosing discrepancies"
+      ]
+    },
+    {
+      "id": "domain-4",
+      "name": "Reporting and Activation",
+      "weight": 16,
+      "estimatedQuestions": null,
+      "keyTopics": [
+        "Dimensions",
+        "Metrics",
+        "Filters",
+        "Calculated metrics",
+        "Attribution"
+      ]
+    },
+    {
+      "id": "domain-5",
+      "name": "AEP / Platform Administration",
+      "weight": 16,
+      "estimatedQuestions": null,
+      "keyTopics": [
+        "DULE",
+        "XDM",
+        "Schemas",
+        "Datasets",
+        "Schema paths"
+      ]
+    }
+  ]
+}

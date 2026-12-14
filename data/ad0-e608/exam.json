@@ -1,0 +1,80 @@
+{
+  "certificationId": "ad0-e608",
+  "code": "AD0-E608",
+  "name": "Adobe Customer Journey Analytics Business Practitioner Professional",
+  "specifications": {},
+  "domains": [
+    {
+      "id": "domain-1",
+      "name": "Components",
+      "weight": 30,
+      "keyTopics": [
+        "2.1 Translate a business question into components",
+        "2.2 Component types",
+        "2.3 Data Dictionary",
+        "2.4 Filters and filter logic",
+        "Container scope",
+        "Filter creation approaches",
+        "Operator awareness",
+        "2.5 Metrics and calculated metrics",
+        "Common formulas (illustrative)",
+        "Filtered and weighted metrics",
+        "2.6 Dimension preview: dynamic versus static",
+        "2.7 Annotations",
+        "2.8 Data-view component settings: attribution and persistence",
+        "Attribution",
+        "Persistence",
+        "2.9 Standard components and No Value",
+        "2.10 Stitching — identity for cross-channel analysis"
+      ]
+    },
+    {
+      "id": "domain-2",
+      "name": "Reporting",
+      "weight": 32,
+      "keyTopics": [
+        "3.1 Connections versus data views",
+        "Choosing a data view",
+        "3.2 Workspace projects and panels",
+        "3.3 Freeform Tables",
+        "3.4 Choosing a visualization",
+        "3.5 Fallout analysis",
+        "When to use it",
+        "3.6 Flow analysis and inter-dimensional flow",
+        "3.7 Anomaly Detection",
+        "3.8 Date ranges, calendars, and granularity",
+        "Date comparison",
+        "3.9 Data view selection and validation checklist"
+      ]
+    },
+    {
+      "id": "domain-3",
+      "name": "Distribution",
+      "weight": 12,
+      "keyTopics": [
+        "4.1 Sharing projects",
+        "4.2 PDF versus CSV",
+        "4.3 Curation",
+        "4.4 Organizing projects and folders",
+        "4.5 Adobe Analytics landing page and mobile dashboards",
+        "Scorecard design principles"
+      ]
+    },
+    {
+      "id": "domain-4",
+      "name": "Data Analysis",
+      "weight": 26,
+      "keyTopics": [
+        "5.1 Exploratory analysis workflow",
+        "5.2 Breakdowns and cross-tabulation",
+        "5.3 Attribution models and lookback windows",
+        "5.4 Audience analysis versus audience publishing",
+        "Audience builder considerations",
+        "5.5 Time-parting dimensions",
+        "5.6 Cohort analysis",
+        "5.7 Cross-channel use case: call center + web",
+        "5.8 CJA compared with Adobe Analytics concepts"
+      ]
+    }
+  ]
+}

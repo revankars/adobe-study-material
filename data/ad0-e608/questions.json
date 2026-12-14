@@ -1,0 +1,1655 @@
+{
+  "certificationId": "ad0-e608",
+  "questions": [
+    {
+      "id": "ad0-e608-practice-001",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketing manager asks which pages participated in sessions that contained an order, not merely which page was last before the order. What should you build?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A last-touch page report"
+        },
+        {
+          "id": "opt-b",
+          "text": "A participation metric"
+        },
+        {
+          "id": "opt-c",
+          "text": "A histogram of page views"
+        },
+        {
+          "id": "opt-d",
+          "text": "A date range component"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "A participation metric credits dimension items that participated in qualifying conversion-containing sessions. Last-touch answers a different question.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-002",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You need to report revenue only for Paid Search traffic while keeping total revenue available elsewhere. Which component is most appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A filtered metric"
+        },
+        {
+          "id": "opt-b",
+          "text": "An annotation"
+        },
+        {
+          "id": "opt-c",
+          "text": "A static dimension preview"
+        },
+        {
+          "id": "opt-d",
+          "text": "A folder"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A filtered metric applies a filter within the metric definition, allowing a reusable metric for a subset such as Paid Search revenue.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-003",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A business question asks for the number of distinct people who viewed a product. What must you verify before selecting a metric?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "That the metric counts event rows"
+        },
+        {
+          "id": "opt-b",
+          "text": "That the metric's unit is people, not events or sessions"
+        },
+        {
+          "id": "opt-c",
+          "text": "That the table is sorted alphabetically"
+        },
+        {
+          "id": "opt-d",
+          "text": "That the date range is purple"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Always verify the unit of measurement. Event counts, sessions, and people are not interchangeable.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-004",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which feature helps an analyst understand a component's description, similar components, and components frequently used with it?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Data Dictionary"
+        },
+        {
+          "id": "opt-b",
+          "text": "Flow"
+        },
+        {
+          "id": "opt-c",
+          "text": "Date Range Manager"
+        },
+        {
+          "id": "opt-d",
+          "text": "Project folders"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The Data Dictionary provides component information and discovery context.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-005",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A user wants to identify people who viewed Product A but did not purchase during the analysis period. Which approach best fits?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A person-scoped filter with inclusion and exclusion criteria"
+        },
+        {
+          "id": "opt-b",
+          "text": "A histogram"
+        },
+        {
+          "id": "opt-c",
+          "text": "A text visualization"
+        },
+        {
+          "id": "opt-d",
+          "text": "A static dimension column"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The question concerns people and a behavior/exclusion relationship. Define the correct person scope and date window.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-006",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A dimension value should continue to be associated with later metric events after the event on which it was set. Which concept controls this?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Persistence"
+        },
+        {
+          "id": "opt-b",
+          "text": "Stitching"
+        },
+        {
+          "id": "opt-c",
+          "text": "Curation"
+        },
+        {
+          "id": "opt-d",
+          "text": "Anomaly detection"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Persistence carries a dimension value forward using allocation and expiration settings.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-007",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "When multiple dimension values could persist in a single column, which persistence setting determines which value is retained?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Allocation"
+        },
+        {
+          "id": "opt-b",
+          "text": "Granularity"
+        },
+        {
+          "id": "opt-c",
+          "text": "Refresh frequency"
+        },
+        {
+          "id": "opt-d",
+          "text": "Container"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Allocation determines which value is kept when multiple values could persist.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-008",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which statement correctly describes attribution?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "It determines how dimension items receive credit for success metrics"
+        },
+        {
+          "id": "opt-b",
+          "text": "It changes the underlying event collection"
+        },
+        {
+          "id": "opt-c",
+          "text": "It creates new XDM fields"
+        },
+        {
+          "id": "opt-d",
+          "text": "It controls project folder permissions"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Attribution distributes credit among eligible dimension items within the selected lookback window.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-009",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An analyst wants to understand which channel initiated customer discovery. Which attribution model is the best starting point?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Last Touch"
+        },
+        {
+          "id": "opt-b",
+          "text": "First Touch"
+        },
+        {
+          "id": "opt-c",
+          "text": "Linear"
+        },
+        {
+          "id": "opt-d",
+          "text": "No Value"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "First Touch credits the first qualifying touchpoint and is often useful for acquisition/discovery analysis.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-010",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the purpose of an attribution lookback window?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "To define which prior interactions are eligible for attribution"
+        },
+        {
+          "id": "opt-b",
+          "text": "To define how often a project is saved"
+        },
+        {
+          "id": "opt-c",
+          "text": "To determine chart colors"
+        },
+        {
+          "id": "opt-d",
+          "text": "To choose the dataset schema"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The lookback window defines the history considered by the attribution model.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-011",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An event has a metric value but no value for a particular dimension. Which data-view setting governs how the missing dimension value appears in Workspace?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "No Value Options"
+        },
+        {
+          "id": "opt-b",
+          "text": "Session timeout"
+        },
+        {
+          "id": "opt-c",
+          "text": "Project curation"
+        },
+        {
+          "id": "opt-d",
+          "text": "Date comparison"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "No Value Options determine whether the item is labeled, hidden, or treated as a value.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-012",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which statement about stitching is correct?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "It combines all datasets in a connection"
+        },
+        {
+          "id": "opt-b",
+          "text": "It rekeys identities within an event dataset to improve person-level coverage"
+        },
+        {
+          "id": "opt-c",
+          "text": "It is the same as dimension persistence"
+        },
+        {
+          "id": "opt-d",
+          "text": "It only applies to lookup datasets"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Stitching operates on an event dataset; connections combine datasets for CJA analysis.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-013",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You need to define a new percentage KPI using Orders divided by Sessions. What should you create?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A calculated metric"
+        },
+        {
+          "id": "opt-b",
+          "text": "An annotation"
+        },
+        {
+          "id": "opt-c",
+          "text": "A data connection"
+        },
+        {
+          "id": "opt-d",
+          "text": "A folder"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Calculated metrics combine existing metrics and operators/functions to create derived measures.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-014",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A launch date should be visible on trend visualizations to help interpret a traffic spike. What should you add?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "An annotation"
+        },
+        {
+          "id": "opt-b",
+          "text": "A Venn diagram"
+        },
+        {
+          "id": "opt-c",
+          "text": "A person container"
+        },
+        {
+          "id": "opt-d",
+          "text": "A histogram bucket"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Annotations provide contextual information tied to a date or date range; they do not prove causation.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-015",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A dynamic dimension preview is copied to another table location. What behavior should you expect according to the supplied study notes?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "It remains dynamic in all cases"
+        },
+        {
+          "id": "opt-b",
+          "text": "It becomes static"
+        },
+        {
+          "id": "opt-c",
+          "text": "It becomes a metric"
+        },
+        {
+          "id": "opt-d",
+          "text": "It is converted into a filter"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "A copied or moved dynamic dimension column becomes static; a lock icon indicates static behavior.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-016",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You want to show daily revenue movement over the last quarter. Which visualization is the best fit?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Line chart"
+        },
+        {
+          "id": "opt-b",
+          "text": "Venn"
+        },
+        {
+          "id": "opt-c",
+          "text": "Histogram"
+        },
+        {
+          "id": "opt-d",
+          "text": "Text"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A line visualization shows metric change over time and requires a time dimension.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-017",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You want to measure how many users move through Product View → Add to Cart → Checkout → Purchase and where they abandon. What should you use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Fallout"
+        },
+        {
+          "id": "opt-b",
+          "text": "Flow"
+        },
+        {
+          "id": "opt-c",
+          "text": "Venn"
+        },
+        {
+          "id": "opt-d",
+          "text": "Map"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Fallout analyzes completion and drop-off through a predefined ordered sequence.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-018",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You want to explore what pages customers visit immediately before and after a selected page, without prescribing all steps. What is the best fit?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Flow"
+        },
+        {
+          "id": "opt-b",
+          "text": "Fallout"
+        },
+        {
+          "id": "opt-c",
+          "text": "Summary Number"
+        },
+        {
+          "id": "opt-d",
+          "text": "Histogram"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Flow explores actual paths before and after a checkpoint.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-019",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You need a report combining web behavior and call-center events at the person level. What is the most important connection check?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Both datasets use compatible Person ID values/namespaces"
+        },
+        {
+          "id": "opt-b",
+          "text": "Both datasets have identical file names"
+        },
+        {
+          "id": "opt-c",
+          "text": "Both datasets have the same number of rows"
+        },
+        {
+          "id": "opt-d",
+          "text": "Both datasets use the same chart type"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Cross-dataset person-level analysis depends on compatible person identifiers across the datasets.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-020",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A numeric measure needs to be grouped into ranges such as 0–10, 11–20, and 21–30. Which visualization is designed for this?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Histogram"
+        },
+        {
+          "id": "opt-b",
+          "text": "Line"
+        },
+        {
+          "id": "opt-c",
+          "text": "Venn"
+        },
+        {
+          "id": "opt-d",
+          "text": "Text"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A histogram groups numeric values into buckets to show their distribution.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-021",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You want to compare overlap among three audience filters using one metric. Which visualization should you choose?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Venn"
+        },
+        {
+          "id": "opt-b",
+          "text": "Fallout"
+        },
+        {
+          "id": "opt-c",
+          "text": "Line"
+        },
+        {
+          "id": "opt-d",
+          "text": "Map"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The Venn visualization supports up to three filters and one metric to show overlap.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-022",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You need a single large KPI number prominently displayed. Which visualization is appropriate?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Summary Number"
+        },
+        {
+          "id": "opt-b",
+          "text": "Flow"
+        },
+        {
+          "id": "opt-c",
+          "text": "Histogram"
+        },
+        {
+          "id": "opt-d",
+          "text": "Scatterplot"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Summary Number highlights one important value.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-023",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You need to show the change between two KPI values. Which visualization is most direct?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Summary Change"
+        },
+        {
+          "id": "opt-b",
+          "text": "Map"
+        },
+        {
+          "id": "opt-c",
+          "text": "Text"
+        },
+        {
+          "id": "opt-d",
+          "text": "Venn"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Summary Change highlights the delta between two numbers.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-024",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which visualization combines a metric trend, current total, and comparison-period percent change?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Key Metric Summary"
+        },
+        {
+          "id": "opt-b",
+          "text": "Histogram"
+        },
+        {
+          "id": "opt-c",
+          "text": "Flow"
+        },
+        {
+          "id": "opt-d",
+          "text": "Venn"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Key Metric Summary combines a line trend, summary change, and summary number.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-025",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You want to compare this month with the same month last year. Which Workspace capability should you use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Date comparison"
+        },
+        {
+          "id": "opt-b",
+          "text": "Dimension persistence"
+        },
+        {
+          "id": "opt-c",
+          "text": "Data stitching"
+        },
+        {
+          "id": "opt-d",
+          "text": "Project curation"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Date Comparison supports comparisons such as year-over-year, quarter-over-quarter, and month-over-month.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-026",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the difference between a date range and granularity?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Date range selects included dates; granularity determines how dates are grouped"
+        },
+        {
+          "id": "opt-b",
+          "text": "They mean exactly the same thing"
+        },
+        {
+          "id": "opt-c",
+          "text": "Granularity selects datasets; date range selects identities"
+        },
+        {
+          "id": "opt-d",
+          "text": "Date range changes metric attribution"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A date range sets the period; granularity groups the time series into day, week, month, and so on.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-027",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which time-parting dimensions can help identify the strongest weekday or hour for conversions?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Day of Week and Hour of Day"
+        },
+        {
+          "id": "opt-b",
+          "text": "First Touch and Last Touch"
+        },
+        {
+          "id": "opt-c",
+          "text": "Person and Session containers"
+        },
+        {
+          "id": "opt-d",
+          "text": "Revenue and Orders"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Time-parting dimensions break timestamps into meaningful time units and use the data view timezone.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-028",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A data view is missing the metric required for a Workspace analysis. What should you investigate first?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Whether the component is included/configured in the selected data view"
+        },
+        {
+          "id": "opt-b",
+          "text": "Whether the project folder is shared"
+        },
+        {
+          "id": "opt-c",
+          "text": "Whether the chart has a title"
+        },
+        {
+          "id": "opt-d",
+          "text": "Whether the report is exported as PDF"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Workspace projects are based on data views; required components must be exposed there.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-029",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An analyst wants to understand whether a sudden drop in orders is unusual relative to historical behavior. Which capability is relevant?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Anomaly Detection"
+        },
+        {
+          "id": "opt-b",
+          "text": "Curation"
+        },
+        {
+          "id": "opt-c",
+          "text": "Folders"
+        },
+        {
+          "id": "opt-d",
+          "text": "No Value Options"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Anomaly Detection uses statistical methods to identify changes relative to expected historical behavior.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-030",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A project needs separate sections for acquisition, conversion, and retention analyses. What is the most natural Workspace structure?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Use multiple panels"
+        },
+        {
+          "id": "opt-b",
+          "text": "Create three connections automatically"
+        },
+        {
+          "id": "opt-c",
+          "text": "Use only one text visualization"
+        },
+        {
+          "id": "opt-d",
+          "text": "Create a separate identity graph for each section"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Panels help organize a project by use case, time period, or data view.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-031",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which analysis is best for tracking retention of groups that share a starting event over subsequent periods?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Cohort Analysis"
+        },
+        {
+          "id": "opt-b",
+          "text": "Venn"
+        },
+        {
+          "id": "opt-c",
+          "text": "Summary Number"
+        },
+        {
+          "id": "opt-d",
+          "text": "Map"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Cohort analysis tracks groups with a common characteristic/start over elapsed periods.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-032",
+      "chapterId": "distribution",
+      "domainId": "domain-3",
+      "topic": "Distribution",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A stakeholder needs a PDF that preserves visible charts and tables. Which export format should you select?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "PDF"
+        },
+        {
+          "id": "opt-b",
+          "text": "CSV"
+        },
+        {
+          "id": "opt-c",
+          "text": "JSON"
+        },
+        {
+          "id": "opt-d",
+          "text": "XDM"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "PDF is typically preferred when visualizations should be included in the downloaded report.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-033",
+      "chapterId": "distribution",
+      "domainId": "domain-3",
+      "topic": "Distribution",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A data analyst wants plain tabular values to manipulate in a spreadsheet. Which export format is best?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "CSV"
+        },
+        {
+          "id": "opt-b",
+          "text": "PDF"
+        },
+        {
+          "id": "opt-c",
+          "text": "PNG"
+        },
+        {
+          "id": "opt-d",
+          "text": "JPG"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "CSV is suited to plain-text/tabular data.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-034",
+      "chapterId": "distribution",
+      "domainId": "domain-3",
+      "topic": "Distribution",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What does project curation control?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Which dimensions, metrics, filters, and date ranges are available in the shared project"
+        },
+        {
+          "id": "opt-b",
+          "text": "Which events are collected by Web SDK"
+        },
+        {
+          "id": "opt-c",
+          "text": "Which Person ID is stored in the source dataset"
+        },
+        {
+          "id": "opt-d",
+          "text": "Which user can log into the Adobe organization"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Curation limits available components within a project for recipients.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-035",
+      "chapterId": "distribution",
+      "domainId": "domain-3",
+      "topic": "Distribution",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You need a recurring monthly report emailed to stakeholders. Which capability should you use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Schedule file export"
+        },
+        {
+          "id": "opt-b",
+          "text": "Create a stitching rule"
+        },
+        {
+          "id": "opt-c",
+          "text": "Add a calculated metric only"
+        },
+        {
+          "id": "opt-d",
+          "text": "Use a static dimension preview"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Schedule file export sends a project as CSV or PDF on a schedule.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-036",
+      "chapterId": "distribution",
+      "domainId": "domain-3",
+      "topic": "Distribution",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the primary purpose of Workspace folders?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Organize and categorize projects for retrieval and access"
+        },
+        {
+          "id": "opt-b",
+          "text": "Change attribution lookback windows"
+        },
+        {
+          "id": "opt-c",
+          "text": "Transform event data"
+        },
+        {
+          "id": "opt-d",
+          "text": "Create new person identities"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Folders provide a project organization and retrieval structure.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-037",
+      "chapterId": "distribution",
+      "domainId": "domain-3",
+      "topic": "Distribution",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which mobile capability provides executives with tiled key metrics and tap-through detail?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Analytics Dashboards scorecards"
+        },
+        {
+          "id": "opt-b",
+          "text": "Data Dictionary"
+        },
+        {
+          "id": "opt-c",
+          "text": "Filter Builder"
+        },
+        {
+          "id": "opt-d",
+          "text": "Stitching"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Analytics Dashboards provide mobile scorecards with key metrics and deeper breakdowns/trends.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-038",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You want to identify the hour of day with the highest conversion rate across a broad date range. What is a suitable analysis?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Hour of Day dimension with conversion metric"
+        },
+        {
+          "id": "opt-b",
+          "text": "A Venn diagram with no metric"
+        },
+        {
+          "id": "opt-c",
+          "text": "A folder comparison"
+        },
+        {
+          "id": "opt-d",
+          "text": "A text-only panel"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Time-parting dimensions support analysis by hour; use a representative date range and appropriate metric.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-039",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the difference between audience analysis and audience publishing in CJA?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Analysis brings AEP audience membership into CJA; publishing sends CJA-discovered audiences to AEP"
+        },
+        {
+          "id": "opt-b",
+          "text": "They are the same operation"
+        },
+        {
+          "id": "opt-c",
+          "text": "Analysis exports PDFs; publishing exports CSVs"
+        },
+        {
+          "id": "opt-d",
+          "text": "Publishing creates a new connection"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The two workflows have opposite directions and different purposes.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-040",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An analyst selects Create Audience from a Freeform Table item. What should be remembered about calculated metrics?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Calculated metrics are not included in the audience definition"
+        },
+        {
+          "id": "opt-b",
+          "text": "All calculated metrics automatically become XDM fields"
+        },
+        {
+          "id": "opt-c",
+          "text": "Calculated metrics determine the Person ID"
+        },
+        {
+          "id": "opt-d",
+          "text": "The audience cannot contain any filters"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Adobe's audience publishing documentation states calculated metrics are not included in audience definitions.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-041",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Before publishing a CJA audience, what should the analyst review?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Data view, audience rules, date preview, sample IDs, namespaces, and sandbox"
+        },
+        {
+          "id": "opt-b",
+          "text": "Only the chart color"
+        },
+        {
+          "id": "opt-c",
+          "text": "Only the project folder"
+        },
+        {
+          "id": "opt-d",
+          "text": "Only the PDF export format"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "These checks validate audience definition, identity context, size, and destination sandbox.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-042",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A CJA-discovered audience is intended for a Journey Optimizer journey. Where is the audience published?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "AEP Real-Time Customer Profile"
+        },
+        {
+          "id": "opt-b",
+          "text": "The Workspace project folder"
+        },
+        {
+          "id": "opt-c",
+          "text": "The Data Dictionary"
+        },
+        {
+          "id": "opt-d",
+          "text": "The CJA annotation manager"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Published CJA audiences become available in Experience Platform and can be used by applications such as Journey Optimizer.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-043",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which attribution model gives equal credit to all qualifying touchpoints?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Linear"
+        },
+        {
+          "id": "opt-b",
+          "text": "First Touch"
+        },
+        {
+          "id": "opt-c",
+          "text": "Last Touch"
+        },
+        {
+          "id": "opt-d",
+          "text": "Time Decay"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Linear attribution distributes credit evenly among eligible touchpoints.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-044",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A report needs to focus on the first marketing touch that occurred within the eligible history. Which model should be used?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "First Touch"
+        },
+        {
+          "id": "opt-b",
+          "text": "Last Touch"
+        },
+        {
+          "id": "opt-c",
+          "text": "No Value"
+        },
+        {
+          "id": "opt-d",
+          "text": "Persistence"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "First Touch assigns full credit to the earliest qualifying touchpoint in the lookback window.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-045",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which capability should be used to break down revenue by channel and then drill into device type?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Dimension breakdowns in a Freeform Table"
+        },
+        {
+          "id": "opt-b",
+          "text": "Project folder permissions"
+        },
+        {
+          "id": "opt-c",
+          "text": "Annotations only"
+        },
+        {
+          "id": "opt-d",
+          "text": "Date Range Manager"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Workspace breakdowns split metrics by dimension items or filters and support deeper drill-down.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-046",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A team wants to understand what customers searched for on the website before calling support. What is required for a robust cross-channel analysis?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Web and call-center datasets in a connection with compatible Person IDs"
+        },
+        {
+          "id": "opt-b",
+          "text": "A single PDF export"
+        },
+        {
+          "id": "opt-c",
+          "text": "A shared folder only"
+        },
+        {
+          "id": "opt-d",
+          "text": "A histogram with no identity field"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Cross-channel person analysis requires the datasets and a common person identifier in the connection.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-047",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An analyst observes an anomaly on the same day as a campaign launch. What is the correct interpretation?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The annotation establishes context, but further analysis is needed to establish cause"
+        },
+        {
+          "id": "opt-b",
+          "text": "The campaign definitely caused the anomaly"
+        },
+        {
+          "id": "opt-c",
+          "text": "Anomaly Detection proves causation"
+        },
+        {
+          "id": "opt-d",
+          "text": "The data view should be deleted"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Anomaly detection identifies unusual behavior; annotations provide context. Neither alone proves causation.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-048",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the primary use of cohort analysis?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Track behavior of groups sharing a starting characteristic over subsequent periods"
+        },
+        {
+          "id": "opt-b",
+          "text": "Compare up to three filters' overlap"
+        },
+        {
+          "id": "opt-c",
+          "text": "Show a single KPI total"
+        },
+        {
+          "id": "opt-d",
+          "text": "Display paths before and after a page"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Cohort analysis is suited to retention and repeat engagement over time.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-049",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A team wants to compare weekend sales with weekday sales. Which component is most relevant?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Day of Week time-parting dimension"
+        },
+        {
+          "id": "opt-b",
+          "text": "First Touch attribution"
+        },
+        {
+          "id": "opt-c",
+          "text": "No Value option"
+        },
+        {
+          "id": "opt-d",
+          "text": "Project curation"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Day of Week enables weekday/weekend comparisons using event timestamps and the data view timezone.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-050",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the most accurate statement about an annotation?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "It adds contextual information to a date/range; it does not change data or prove causation"
+        },
+        {
+          "id": "opt-b",
+          "text": "It changes the event timestamp"
+        },
+        {
+          "id": "opt-c",
+          "text": "It stitches identities"
+        },
+        {
+          "id": "opt-d",
+          "text": "It automatically filters out outliers"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Annotations communicate known context and help interpret trends; they are not data transformations or causal evidence.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_50_Practice_Questions.html"
+    }
+  ]
+}

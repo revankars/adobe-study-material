@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Adobe Customer Journey Analytics Developer Professional – Study Guide</title>
+<style>
+:root{--bg:#f5f7fb;--panel:#fff;--ink:#172033;--muted:#596579;--line:#dce3ee;--blue:#2457c5;--blue2:#eaf0ff;--green:#13795b;--amber:#8a5a00;--shadow:0 8px 24px rgba(20,35,70,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(120deg,#142b59,#2457c5);color:#fff;padding:48px 22px}header .wrap,main,.footer{max-width:1120px;margin:auto}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:700;opacity:.82}h1{font-size:clamp(2rem,5vw,3.25rem);line-height:1.12;margin:.45rem 0 1rem}header p{max-width:780px;color:#e8efff;margin:0}
+main{padding:28px 18px 70px}.layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;align-items:start}
+nav{position:sticky;top:16px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow);max-height:calc(100vh - 32px);overflow:auto}
+nav strong{display:block;margin-bottom:10px}nav a{display:block;padding:6px 8px;color:var(--muted);text-decoration:none;border-radius:7px;font-size:.91rem}nav a:hover{background:var(--blue2);color:var(--blue)}
+.content{min-width:0}.card,section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:20px;box-shadow:var(--shadow)}
+h2{font-size:1.65rem;margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line)}h3{font-size:1.2rem;margin:26px 0 8px}h4{margin:18px 0 6px}
+p{margin:8px 0 14px}ul,ol{padding-left:24px}li{margin:5px 0}
+.tag{display:inline-block;background:#e7efff;color:#214ca8;border-radius:999px;padding:3px 10px;font-size:.78rem;font-weight:700}
+.callout{background:#f0f5ff;border-left:4px solid var(--blue);padding:13px 16px;border-radius:8px;margin:14px 0}
+.warning{background:#fff7e7;border-left-color:#d18a00}.good{background:#edf8f3;border-left-color:#16805d}
+table{border-collapse:collapse;width:100%;margin:12px 0 18px;font-size:.94rem}th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}th{background:#f0f3f9}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.mini{border:1px solid var(--line);border-radius:10px;padding:14px;background:#fbfcff}
+code{background:#eef1f6;padding:2px 5px;border-radius:4px}
+button{border:0;background:var(--blue);color:white;padding:11px 16px;border-radius:9px;font-weight:700;cursor:pointer}button.secondary{background:#e9edf5;color:#26344d}button:disabled{opacity:.45;cursor:not-allowed}
+.quiz-q{border-top:1px solid var(--line);padding:18px 0}.quiz-q:first-child{border-top:0}.quiz-q label{display:block;padding:7px 10px;border-radius:7px;cursor:pointer}.quiz-q label:hover{background:#f3f6fc}.feedback{margin-top:8px;padding:10px;border-radius:8px;background:#f0f3f8;font-size:.92rem}.correct{color:var(--green);font-weight:700}.incorrect{color:#b42318;font-weight:700}
+.progress{height:9px;background:#e7ebf2;border-radius:99px;overflow:hidden}.progress span{display:block;height:100%;width:0;background:#16805d;transition:width .2s}
+.checkgroup{margin:18px 0}.checkgroup h3{margin:0 0 8px}.checkgroup label{display:flex;gap:9px;align-items:flex-start;padding:6px 0}.checkgroup input{margin-top:5px}
+footer{padding:25px;color:var(--muted);text-align:center}
+@media(max-width:850px){.layout{grid-template-columns:1fr}nav{position:static;max-height:none}.grid{grid-template-columns:1fr}section,.card{padding:18px}}
+@media print{body{background:#fff;font-size:11pt}header{background:#fff;color:#111;padding:20px 0}header p{color:#333}main{padding:0}.layout{display:block}nav,.no-print,button{display:none!important}.card,section{box-shadow:none;break-inside:avoid;border:0;padding:12px 0}a{color:#111;text-decoration:none}h2{break-after:avoid}}
+</style>
+<link href="assets/css/guide-theme.css" rel="stylesheet"/>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">Certification preparation • Study guide</div>
+<h1>Adobe Customer Journey Analytics Developer Professional</h1>
+<p>Structured revision notes covering Connections, Data Views, Data Validation and Troubleshooting, Reporting and Activation, and AEP / Platform Administration. Includes scenario-based practice questions and a revision checklist.</p>
+</div></header>
+<main>
+<div class="layout">
+<nav aria-label="Study guide contents">
+<strong>Contents</strong>
+<a href="#exam">Exam overview</a><a href="#s1">1. Connections</a><a href="#s2">2. Data Views</a><a href="#s3">3. Data Validation</a><a href="#s4">4. Reporting &amp; Activation</a><a href="#s5">5. AEP Administration</a><a href="#quiz">Scenario practice exam</a><a href="#distinctions">Key distinctions</a><a href="#checklist">Revision checklist</a><a href="#references">Adobe references</a><a href="#strategy">Preparation strategy</a>
+</nav>
+<div class="content">
+<section id="exam">
+<h2 id="exam-overview">Exam overview</h2>
+<p>This guide is organized around the five exam sections and their supplied weightings.</p>
+<table><thead><tr><th>Section</th><th>Weight</th><th>Focus</th></tr></thead><tbody>
+<tr><td>1. Connections</td><td>18%</td><td>Dataset configuration, ingestion, latency, identity and connection workflow.</td></tr>
+<tr><td>2. Data Views</td><td>34%</td><td>Dimensions, metrics, derived fields, component settings and data view configuration.</td></tr>
+<tr><td>3. Data Validation and Troubleshooting</td><td>16%</td><td>Data quality, ingestion anomalies, previewing and diagnosing discrepancies.</td></tr>
+<tr><td>4. Reporting and Activation</td><td>16%</td><td>Dimensions, metrics, filters, calculated metrics and attribution.</td></tr>
+<tr><td>5. AEP / Platform Administration</td><td>16%</td><td>DULE, XDM, schemas, datasets, schema paths and Platform/CJA terminology.</td></tr>
+</tbody></table>
+<div class="callout"><strong>Study priority:</strong> Data Views has the largest weighting (34%). Give it substantial practice time, while ensuring that the other four sections are also covered.</div>
+</section>
+<section id="s1">
+<h2 id="section-1-connections-18">Section 1 – Connections <span class="tag">18%</span></h2>
+<p>The Connections section tests your ability to identify the elements required to create a Connection, select ingestion methods, understand latency, distinguish persistent and transient fields, and sequence the configuration workflow.</p>
+<h3 id="1-1-what-is-a-connection">1.1 What is a Connection?</h3>
+<p>A CJA Connection links datasets from Adobe Experience Platform (AEP) to Customer Journey Analytics. It establishes the data foundation used by CJA for cross-channel and customer journey analysis.</p>
+<h3 id="1-2-basic-elements-required-for-connections">1.2 Basic elements required for Connections</h3>
+<ul><li><strong>Datasets:</strong> Event, Profile, Lookup and Summary datasets, selected according to the use case and supported configuration.</li><li><strong>Person ID:</strong> The identifier CJA uses to associate records with a person across datasets.</li><li><strong>Timestamp:</strong> Event time is important for time-series analysis and availability.</li><li><strong>Dataset configuration:</strong> Select and configure the appropriate datasets and their fields.</li></ul>
+<h3 id="1-3-dataset-types">1.3 Dataset types</h3>
+<table><tr><th>Dataset type</th><th>Purpose</th><th>Example</th></tr>
+<tr><td>Event</td><td>Time-series customer interactions.</td><td>Page views, clicks, purchases.</td></tr>
+<tr><td>Profile</td><td>Person-level attributes or records.</td><td>Customer status, loyalty tier.</td></tr>
+<tr><td>Lookup</td><td>Reference data used to enrich other data.</td><td>Product descriptions or categories.</td></tr>
+<tr><td>Summary</td><td>Aggregated or summarized data.</td><td>Daily totals or pre-aggregated measures.</td></tr></table>
+<h3 id="1-4-ingestion-methods">1.4 Ingestion methods</h3>
+<div class="grid">
+<div class="mini"><h4 id="batch-ingestion">Batch ingestion</h4><p>File-based ingestion, such as CSV uploads. Useful for historical or periodic data loads.</p></div>
+<div class="mini"><h4 id="streaming-ingestion">Streaming ingestion</h4><p>Continuous delivery through streaming endpoints. Useful for near-real-time event flows.</p></div>
+</div>
+<p>Adobe Experience Platform data collection APIs provide endpoints for sending data to Platform. Libraries such as Web SDK and Mobile SDK simplify the use of these endpoints. Direct API calls can be useful when the implementation environment does not support those SDKs.</p>
+<h3 id="1-5-latency-considerations">1.5 Latency considerations</h3>
+<p>The supplied course notes describe the following processing distinction:</p>
+<ul><li>Event data for the current day is streamed in as live data.</li><li>Data with an event time before 11:59:59 p.m. (23:59:59) on the previous day is treated as backfill.</li><li>Event data more than 24 hours old is considered backfill, even if it arrives in the same batch as newer data, and is ingested at a lower priority.</li></ul>
+<div class="callout warning"><strong>Exam reminder:</strong> Distinguish event time from arrival time. A record's age can affect whether it is processed as live data or backfill.</div>
+<h3 id="1-6-persistent-and-transient-fields">1.6 Persistent and transient fields</h3>
+<p>Persistence and transient identity concepts are important when configuring Connections and understanding stitching.</p>
+<ul><li><strong>Persistent identifier:</strong> An identifier that remains available across relevant events or records, according to the source data and identity design.</li><li><strong>Transient identifier:</strong> A temporary or less durable identifier, often associated with an unauthenticated device or session.</li></ul>
+<p>The supplied material explains that stitching rekeys identities within rows of one dataset so that a stitched Person ID is available on each event. It uses user data from authenticated and unauthenticated sessions to identify a common transient ID that can be used as the stitched ID.</p>
+<h3 id="1-7-stitching-overview">1.7 Stitching overview</h3>
+<p>Stitching helps resolve disparate records to a common person-level identity rather than analyzing only at the device or cookie level. It uses identity information from authenticated and unauthenticated activity to associate events.</p>
+<div class="callout warning"><strong>Study further:</strong> The supplied notes mention stitching limitations but do not enumerate them. Review Adobe's current stitching documentation for prerequisites, supported configurations and limitations.</div>
+<h3 id="1-8-lookup-datasets">1.8 Lookup datasets</h3>
+<p>Lookup datasets enrich source datasets and provide additional context. The supplied study material identifies three types:</p>
+<ul><li><strong>Profile Lookup Dataset</strong></li><li><strong>Custom Record Lookup Dataset</strong></li><li><strong>Standard (Adobe-supplied) Lookup Dataset</strong></li></ul>
+<h3 id="1-9-connection-configuration-sequence">1.9 Connection configuration sequence</h3>
+<ol><li>Identify the analysis requirement and source datasets.</li><li>Confirm dataset types, schemas, timestamps and identity fields.</li><li>Create a Connection in CJA.</li><li>Select the required datasets.</li><li>Configure the Person ID and dataset-specific settings.</li><li>Review the selected datasets and configuration.</li><li>Save the Connection and monitor its processing and data availability.</li></ol>
+<p>Use the Adobe create/edit Connection workflow as the authoritative reference for the exact current UI sequence.</p>
+<h3 id="1-10-managing-connections">1.10 Managing Connections</h3>
+<p>The Connections interface lets you manage created or edited Connections. Connection details help inspect dataset status, ingestion progress, configuration issues, skipped or deleted records, and reporting availability.</p>
+</section>
+<section id="s2">
+<h2 id="section-2-data-views-34-highest-weighting">Section 2 – Data Views <span class="tag">34% • Highest weighting</span></h2>
+<p>A Data View is a CJA configuration layer that determines how data from a Connection is interpreted and presented in Analysis Workspace. It defines available dimensions, metrics, component settings, sessions, attribution and persistence.</p>
+<h3 id="2-1-connection-vs-data-view">2.1 Connection vs. Data View</h3>
+<table><tr><th>Connection</th><th>Data View</th></tr><tr><td>Connects AEP datasets.</td><td>Defines reporting components.</td></tr><tr><td>Establishes Person ID relationships.</td><td>Configures dimensions and metrics.</td></tr><tr><td>Provides the data foundation.</td><td>Defines reporting interpretation.</td></tr></table>
+<p>One Connection can support multiple Data Views. For example, two Data Views can use the same underlying data but apply different session or attribution configurations.</p>
+<h3 id="2-2-dimensions-and-metrics">2.2 Dimensions and metrics</h3>
+<p><strong>Dimensions</strong> categorize, segment or break down data: Page, Product, Marketing Channel, Campaign, Device Type, Country and Browser.</p>
+<p><strong>Metrics</strong> quantify activity: Events, People, Sessions, Orders, Revenue, Product Views and Clicks.</p>
+<table><tr><th>Page dimension</th><th>People metric</th></tr><tr><td>Home page</td><td>800</td></tr><tr><td>Product page</td><td>500</td></tr><tr><td>Purchase page</td><td>100</td></tr></table>
+<p>Example: to find which marketing channels generate the most revenue, use Marketing Channel as the dimension and Revenue as the metric.</p>
+<h3 id="2-3-behavior-component-settings">2.3 Behavior component settings</h3>
+<h4 id="dimension-behavior-lower-case">Dimension behavior: Lower Case</h4>
+<p>Lower Case standardizes capitalization. Values such as <code>liverpool</code>, <code>Liverpool</code> and <code>LIVERPOOL</code> are consolidated as <code>liverpool</code> when enabled.</p>
+<h4 id="metric-behavior">Metric behavior</h4>
+<table><tr><th>Setting</th><th>Function</th><th>Example</th></tr><tr><td>Count Values</td><td>Counts the actual numeric values.</td><td>Value 50 increases the metric by 50.</td></tr><tr><td>Count Instances</td><td>Counts each populated occurrence as one.</td><td>Value 50 increases the metric by 1.</td></tr><tr><td>Values to Count</td><td>For Boolean fields, determines whether to count true, false or both.</td><td>Count true values only.</td></tr></table>
+<div class="callout good"><strong>Remember:</strong> If a numeric field contains 100, 200 and 300, Count Values returns 600; Count Instances returns 3.</div>
+<h3 id="2-4-persistence-settings">2.4 Persistence settings</h3>
+<p>Persistence allows a dimension value to relate to a metric beyond the event on which the dimension was set. It uses allocation and expiration.</p>
+<ul><li><strong>Allocation:</strong> Determines which dimension value is retained when multiple values could persist, such as the original or most recent value.</li><li><strong>Expiration:</strong> Determines how long the value persists, such as for an event, session, person or specified period.</li><li><strong>Binding Dimension:</strong> Allows persistence to be bound to values in another dimension included in the Data View.</li></ul>
+<p>Example: a visitor interacts with Paid Search, Email and Direct before purchasing. Depending on persistence allocation and expiration, a channel value can continue to receive credit on later events.</p>
+<h3 id="2-5-derived-fields">2.5 Derived Fields</h3>
+<p>Derived Fields transform or manipulate data within CJA using a customizable rule builder. They are configured within Data Views and can create reporting-oriented transformations without changing the original source dataset.</p>
+<p>Use cases include standardizing campaign values, extracting part of a string, applying conditional classifications, and combining or transforming fields.</p>
+<div class="callout"><strong>Scenario:</strong> Standardize campaign values such as <code>google_paid_search</code>, <code>Google Paid Search</code> and <code>google-cpc</code> for reporting. A Derived Field is a suitable CJA feature.</div>
+<table><tr><th>Derived Fields</th><th>Data Prep</th></tr><tr><td>Configured within CJA Data Views.</td><td>Used in AEP data preparation and ingestion workflows.</td></tr><tr><td>Reporting-oriented manipulation.</td><td>Prepares incoming data.</td></tr><tr><td>Does not modify the source dataset.</td><td>Can transform data during ingestion.</td></tr></table>
+<h3 id="2-6-no-value-options">2.6 No Value Options</h3>
+<p>No Value Options control how Workspace handles events where a metric exists but the associated dimension has no value. Depending on configuration, missing values can be displayed with a custom name, hidden, or treated as a value.</p>
+<h3 id="2-7-format-component-settings">2.7 Format component settings</h3>
+<p>Format determines how a metric is displayed in reports. Settings can include number, decimal, currency and percentage presentation. To configure: open Data Views, select the Data View, open Components, select the metric and expand Format.</p>
+<h4 id="currency-conversion">Currency conversion</h4>
+<p>Currency conversion is useful when transactions arrive in multiple currencies but reporting needs a consistent currency. For example, a global retailer may want revenue reported in USD even when source transactions are in USD, GBP and EUR. Review current Adobe documentation for supported currencies and rate behavior.</p>
+<h3 id="2-8-value-bucketing">2.8 Value Bucketing</h3>
+<p>Value Bucketing groups numeric values into meaningful ranges, such as order values 0–100, 100–500 and 500–1,000. It can be used for age groups, quantities, order values, scores and time-spent ranges.</p>
+<p>If both bucketed and original values are needed in Workspace, add the numeric component twice: enable bucketing on one copy and leave it disabled on the other.</p>
+<h3 id="2-9-substring">2.9 Substring</h3>
+<p>Substring settings manipulate strings and are available only on dimensions. They can extract a portion of a value, for example from <code>US_Summer_2026_PaidSearch</code>. The supplied notes state that Substring is applied retroactively and before filtering or other analysis operations.</p>
+<h3 id="2-10-include-exclude-values">2.10 Include / Exclude Values</h3>
+<p>Include / Exclude Values defines rules based on dimension item values. Values that do not meet the rules are treated as if they do not exist in Workspace, while the original data remains in the underlying dataset.</p>
+<h3 id="2-11-session-settings">2.11 Session settings</h3>
+<p>Session settings define what constitutes a session in CJA. They are configured within a Data View and can reflect business-specific requirements such as timeout and session start/end conditions. Multiple Data Views can use the same Connection with different session definitions.</p>
+<h3 id="2-12-optional-standard-components">2.12 Optional Standard Components</h3>
+<p>Optional Standard Components are available under Data Views → Edit Data View → Components → Standard Components. Examples include Events, People, Sessions and time-related components. These may be system-generated reporting components rather than fields directly created in the source dataset.</p>
+<h3 id="2-13-summarize-function">2.13 Summarize function</h3>
+<p>Summarize applies aggregation-type functions to metrics or dimensions at event, session and user/person levels. Select the aggregation level that matches the business question.</p>
+<h3 id="2-14-data-view-configuration-summary">2.14 Data View configuration summary</h3>
+<table><tr><th>Setting</th><th>Primary purpose</th></tr>
+<tr><td>Behavior</td><td>Defines how values are counted or standardized.</td></tr><tr><td>Persistence</td><td>Determines how dimension values persist.</td></tr><tr><td>Binding Dimension</td><td>Connects persistence to another dimension.</td></tr><tr><td>No Value Options</td><td>Controls missing dimension-value presentation.</td></tr><tr><td>Format</td><td>Controls metric display.</td></tr><tr><td>Value Bucketing</td><td>Groups numerical ranges.</td></tr><tr><td>Substring</td><td>Manipulates dimension strings.</td></tr><tr><td>Include / Exclude</td><td>Filters dimension items at component level.</td></tr><tr><td>Session Settings</td><td>Defines session logic.</td></tr><tr><td>Derived Fields</td><td>Creates reporting-oriented transformations.</td></tr><tr><td>Currency Conversion</td><td>Converts monetary values.</td></tr><tr><td>Optional Standard Components</td><td>Adds standard reporting components.</td></tr></table>
+<div class="callout good"><strong>Quick recall:</strong> Count Values = sum; Count Instances = occurrences; Lower Case = normalize capitalization; Persistence = allocation + expiration; Substring = dimension string manipulation; Bucketing = numeric ranges.</div>
+</section>
+<section id="s3">
+<h2 id="section-3-data-validation-and-troubleshooting-16">Section 3 – Data Validation and Troubleshooting <span class="tag">16%</span></h2>
+<h3 id="3-1-understanding-data-discrepancies">3.1 Understanding data discrepancies</h3>
+<p>The supplied example describes a B2B Impression dataset with 7,650 rows in one comparison and 3,830 records in AEP. A difference between a source row count and a CJA count is not automatically an ingestion failure.</p>
+<p>Investigate dataset selection and configuration, Person ID, timestamps, invalid or skipped records, ingestion status, backfill versus live processing, and changes or deletions to datasets.</p>
+<h3 id="3-2-connection-details-interface">3.2 Connection details interface</h3>
+<p>Connection details can be used to check dataset status and ingestion progress, identify configuration problems that cause skipped or deleted records, and see when data is available for reporting.</p>
+<p>For data not yet visible in Workspace, inspect the Connection, dataset details, ingestion status, data availability and configuration.</p>
+<h3 id="3-3-monitoring-data-ingestion">3.3 Monitoring data ingestion</h3>
+<p>AEP supports batch ingestion (for example, CSV files) and streaming ingestion (continuous delivery through streaming endpoints). Monitor records received and ingested, rejected or failed records, dataset status, dataflow status and processing errors.</p>
+<h3 id="3-4-monitoring-dataflows">3.4 Monitoring dataflows</h3>
+<p>Monitor dataflows from Experience Platform → Sources → Dataflows. The Dataset activity page can show metrics such as total records in the previous month, records ingested in the last seven days and data size in the previous month.</p>
+<p>The supplied material describes two flows for the Analytics source: a backfill flow and a live flow. In that described setup, backfill is not configured for Real-Time Customer Profile ingestion but is sent to the Data Lake for analytics and data-science use cases.</p>
+<h3 id="3-5-previewing-data-before-ingestion">3.5 Previewing data before ingestion</h3>
+<p>Validate incoming data before ingestion. Inspect field names, data types, required fields, timestamps, identity fields, schema compatibility, missing values, malformed values and sample record structure.</p>
+<div class="callout warning"><strong>Source gap:</strong> The supplied notes state this exam objective but do not give the exact UI click sequence for previewing data. Consult the current Adobe guide for the precise workflow.</div>
+<h3 id="3-6-data-quality">3.6 Data quality</h3>
+<table><tr><th>Quality dimension</th><th>Meaning</th><th>Example issue</th></tr><tr><td>Completeness</td><td>Required information is present.</td><td>Missing customer ID.</td></tr><tr><td>Accuracy</td><td>Values represent correct information.</td><td>Incorrect revenue value.</td></tr><tr><td>Consistency</td><td>Data follows expected formats and standards.</td><td>Inconsistent country codes.</td></tr></table>
+<p>Other examples include invalid timestamps and revenue stored as text rather than a numeric type.</p>
+<h3 id="3-7-bot-detection">3.7 Bot detection</h3>
+<p>Bot detection identifies events generated by known spiders and bots from Web SDK, Mobile SDK and Server API. Datastream configuration can use specific IP addresses, IP ranges and request headers. This helps prevent automated activity from distorting traffic and engagement measurement.</p>
+<h3 id="3-8-identity-data-in-web-sdk">3.8 Identity data in Web SDK</h3>
+<p>Web SDK uses Experience Cloud IDs (ECIDs) to identify a browser or device and associate activity across sessions. An ECID alone does not necessarily identify the same person across multiple devices; person-level identity resolution requires appropriate identity relationships.</p>
+<h3 id="3-9-implications-of-deleting-data-components">3.9 Implications of deleting data components</h3>
+<table><tr><th>Component</th><th>What to consider</th></tr><tr><td>Sandbox</td><td>Environment containing Platform resources.</td></tr><tr><td>Schema</td><td>Defines the structure and semantics of data.</td></tr><tr><td>Dataset</td><td>Stores ingested data.</td></tr><tr><td>Connection</td><td>Connects datasets to CJA.</td></tr><tr><td>Data View</td><td>Defines reporting interpretation.</td></tr><tr><td>Workspace Project</td><td>Contains reporting and analysis work.</td></tr></table>
+<p>Consider downstream dependencies. Deleting a dataset can affect a Connection; deleting a Connection can affect Data Views; deleting a Data View can affect Workspace projects. Exact behavior depends on the component and its dependencies.</p>
+<h3 id="3-10-troubleshooting-sequence">3.10 Troubleshooting sequence</h3>
+<ol><li>Validate the source dataset: records, fields, timestamps and identities.</li><li>Check ingestion status: batch or streaming processing results.</li><li>Check the dataflow: failures, delays and record discrepancies.</li><li>Check the Connection: selected datasets, Person IDs and configuration.</li><li>Check the Data View: components, filters, persistence and session settings.</li><li>Validate Workspace reporting: dimensions, metrics, date ranges and filters.</li></ol>
+</section>
+<section id="s4">
+<h2 id="section-4-reporting-and-activation-16">Section 4 – Reporting and Activation <span class="tag">16%</span></h2>
+<h3 id="4-1-calculated-metrics">4.1 Calculated Metrics</h3>
+<p>Calculated Metrics are custom metrics created from existing metrics. They provide flexible analysis without changing the original implementation or source dataset.</p>
+<div class="grid">
+<div class="mini"><strong>Conversion Rate</strong><p>Orders ÷ Visits × 100</p></div>
+<div class="mini"><strong>Average Order Value</strong><p>Revenue ÷ Orders</p></div>
+<div class="mini"><strong>Revenue per Person</strong><p>Revenue ÷ People</p></div>
+<div class="mini"><strong>Revenue per Session</strong><p>Revenue ÷ Sessions</p></div>
+</div>
+<p>CJA provides Adobe-defined Calculated Metric templates. They can be identified with the Adobe Template filter under Components.</p>
+<h3 id="4-2-filters">4.2 Filters</h3>
+<p>Filters identify subsets of persons, sessions or events based on attributes and interactions. They can use browser, device, country, gender, campaigns, keywords, search engines, landing pages, referring domains, form fields, categories and customer IDs.</p>
+<table><tr><th>Scope</th><th>What it identifies</th><th>Example</th></tr><tr><td>Event</td><td>Individual events meeting a condition.</td><td>Events where Page Name = Product Detail.</td></tr><tr><td>Session</td><td>Sessions meeting a condition.</td><td>Sessions containing a purchase.</td></tr><tr><td>Person</td><td>People meeting a condition across activity.</td><td>People who purchased at least once.</td></tr></table>
+<h3 id="4-3-metric-deduplication">4.3 Metric Deduplication</h3>
+<p>Metric deduplication configures a metric to count values non-repetitively. It can help prevent repeated order-level values across multiple line items from inflating totals. For example, if $500 order revenue is repeated on three product rows, a simple sum could produce $1,500. Deduplication behavior depends on the metric configuration and key.</p>
+<h3 id="4-4-attribution-models">4.4 Attribution models</h3>
+<p>An attribution model determines which dimension items receive credit for a metric when multiple values occur within the lookback window. If only one dimension item is present, it receives 100% credit regardless of the selected model.</p>
+<table><tr><th>Model</th><th>Credit assignment</th></tr><tr><td>First Touch</td><td>First qualifying dimension item receives credit.</td></tr><tr><td>Last Touch</td><td>Last qualifying dimension item receives credit.</td></tr><tr><td>Linear</td><td>Credit is distributed equally.</td></tr><tr><td>Participation</td><td>Each qualifying dimension item can receive full credit.</td></tr><tr><td>Same Touch</td><td>Credit goes to the dimension item associated with the conversion event.</td></tr><tr><td>U-Shaped</td><td>More credit is assigned to first and last touchpoints.</td></tr><tr><td>J-Shaped</td><td>Greater credit is assigned to the last touchpoint.</td></tr><tr><td>Inverse J</td><td>Greater credit is assigned to the first touchpoint.</td></tr><tr><td>Time Decay</td><td>More recent interactions receive more credit.</td></tr></table>
+<h3 id="4-5-dimension-breakdowns-in-workspace">4.5 Dimension breakdowns in Workspace</h3>
+<p>Workspace lets analysts break down data by dimensions, metrics, filters and date ranges. Example: break down Marketing Channel by Device Type to compare revenue from desktop and mobile users.</p>
+<h3 id="4-6-selecting-dimensions-and-metrics">4.6 Selecting dimensions and metrics</h3>
+<table><tr><th>Business question</th><th>Dimension</th><th>Metric</th></tr><tr><td>Which pages receive the most traffic?</td><td>Page</td><td>Page Views / Events</td></tr><tr><td>Which channels generate revenue?</td><td>Marketing Channel</td><td>Revenue</td></tr><tr><td>Which products sell the most?</td><td>Product</td><td>Orders / Units</td></tr><tr><td>Which countries generate sales?</td><td>Country</td><td>Revenue</td></tr><tr><td>Which devices generate conversions?</td><td>Device Type</td><td>Orders</td></tr><tr><td>How many unique customers purchased?</td><td>Purchase-related dimension</td><td>People</td></tr><tr><td>Which campaigns drive conversions?</td><td>Campaign</td><td>Orders / Revenue</td></tr><tr><td>How much revenue per order?</td><td>Optional grouping dimension</td><td>Average Order Value</td></tr></table>
+<h3 id="4-7-multiple-data-sources">4.7 Multiple data sources</h3>
+<p>CJA Connections can bring together datasets such as Web Events, CRM, Orders and Product Lookup. Correct Person ID relationships, schema paths, timestamps and dataset configuration are essential before interpreting combined reporting results.</p>
+</section>
+<section id="s5">
+<h2 id="section-5-aep-platform-administration-16">Section 5 – AEP / Platform Administration <span class="tag">16%</span></h2>
+<h3 id="5-1-experience-data-model-xdm">5.1 Experience Data Model (XDM)</h3>
+<p>XDM is the standardized framework used by AEP to organize and structure customer experience data. It helps different source systems represent similar business information consistently.</p>
+<h3 id="5-2-schemas">5.2 Schemas</h3>
+<p>A schema defines the structure of data in AEP, including fields, data types, relationships and identity information. Schemas are managed in Experience Platform → Data Management → Schemas.</p>
+<table><tr><th>Concept</th><th>Meaning</th></tr><tr><td>Class</td><td>Defines the base structure and behavior of a schema.</td></tr><tr><td>Field Group</td><td>Adds reusable fields to a schema.</td></tr><tr><td>Data Type</td><td>Defines the structure and type of a field.</td></tr><tr><td>Identity Descriptor</td><td>Identifies a field as an identity.</td></tr><tr><td>Schema</td><td>Complete structure used to organize data.</td></tr></table>
+<h3 id="5-3-important-xdm-classes">5.3 Important XDM classes</h3>
+<ul><li><strong>XDM ExperienceEvent:</strong> Time-series event data such as page views, product views, purchases, app launches and clicks.</li><li><strong>XDM Individual Profile:</strong> Record-based person information such as customer name, email, loyalty status and preferences.</li></ul>
+<h3 id="5-4-application-details-field-group">5.4 Application Details field group</h3>
+<p>Application Details is a standard field group for the XDM ExperienceEvent class. It supports application-related information such as application name and version, installs, launches, crashes, closures and feature usage.</p>
+<h3 id="5-5-datasets">5.5 Datasets</h3>
+<p>A Dataset stores data according to a schema. The schema defines the structure; the dataset stores the actual records.</p>
+<div class="callout good"><strong>Remember the architecture:</strong> Schema = structure → Dataset = records → Connection = integration into CJA → Data View = reporting interpretation.</div>
+<h3 id="5-6-combined-event-datasets-and-schema-paths">5.6 Combined Event datasets and schema paths</h3>
+<p>When multiple Event datasets are included in a Connection, CJA can combine fields that share the same schema path. Source field names may differ while the underlying schema path is the same. Person ID is a special case: selected Person ID fields are merged into one Person ID column even when field names or schema paths differ.</p>
+<h3 id="5-7-dataset-types-in-cja">5.7 Dataset types in CJA</h3>
+<table><tr><th>Type</th><th>Purpose</th></tr><tr><td>Event</td><td>Customer interactions.</td></tr><tr><td>Profile</td><td>Customer/person attributes.</td></tr><tr><td>Lookup</td><td>Reference and enrichment information.</td></tr><tr><td>Summary</td><td>Aggregated data.</td></tr></table>
+<h3 id="5-8-data-usage-labeling-and-enforcement-dule">5.8 Data Usage Labeling and Enforcement (DULE)</h3>
+<p>Data governance helps organizations control how data can be used, shared, reported and exported. Key concepts include data usage labels, marketing actions, governance policies and policy enforcement.</p>
+<table><tr><th>Label</th><th>Meaning</th><th>Primary restriction</th></tr><tr><td>C8</td><td>No Measurement</td><td>Analytics use.</td></tr><tr><td>C12</td><td>No General Data Export</td><td>Data export/download.</td></tr></table>
+<div class="callout warning"><strong>High-value distinction:</strong> C8 restricts measurement; C12 restricts general data export. Do not interchange them.</div>
+<p>When applicable policies are enabled, fields carrying restricted labels may not be available to add to Data Views. Check the schema field's label and applicable policies when a component is unavailable.</p>
+<h3 id="5-9-policy-enforcement">5.9 Policy enforcement</h3>
+<table><tr><th>Policy</th><th>Purpose</th></tr><tr><td>Enforce Analytics Policy</td><td>Controls restrictions related to analytics use.</td></tr><tr><td>Enforce Download Policy</td><td>Controls restrictions related to downloading and exporting data.</td></tr></table>
+<p>Restricted components may appear unavailable or grayed out in reporting interfaces, with a message indicating that policies prohibit use of the data.</p>
+<h3 id="5-10-adobe-analytics-source-connector">5.10 Adobe Analytics Source Connector</h3>
+<p>The Adobe Analytics Source Connector brings Adobe Analytics report-suite data into Experience Platform. It streams Analytics data into Platform, converts SCDS-formatted Analytics data into XDM fields, and makes data available for downstream Platform use cases.</p>
+<p>High-level flow: Adobe Analytics collects data → visitor identification and segmentation processing → VISTA and processing rules → processed data prepared for consumption → ingestion into Platform datasets.</p>
+<p>The supplied notes describe separate live and backfill flows. Review the current source connector documentation for detailed flow behavior and latency.</p>
+<h3 id="5-11-semantics-and-taxonomy-aep-vs-cja">5.11 Semantics and taxonomy: AEP vs. CJA</h3>
+<table><tr><th>AEP</th><th>CJA</th></tr><tr><td>Schemas define data structure.</td><td>Data Views define reporting components.</td></tr><tr><td>Datasets store records.</td><td>Connections combine datasets.</td></tr><tr><td>XDM defines standardized semantics.</td><td>Dimensions and metrics expose business meaning.</td></tr><tr><td>Identity descriptors define identity behavior.</td><td>Person ID enables person-level analysis.</td></tr><tr><td>Governance labels and policies restrict usage.</td><td>Reporting behavior respects applicable restrictions.</td></tr></table>
+<p><strong>Core idea:</strong> AEP defines what the data is and how it is structured. CJA defines how the data is brought together and interpreted for analysis.</p>
+</section>
+<section id="quiz">
+<h2 id="section-6-scenario-based-practice-exam">Section 6 – Scenario-based practice exam</h2>
+<p>Answer all 20 questions, then submit to see your score and explanations. These are study questions based on the concepts in this guide, not official Adobe exam questions.</p>
+<div class="no-print"><div class="progress"><span id="quizProgress"></span></div><p id="answeredCount">0 of 20 answered</p></div>
+<form id="quizForm"></form>
+<div class="no-print"><button id="submitQuiz" type="button">Submit answers and see explanations</button> <button class="secondary" id="resetQuiz" type="button">Retake practice exam</button></div>
+<div aria-live="polite" id="quizResult"></div>
+</section>
+<section id="distinctions">
+<h2 id="section-7-important-exam-distinctions">Section 7 – Important exam distinctions</h2>
+<table><tr><th>Concept A</th><th>Concept B</th><th>Key difference</th></tr>
+<tr><td>Connection</td><td>Data View</td><td>Data integration vs. reporting configuration.</td></tr>
+<tr><td>Schema</td><td>Dataset</td><td>Structure vs. stored records.</td></tr>
+<tr><td>Event</td><td>Profile</td><td>Interaction vs. person attributes.</td></tr>
+<tr><td>Batch</td><td>Streaming</td><td>File-based vs. continuous ingestion.</td></tr>
+<tr><td>Count Values</td><td>Count Instances</td><td>Sum numeric values vs. count occurrences.</td></tr>
+<tr><td>Dimension</td><td>Metric</td><td>Categorize vs. quantify.</td></tr>
+<tr><td>Allocation</td><td>Expiration</td><td>Which value persists vs. how long.</td></tr>
+<tr><td>Derived Field</td><td>Data Prep</td><td>CJA reporting transformation vs. AEP data preparation.</td></tr>
+<tr><td>First Touch</td><td>Last Touch</td><td>First vs. last qualifying interaction.</td></tr>
+<tr><td>C8</td><td>C12</td><td>No Measurement vs. No General Data Export.</td></tr>
+<tr><td>ECID</td><td>Person ID</td><td>Device/browser identity vs. configured person-level identity.</td></tr>
+<tr><td>Live</td><td>Backfill</td><td>Current-day processing vs. historical processing.</td></tr></table>
+</section>
+<section id="checklist">
+<h2 id="section-8-final-revision-checklist">Section 8 – Final revision checklist</h2>
+<p>Tick each topic as you complete your revision. Your progress is saved in this page while it remains open; it is not sent anywhere.</p>
+<div class="progress"><span id="checkProgress"></span></div><p id="checkCount">0 of 20 completed</p>
+<div id="checklistItems"></div>
+<div class="no-print"><button class="secondary" id="resetChecklist" type="button">Reset checklist</button></div>
+</section>
+<section id="references">
+<h2 id="section-9-adobe-study-references">Section 9 – Adobe study references</h2>
+<p>Use Adobe Experience League documentation to verify current product behavior and UI steps. Documentation pages may be updated after this study guide was prepared.</p>
+<h3 id="connections-and-ingestion">Connections and ingestion</h3>
+<ul>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/overview" rel="noopener" target="_blank">CJA Connections overview</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/create-connection" rel="noopener" target="_blank">Create or configure Connections</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/experience-platform/ingestion/home" rel="noopener" target="_blank">Experience Platform data ingestion</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/stitching" rel="noopener" target="_blank">Stitching overview</a></li>
+</ul>
+<h3 id="data-views">Data Views</h3>
+<ul>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/data-views" rel="noopener" target="_blank">Data Views overview</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/derived-fields" rel="noopener" target="_blank">Derived Fields</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/behavior" rel="noopener" target="_blank">Behavior settings</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/persistence" rel="noopener" target="_blank">Persistence settings</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/session-settings" rel="noopener" target="_blank">Session settings</a></li>
+</ul>
+<h3 id="reporting-and-governance">Reporting and governance</h3>
+<ul>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-components/cja-calculated-metrics" rel="noopener" target="_blank">Calculated Metrics</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-components/cja-filters" rel="noopener" target="_blank">Filters</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/data-governance" rel="noopener" target="_blank">Data governance in CJA</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/experience-platform/data-governance/labels/reference" rel="noopener" target="_blank">AEP data usage labels</a></li>
+</ul>
+<h3 id="aep-fundamentals">AEP fundamentals</h3>
+<ul>
+<li><a href="https://experienceleague.adobe.com/en/docs/experience-platform/xdm/home" rel="noopener" target="_blank">Experience Data Model</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/experience-platform/xdm/ui/resources/schemas" rel="noopener" target="_blank">Create and manage schemas</a></li>
+<li><a href="https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/analytics" rel="noopener" target="_blank">Adobe Analytics Source Connector</a></li>
+<li><a href="https://certification.adobe.com/certification/adobe-customer-journey-analytics-developer-professional/604" rel="noopener" target="_blank">AD0-E610 exam details and objectives</a></li>
+<li><a href="https://certification.adobe.com/courses/1260" rel="noopener" target="_blank">AD0-E610 practice test</a></li>
+<li><a href="https://certification.adobe.com/courses/1264" rel="noopener" target="_blank">AD0-E610 exam prep guide</a></li>
+</ul>
+</section>
+<section id="strategy">
+<h2 id="section-10-recommended-preparation-strategy">Section 10 – Recommended preparation strategy</h2>
+<ol><li><strong>Round 1 – Conceptual understanding:</strong> Learn the purpose of each CJA component and how AEP connects to CJA.</li><li><strong>Round 2 – Scenario-based application:</strong> Practice selecting the correct configuration based on a business requirement.</li><li><strong>Round 3 – Exam simulation:</strong> Practice questions that combine multiple concepts, especially Connections, Data Views, identity and reporting.</li></ol>
+<div class="callout good"><strong>End-to-end architecture to remember:</strong><br/>Source data → XDM Schema → Dataset → Ingestion → Connection → Data View → Analysis Workspace → Business insights.</div>
+<p><strong>Coverage note:</strong> This guide organizes the supplied study material and the prior revision notes. Some objectives were named in the source material without detailed UI instructions or full technical specifications. Those gaps are explicitly flagged rather than presented as verified procedures. Check the current Adobe documentation for exact product behavior and exam updates.</p>
+</section>
+</div></div>
+</main>
+<footer>Adobe Customer Journey Analytics Developer Professional • Personal study resource</footer>
+<script>
+const questions = [
+{q:"A company wants to combine web, mobile and purchase event datasets. The Person ID fields have different names across datasets. Which configuration is important?",o:["The field names must be identical","Configure the appropriate Person ID for each dataset","Create a separate Data View for every dataset","Convert all datasets into Profile datasets"],a:1,e:"CJA merges the configured Person ID columns across Event datasets, even when the field names differ."},
+{q:"A retailer needs to upload three years of historical transaction data from CSV files. Which ingestion method is appropriate?",o:["Streaming ingestion","Batch ingestion","Web SDK","Mobile SDK"],a:1,e:"Batch ingestion is suitable for historical file-based data."},
+{q:"A dataset contains Revenue values of 100, 200 and 300. Which metric behavior produces 600?",o:["Count Instances","Count Values","Values to Count","Lower Case"],a:1,e:"Count Values adds the numeric values: 100 + 200 + 300 = 600."},
+{q:"The same dataset column must generate both Orders and Revenue metrics. Which configuration is appropriate?",o:["Use Count Values for both","Use Count Instances for both","Use Count Instances for Orders and Count Values for Revenue","Create two Connections"],a:2,e:"Count Instances counts populated records, while Count Values sums numeric values."},
+{q:"A marketing channel should remain associated with subsequent events for a specified period. Which Data View feature is relevant?",o:["Value Bucketing","Persistence","Substring","No Value Options"],a:1,e:"Persistence allows a dimension value to relate to metrics beyond its original event."},
+{q:"An organization wants to group order values into ranges such as 0–100, 100–500 and 500–1000. Which setting should be used?",o:["Lower Case","Substring","Value Bucketing","Metric Deduplication"],a:2,e:"Value Bucketing groups numeric values into ranges."},
+{q:"An analyst wants to standardize US, us and Us into one dimension value. Which setting should be used?",o:["Count Instances","Lower Case","Currency Conversion","Persistence"],a:1,e:"Lower Case standardizes capitalization."},
+{q:"A business wants a new reporting classification without modifying the original AEP dataset. Which feature should be used?",o:["Schema deletion","Derived Fields","Batch ingestion","Identity descriptor"],a:1,e:"Derived Fields perform reporting-oriented data manipulation within CJA."},
+{q:"A dimension contains no value when a metric exists on an event. Where should its reporting presentation be configured?",o:["Connection Person ID","No Value Options","Dataflow settings","Schema class"],a:1,e:"No Value Options determine how missing dimension values appear in Workspace."},
+{q:"An international company wants all revenue reported in USD even though transactions arrive in multiple currencies. Which setting is relevant?",o:["Substring","Currency Conversion","Lower Case","Binding Dimension"],a:1,e:"Currency conversion is configured in the metric Format settings."},
+{q:"A company wants to define sessions differently for two reporting teams using the same source data. What should it do?",o:["Duplicate the original AEP dataset","Create separate Data Views with different session settings","Create separate sandboxes","Delete the original Connection"],a:1,e:"Multiple Data Views can use the same Connection with different session definitions."},
+{q:"An analyst wants to identify people who purchased at least once. Which filter scope is most appropriate?",o:["Event","Person","Dimension","Metric"],a:1,e:"The requirement is person-level, so a Person-level filter is appropriate."},
+{q:"A campaign report uses First Touch attribution. Which interaction receives credit?",o:["The final interaction","The first interaction","Every interaction equally","Only the purchase event"],a:1,e:"First Touch assigns credit to the first qualifying dimension item in the lookback window."},
+{q:"A schema field is labeled C8 and the applicable policy is enabled. What restriction should be considered?",o:["No general data export","No measurement","No streaming ingestion","No identity resolution"],a:1,e:"C8 represents No Measurement."},
+{q:"A schema field is labeled C12. What restriction does this represent?",o:["No measurement","No general data export","No batch ingestion","No profile activation"],a:1,e:"C12 represents No General Data Export."},
+{q:"An analyst cannot add a field to a Data View. What should be investigated?",o:["Only Workspace permissions","Data usage labels and enabled governance policies","Only currency settings","Only session timeout"],a:1,e:"C8 and C12 labels with enabled policies can restrict components from being added to Data Views."},
+{q:"A company wants to analyze mobile app launches, crashes and upgrades. Which schema field group is relevant?",o:["Application Details","Commerce Details","Marketing Details","Person Details"],a:0,e:"Application Details is a standard field group for XDM ExperienceEvent."},
+{q:"A company wants to bring Adobe Analytics report-suite data into Experience Platform. Which integration is appropriate?",o:["Profile Lookup Dataset","Adobe Analytics Source Connector","Data View","Workspace Project"],a:1,e:"The Adobe Analytics Source Connector ingests Analytics data into AEP and maps it to XDM."},
+{q:"A company sees unusual increases in page views caused by automated traffic. What should it investigate?",o:["Currency conversion","Bot detection in datastreams","Value bucketing","Session attribution"],a:1,e:"Bot detection helps classify known spiders and bots using IP addresses, IP ranges and request headers."},
+{q:"A company wants to use a single Connection for two teams with different attribution models. What is the appropriate approach?",o:["Create two copies of every dataset","Create two Data Views based on the same Connection","Use separate AEP organizations","Create two Person IDs"],a:1,e:"A Connection can support multiple Data Views with different reporting configurations."}
+];
+const form=document.getElementById('quizForm');
+questions.forEach((q,i)=>{
+ const box=document.createElement('div');box.className='quiz-q';box.id='q'+i;
+ const title=document.createElement('p');title.innerHTML='<strong>Q'+(i+1)+'. '+q.q+'</strong>';box.appendChild(title);
+ q.o.forEach((option,j)=>{const label=document.createElement('label');label.innerHTML='<input type="radio" name="q'+i+'" value="'+j+'"> '+String.fromCharCode(65+j)+'. '+option;box.appendChild(label)});
+ form.appendChild(box);
+});
+function updateProgress(){const n=questions.filter((q,i)=>form.querySelector('input[name="q'+i+'"]:checked')).length;document.getElementById('quizProgress').style.width=(n/20*100)+'%';document.getElementById('answeredCount').textContent=n+' of 20 answered'}
+form.addEventListener('change',updateProgress);
+document.getElementById('submitQuiz').addEventListener('click',()=>{
+ const unanswered=questions.findIndex((q,i)=>!form.querySelector('input[name="q'+i+'"]:checked'));
+ if(unanswered!==-1){document.getElementById('q'+unanswered).scrollIntoView({behavior:'smooth'});alert('Please answer all 20 questions before submitting.');return}
+ let score=0;
+ questions.forEach((q,i)=>{const selected=Number(form.querySelector('input[name="q'+i+'"]:checked').value);if(selected===q.a)score++;
+ let feedback=document.getElementById('feedback'+i);if(!feedback){feedback=document.createElement('div');feedback.id='feedback'+i;feedback.className='feedback';document.getElementById('q'+i).appendChild(feedback)}
+ feedback.innerHTML=(selected===q.a?'<span class="correct">Correct.</span>':'<span class="incorrect">Incorrect. Correct answer: '+String.fromCharCode(65+q.a)+'.</span>')+' '+q.e;
+ });
+ document.getElementById('quizResult').innerHTML='<div class="callout"><h3>Practice result: '+score+'/20 ('+Math.round(score/20*100)+'%)</h3>'+(score>=16?'Good performance. Review any missed explanations.':'Review the explanations and revisit the relevant study sections.')+'</div>';
+ document.getElementById('quizResult').scrollIntoView({behavior:'smooth'});
+});
+document.getElementById('resetQuiz').addEventListener('click',()=>{form.reset();document.querySelectorAll('.feedback').forEach(x=>x.remove());document.getElementById('quizResult').innerHTML='';updateProgress()});
+const groups={
+"Connections":["Understand Event, Profile, Lookup and Summary datasets.","Understand Person ID, timestamps and combined Event datasets.","Know Batch vs. Streaming ingestion.","Understand live data, backfill and latency.","Understand transient identifiers and stitching."],
+"Data Views":["Understand dimensions and metrics.","Know Count Values, Count Instances and Values to Count.","Understand persistence, allocation, expiration and binding.","Know Derived Fields and component settings.","Understand session definitions and attribution configuration.","Know currency conversion and value bucketing."],
+"Troubleshooting":["Understand Connection details and data ingestion monitoring.","Understand data quality and record discrepancies.","Understand bot detection and ECID.","Understand deletion implications and dependencies."],
+"Reporting":["Understand Calculated Metrics and Filters.","Know attribution models and lookback windows.","Select appropriate dimensions and metrics for business questions."],
+"Administration":["Understand XDM schemas, classes, field groups and datasets.","Understand C8, C12 and policy enforcement."]
+};
+const list=document.getElementById('checklistItems');let total=0;
+Object.entries(groups).forEach(([group,items])=>{const wrap=document.createElement('div');wrap.className='checkgroup';const h=document.createElement('h3');h.textContent=group;wrap.appendChild(h);
+items.forEach(item=>{const label=document.createElement('label');label.innerHTML='<input type="checkbox"> <span>'+item+'</span>';wrap.appendChild(label);total++});list.appendChild(wrap)});
+function updateChecks(){const boxes=[...list.querySelectorAll('input')],n=boxes.filter(x=>x.checked).length;document.getElementById('checkProgress').style.width=(n/boxes.length*100)+'%';document.getElementById('checkCount').textContent=n+' of '+boxes.length+' completed'}
+list.addEventListener('change',updateChecks);
+document.getElementById('resetChecklist').addEventListener('click',()=>{list.querySelectorAll('input').forEach(x=>x.checked=false);updateChecks()});
+</script>
+</body></html>

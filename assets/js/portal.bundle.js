@@ -1116,6 +1116,8 @@ function openStudyGuide(certId, anchor, from) {
     "ad0-e207": "Complete_Study_Guide_AD0-E207.html",
     "ad0-e408": "Complete_Study_Guide_AD0-E408.html",
     "ad0-e409": "Complete_Study_Guide_AD0-E409.html",
+    "ad0-e608": "Complete_Study_Guide_AD0-E608.html",
+    "ad0-e610": "Complete_Study_Guide_AD0-E610.html",
     "ad0-e607": "Complete_Study_Guide_AD0-E607.html",
     "ad0-e605": "Complete_Study_Guide_AD0-E615.html?v=20261205-2",
     "ad0-e606": "Complete_Study_Guide_AD0-E606.html",

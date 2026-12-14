@@ -1,0 +1,93 @@
+{
+  "certificationId": "ad0-e610",
+  "chapters": [
+    {
+      "id": "section-1-connections-18",
+      "title": "Connections",
+      "domain": "Connections",
+      "weight": 18,
+      "overview": "CJA Connections link AEP datasets to Customer Journey Analytics and establish the data foundation for analysis.",
+      "topics": [
+        "Dataset types",
+        "Ingestion methods",
+        "Latency",
+        "Persistent and transient fields",
+        "Stitching",
+        "Lookup datasets",
+        "Connection configuration"
+      ],
+      "content": ""
+    },
+    {
+      "id": "section-2-data-views-34",
+      "title": "Data Views",
+      "domain": "Data Views",
+      "weight": 34,
+      "overview": "Data Views define the dimensions, metrics, component behavior, persistence, sessions and attribution used in Workspace analysis.",
+      "topics": [
+        "Dimensions and metrics",
+        "Behavior",
+        "Persistence",
+        "Derived fields",
+        "No Value Options",
+        "Format",
+        "Bucketing",
+        "Substring",
+        "Include / Exclude",
+        "Sessions"
+      ],
+      "content": ""
+    },
+    {
+      "id": "section-3-data-validation-and-troubleshooting-16",
+      "title": "Data Validation and Troubleshooting",
+      "domain": "Data Validation and Troubleshooting",
+      "weight": 16,
+      "overview": "This section covers data discrepancies, ingestion monitoring, data quality, identity validation and troubleshooting sequences.",
+      "topics": [
+        "Connection details",
+        "Ingestion monitoring",
+        "Dataflows",
+        "Data preview",
+        "Data quality",
+        "Bot detection",
+        "Identity",
+        "Deleting components"
+      ],
+      "content": ""
+    },
+    {
+      "id": "section-4-reporting-and-activation-16",
+      "title": "Reporting and Activation",
+      "domain": "Reporting and Activation",
+      "weight": 16,
+      "overview": "This section covers reporting components, calculated metrics, filters, deduplication, attribution and Workspace breakdowns.",
+      "topics": [
+        "Calculated metrics",
+        "Filters",
+        "Metric deduplication",
+        "Attribution",
+        "Workspace breakdowns",
+        "Multiple data sources"
+      ],
+      "content": ""
+    },
+    {
+      "id": "section-5-aep-platform-administration-16",
+      "title": "AEP / Platform Administration",
+      "domain": "AEP / Platform Administration",
+      "weight": 16,
+      "overview": "This section covers XDM, schemas, datasets, DULE governance, source connectors and AEP/CJA terminology.",
+      "topics": [
+        "XDM",
+        "Schemas",
+        "Field groups",
+        "Datasets",
+        "DULE",
+        "Policy enforcement",
+        "Adobe Analytics Source Connector"
+      ],
+      "content": ""
+    }
+  ]
+}

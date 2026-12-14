@@ -2704,5 +2704,903 @@
       "section": "8. Further study and official resources",
       "text": "8. Further study and official resources Use Adobe Experience League as the primary documentation source. Search within it for the current Coworker, AEM, Brand Concierge, Commerce MCP, Experience Platform datastream, CJA, RT-CDP, and AJO documentation. Adobe Experience League — documentation and tutorials Adobe Credential and Certification Portal Adobe Developer — APIs and integration references Credential note: The 30-question practice test supplied separately is original practice material based on the five-domain outline. It is not an official Adobe question bank, and its suggested 80% target is not an official passing score. Confirm exam details and product capabilities in the current Adobe training and credential portal. AD2-E905 Study Material · Independent exam preparation resource"
     }
+  ],
+  "ad0-e610": [
+    {
+      "id": "exam",
+      "title": "Exam overview",
+      "section": "Exam overview",
+      "text": ""
+    },
+    {
+      "id": "exam-overview",
+      "title": "Exam overview",
+      "section": "Exam overview",
+      "text": "Exam overview This guide is organized around the five exam sections and their supplied weightings. Section Weight Focus 1. Connections 18% Dataset configuration, ingestion, latency, identity and connection workflow. 2. Data Views 34% Dimensions, metrics, derived fields, component settings and data view configuration. 3. Data Validation and Troubleshooting 16% Data quality, ingestion anomalies, previewing and diagnosing discrepancies. 4. Reporting and Activation 16% Dimensions, metrics, filters, calculated metrics and attribution. 5. AEP / Platform Administration 16% DULE, XDM, schemas, datasets, schema paths and Platform/CJA terminology. Study priority: Data Views has the largest weighting (34%). Give it substantial practice time, while ensuring that the other four sections are also covered."
+    },
+    {
+      "id": "s1",
+      "title": "Section 1 – Connections 18%",
+      "section": "Section 1 – Connections 18%",
+      "text": ""
+    },
+    {
+      "id": "section-1-connections-18",
+      "title": "Section 1 – Connections 18%",
+      "section": "Section 1 – Connections 18%",
+      "text": "Section 1 – Connections 18% The Connections section tests your ability to identify the elements required to create a Connection, select ingestion methods, understand latency, distinguish persistent and transient fields, and sequence the configuration workflow."
+    },
+    {
+      "id": "1-1-what-is-a-connection",
+      "title": "1.1 What is a Connection?",
+      "section": "Section 1 – Connections 18%",
+      "text": "1.1 What is a Connection? A CJA Connection links datasets from Adobe Experience Platform (AEP) to Customer Journey Analytics. It establishes the data foundation used by CJA for cross-channel and customer journey analysis."
+    },
+    {
+      "id": "1-2-basic-elements-required-for-connections",
+      "title": "1.2 Basic elements required for Connections",
+      "section": "Section 1 – Connections 18%",
+      "text": "1.2 Basic elements required for Connections Datasets: Event, Profile, Lookup and Summary datasets, selected according to the use case and supported configuration. Person ID: The identifier CJA uses to associate records with a person across datasets. Timestamp: Event time is important for time-series analysis and availability. Dataset configuration: Select and configure the appropriate datasets and their fields."
+    },
+    {
+      "id": "1-3-dataset-types",
+      "title": "1.3 Dataset types",
+      "section": "Section 1 – Connections 18%",
+      "text": "1.3 Dataset types Dataset type Purpose Example Event Time-series customer interactions. Page views, clicks, purchases. Profile Person-level attributes or records. Customer status, loyalty tier. Lookup Reference data used to enrich other data. Product descriptions or categories. Summary Aggregated or summarized data. Daily totals or pre-aggregated measures."
+    },
+    {
+      "id": "1-4-ingestion-methods",
+      "title": "1.4 Ingestion methods",
+      "section": "Section 1 – Connections 18%",
+      "text": "1.4 Ingestion methods"
+    },
+    {
+      "id": "batch-ingestion",
+      "title": "Batch ingestion",
+      "section": "Section 1 – Connections 18%",
+      "text": "Batch ingestion File-based ingestion, such as CSV uploads. Useful for historical or periodic data loads."
+    },
+    {
+      "id": "streaming-ingestion",
+      "title": "Streaming ingestion",
+      "section": "Section 1 – Connections 18%",
+      "text": "Streaming ingestion Continuous delivery through streaming endpoints. Useful for near-real-time event flows. Adobe Experience Platform data collection APIs provide endpoints for sending data to Platform. Libraries such as Web SDK and Mobile SDK simplify the use of these endpoints. Direct API calls can be useful when the implementation environment does not support those SDKs."
+    },
+    {
+      "id": "1-5-latency-considerations",
+      "title": "1.5 Latency considerations",
+      "section": "Section 1 – Connections 18%",
+      "text": "1.5 Latency considerations The supplied course notes describe the following processing distinction: Event data for the current day is streamed in as live data. Data with an event time before 11:59:59 p.m. (23:59:59) on the previous day is treated as backfill. Event data more than 24 hours old is considered backfill, even if it arrives in the same batch as newer data, and is ingested at a lower priority. Exam reminder: Distinguish event time from arrival time. A record's age can affect whether it is processed as live data or backfill."
+    },
+    {
+      "id": "1-6-persistent-and-transient-fields",
+      "title": "1.6 Persistent and transient fields",
+      "section": "Section 1 – Connections 18%",
+      "text": "1.6 Persistent and transient fields Persistence and transient identity concepts are important when configuring Connections and understanding stitching. Persistent identifier: An identifier that remains available across relevant events or records, according to the source data and identity design. Transient identifier: A temporary or less durable identifier, often associated with an unauthenticated device or session. The supplied material explains that stitching rekeys identities within rows of one dataset so that a stitched Person ID is available on each event. It uses user data from authenticated and unauthenticated sessions to identify a common transient ID that can be used as the stitched ID."
+    },
+    {
+      "id": "1-7-stitching-overview",
+      "title": "1.7 Stitching overview",
+      "section": "Section 1 – Connections 18%",
+      "text": "1.7 Stitching overview Stitching helps resolve disparate records to a common person-level identity rather than analyzing only at the device or cookie level. It uses identity information from authenticated and unauthenticated activity to associate events. Study further: The supplied notes mention stitching limitations but do not enumerate them. Review Adobe's current stitching documentation for prerequisites, supported configurations and limitations."
+    },
+    {
+      "id": "1-8-lookup-datasets",
+      "title": "1.8 Lookup datasets",
+      "section": "Section 1 – Connections 18%",
+      "text": "1.8 Lookup datasets Lookup datasets enrich source datasets and provide additional context. The supplied study material identifies three types: Profile Lookup Dataset Custom Record Lookup Dataset Standard (Adobe-supplied) Lookup Dataset"
+    },
+    {
+      "id": "1-9-connection-configuration-sequence",
+      "title": "1.9 Connection configuration sequence",
+      "section": "Section 1 – Connections 18%",
+      "text": "1.9 Connection configuration sequence Identify the analysis requirement and source datasets. Confirm dataset types, schemas, timestamps and identity fields. Create a Connection in CJA. Select the required datasets. Configure the Person ID and dataset-specific settings. Review the selected datasets and configuration. Save the Connection and monitor its processing and data availability. Use the Adobe create/edit Connection workflow as the authoritative reference for the exact current UI sequence."
+    },
+    {
+      "id": "1-10-managing-connections",
+      "title": "1.10 Managing Connections",
+      "section": "Section 1 – Connections 18%",
+      "text": "1.10 Managing Connections The Connections interface lets you manage created or edited Connections. Connection details help inspect dataset status, ingestion progress, configuration issues, skipped or deleted records, and reporting availability."
+    },
+    {
+      "id": "s2",
+      "title": "Section 2 – Data Views 34% • Highest weighting",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": ""
+    },
+    {
+      "id": "section-2-data-views-34-highest-weighting",
+      "title": "Section 2 – Data Views 34% • Highest weighting",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "Section 2 – Data Views 34% • Highest weighting A Data View is a CJA configuration layer that determines how data from a Connection is interpreted and presented in Analysis Workspace. It defines available dimensions, metrics, component settings, sessions, attribution and persistence."
+    },
+    {
+      "id": "2-1-connection-vs-data-view",
+      "title": "2.1 Connection vs. Data View",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "2.1 Connection vs. Data View Connection Data View Connects AEP datasets. Defines reporting components. Establishes Person ID relationships. Configures dimensions and metrics. Provides the data foundation. Defines reporting interpretation. One Connection can support multiple Data Views. For example, two Data Views can use the same underlying data but apply different session or attribution configurations."
+    },
+    {
+      "id": "2-2-dimensions-and-metrics",
+      "title": "2.2 Dimensions and metrics",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "2.2 Dimensions and metrics Dimensions categorize, segment or break down data: Page, Product, Marketing Channel, Campaign, Device Type, Country and Browser. Metrics quantify activity: Events, People, Sessions, Orders, Revenue, Product Views and Clicks. Page dimension People metric Home page 800 Product page 500 Purchase page 100 Example: to find which marketing channels generate the most revenue, use Marketing Channel as the dimension and Revenue as the metric."
+    },
+    {
+      "id": "2-3-behavior-component-settings",
+      "title": "2.3 Behavior component settings",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "2.3 Behavior component settings"
+    },
+    {
+      "id": "dimension-behavior-lower-case",
+      "title": "Dimension behavior: Lower Case",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "Dimension behavior: Lower Case Lower Case standardizes capitalization. Values such as liverpool , Liverpool and LIVERPOOL are consolidated as liverpool when enabled."
+    },
+    {
+      "id": "metric-behavior",
+      "title": "Metric behavior",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "Metric behavior Setting Function Example Count Values Counts the actual numeric values. Value 50 increases the metric by 50. Count Instances Counts each populated occurrence as one. Value 50 increases the metric by 1. Values to Count For Boolean fields, determines whether to count true, false or both. Count true values only. Remember: If a numeric field contains 100, 200 and 300, Count Values returns 600; Count Instances returns 3."
+    },
+    {
+      "id": "2-4-persistence-settings",
+      "title": "2.4 Persistence settings",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "2.4 Persistence settings Persistence allows a dimension value to relate to a metric beyond the event on which the dimension was set. It uses allocation and expiration. Allocation: Determines which dimension value is retained when multiple values could persist, such as the original or most recent value. Expiration: Determines how long the value persists, such as for an event, session, person or specified period. Binding Dimension: Allows persistence to be bound to values in another dimension included in the Data View. Example: a visitor interacts with Paid Search, Email and Direct before purchasing. Depending on persistence allocation and expiration, a channel value can continue to receive credit on later events."
+    },
+    {
+      "id": "2-5-derived-fields",
+      "title": "2.5 Derived Fields",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "2.5 Derived Fields Derived Fields transform or manipulate data within CJA using a customizable rule builder. They are configured within Data Views and can create reporting-oriented transformations without changing the original source dataset. Use cases include standardizing campaign values, extracting part of a string, applying conditional classifications, and combining or transforming fields. Scenario: Standardize campaign values such as google_paid_search , Google Paid Search and google-cpc for reporting. A Derived Field is a suitable CJA feature. Derived Fields Data Prep Configured within CJA Data Views. Used in AEP data preparation and ingestion workflows. Reporting-oriented manipulation. Prepares incoming data. Does not modify the source dataset. Can transform data during ingestion."
+    },
+    {
+      "id": "2-6-no-value-options",
+      "title": "2.6 No Value Options",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "2.6 No Value Options No Value Options control how Workspace handles events where a metric exists but the associated dimension has no value. Depending on configuration, missing values can be displayed with a custom name, hidden, or treated as a value."
+    },
+    {
+      "id": "2-7-format-component-settings",
+      "title": "2.7 Format component settings",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "2.7 Format component settings Format determines how a metric is displayed in reports. Settings can include number, decimal, currency and percentage presentation. To configure: open Data Views, select the Data View, open Components, select the metric and expand Format."
+    },
+    {
+      "id": "currency-conversion",
+      "title": "Currency conversion",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "Currency conversion Currency conversion is useful when transactions arrive in multiple currencies but reporting needs a consistent currency. For example, a global retailer may want revenue reported in USD even when source transactions are in USD, GBP and EUR. Review current Adobe documentation for supported currencies and rate behavior."
+    },
+    {
+      "id": "2-8-value-bucketing",
+      "title": "2.8 Value Bucketing",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "2.8 Value Bucketing Value Bucketing groups numeric values into meaningful ranges, such as order values 0–100, 100–500 and 500–1,000. It can be used for age groups, quantities, order values, scores and time-spent ranges. If both bucketed and original values are needed in Workspace, add the numeric component twice: enable bucketing on one copy and leave it disabled on the other."
+    },
+    {
+      "id": "2-9-substring",
+      "title": "2.9 Substring",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "2.9 Substring Substring settings manipulate strings and are available only on dimensions. They can extract a portion of a value, for example from US_Summer_2026_PaidSearch . The supplied notes state that Substring is applied retroactively and before filtering or other analysis operations."
+    },
+    {
+      "id": "2-10-include-exclude-values",
+      "title": "2.10 Include / Exclude Values",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "2.10 Include / Exclude Values Include / Exclude Values defines rules based on dimension item values. Values that do not meet the rules are treated as if they do not exist in Workspace, while the original data remains in the underlying dataset."
+    },
+    {
+      "id": "2-11-session-settings",
+      "title": "2.11 Session settings",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "2.11 Session settings Session settings define what constitutes a session in CJA. They are configured within a Data View and can reflect business-specific requirements such as timeout and session start/end conditions. Multiple Data Views can use the same Connection with different session definitions."
+    },
+    {
+      "id": "2-12-optional-standard-components",
+      "title": "2.12 Optional Standard Components",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "2.12 Optional Standard Components Optional Standard Components are available under Data Views → Edit Data View → Components → Standard Components. Examples include Events, People, Sessions and time-related components. These may be system-generated reporting components rather than fields directly created in the source dataset."
+    },
+    {
+      "id": "2-13-summarize-function",
+      "title": "2.13 Summarize function",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "2.13 Summarize function Summarize applies aggregation-type functions to metrics or dimensions at event, session and user/person levels. Select the aggregation level that matches the business question."
+    },
+    {
+      "id": "2-14-data-view-configuration-summary",
+      "title": "2.14 Data View configuration summary",
+      "section": "Section 2 – Data Views 34% • Highest weighting",
+      "text": "2.14 Data View configuration summary Setting Primary purpose Behavior Defines how values are counted or standardized. Persistence Determines how dimension values persist. Binding Dimension Connects persistence to another dimension. No Value Options Controls missing dimension-value presentation. Format Controls metric display. Value Bucketing Groups numerical ranges. Substring Manipulates dimension strings. Include / Exclude Filters dimension items at component level. Session Settings Defines session logic. Derived Fields Creates reporting-oriented transformations. Currency Conversion Converts monetary values. Optional Standard Components Adds standard reporting components. Quick recall: Count Values = sum; Count Instances = occurrences; Lower Case = normalize capitalization; Persistence = allocation + expiration; Substring = dimension string manipulation; Bucketing = numeric ranges."
+    },
+    {
+      "id": "s3",
+      "title": "Section 3 – Data Validation and Troubleshooting 16%",
+      "section": "Section 3 – Data Validation and Troubleshooting 16%",
+      "text": ""
+    },
+    {
+      "id": "section-3-data-validation-and-troubleshooting-16",
+      "title": "Section 3 – Data Validation and Troubleshooting 16%",
+      "section": "Section 3 – Data Validation and Troubleshooting 16%",
+      "text": "Section 3 – Data Validation and Troubleshooting 16%"
+    },
+    {
+      "id": "3-1-understanding-data-discrepancies",
+      "title": "3.1 Understanding data discrepancies",
+      "section": "Section 3 – Data Validation and Troubleshooting 16%",
+      "text": "3.1 Understanding data discrepancies The supplied example describes a B2B Impression dataset with 7,650 rows in one comparison and 3,830 records in AEP. A difference between a source row count and a CJA count is not automatically an ingestion failure. Investigate dataset selection and configuration, Person ID, timestamps, invalid or skipped records, ingestion status, backfill versus live processing, and changes or deletions to datasets."
+    },
+    {
+      "id": "3-2-connection-details-interface",
+      "title": "3.2 Connection details interface",
+      "section": "Section 3 – Data Validation and Troubleshooting 16%",
+      "text": "3.2 Connection details interface Connection details can be used to check dataset status and ingestion progress, identify configuration problems that cause skipped or deleted records, and see when data is available for reporting. For data not yet visible in Workspace, inspect the Connection, dataset details, ingestion status, data availability and configuration."
+    },
+    {
+      "id": "3-3-monitoring-data-ingestion",
+      "title": "3.3 Monitoring data ingestion",
+      "section": "Section 3 – Data Validation and Troubleshooting 16%",
+      "text": "3.3 Monitoring data ingestion AEP supports batch ingestion (for example, CSV files) and streaming ingestion (continuous delivery through streaming endpoints). Monitor records received and ingested, rejected or failed records, dataset status, dataflow status and processing errors."
+    },
+    {
+      "id": "3-4-monitoring-dataflows",
+      "title": "3.4 Monitoring dataflows",
+      "section": "Section 3 – Data Validation and Troubleshooting 16%",
+      "text": "3.4 Monitoring dataflows Monitor dataflows from Experience Platform → Sources → Dataflows. The Dataset activity page can show metrics such as total records in the previous month, records ingested in the last seven days and data size in the previous month. The supplied material describes two flows for the Analytics source: a backfill flow and a live flow. In that described setup, backfill is not configured for Real-Time Customer Profile ingestion but is sent to the Data Lake for analytics and data-science use cases."
+    },
+    {
+      "id": "3-5-previewing-data-before-ingestion",
+      "title": "3.5 Previewing data before ingestion",
+      "section": "Section 3 – Data Validation and Troubleshooting 16%",
+      "text": "3.5 Previewing data before ingestion Validate incoming data before ingestion. Inspect field names, data types, required fields, timestamps, identity fields, schema compatibility, missing values, malformed values and sample record structure. Source gap: The supplied notes state this exam objective but do not give the exact UI click sequence for previewing data. Consult the current Adobe guide for the precise workflow."
+    },
+    {
+      "id": "3-6-data-quality",
+      "title": "3.6 Data quality",
+      "section": "Section 3 – Data Validation and Troubleshooting 16%",
+      "text": "3.6 Data quality Quality dimension Meaning Example issue Completeness Required information is present. Missing customer ID. Accuracy Values represent correct information. Incorrect revenue value. Consistency Data follows expected formats and standards. Inconsistent country codes. Other examples include invalid timestamps and revenue stored as text rather than a numeric type."
+    },
+    {
+      "id": "3-7-bot-detection",
+      "title": "3.7 Bot detection",
+      "section": "Section 3 – Data Validation and Troubleshooting 16%",
+      "text": "3.7 Bot detection Bot detection identifies events generated by known spiders and bots from Web SDK, Mobile SDK and Server API. Datastream configuration can use specific IP addresses, IP ranges and request headers. This helps prevent automated activity from distorting traffic and engagement measurement."
+    },
+    {
+      "id": "3-8-identity-data-in-web-sdk",
+      "title": "3.8 Identity data in Web SDK",
+      "section": "Section 3 – Data Validation and Troubleshooting 16%",
+      "text": "3.8 Identity data in Web SDK Web SDK uses Experience Cloud IDs (ECIDs) to identify a browser or device and associate activity across sessions. An ECID alone does not necessarily identify the same person across multiple devices; person-level identity resolution requires appropriate identity relationships."
+    },
+    {
+      "id": "3-9-implications-of-deleting-data-components",
+      "title": "3.9 Implications of deleting data components",
+      "section": "Section 3 – Data Validation and Troubleshooting 16%",
+      "text": "3.9 Implications of deleting data components Component What to consider Sandbox Environment containing Platform resources. Schema Defines the structure and semantics of data. Dataset Stores ingested data. Connection Connects datasets to CJA. Data View Defines reporting interpretation. Workspace Project Contains reporting and analysis work. Consider downstream dependencies. Deleting a dataset can affect a Connection; deleting a Connection can affect Data Views; deleting a Data View can affect Workspace projects. Exact behavior depends on the component and its dependencies."
+    },
+    {
+      "id": "3-10-troubleshooting-sequence",
+      "title": "3.10 Troubleshooting sequence",
+      "section": "Section 3 – Data Validation and Troubleshooting 16%",
+      "text": "3.10 Troubleshooting sequence Validate the source dataset: records, fields, timestamps and identities. Check ingestion status: batch or streaming processing results. Check the dataflow: failures, delays and record discrepancies. Check the Connection: selected datasets, Person IDs and configuration. Check the Data View: components, filters, persistence and session settings. Validate Workspace reporting: dimensions, metrics, date ranges and filters."
+    },
+    {
+      "id": "s4",
+      "title": "Section 4 – Reporting and Activation 16%",
+      "section": "Section 4 – Reporting and Activation 16%",
+      "text": ""
+    },
+    {
+      "id": "section-4-reporting-and-activation-16",
+      "title": "Section 4 – Reporting and Activation 16%",
+      "section": "Section 4 – Reporting and Activation 16%",
+      "text": "Section 4 – Reporting and Activation 16%"
+    },
+    {
+      "id": "4-1-calculated-metrics",
+      "title": "4.1 Calculated Metrics",
+      "section": "Section 4 – Reporting and Activation 16%",
+      "text": "4.1 Calculated Metrics Calculated Metrics are custom metrics created from existing metrics. They provide flexible analysis without changing the original implementation or source dataset. Conversion Rate Orders ÷ Visits × 100 Average Order Value Revenue ÷ Orders Revenue per Person Revenue ÷ People Revenue per Session Revenue ÷ Sessions CJA provides Adobe-defined Calculated Metric templates. They can be identified with the Adobe Template filter under Components."
+    },
+    {
+      "id": "4-2-filters",
+      "title": "4.2 Filters",
+      "section": "Section 4 – Reporting and Activation 16%",
+      "text": "4.2 Filters Filters identify subsets of persons, sessions or events based on attributes and interactions. They can use browser, device, country, gender, campaigns, keywords, search engines, landing pages, referring domains, form fields, categories and customer IDs. Scope What it identifies Example Event Individual events meeting a condition. Events where Page Name = Product Detail. Session Sessions meeting a condition. Sessions containing a purchase. Person People meeting a condition across activity. People who purchased at least once."
+    },
+    {
+      "id": "4-3-metric-deduplication",
+      "title": "4.3 Metric Deduplication",
+      "section": "Section 4 – Reporting and Activation 16%",
+      "text": "4.3 Metric Deduplication Metric deduplication configures a metric to count values non-repetitively. It can help prevent repeated order-level values across multiple line items from inflating totals. For example, if $500 order revenue is repeated on three product rows, a simple sum could produce $1,500. Deduplication behavior depends on the metric configuration and key."
+    },
+    {
+      "id": "4-4-attribution-models",
+      "title": "4.4 Attribution models",
+      "section": "Section 4 – Reporting and Activation 16%",
+      "text": "4.4 Attribution models An attribution model determines which dimension items receive credit for a metric when multiple values occur within the lookback window. If only one dimension item is present, it receives 100% credit regardless of the selected model. Model Credit assignment First Touch First qualifying dimension item receives credit. Last Touch Last qualifying dimension item receives credit. Linear Credit is distributed equally. Participation Each qualifying dimension item can receive full credit. Same Touch Credit goes to the dimension item associated with the conversion event. U-Shaped More credit is assigned to first and last touchpoints. J-Shaped Greater credit is assigned to the last touchpoint. Inverse J Greater credit is assigned to the first touchpoint. Time Decay More recent interactions receive more credit."
+    },
+    {
+      "id": "4-5-dimension-breakdowns-in-workspace",
+      "title": "4.5 Dimension breakdowns in Workspace",
+      "section": "Section 4 – Reporting and Activation 16%",
+      "text": "4.5 Dimension breakdowns in Workspace Workspace lets analysts break down data by dimensions, metrics, filters and date ranges. Example: break down Marketing Channel by Device Type to compare revenue from desktop and mobile users."
+    },
+    {
+      "id": "4-6-selecting-dimensions-and-metrics",
+      "title": "4.6 Selecting dimensions and metrics",
+      "section": "Section 4 – Reporting and Activation 16%",
+      "text": "4.6 Selecting dimensions and metrics Business question Dimension Metric Which pages receive the most traffic? Page Page Views / Events Which channels generate revenue? Marketing Channel Revenue Which products sell the most? Product Orders / Units Which countries generate sales? Country Revenue Which devices generate conversions? Device Type Orders How many unique customers purchased? Purchase-related dimension People Which campaigns drive conversions? Campaign Orders / Revenue How much revenue per order? Optional grouping dimension Average Order Value"
+    },
+    {
+      "id": "4-7-multiple-data-sources",
+      "title": "4.7 Multiple data sources",
+      "section": "Section 4 – Reporting and Activation 16%",
+      "text": "4.7 Multiple data sources CJA Connections can bring together datasets such as Web Events, CRM, Orders and Product Lookup. Correct Person ID relationships, schema paths, timestamps and dataset configuration are essential before interpreting combined reporting results."
+    },
+    {
+      "id": "s5",
+      "title": "Section 5 – AEP / Platform Administration 16%",
+      "section": "Section 5 – AEP / Platform Administration 16%",
+      "text": ""
+    },
+    {
+      "id": "section-5-aep-platform-administration-16",
+      "title": "Section 5 – AEP / Platform Administration 16%",
+      "section": "Section 5 – AEP / Platform Administration 16%",
+      "text": "Section 5 – AEP / Platform Administration 16%"
+    },
+    {
+      "id": "5-1-experience-data-model-xdm",
+      "title": "5.1 Experience Data Model (XDM)",
+      "section": "Section 5 – AEP / Platform Administration 16%",
+      "text": "5.1 Experience Data Model (XDM) XDM is the standardized framework used by AEP to organize and structure customer experience data. It helps different source systems represent similar business information consistently."
+    },
+    {
+      "id": "5-2-schemas",
+      "title": "5.2 Schemas",
+      "section": "Section 5 – AEP / Platform Administration 16%",
+      "text": "5.2 Schemas A schema defines the structure of data in AEP, including fields, data types, relationships and identity information. Schemas are managed in Experience Platform → Data Management → Schemas. Concept Meaning Class Defines the base structure and behavior of a schema. Field Group Adds reusable fields to a schema. Data Type Defines the structure and type of a field. Identity Descriptor Identifies a field as an identity. Schema Complete structure used to organize data."
+    },
+    {
+      "id": "5-3-important-xdm-classes",
+      "title": "5.3 Important XDM classes",
+      "section": "Section 5 – AEP / Platform Administration 16%",
+      "text": "5.3 Important XDM classes XDM ExperienceEvent: Time-series event data such as page views, product views, purchases, app launches and clicks. XDM Individual Profile: Record-based person information such as customer name, email, loyalty status and preferences."
+    },
+    {
+      "id": "5-4-application-details-field-group",
+      "title": "5.4 Application Details field group",
+      "section": "Section 5 – AEP / Platform Administration 16%",
+      "text": "5.4 Application Details field group Application Details is a standard field group for the XDM ExperienceEvent class. It supports application-related information such as application name and version, installs, launches, crashes, closures and feature usage."
+    },
+    {
+      "id": "5-5-datasets",
+      "title": "5.5 Datasets",
+      "section": "Section 5 – AEP / Platform Administration 16%",
+      "text": "5.5 Datasets A Dataset stores data according to a schema. The schema defines the structure; the dataset stores the actual records. Remember the architecture: Schema = structure → Dataset = records → Connection = integration into CJA → Data View = reporting interpretation."
+    },
+    {
+      "id": "5-6-combined-event-datasets-and-schema-paths",
+      "title": "5.6 Combined Event datasets and schema paths",
+      "section": "Section 5 – AEP / Platform Administration 16%",
+      "text": "5.6 Combined Event datasets and schema paths When multiple Event datasets are included in a Connection, CJA can combine fields that share the same schema path. Source field names may differ while the underlying schema path is the same. Person ID is a special case: selected Person ID fields are merged into one Person ID column even when field names or schema paths differ."
+    },
+    {
+      "id": "5-7-dataset-types-in-cja",
+      "title": "5.7 Dataset types in CJA",
+      "section": "Section 5 – AEP / Platform Administration 16%",
+      "text": "5.7 Dataset types in CJA Type Purpose Event Customer interactions. Profile Customer/person attributes. Lookup Reference and enrichment information. Summary Aggregated data."
+    },
+    {
+      "id": "5-8-data-usage-labeling-and-enforcement-dule",
+      "title": "5.8 Data Usage Labeling and Enforcement (DULE)",
+      "section": "Section 5 – AEP / Platform Administration 16%",
+      "text": "5.8 Data Usage Labeling and Enforcement (DULE) Data governance helps organizations control how data can be used, shared, reported and exported. Key concepts include data usage labels, marketing actions, governance policies and policy enforcement. Label Meaning Primary restriction C8 No Measurement Analytics use. C12 No General Data Export Data export/download. High-value distinction: C8 restricts measurement; C12 restricts general data export. Do not interchange them. When applicable policies are enabled, fields carrying restricted labels may not be available to add to Data Views. Check the schema field's label and applicable policies when a component is unavailable."
+    },
+    {
+      "id": "5-9-policy-enforcement",
+      "title": "5.9 Policy enforcement",
+      "section": "Section 5 – AEP / Platform Administration 16%",
+      "text": "5.9 Policy enforcement Policy Purpose Enforce Analytics Policy Controls restrictions related to analytics use. Enforce Download Policy Controls restrictions related to downloading and exporting data. Restricted components may appear unavailable or grayed out in reporting interfaces, with a message indicating that policies prohibit use of the data."
+    },
+    {
+      "id": "5-10-adobe-analytics-source-connector",
+      "title": "5.10 Adobe Analytics Source Connector",
+      "section": "Section 5 – AEP / Platform Administration 16%",
+      "text": "5.10 Adobe Analytics Source Connector The Adobe Analytics Source Connector brings Adobe Analytics report-suite data into Experience Platform. It streams Analytics data into Platform, converts SCDS-formatted Analytics data into XDM fields, and makes data available for downstream Platform use cases. High-level flow: Adobe Analytics collects data → visitor identification and segmentation processing → VISTA and processing rules → processed data prepared for consumption → ingestion into Platform datasets. The supplied notes describe separate live and backfill flows. Review the current source connector documentation for detailed flow behavior and latency."
+    },
+    {
+      "id": "5-11-semantics-and-taxonomy-aep-vs-cja",
+      "title": "5.11 Semantics and taxonomy: AEP vs. CJA",
+      "section": "Section 5 – AEP / Platform Administration 16%",
+      "text": "5.11 Semantics and taxonomy: AEP vs. CJA AEP CJA Schemas define data structure. Data Views define reporting components. Datasets store records. Connections combine datasets. XDM defines standardized semantics. Dimensions and metrics expose business meaning. Identity descriptors define identity behavior. Person ID enables person-level analysis. Governance labels and policies restrict usage. Reporting behavior respects applicable restrictions. Core idea: AEP defines what the data is and how it is structured. CJA defines how the data is brought together and interpreted for analysis."
+    },
+    {
+      "id": "quiz",
+      "title": "Section 6 – Scenario-based practice exam",
+      "section": "Section 6 – Scenario-based practice exam",
+      "text": ""
+    },
+    {
+      "id": "section-6-scenario-based-practice-exam",
+      "title": "Section 6 – Scenario-based practice exam",
+      "section": "Section 6 – Scenario-based practice exam",
+      "text": "Section 6 – Scenario-based practice exam Answer all 20 questions, then submit to see your score and explanations. These are study questions based on the concepts in this guide, not official Adobe exam questions. 0 of 20 answered Submit answers and see explanations Retake practice exam"
+    },
+    {
+      "id": "distinctions",
+      "title": "Section 7 – Important exam distinctions",
+      "section": "Section 7 – Important exam distinctions",
+      "text": ""
+    },
+    {
+      "id": "section-7-important-exam-distinctions",
+      "title": "Section 7 – Important exam distinctions",
+      "section": "Section 7 – Important exam distinctions",
+      "text": "Section 7 – Important exam distinctions Concept A Concept B Key difference Connection Data View Data integration vs. reporting configuration. Schema Dataset Structure vs. stored records. Event Profile Interaction vs. person attributes. Batch Streaming File-based vs. continuous ingestion. Count Values Count Instances Sum numeric values vs. count occurrences. Dimension Metric Categorize vs. quantify. Allocation Expiration Which value persists vs. how long. Derived Field Data Prep CJA reporting transformation vs. AEP data preparation. First Touch Last Touch First vs. last qualifying interaction. C8 C12 No Measurement vs. No General Data Export. ECID Person ID Device/browser identity vs. configured person-level identity. Live Backfill Current-day processing vs. historical processing."
+    },
+    {
+      "id": "checklist",
+      "title": "Section 8 – Final revision checklist",
+      "section": "Section 8 – Final revision checklist",
+      "text": ""
+    },
+    {
+      "id": "section-8-final-revision-checklist",
+      "title": "Section 8 – Final revision checklist",
+      "section": "Section 8 – Final revision checklist",
+      "text": "Section 8 – Final revision checklist Tick each topic as you complete your revision. Your progress is saved in this page while it remains open; it is not sent anywhere. 0 of 20 completed Reset checklist"
+    },
+    {
+      "id": "references",
+      "title": "Section 9 – Adobe study references",
+      "section": "Section 9 – Adobe study references",
+      "text": ""
+    },
+    {
+      "id": "section-9-adobe-study-references",
+      "title": "Section 9 – Adobe study references",
+      "section": "Section 9 – Adobe study references",
+      "text": "Section 9 – Adobe study references Use Adobe Experience League documentation to verify current product behavior and UI steps. Documentation pages may be updated after this study guide was prepared."
+    },
+    {
+      "id": "connections-and-ingestion",
+      "title": "Connections and ingestion",
+      "section": "Section 9 – Adobe study references",
+      "text": "Connections and ingestion CJA Connections overview Create or configure Connections Experience Platform data ingestion Stitching overview"
+    },
+    {
+      "id": "data-views",
+      "title": "Data Views",
+      "section": "Section 9 – Adobe study references",
+      "text": "Data Views Data Views overview Derived Fields Behavior settings Persistence settings Session settings"
+    },
+    {
+      "id": "reporting-and-governance",
+      "title": "Reporting and governance",
+      "section": "Section 9 – Adobe study references",
+      "text": "Reporting and governance Calculated Metrics Filters Data governance in CJA AEP data usage labels"
+    },
+    {
+      "id": "aep-fundamentals",
+      "title": "AEP fundamentals",
+      "section": "Section 9 – Adobe study references",
+      "text": "AEP fundamentals Experience Data Model Create and manage schemas Adobe Analytics Source Connector AD0-E610 exam details and objectives AD0-E610 practice test AD0-E610 exam prep guide"
+    },
+    {
+      "id": "strategy",
+      "title": "Section 10 – Recommended preparation strategy",
+      "section": "Section 10 – Recommended preparation strategy",
+      "text": ""
+    },
+    {
+      "id": "section-10-recommended-preparation-strategy",
+      "title": "Section 10 – Recommended preparation strategy",
+      "section": "Section 10 – Recommended preparation strategy",
+      "text": "Section 10 – Recommended preparation strategy Round 1 – Conceptual understanding: Learn the purpose of each CJA component and how AEP connects to CJA. Round 2 – Scenario-based application: Practice selecting the correct configuration based on a business requirement. Round 3 – Exam simulation: Practice questions that combine multiple concepts, especially Connections, Data Views, identity and reporting. End-to-end architecture to remember: Source data → XDM Schema → Dataset → Ingestion → Connection → Data View → Analysis Workspace → Business insights. Coverage note: This guide organizes the supplied study material and the prior revision notes. Some objectives were named in the source material without detailed UI instructions or full technical specifications. Those gaps are explicitly flagged rather than presented as verified procedures. Check the current Adobe documentation for exact product behavior and exam updates."
+    }
+  ],
+  "ad0-e608": [
+    {
+      "id": "1-exam-blueprint-and-study-strategy",
+      "title": "1. Exam blueprint and study strategy",
+      "section": "1. Exam blueprint and study strategy",
+      "text": "1. Exam blueprint and study strategy Domain Weight Suggested questions in the companion set What to demonstrate Components 30% 15 Translate business needs into dimensions, metrics, filters, calculated metrics, annotations, and non-admin components. Reporting 32% 16 Choose visualizations, data views, connections, date ranges, and Workspace structures. Distribution 12% 6 Share, schedule, export, curate, and organize projects for stakeholders. Data Analysis 26% 13 Explore behavior, interpret attribution and journeys, and publish audiences for activation. Exam mindset: Questions are often business-scenario questions. Identify the analytical question first (who, what, when, how many, where did they go, what changed, or who should be activated), then select the component or Workspace feature that answers it. Important distinction: CJA separates data preparation from reporting interpretation. A connection brings datasets together; a data view defines how those connected data are exposed as reportable dimensions and metrics; Workspace uses those components to analyze the data."
+    },
+    {
+      "id": "components",
+      "title": "2. Section 1 — Components 30%",
+      "section": "2. Section 1 — Components 30%",
+      "text": ""
+    },
+    {
+      "id": "2-section-1-components-30",
+      "title": "2. Section 1 — Components 30%",
+      "section": "2. Section 1 — Components 30%",
+      "text": "2. Section 1 — Components 30% Components are the reusable building blocks placed into Freeform Tables, visualizations, filters, and other Workspace features. The supplied outline emphasizes translating business questions, creating subsets of data, and building non-admin components."
+    },
+    {
+      "id": "2-1-translate-a-business-question-into-components",
+      "title": "2.1 Translate a business question into components",
+      "section": "2. Section 1 — Components 30%",
+      "text": "2.1 Translate a business question into components Business question Likely components / technique Which pages generated the most orders? Dimension: Page / Page name; metric: Orders; Freeform Table sorted by Orders. What percentage of sessions converted? Orders or conversion metric divided by Sessions; create a calculated metric and format as percent. How did mobile revenue compare with desktop? Device type dimension, Revenue metric, device-type filter or breakdown; use a bar chart or table. Which campaigns contributed to a purchase? Campaign dimension plus Orders/Revenue; select an attribution model and lookback window appropriate to the question. Which people viewed product A but did not purchase? Person-level filter with inclusion and exclusion criteria; validate the container scope and date range. Did a launch affect traffic? Metric trended over time plus an annotation marking the launch date or range. Which pages participated in sessions containing an order? Participation metric: credit pages that appeared in sessions containing the order event, rather than only the last page. What hour or weekday converts best? Time-parting dimension (Hour of Day / Day of Week), conversion metric, and appropriate date range."
+    },
+    {
+      "id": "2-2-component-types",
+      "title": "2.2 Component types",
+      "section": "2. Section 1 — Components 30%",
+      "text": "2.2 Component types Dimensions Categorical or descriptive values used to group data: page, product, campaign, device type, country, hour of day. Metrics Quantitative values: people, sessions, orders, revenue, event counts, duration. Filters / segments Rules that define a subset of events, sessions, or people for analysis. Date ranges Reusable time windows used to scope or compare analysis. Calculated metrics Formulas built from existing metrics, operators, and sometimes filtered metric definitions. Annotations Contextual notes tied to dates or date ranges, such as launches, outages, or holidays. In the CJA component rail, dimensions are commonly orange, metrics green, filters blue, and date ranges purple. The color cue helps identify the component type quickly."
+    },
+    {
+      "id": "2-3-data-dictionary",
+      "title": "2.3 Data Dictionary",
+      "section": "2. Section 1 — Components 30%",
+      "text": "2.3 Data Dictionary The Data Dictionary helps analysts and administrators understand components in the environment. Component details can include a description, similar components, and components frequently used together. Use it to clarify ambiguous names, discover intended use, and reduce duplicate or incorrect component selection. Check the component description before assuming what a metric measures. Use related/frequently-used components as discovery aids, not as proof that two components are interchangeable. Understand whether a component is approved, deprecated, or otherwise governed in your organization."
+    },
+    {
+      "id": "2-4-filters-and-filter-logic",
+      "title": "2.4 Filters and filter logic",
+      "section": "2. Section 1 — Components 30%",
+      "text": "2.4 Filters and filter logic Filters identify subsets of people based on characteristics or interactions. They can be created, verified, edited, shared, and applied to Workspace reports. A filter can be used to focus a project, compare cohorts, or define an audience."
+    },
+    {
+      "id": "container-scope",
+      "title": "Container scope",
+      "section": "2. Section 1 — Components 30%",
+      "text": "Container scope Container Conceptual scope Example Common pitfall Event Qualifying event rows. Events where event type = product view. Assuming an event condition automatically means the person performed it at another time. Session Sessions meeting the criteria. Sessions containing a checkout event. Confusing “same session” with “same person across sessions.” Person People who meet the criteria within the defined evaluation context. People who viewed a product and later purchased. Ignoring the date range and sequence requirements. Use AND when all conditions must be true; use OR when any condition can qualify. Exclusion logic removes matching entities from the selected scope. Sequence logic is important when the order of actions matters."
+    },
+    {
+      "id": "filter-creation-approaches",
+      "title": "Filter creation approaches",
+      "section": "2. Section 1 — Components 30%",
+      "text": "Filter creation approaches Filter builder: build reusable, more complex definitions with containers and operators. Quick filters: quickly scope exploration within a Workspace project without first creating a more complex reusable component. Filter from a table selection: use a dimension item or selection to focus an analysis, then inspect the generated logic before reusing it."
+    },
+    {
+      "id": "operator-awareness",
+      "title": "Operator awareness",
+      "section": "2. Section 1 — Components 30%",
+      "text": "Operator awareness The Filter Builder includes standard operators and distinct-count operators. Select operators based on the data type and intended meaning: equals / does not equal, contains / does not contain, exists / does not exist, greater than / less than, and distinct-count comparisons where supported. Do not treat a distinct count as a raw event count. Exam technique: Ask “what entity must satisfy this rule?” If the requirement is about an event, use event scope; a qualifying visit/session, use session scope; and a person’s behavior across activity, use person scope. Then confirm whether the requirement is same-time, sequential, or exclusionary."
+    },
+    {
+      "id": "2-5-metrics-and-calculated-metrics",
+      "title": "2.5 Metrics and calculated metrics",
+      "section": "2. Section 1 — Components 30%",
+      "text": "2.5 Metrics and calculated metrics Metrics quantify activity and are commonly placed in table columns next to dimensions. A calculated metric combines existing metrics and mathematical or logical operations to answer a business question without changing the underlying collection implementation."
+    },
+    {
+      "id": "common-formulas-illustrative",
+      "title": "Common formulas (illustrative)",
+      "section": "2. Section 1 — Components 30%",
+      "text": "Common formulas (illustrative) Business measure Conceptual formula Interpretation Conversion rate Orders ÷ Sessions Share of sessions that resulted in an order, if the numerator/denominator definitions align. Average order value Revenue ÷ Orders Average revenue per order. Revenue per person Revenue ÷ People Average revenue per person in the reporting scope. Cart abandonment rate (Carts − Orders) ÷ Carts Use only if cart and order metrics are comparable and defined consistently. Event share Filtered event metric ÷ total event metric Proportion of events matching a condition. In the calculated metric builder, drag and drop metrics, dimensions, filters, functions, and operators into the definition. Use containers and logic deliberately. A filtered metric applies a filter inside the metric definition; changes to the underlying shared filter can update the metric wherever that filter is used."
+    },
+    {
+      "id": "filtered-and-weighted-metrics",
+      "title": "Filtered and weighted metrics",
+      "section": "2. Section 1 — Components 30%",
+      "text": "Filtered and weighted metrics Filtered metric: calculates a metric only for data that satisfies a filter, such as Revenue where Channel = Paid Search. Weighted metric: applies a weighting approach to reflect contribution or importance, rather than simply treating all values equally. Be clear about the weighting basis in the metric definition. Participation metric: credits dimension items that participated in a qualifying conversion-containing session or journey. It answers “what contributed?” rather than only “what was last?” Do not confuse: a metric filtered by “mobile” is not necessarily a metric that counts unique mobile people. Confirm the metric’s unit (events, sessions, people, orders) before interpreting it."
+    },
+    {
+      "id": "2-6-dimension-preview-dynamic-versus-static",
+      "title": "2.6 Dimension preview: dynamic versus static",
+      "section": "2. Section 1 — Components 30%",
+      "text": "2.6 Dimension preview: dynamic versus static Workspace can show dynamic dimension item previews that update as data changes (for example, current top items). A copied or moved dynamic dimension column becomes static. A static column does not keep refreshing its item selection; a lock icon indicates static behavior. This matters when a report is expected to keep showing the latest top items."
+    },
+    {
+      "id": "2-7-annotations",
+      "title": "2.7 Annotations",
+      "section": "2. Section 1 — Components 30%",
+      "text": "2.7 Annotations Annotations communicate known context on a date or date range. Examples include a campaign launch, a site outage, a product release, a holiday, or a tracking change. They can be displayed on relevant visualizations so analysts can assess whether an event coincides with changes in traffic, orders, or revenue. Annotations explain context; they do not modify collected events or prove causation. Use precise dates, clear descriptions, and appropriate visibility/sharing. Compare the metric trend before and after the annotated event; consider seasonality and other factors."
+    },
+    {
+      "id": "2-8-data-view-component-settings-attribution-and-persistence",
+      "title": "2.8 Data-view component settings: attribution and persistence",
+      "section": "2. Section 1 — Components 30%",
+      "text": "2.8 Data-view component settings: attribution and persistence These settings are configured on components in a data view and affect how values receive credit or remain associated with later events."
+    },
+    {
+      "id": "attribution",
+      "title": "Attribution",
+      "section": "2. Section 1 — Components 30%",
+      "text": "Attribution Attribution determines how dimension items receive credit for a success metric when multiple touchpoints occur within the lookback window. Model Meaning Typical analytical question Last Touch 100% credit to the most recent qualifying touchpoint. Which touchpoint immediately preceded conversion? First Touch 100% credit to the first qualifying touchpoint. Which touchpoint initiated discovery/acquisition? Linear Credit distributed evenly across qualifying touchpoints. How did all qualifying touches contribute? Time Decay More credit to touchpoints closer to conversion. Which recent touches had greater influence? U-shaped / J-shaped Emphasizes selected positions in the path, with remaining credit distributed among other touches according to the model. How should first/last or selected touches be emphasized? Attribution requires both a model and a lookback window . The model describes credit distribution; the lookback window describes which prior interactions are eligible. The container defines scope, such as session or person. If only one dimension item occurs in the lookback window, it receives all credit regardless of the selected model. Attribution can be set as a component default in the data view or overridden in Workspace for a specific report where supported. A metric-level non-default attribution can interact with dimension allocation settings; understand which setting takes precedence in the report context."
+    },
+    {
+      "id": "persistence",
+      "title": "Persistence",
+      "section": "2. Section 1 — Components 30%",
+      "text": "Persistence Persistence allows a dimension value to remain associated with later metric events beyond the event on which it was set. It uses: Allocation: which value is retained when multiple values could persist (for example, most recent versus original, depending on the configuration). Expiration: how long the value persists (for example, for a session, a defined period, or until a specified condition, depending on available options). Persistence is a dimension behavior. It is retroactive and applied before segmentation or other analysis operations. A metric's non-default attribution may override the dimension's allocation for a given report. Persistence is not the same as identity stitching."
+    },
+    {
+      "id": "2-9-standard-components-and-no-value",
+      "title": "2.9 Standard components and No Value",
+      "section": "2. Section 1 — Components 30%",
+      "text": "2.9 Standard components and No Value Standard components are system-generated rather than mapped directly from a dataset schema field. Some are required for Workspace reporting; others are optional. Examples include standard time/session-related components and other system-provided metrics/dimensions exposed by the data view. No Value occurs when an event has a metric but the relevant dimension has no value. Data-view No Value options determine whether Workspace displays a label for this item, hides it, or treats it as a meaningful value according to the configured option. Choose intentionally: hiding No Value can make a table cleaner but can also conceal incomplete instrumentation or missing context."
+    },
+    {
+      "id": "2-10-stitching-identity-for-cross-channel-analysis",
+      "title": "2.10 Stitching — identity for cross-channel analysis",
+      "section": "2. Section 1 — Components 30%",
+      "text": "2.10 Stitching — identity for cross-channel analysis Identity stitching rekeys identity values within a single event dataset so that more events can be associated with the desired person identity. It can connect authenticated and unauthenticated activity, supporting person-level cross-device and cross-channel analysis. Stitching is distinct from combining datasets in a CJA connection: stitching operates on one event dataset; the connection brings datasets together using a common Person ID. Field-based stitching: uses identity fields in the event data according to configured rules. Graph-based stitching: uses an identity graph to help resolve identities, subject to package and configuration prerequisites. Only event datasets are supported; lookup datasets are not stitched. Identity matching is case-sensitive; values such as Alex and ALEX can be treated as different values. Ensure the same Person ID namespace is used across datasets intended for person-level analysis. Check current package entitlements, consent/legal requirements, prerequisites, and limitations before planning stitching. Memory hook: Stitching improves identity coverage inside a dataset. A connection combines datasets. A data view defines reporting interpretation. Workspace analyzes the resulting components."
+    },
+    {
+      "id": "reporting",
+      "title": "3. Section 2 — Reporting 32%",
+      "section": "3. Section 2 — Reporting 32%",
+      "text": ""
+    },
+    {
+      "id": "3-section-2-reporting-32",
+      "title": "3. Section 2 — Reporting 32%",
+      "section": "3. Section 2 — Reporting 32%",
+      "text": "3. Section 2 — Reporting 32% Reporting focuses on selecting the best view for the business question, choosing the right data view, and applying date logic correctly."
+    },
+    {
+      "id": "3-1-connections-versus-data-views",
+      "title": "3.1 Connections versus data views",
+      "section": "3. Section 2 — Reporting 32%",
+      "text": "3.1 Connections versus data views Object Purpose Think of it as Connection Combines selected Experience Platform datasets for CJA analysis and defines identity/person linkage. Which datasets and person identity are available? Data view Defines how the connection is interpreted for reporting: available dimensions/metrics, component settings, session settings, attribution, persistence, formatting, and calendar behavior. How should analysts interpret and report on those data? Workspace project Uses a selected data view to create tables, panels, visualizations, and analysis. What analysis should the user see? Multiple data views can be created from the same connection for different reporting needs. Settings are non-destructive to the underlying data and can be retroactive. For example, the same connection can support a marketing attribution data view and a product analytics data view with different component choices or session definitions."
+    },
+    {
+      "id": "choosing-a-data-view",
+      "title": "Choosing a data view",
+      "section": "3. Section 2 — Reporting 32%",
+      "text": "Choosing a data view Identify the datasets needed (web, mobile, call center, CRM, offline transactions, etc.). Confirm the datasets are included in the correct connection. Check Person ID fields/namespaces for cross-dataset person-level analysis. Confirm the required date coverage/backfill exists. Choose a data view that exposes the needed dimensions/metrics and applies the correct session, attribution, persistence, time-zone, and calendar settings. Validate with a small Freeform Table and compare expected counts before building the final report. Scenario: A report needs web browsing followed by a call-center contact. Use a connection containing both event datasets with compatible Person ID values. Then use a data view that exposes web and call-center dimensions/metrics and has suitable identity/session settings."
+    },
+    {
+      "id": "3-2-workspace-projects-and-panels",
+      "title": "3.2 Workspace projects and panels",
+      "section": "3. Section 2 — Reporting 32%",
+      "text": "3.2 Workspace projects and panels A Workspace project combines components, Freeform Tables, panels, and visualizations. Panels group tables and visualizations and can organize work by time period, data view, or use case. Projects are automatically saved periodically (the supplied outline notes a two-minute autosave interval); users can also save manually and add project tags or notes where available. Start with the business question and define the project’s audience. Use descriptive project, panel, table, and visualization titles. Use panels to separate executive summary, acquisition, conversion, and retention analysis. Check the selected data view and panel date range before interpreting results."
+    },
+    {
+      "id": "3-3-freeform-tables",
+      "title": "3.3 Freeform Tables",
+      "section": "3. Section 2 — Reporting 32%",
+      "text": "3.3 Freeform Tables The Freeform Table is the foundation for interactive analysis. Place dimensions in rows and metrics in columns; add breakdowns, filters, date ranges, and sorting to investigate the data. Each change updates the table so analysts can drill into findings. Common tasks: rank pages by orders; break down channel by device; compare campaign revenue; identify top products; validate metric totals before adding a chart."
+    },
+    {
+      "id": "3-4-choosing-a-visualization",
+      "title": "3.4 Choosing a visualization",
+      "section": "3. Section 2 — Reporting 32%",
+      "text": "3.4 Choosing a visualization Visualization Best fit Remember Line Trend over time. Requires a time dimension; ideal for daily/weekly/monthly movement. Bar / stacked bar Compare categories or composition across categories. Stacked bars show component contributions within a total. Donut Part-to-whole composition for a small number of categories. Too many slices reduce readability. Histogram Distribution of numeric values grouped into ranges/buckets. Not the same as a category bar chart; bucket boundaries matter. Fallout Completion and abandonment through a predefined sequence of touchpoints. Use when step order and conversion through a funnel matter. Flow Paths before or after a checkpoint, entry, or exit. Explores what customers do next or did previously; supports path exploration. Venn Overlap among up to three filters and a metric. Use for audience/filter overlap, not sequential funnels. Scatterplot Relationship between two numeric measures or variables. Useful for correlation/outlier exploration; correlation is not causation. Map Geographic distribution of a metric. Requires appropriate geographic dimension values. Summary Number Highlight one important KPI value. Communicates a single total clearly. Summary Change Show the difference/change between two numbers or periods. Make the comparison baseline explicit. Key Metric Summary Trend, current total, and comparison-period change in one view. Combines line trend, summary percent change, and total value. Text Explain findings, add instructions, hyperlinks, or images. Use descriptions for panel/visualization context. Cohort table Track groups sharing a starting characteristic over subsequent periods. Useful for retention and repeat engagement over time."
+    },
+    {
+      "id": "3-5-fallout-analysis",
+      "title": "3.5 Fallout analysis",
+      "section": "3. Section 2 — Reporting 32%",
+      "text": "3.5 Fallout analysis Fallout reports show where people continue through or fall out of a predefined sequence. Touchpoints can be rearranged, and the visualization can compare filters side by side, mix dimensions and metrics, and support multidimensional analysis. It can also help identify where customers go immediately after falling out."
+    },
+    {
+      "id": "when-to-use-it",
+      "title": "When to use it",
+      "section": "3. Section 2 — Reporting 32%",
+      "text": "When to use it Checkout funnel: Product view → Add to cart → Checkout → Purchase. Lead funnel: Landing page → Form start → Form submit → Qualified lead. App onboarding: Install → Registration → Tutorial completion → First key action. Use a Fallout when the question is “how many reach each ordered step, and where do they drop?” Apply filters to compare cohorts (for example, mobile versus desktop) while keeping the funnel steps consistent."
+    },
+    {
+      "id": "3-6-flow-analysis-and-inter-dimensional-flow",
+      "title": "3.6 Flow analysis and inter-dimensional flow",
+      "section": "3. Section 2 — Reporting 32%",
+      "text": "3.6 Flow analysis and inter-dimensional flow Flow visualizes paths through websites or applications. It can show what happens before or after a checkpoint, entry, dimension item, or exit. Analysts can designate a path point and create filters from selected paths. Inter-dimensional Flow allows multiple dimensions to be examined across columns, with a dimension label at the top of each column. Example: Page → Internal Search Term → Product Category → Checkout. Use Flow to explore actual paths rather than imposing a predefined funnel. Use Fallout when the sequence is prescribed and completion rates are the focus."
+    },
+    {
+      "id": "3-7-anomaly-detection",
+      "title": "3.7 Anomaly Detection",
+      "section": "3. Section 2 — Reporting 32%",
+      "text": "3.7 Anomaly Detection Anomaly Detection applies statistical methods to identify whether a metric’s change differs from its expected historical behavior. It helps distinguish meaningful signals from routine noise, investigate potential contributing factors, and view forecasts where supported. Start with a metric and an appropriate time series. Inspect the date of the anomaly and compare related dimensions, filters, and segments. Use annotations to check known launches, outages, or campaign events. Do not interpret a detected anomaly as proof of a cause; investigate context and validate the data."
+    },
+    {
+      "id": "3-8-date-ranges-calendars-and-granularity",
+      "title": "3.8 Date ranges, calendars, and granularity",
+      "section": "3. Section 2 — Reporting 32%",
+      "text": "3.8 Date ranges, calendars, and granularity Date ranges are reusable Workspace components (purple). The calendar lets analysts select exact dates, relative presets, or custom ranges. Date ranges can be created directly in a project or in the Date Range Manager; they can be renamed, shared, or deleted in the manager. Concept Purpose Example Panel date range Sets the overall reporting window for a panel. Last 30 days. Date range component Reusable time window that can be dragged into a project or applied to a table/visualization. Holiday campaign period. Granularity Controls time grouping on a trend. Day, week, month, quarter. Date comparison Compares a date-range column with another period. Year over year, quarter over quarter, month over month. Rolling/relative range Moves with the current date or selected primary range. Previous 30 days. When comparing periods, align equivalent durations and account for partial periods, weekdays, holidays, seasonality, and timezone. A line chart requires time on the horizontal dimension. Choose granularity that answers the question without creating excessive noise or hiding meaningful changes."
+    },
+    {
+      "id": "date-comparison",
+      "title": "Date comparison",
+      "section": "3. Section 2 — Reporting 32%",
+      "text": "Date comparison Date comparison can create common comparisons such as YoY, QoQ, and MoM. A comparison should use a meaningful baseline. For example, compare the first 14 days of a campaign with the corresponding 14 days in the prior year rather than comparing a complete period with an incomplete one. Frequent trap: A date range answers “which dates are included?” Granularity answers “how are those dates grouped?” They are related but not interchangeable."
+    },
+    {
+      "id": "3-9-data-view-selection-and-validation-checklist",
+      "title": "3.9 Data view selection and validation checklist",
+      "section": "3. Section 2 — Reporting 32%",
+      "text": "3.9 Data view selection and validation checklist Does the connection contain every required dataset? Does the person identity support the desired cross-device/cross-channel analysis? Does the data view include the necessary dimensions and metrics? Are the data view’s timezone, calendar, session timeout, and session-start rules appropriate? Are attribution, persistence, and No Value settings appropriate for the question? Does the selected date range fall within ingested/backfilled data? Have you validated sample records and totals in a Freeform Table?"
+    },
+    {
+      "id": "distribution",
+      "title": "4. Section 3 — Distribution 12%",
+      "section": "4. Section 3 — Distribution 12%",
+      "text": ""
+    },
+    {
+      "id": "4-section-3-distribution-12",
+      "title": "4. Section 3 — Distribution 12%",
+      "section": "4. Section 3 — Distribution 12%",
+      "text": "4. Section 3 — Distribution 12%"
+    },
+    {
+      "id": "4-1-sharing-projects",
+      "title": "4.1 Sharing projects",
+      "section": "4. Section 3 — Distribution 12%",
+      "text": "4.1 Sharing projects Workspace projects can be shared with CJA users and groups in the organization, with people in the organization who do not have CJA access (subject to supported sharing options), or with people outside the organization through read-only sharing options. Select the sharing method based on the recipient’s access and the sensitivity of the report. Need Approach Collaborator already uses Workspace Share with Workspace users or groups; they authenticate to access the project. Stakeholder does not have CJA access Use the supported “share with anyone” read-only option when permitted by organizational policy. Send a snapshot now Share → Send file; choose PDF or CSV and recipients. Recurring stakeholder delivery Share → Schedule file export; set file type, recipients, frequency, and schedule."
+    },
+    {
+      "id": "4-2-pdf-versus-csv",
+      "title": "4.2 PDF versus CSV",
+      "section": "4. Section 3 — Distribution 12%",
+      "text": "4.2 PDF versus CSV PDF: preferred when stakeholders need the visible visualizations and tables as a presentation-style snapshot. CSV: preferred for plain-text/tabular data that recipients may analyze further in a spreadsheet or another tool. Exports can be sent ad hoc or scheduled. Check the export preview, project date range, and recipient list before sending. Project tags may also be applied to exports according to the product behavior documented by Adobe."
+    },
+    {
+      "id": "4-3-curation",
+      "title": "4.3 Curation",
+      "section": "4. Section 3 — Distribution 12%",
+      "text": "4.3 Curation Curation limits which dimensions, metrics, filters, and date ranges are available to recipients when they open a shared project. It is optional but recommended when a report is designed for a particular audience. It reduces the risk that recipients accidentally change the analysis using unrelated components. Curate to the business purpose, not merely to shorten the component list. Expose the fields a stakeholder needs to answer likely follow-up questions. Hide irrelevant or confusing components. Remember that curation governs what components are available in the project; it does not replace access control or data governance."
+    },
+    {
+      "id": "4-4-organizing-projects-and-folders",
+      "title": "4.4 Organizing projects and folders",
+      "section": "4. Section 3 — Distribution 12%",
+      "text": "4.4 Organizing projects and folders Folders help categorize and retrieve projects. A shared Company folder can allow administrators to create and share content broadly. Organize projects with a consistent structure, clear naming, tags, and ownership. Example folder structure: Company Workspace/\n  Executive Dashboards/\n  Acquisition/\n  Conversion & Checkout/\n  Retention & Cohorts/\n  Product Analytics/\n  Campaign Readouts/\n  Archived Projects/ Use names such as Executive - Monthly Revenue Overview or Checkout Funnel - Web and App . Avoid ambiguous names such as “Final v2 new.” Save projects with notes describing the question, data view, date range, and intended audience."
+    },
+    {
+      "id": "4-5-adobe-analytics-landing-page-and-mobile-dashboards",
+      "title": "4.5 Adobe Analytics landing page and mobile dashboards",
+      "section": "4. Section 3 — Distribution 12%",
+      "text": "4.5 Adobe Analytics landing page and mobile dashboards The Adobe Analytics landing page brings Workspace and Reports & Analytics access together under a common entry point, with project management, reports, and learning resources. Analytics Dashboards provide mobile access to scorecards: curated tiles of key metrics and components that executive users can tap for more detailed breakdowns and trended reports. A curator configures the scorecard for its executive audience."
+    },
+    {
+      "id": "scorecard-design-principles",
+      "title": "Scorecard design principles",
+      "section": "4. Section 3 — Distribution 12%",
+      "text": "Scorecard design principles Lead with a small number of decision-relevant KPIs. Use clear labels and comparison context. Keep the first screen concise; put detailed breakdowns behind metric taps. Validate the data view, date range, and metric definitions before publishing."
+    },
+    {
+      "id": "analysis",
+      "title": "5. Section 4 — Data Analysis 26%",
+      "section": "5. Section 4 — Data Analysis 26%",
+      "text": ""
+    },
+    {
+      "id": "5-section-4-data-analysis-26",
+      "title": "5. Section 4 — Data Analysis 26%",
+      "section": "5. Section 4 — Data Analysis 26%",
+      "text": "5. Section 4 — Data Analysis 26%"
+    },
+    {
+      "id": "5-1-exploratory-analysis-workflow",
+      "title": "5.1 Exploratory analysis workflow",
+      "section": "5. Section 4 — Data Analysis 26%",
+      "text": "5.1 Exploratory analysis workflow Frame the question: define the outcome, population, time period, and comparison. Validate the data: choose the correct data view, inspect metric definitions, and check date coverage. Establish a baseline: use a Freeform Table with the primary dimension and metric. Segment and break down: compare channel, device, geography, product, or audience. Trend: use time dimensions and date comparisons to understand change. Explore journeys: use Flow for actual paths and Fallout for predefined steps. Interpret: distinguish correlation, contribution, and causation; check anomalies and annotations. Operationalize: publish a CJA audience if a validated insight should be activated in AEP."
+    },
+    {
+      "id": "5-2-breakdowns-and-cross-tabulation",
+      "title": "5.2 Breakdowns and cross-tabulation",
+      "section": "5. Section 4 — Data Analysis 26%",
+      "text": "5.2 Breakdowns and cross-tabulation Breakdowns let analysts split a metric by dimension items, filters, or selected time periods and drill into more granular levels. Example: Revenue by Marketing Channel, then break Paid Search down by Device Type, then by Campaign. Use a breakdown to answer “which subgroup explains this total?” Ensure the comparison uses consistent metric definitions and date scope."
+    },
+    {
+      "id": "5-3-attribution-models-and-lookback-windows",
+      "title": "5.3 Attribution models and lookback windows",
+      "section": "5. Section 4 — Data Analysis 26%",
+      "text": "5.3 Attribution models and lookback windows Attribution helps explain how credit for a conversion is distributed across dimension items. Select the model based on the business question, not because one model is universally correct. First touch: discovery/acquisition emphasis. Last touch: final interaction emphasis. Linear: equal contribution across eligible touches. Time decay: greater credit to touches closer to conversion. Position-based models: emphasize selected positions in the journey. The lookback window controls eligible history; the attribution container controls the scope (for example, session or person). A session lookback is constrained to the session where the conversion occurred; a person lookback can span a broader person history. Always check whether the chosen lookback is appropriate for the typical conversion cycle."
+    },
+    {
+      "id": "5-4-audience-analysis-versus-audience-publishing",
+      "title": "5.4 Audience analysis versus audience publishing",
+      "section": "5. Section 4 — Data Analysis 26%",
+      "text": "5.4 Audience analysis versus audience publishing These are distinct workflows: Audience analysis: bring audience membership data from Experience Platform Profile datasets into CJA for analysis. Audience publishing: create audiences discovered in CJA and publish them to Real-Time Customer Profile in AEP for targeting and personalization. Publishing can begin from the Published Audiences interface, from supported Workspace visualization context menus, or from the segment builder. Supported visualization examples in Adobe documentation include Cohort, Fallout, Flow, Freeform Table, Journey Canvas, Map, and Venn. Calculated metrics are not included in audience definitions."
+    },
+    {
+      "id": "audience-builder-considerations",
+      "title": "Audience builder considerations",
+      "section": "5. Section 4 — Data Analysis 26%",
+      "text": "Audience builder considerations Select the data view used to define the audience. Give it a clear name, description, and tags. Use segments as the audience filter; combine conditions with AND/OR intentionally. Choose one-time or recurring refresh as required; recurring options and limits depend on entitlement and current product behavior. Review the date preview, total people, sample IDs, namespaces, and sandbox before publishing. Check size limits and activation latency; do not promise immediate downstream availability. Published audiences become available in Experience Platform and can be used by applications such as Adobe Journey Optimizer or exported through an Experience Platform destination. The identity/namespace information sent is based on the Person ID selected in the CJA connection. Counts can differ between CJA preview estimates and downstream profile evaluation because of identity resolution, refresh timing, and processing latency."
+    },
+    {
+      "id": "5-5-time-parting-dimensions",
+      "title": "5.5 Time-parting dimensions",
+      "section": "5. Section 4 — Data Analysis 26%",
+      "text": "5.5 Time-parting dimensions Time-parting dimensions break event timestamps into useful units such as Hour of Day or Day of Week. They use the data view’s time zone. Use them to answer questions about peak traffic, conversion by weekday, weekend sales, or campaign performance by time of day. Example: To find the best conversion hour, use Hour of Day as the row dimension and Orders or Conversion Rate as the metric, over a sufficiently broad and representative date range. Do not compare only one unusual day unless that is the intended question."
+    },
+    {
+      "id": "5-6-cohort-analysis",
+      "title": "5.6 Cohort analysis",
+      "section": "5. Section 4 — Data Analysis 26%",
+      "text": "5.6 Cohort analysis A cohort is a group of people sharing a common characteristic or starting event within a specified period. Cohort Analysis measures how the group behaves in subsequent periods. It is especially useful for retention, repeat engagement, subscription behavior, and time-to-return analysis. Define the inclusion event and cohort period. Choose the return/retention criterion carefully. Interpret cells as cohort behavior across elapsed periods, not as unrelated calendar totals. Compare cohorts to identify changes in retention patterns."
+    },
+    {
+      "id": "5-7-cross-channel-use-case-call-center-web",
+      "title": "5.7 Cross-channel use case: call center + web",
+      "section": "5. Section 4 — Data Analysis 26%",
+      "text": "5.7 Cross-channel use case: call center + web CJA can combine data from different sources in one Workspace project. For example, analyze what a customer did on the website before contacting support: pages viewed, searches performed, product interest, and subsequent call-center events. This can identify content gaps and self-service improvements. The analysis depends on compatible Person ID values across datasets and an appropriate connection/data view."
+    },
+    {
+      "id": "5-8-cja-compared-with-adobe-analytics-concepts",
+      "title": "5.8 CJA compared with Adobe Analytics concepts",
+      "section": "5. Section 4 — Data Analysis 26%",
+      "text": "5.8 CJA compared with Adobe Analytics concepts CJA is built around Experience Platform datasets and XDM schema fields. It does not use the classic Adobe Analytics eVar/prop/event model in the same way. Attribution and persistence behavior are configured at reporting time in data views rather than being solely fixed during collection. Data Prep transforms/mappings are applied as data is ingested into Experience Platform; Adobe Analytics processing rules and VISTA rules operate in the Adobe Analytics collection/processing context. Do not assume these tools are interchangeable."
+    },
+    {
+      "id": "scenarios",
+      "title": "6. Integrated exam scenarios",
+      "section": "6. Integrated exam scenarios",
+      "text": ""
+    },
+    {
+      "id": "6-integrated-exam-scenarios",
+      "title": "6. Integrated exam scenarios",
+      "section": "6. Integrated exam scenarios",
+      "text": "6. Integrated exam scenarios"
+    },
+    {
+      "id": "scenario-a-marketing-channel-credit",
+      "title": "Scenario A — Marketing channel credit",
+      "section": "6. Integrated exam scenarios",
+      "text": "Scenario A — Marketing channel credit Question: Which channels contributed to revenue during a 30-day person journey? Approach: Choose a data view with campaign/channel dimensions and revenue; use a person attribution container and 30-day lookback; compare First Touch, Last Touch, and Linear; explain that the model changes credit allocation, not the underlying event records."
+    },
+    {
+      "id": "scenario-b-checkout-abandonment",
+      "title": "Scenario B — Checkout abandonment",
+      "section": "6. Integrated exam scenarios",
+      "text": "Scenario B — Checkout abandonment Question: At which step do customers leave checkout? Approach: Build a Fallout with ordered steps (cart, checkout, shipping, payment, purchase). Compare mobile and desktop with filters. Use Flow only if the objective is to explore paths around a checkpoint rather than measure completion through a prescribed funnel."
+    },
+    {
+      "id": "scenario-c-traffic-anomaly-after-release",
+      "title": "Scenario C — Traffic anomaly after release",
+      "section": "6. Integrated exam scenarios",
+      "text": "Scenario C — Traffic anomaly after release Question: Did a release coincide with a drop in sessions? Approach: Trend Sessions by day, inspect anomaly indicators, add an annotation for the release, break down by browser/device/page, and validate instrumentation. Do not claim the release caused the drop without further evidence."
+    },
+    {
+      "id": "scenario-d-create-an-activation-audience",
+      "title": "Scenario D — Create an activation audience",
+      "section": "6. Integrated exam scenarios",
+      "text": "Scenario D — Create an activation audience Question: Target people who viewed a product multiple times but did not purchase. Approach: Build a person-level filter with the required product-view and purchase exclusion logic, verify the time window, create/publish the audience, review preview and sample IDs, and confirm the connection Person ID namespace aligns with activation needs."
+    },
+    {
+      "id": "scenario-e-executive-report-delivery",
+      "title": "Scenario E — Executive report delivery",
+      "section": "6. Integrated exam scenarios",
+      "text": "Scenario E — Executive report delivery Question: Send a monthly KPI report to executives who do not work in CJA. Approach: Create a concise project with Summary Number/Change or Key Metric Summary, curate components, select a PDF if visual layout matters, and schedule delivery. Use a CSV when recipients need raw tabular values."
+    },
+    {
+      "id": "scenario-f-cross-channel-customer-support",
+      "title": "Scenario F — Cross-channel customer support",
+      "section": "6. Integrated exam scenarios",
+      "text": "Scenario F — Cross-channel customer support Question: Understand web behavior before a support call. Approach: Confirm web and call-center event datasets are in the connection and share compatible Person IDs. Use a data view exposing both event types. Analyze paths, content/search terms, and subsequent calls."
+    },
+    {
+      "id": "revision",
+      "title": "7. Last-minute revision sheet",
+      "section": "7. Last-minute revision sheet",
+      "text": ""
+    },
+    {
+      "id": "7-last-minute-revision-sheet",
+      "title": "7. Last-minute revision sheet",
+      "section": "7. Last-minute revision sheet",
+      "text": "7. Last-minute revision sheet Term One-line memory cue Connection Datasets + Person ID foundation. Data view Reporting interpretation: dimensions, metrics, settings, sessions, attribution. Workspace Project, panels, Freeform Tables, visualizations. Dimension What category/value? Metric How much/how many? Filter Which subset of people/events/sessions? Calculated metric Formula from existing metrics. Annotation Context tied to a date/range; not proof of causation. Attribution How credit is distributed across touchpoints. Lookback window Which prior touches are eligible? Persistence How long a dimension value carries forward. Stitching Rekeys identities within an event dataset. Fallout Ordered steps and drop-off. Flow Actual paths before/after a checkpoint. Histogram Numeric distribution grouped into buckets. Cohort Group sharing a start characteristic, tracked over time. Time-parting Hour/day dimensions using data view timezone. Curation Limit available components in a shared project. PDF Visible visualizations and tables. CSV Plain-text/tabular data. Audience publishing Send CJA-discovered audience to AEP Real-Time Customer Profile."
+    },
+    {
+      "id": "high-value-distinctions-to-memorize",
+      "title": "High-value distinctions to memorize",
+      "section": "7. Last-minute revision sheet",
+      "text": "High-value distinctions to memorize Flow ≠ Fallout: exploration of paths versus a predefined sequence. Attribution ≠ persistence: credit assignment versus value carry-forward. Stitching ≠ connection: identity rekeying within one event dataset versus combining datasets. Connection ≠ data view: data availability/identity versus reporting interpretation. Date range ≠ granularity: which dates versus how dates are grouped. Audience analysis ≠ audience publishing: ingest membership into CJA versus publish a CJA-discovered audience to AEP. Annotation ≠ causal proof: contextual marker versus demonstrated cause. PDF ≠ CSV: presentation snapshot versus tabular values."
+    },
+    {
+      "id": "sources",
+      "title": "8. Reference sources and scope notes",
+      "section": "8. Reference sources and scope notes",
+      "text": ""
+    },
+    {
+      "id": "8-reference-sources-and-scope-notes",
+      "title": "8. Reference sources and scope notes",
+      "section": "8. Reference sources and scope notes",
+      "text": "8. Reference sources and scope notes This guide is aligned to AD0-E608 and consolidates the supplied exam outline and topic notes, then expands the concepts using Adobe Experience League documentation. Verify current objectives against the official certification page before the exam. AD0-E608 exam details and objectives AD0-E608 exam prep guide AD0-E608 practice test CJA Components overview Data Dictionary overview Filters overview Calculated metrics overview Data views overview Create or edit a data view Attribution component settings Persistence component settings Stitching overview Audience publishing overview Create and publish audiences Curate and share projects overview Send and schedule projects Key Metric Summary Exam preparation note: Adobe interfaces, licensing, feature availability, and limits can change. Treat package-specific details and exact UI paths as release-sensitive and verify them against the current Experience League page and your organization’s entitlement."
+    }
   ]
 }

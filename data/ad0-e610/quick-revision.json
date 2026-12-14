@@ -1,0 +1,208 @@
+{
+  "certificationId": "ad0-e610",
+  "guide": "Complete_Study_Guide_AD0-E610.html",
+  "parts": [
+    {
+      "id": "s1",
+      "title": "Section 1 – Connections 18%",
+      "points": [
+        {
+          "text": "A CJA Connection links datasets from Adobe Experience Platform (AEP) to Customer Journey Analytics.",
+          "anchor": "1-1-what-is-a-connection"
+        },
+        {
+          "text": "Adobe Experience Platform data collection APIs provide endpoints for sending data to Platform.",
+          "anchor": "1-4-ingestion-methods"
+        },
+        {
+          "text": "Persistence and transient identity concepts are important when configuring Connections and understanding stitching.",
+          "anchor": "1-6-persistent-and-transient-fields"
+        },
+        {
+          "text": "Stitching helps resolve disparate records to a common person-level identity rather than analyzing only at the device or cookie level.",
+          "anchor": "1-7-stitching-overview"
+        },
+        {
+          "text": "Use the Adobe create/edit Connection workflow as the authoritative reference for the exact current UI sequence.",
+          "anchor": "1-9-connection-configuration-sequence"
+        },
+        {
+          "text": "The Connections interface lets you manage created or edited Connections.",
+          "anchor": "1-10-managing-connections"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Section 2 – Data Views 34% • Highest weighting",
+      "points": [
+        {
+          "text": "One Connection can support multiple Data Views.",
+          "anchor": "2-1-connection-vs-data-view"
+        },
+        {
+          "text": "Dimensions categorize, segment or break down data: Page, Product, Marketing Channel, Campaign, Device Type, Country and Browser.",
+          "anchor": "2-2-dimensions-and-metrics"
+        },
+        {
+          "text": "Lower Case standardizes capitalization.",
+          "anchor": "2-3-behavior-component-settings"
+        },
+        {
+          "text": "Persistence allows a dimension value to relate to a metric beyond the event on which the dimension was set.",
+          "anchor": "2-4-persistence-settings"
+        },
+        {
+          "text": "Derived Fields transform or manipulate data within CJA using a customizable rule builder.",
+          "anchor": "2-5-derived-fields"
+        },
+        {
+          "text": "No Value Options control how Workspace handles events where a metric exists but the associated dimension has no value.",
+          "anchor": "2-6-no-value-options"
+        },
+        {
+          "text": "Format determines how a metric is displayed in reports.",
+          "anchor": "2-7-format-component-settings"
+        },
+        {
+          "text": "Value Bucketing groups numeric values into meaningful ranges, such as order values 0–100, 100–500 and 500–1,000.",
+          "anchor": "2-8-value-bucketing"
+        },
+        {
+          "text": "Substring settings manipulate strings and are available only on dimensions.",
+          "anchor": "2-9-substring"
+        },
+        {
+          "text": "Include / Exclude Values defines rules based on dimension item values.",
+          "anchor": "2-10-include-exclude-values"
+        },
+        {
+          "text": "Session settings define what constitutes a session in CJA.",
+          "anchor": "2-11-session-settings"
+        },
+        {
+          "text": "Optional Standard Components are available under Data Views → Edit Data View → Components → Standard Components.",
+          "anchor": "2-12-optional-standard-components"
+        },
+        {
+          "text": "Summarize applies aggregation-type functions to metrics or dimensions at event, session and user/person levels.",
+          "anchor": "2-13-summarize-function"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Section 3 – Data Validation and Troubleshooting 16%",
+      "points": [
+        {
+          "text": "The supplied example describes a B2B Impression dataset with 7,650 rows in one comparison and 3,830 records in AEP.",
+          "anchor": "3-1-understanding-data-discrepancies"
+        },
+        {
+          "text": "Connection details can be used to check dataset status and ingestion progress, identify configuration problems that cause skipped or deleted records, and see when data is available for…",
+          "anchor": "3-2-connection-details-interface"
+        },
+        {
+          "text": "AEP supports batch ingestion (for example, CSV files) and streaming ingestion (continuous delivery through streaming endpoints).",
+          "anchor": "3-3-monitoring-data-ingestion"
+        },
+        {
+          "text": "Monitor dataflows from Experience Platform → Sources → Dataflows.",
+          "anchor": "3-4-monitoring-dataflows"
+        },
+        {
+          "text": "Validate incoming data before ingestion.",
+          "anchor": "3-5-previewing-data-before-ingestion"
+        },
+        {
+          "text": "Other examples include invalid timestamps and revenue stored as text rather than a numeric type.",
+          "anchor": "3-6-data-quality"
+        },
+        {
+          "text": "Bot detection identifies events generated by known spiders and bots from Web SDK, Mobile SDK and Server API.",
+          "anchor": "3-7-bot-detection"
+        },
+        {
+          "text": "Web SDK uses Experience Cloud IDs (ECIDs) to identify a browser or device and associate activity across sessions.",
+          "anchor": "3-8-identity-data-in-web-sdk"
+        },
+        {
+          "text": "Consider downstream dependencies.",
+          "anchor": "3-9-implications-of-deleting-data-components"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Section 4 – Reporting and Activation 16%",
+      "points": [
+        {
+          "text": "Calculated Metrics are custom metrics created from existing metrics.",
+          "anchor": "4-1-calculated-metrics"
+        },
+        {
+          "text": "Filters identify subsets of persons, sessions or events based on attributes and interactions.",
+          "anchor": "4-2-filters"
+        },
+        {
+          "text": "Metric deduplication configures a metric to count values non-repetitively.",
+          "anchor": "4-3-metric-deduplication"
+        },
+        {
+          "text": "An attribution model determines which dimension items receive credit for a metric when multiple values occur within the lookback window.",
+          "anchor": "4-4-attribution-models"
+        },
+        {
+          "text": "Workspace lets analysts break down data by dimensions, metrics, filters and date ranges.",
+          "anchor": "4-5-dimension-breakdowns-in-workspace"
+        },
+        {
+          "text": "CJA Connections can bring together datasets such as Web Events, CRM, Orders and Product Lookup.",
+          "anchor": "4-7-multiple-data-sources"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Section 5 – AEP / Platform Administration 16%",
+      "points": [
+        {
+          "text": "XDM is the standardized framework used by AEP to organize and structure customer experience data.",
+          "anchor": "5-1-experience-data-model-xdm"
+        },
+        {
+          "text": "A schema defines the structure of data in AEP, including fields, data types, relationships and identity information.",
+          "anchor": "5-2-schemas"
+        },
+        {
+          "text": "Application Details is a standard field group for the XDM ExperienceEvent class.",
+          "anchor": "5-4-application-details-field-group"
+        },
+        {
+          "text": "A Dataset stores data according to a schema.",
+          "anchor": "5-5-datasets"
+        },
+        {
+          "text": "When multiple Event datasets are included in a Connection, CJA can combine fields that share the same schema path.",
+          "anchor": "5-6-combined-event-datasets-and-schema-paths"
+        },
+        {
+          "text": "Data governance helps organizations control how data can be used, shared, reported and exported.",
+          "anchor": "5-8-data-usage-labeling-and-enforcement-dule"
+        },
+        {
+          "text": "Restricted components may appear unavailable or grayed out in reporting interfaces, with a message indicating that policies prohibit use of the data.",
+          "anchor": "5-9-policy-enforcement"
+        },
+        {
+          "text": "The Adobe Analytics Source Connector brings Adobe Analytics report-suite data into Experience Platform.",
+          "anchor": "5-10-adobe-analytics-source-connector"
+        },
+        {
+          "text": "Core idea: AEP defines what the data is and how it is structured.",
+          "anchor": "5-11-semantics-and-taxonomy-aep-vs-cja"
+        }
+      ]
+    }
+  ]
+}
