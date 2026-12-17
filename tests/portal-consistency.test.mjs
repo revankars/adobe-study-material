@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { runInNewContext } from "node:vm";
 import { renderDashboard } from "../assets/js/dashboard.js";
 import { buildResult, createQuizSession, renderQuiz, renderResult, setAnswer, submitCurrentAnswer } from "../assets/js/quiz.js";
 import { searchPortal } from "../assets/js/search.js";
@@ -9,6 +10,32 @@ import { renderStudyMaterialSelection } from "../assets/js/study-selection.js";
 import { renderPracticeTestsSelection } from "../assets/js/practice-tests.js";
 import { renderMockTestsSelection } from "../assets/js/mock-tests.js";
 import { renderQuickRevisionSelection, renderQuickRevisionSummary } from "../assets/js/quick-revision.js";
+
+test("direct guide navigation is available without duplicating portal frame controls", () => {
+  const source = readFileSync(new URL("../assets/js/guide-navigation.js", import.meta.url), "utf8");
+  const toolbarFor = (embedded) => {
+    const self = {};
+    let toolbar;
+    const document = {
+      addEventListener: (_, callback) => callback(),
+      createElement: () => ({}),
+      body: { prepend: (element) => { toolbar = element; } }
+    };
+    runInNewContext(source, { document, window: { self, top: embedded ? {} : self } });
+    return toolbar;
+  };
+  const toolbar = toolbarFor(false);
+  assert.match(toolbar.innerHTML, /href="index\.html"/);
+  assert.match(toolbar.innerHTML, /action="index\.html" method="get"/);
+  assert.match(toolbar.innerHTML, /name="q"/);
+  assert.equal(toolbarFor(true), undefined);
+
+  const certs = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
+  for (const cert of certs) {
+    const guide = readFileSync(new URL(`../Complete_Study_Guide_${cert.code}.html`, import.meta.url), "utf8");
+    assert.match(guide, /src="assets\/js\/guide-navigation\.js"/, cert.code);
+  }
+});
 
 test("dashboard uses guide section counts and titles instead of legacy chapters", () => {
   const cert = {

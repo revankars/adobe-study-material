@@ -35,6 +35,7 @@ def main():
         used_ids.add(anchor)
     guide.main["class"] = guide.main.get("class", []) + ["cx-guide"]
     guide.head.append(guide.new_tag("link", rel="stylesheet", href="assets/css/guide-theme.css"))
+    guide.head.append(guide.new_tag("script", src="assets/js/guide-navigation.js", defer=True))
     if guide.get_text(" ", strip=True) != original_text:
         raise ValueError("Guide text changed during import")
 

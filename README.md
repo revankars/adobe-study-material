@@ -19,7 +19,7 @@ This is an independent study resource. It is not affiliated with or endorsed by 
 
 ## Open it
 
-Double-click `index.html`. The portal works straight from disk.
+Double-click `index.html`. The portal works straight from disk. Complete study guides opened directly also provide a home link and a search form that opens portal-wide results.
 
 Over HTTP it also works, and it picks up data edits without a rebuild:
 

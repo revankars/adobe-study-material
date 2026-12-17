@@ -361,6 +361,11 @@ function attachEventListeners() {}
 
 function handleView(view) {
   showingSearch = false;
+  const url = new URL(window.location.href);
+  if (url.searchParams.has("q")) {
+    url.searchParams.delete("q");
+    history.replaceState(null, "", url);
+  }
   document.querySelectorAll("[data-view]").forEach((b) => b.classList.toggle("active", b.getAttribute("data-view") === view));
   document.querySelector(".sidebar")?.classList.remove("open");
   switch (view) {
@@ -770,5 +775,11 @@ document.addEventListener("DOMContentLoaded", async () => {
     reader.readAsText(file);
   });
 
-  viewDashboard();
+  const searchQuery = new URLSearchParams(window.location.search).get("q")?.trim();
+  if (searchQuery) {
+    document.getElementById("global-search").value = searchQuery;
+    performSearch(searchQuery);
+  } else {
+    viewDashboard();
+  }
 });

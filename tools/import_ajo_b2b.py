@@ -99,7 +99,7 @@ def main():
     if list_style not in guide_html:
         raise ValueError("Could not apply responsive wrapping to study guide list items")
     guide_html = guide_html.replace(list_style, f"{list_style[:-1]};overflow-wrap:anywhere}}", 1)
-    guide_html = guide_html.replace("</head>", '<link rel="stylesheet" href="assets/css/guide-theme.css"></head>', 1)
+    guide_html = guide_html.replace("</head>", '<link rel="stylesheet" href="assets/css/guide-theme.css"><script src="assets/js/guide-navigation.js" defer></script></head>', 1)
     soup = BeautifulSoup(guide_html, "html.parser")
     missing_ids = [h.get_text(" ", strip=True) for h in soup.select("h2,h3,h4") if not h.get("id")]
     if missing_ids:

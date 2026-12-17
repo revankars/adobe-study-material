@@ -83,6 +83,30 @@ nav a:hover, nav a.active, .toc a.active { color: var(--accent); background: var
 .cx-guide .caution { background: var(--warn-bg); border-color: var(--warn-bd); }
 :is(a, button, summary, input):focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 .prose li, main li { overflow-wrap: anywhere; }
+.standalone-guide-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .75rem 1rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  color: var(--ink);
+}
+.standalone-guide-toolbar > a { color: var(--accent); font-weight: 700; }
+.standalone-guide-toolbar form { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.standalone-guide-toolbar label { font-weight: 600; }
+.standalone-guide-toolbar input {
+  min-width: 12rem;
+  max-width: 100%;
+  padding: .55rem;
+  border: 1px solid var(--border);
+  border-radius: .4rem;
+  background: var(--surface);
+  color: var(--ink);
+}
+.standalone-guide-toolbar button { padding: .55rem .85rem; }
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
@@ -120,4 +144,5 @@ nav a:hover, nav a.active, .toc a.active { color: var(--accent); background: var
 }
 @media print {
   body { background: #fff; color: #000; }
+  .standalone-guide-toolbar { display: none; }
 }
