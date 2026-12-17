@@ -33,7 +33,7 @@ def ensure_heading_ids(soup):
 def write_guide(src_name, out_name):
     soup = BeautifulSoup((SRC / src_name).read_text(encoding="utf8"), "html.parser")
     ensure_heading_ids(soup)
-    soup.head.append(soup.new_tag("link", rel="stylesheet", href="assets/css/guide-theme.css"))
+    soup.head.append(soup.new_tag("link", rel="stylesheet", href="assets/css/guide-theme.css?v=20261216-navigation"))
     soup.head.append(soup.new_tag("script", src="assets/js/guide-navigation.js", defer=True))
     (ROOT / out_name).write_text(str(soup), encoding="utf8")
     return soup

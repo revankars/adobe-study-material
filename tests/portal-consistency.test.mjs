@@ -34,6 +34,7 @@ test("direct guide navigation is available without duplicating portal frame cont
   for (const cert of certs) {
     const guide = readFileSync(new URL(`../Complete_Study_Guide_${cert.code}.html`, import.meta.url), "utf8");
     assert.match(guide, /src="assets\/js\/guide-navigation\.js"/, cert.code);
+    assert.match(guide, /href="assets\/css\/guide-theme\.css\?v=20261216-navigation"/, cert.code);
   }
 });
 

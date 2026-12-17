@@ -47,7 +47,7 @@ def main():
     for link in guide.select('a[href^="#"]'):
         if link["href"][1:] not in used_ids:
             raise ValueError(f"Unresolved guide link: {link['href']}")
-    theme = guide.new_tag("link", rel="stylesheet", href="assets/css/guide-theme.css")
+    theme = guide.new_tag("link", rel="stylesheet", href="assets/css/guide-theme.css?v=20261216-navigation")
     guide.head.append(theme)
     guide.head.append(guide.new_tag("script", src="assets/js/guide-navigation.js", defer=True))
     if guide.get_text(" ", strip=True) != original_text:
