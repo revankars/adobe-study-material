@@ -17,6 +17,8 @@ It covers eight certifications and has five sections: a dashboard, study materia
 
 This is an independent study resource. It is not affiliated with or endorsed by Adobe. Always check the latest official Adobe exam guides and Experience League documentation.
 
+In practice mode, a correct answer displays feedback as soon as the full answer is selected. Use **Submit answer** to check an incorrect or incomplete selection. Timed mock exams retain their feedback until the test is submitted.
+
 ## Open it
 
 Double-click `index.html`. The portal works straight from disk. Complete study guides opened directly also provide a home link and a search form that opens portal-wide results.
@@ -62,7 +64,6 @@ Upload the whole folder to a repository, then choose **Settings → Pages → De
 ## Known content gaps
 
 - The legacy `data/ad0-e207/chapters.json` holds one chapter with no topics; `data/ad0-e207/chapters-new.json` holds a different chapter and is not used by the site. Dashboard and study navigation instead use the complete guide's sections.
-- Some AD0-E408 questions still have a generic explanation pointing to the study guide. They are marked "See study guide section on …".
 - The Target Architect chapter 9 independent practice exam (from the original hub) is included in the study guide, not in the practice questions.
 - `AJO_Study_Guide.html` gives an exam date that has already passed. Confirm the current date on Adobe's certification site.
 - Progress is stored in the browser only. Use Export and Import in the footer to move it between browsers.
@@ -81,11 +82,13 @@ Upload the whole folder to a repository, then choose **Settings → Pages → De
 
 The converted AD0-E615 track keeps `ad0-e605` as its internal storage ID so existing progress and question IDs remain intact. Adobe lists 50 scored questions, up to 10 unscored questions, a passing score of 35/50 and 100 minutes. The portal's mock uses all 126 inherited questions with its default 210-minute practice timer; it is not the official exam format.
 
-The AD0-E606 track also includes 50 questions from the supplied PDF-derived practice test, for 65 total. Its answer key was transcribed from screenshots and has not been independently verified; the source supplies no explanations and flags one answer for review. The portal's mock uses all 65 questions with its default 109-minute practice timer.
+The AD0-E606 track also includes 50 questions from the supplied PDF-derived practice test, for 65 total. Its answer key was transcribed from screenshots and has not been independently verified; the source supplies no explanations and flags one answer for review. The portal adds study-guide-based rationales. The portal's mock uses all 65 questions with its default 109-minute practice timer.
 
 After updating the AD0-E606 PDF-derived source, run `python3 tools/import_ajo_developer_pdf.py`, followed by `python3 tools/build_bundle.py`. The full `tools/import_new_tracks.py` importer also includes those questions.
 
-The AD0-E613 track contains the supplied Journey Optimizer B2B Edition guide and 100 practice questions from two supplied tests, with the original files retained in `original-sources/`. The 50 PDF-derived questions use the supplied screenshot-based answer key without invented explanations; one answer carries a verification note. Practice and mock sessions use the entire available question bank, so the 100-question mock is longer than the 50-question official exam.
+The AD0-E613 track contains the supplied Journey Optimizer B2B Edition guide and 100 practice questions from two supplied tests, with the original files retained in `original-sources/`. The 50 PDF-derived questions use the supplied screenshot-based answer key and added study-guide-based rationales; one answer carries a verification note. Practice and mock sessions use the entire available question bank, so the 100-question mock is longer than the 50-question official exam.
+
+Added rationales for AD0-E408, AD0-E606 and AD0-E613 are maintained in `data/practice-explanations.json`; run `python3 tools/apply_practice_explanations.py` after editing them. They supplement the original answer keys and are not independently verified.
 
 After updating the AD0-E613 source files, run `python3 tools/import_ajo_b2b.py` before rebuilding the guide stats, quick revision and bundles.
 

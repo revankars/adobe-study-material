@@ -1676,9 +1676,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "An account audience is a rules-based population evaluated in Experience Platform. It can provide journey entry without manually maintaining a separate named roster.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-002",
@@ -1705,9 +1705,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Role criteria can combine person attributes with relevant interest signals. This identifies evaluators using the broader persona and offer context rather than job title alone.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-003",
@@ -1734,9 +1734,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "A solution interest must be associated with a live roles template. Publishing the template first makes its buying-group roles available for the new offering.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-004",
@@ -1763,9 +1763,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "A static account list captures the approved roster rather than automatically expanding as attributes change. Publishing it makes the predetermined group available for use.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-005",
@@ -1792,9 +1792,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "A solution interest's roles-template association is not changed in place. A second published template and a new solution interest allow a different stakeholder design without disrupting existing groups.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-006",
@@ -1821,9 +1821,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "The source describes the stages framework as shared across the deployment. Business units should agree on a common framework rather than assuming independent active frameworks for each unit.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-007",
@@ -1850,9 +1850,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Only a live roles template is eligible for association with a solution interest. Publishing the correctly configured draft makes it available downstream.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-008",
@@ -1883,9 +1883,9 @@
       "correctAnswers": [
         "opt-d"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Buying-group creation pairs an account audience, which identifies the target accounts, with a solution interest, which identifies the offering and associated role design.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-009",
@@ -1912,9 +1912,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Separate solution interests represent the two offerings and can each be associated with the relevant published roles template. This accommodates different buying committees.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-010",
@@ -1941,9 +1941,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Multiple transitions let a stage define distinct conditions and destination stages. Each qualifying activity can therefore lead to its configured next stage.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-011",
@@ -1970,9 +1970,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Filtering for the required populated account field excludes records that cannot satisfy the downstream operational prerequisite, even when their other audience attributes match.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-012",
@@ -1999,9 +1999,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "The source describes buying-group names as generated from the account and solution interest. The read-only label is not a manually entered name in that creation workflow.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-013",
@@ -2028,9 +2028,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "A custom role covers the missing responsibility, while the role template's matching criteria support automatic assignment. Reusing the template applies the role logic to associated offerings.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-014",
@@ -2057,9 +2057,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "A static account list preserves the approved company roster instead of adding accounts that later match similar rules. Publish the list for use in the pilot.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-015",
@@ -2095,9 +2095,9 @@
         "opt-d",
         "opt-e"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "The roles template determines which stakeholder personas are represented, and the account audience determines which companies are targeted. Both should match Sales' agreed model before creating groups.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-016",
@@ -2124,9 +2124,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "A listener timeout defines how long the journey waits for the event. When the event does not occur in that period, the timeout path provides the requested fallback.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-017",
@@ -2153,9 +2153,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "The supplied key directs the author to duplicate the live journey and make structural changes in the draft. The new design can then be reviewed and published through its lifecycle.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-018",
@@ -2182,9 +2182,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "A Listen for an event node pauses the relevant path until the specified account event occurs or a configured timeout is reached.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-019",
@@ -2211,9 +2211,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "A people-level split routes individual members according to person conditions while remaining within the surrounding account journey context.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-020",
@@ -2240,9 +2240,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "A downstream account-level split evaluates additional company conditions for the accounts reaching that branch. It does not substitute person-level criteria for account criteria.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-021",
@@ -2269,9 +2269,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "A listener configured for the completeness-score change and the relevant solution interest reacts to the change for that offering focus.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-022",
@@ -2298,9 +2298,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "The split cannot be removed while its branches still contain dependent downstream nodes. Remove those branch nodes first, then delete the split.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-023",
@@ -2327,9 +2327,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Waiting from the end of the journey bases re-entry timing on completion, preventing the next entry from being scheduled relative to the original start while the account remains in progress.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-024",
@@ -2356,9 +2356,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "The stated schedule limits entry to its configured date and time. Meeting the audience conditions later does not by itself override that entry schedule.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-025",
@@ -2385,9 +2385,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Actions, event listeners, waits, splits and merges are the journey nodes that express the requested communication, response handling and subsequent path reunification.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-026",
@@ -2414,9 +2414,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Journey status indicates where an item is in its lifecycle and therefore whether the relevant editing actions are available. Review it before attempting a change.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-027",
@@ -2443,9 +2443,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "The supplied guardrail disallows nesting a people-level split inside another people-level split. Restructure the person conditions instead of adding the nested split.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-028",
@@ -2472,9 +2472,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Account lists provide an alternative to consuming another Real-Time CDP account audience. The source identifies static or dynamic account lists for this use case; verify the chosen list's maintenance behavior before relying on manual changes.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-029",
@@ -2501,9 +2501,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Aborting stops the journey rather than merely preventing new entry. The requirement explicitly includes stopping accounts already waiting or progressing through it.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-030",
@@ -2530,9 +2530,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "The supplied key identifies a missing journey end date as the publishing blocker. Setting it satisfies that scheduling prerequisite once the other stated requirements are met.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-031",
@@ -2559,9 +2559,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Importing the delivered assets starts with the existing email build instead of rebuilding its layout. The designer can then be used for the required edits and review.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-032",
@@ -2588,9 +2588,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Conditional content defines alternative versions of a component and rules for selecting them. The manufacturing-account condition selects one hero, with a default for other recipients.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-033",
@@ -2617,9 +2617,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Simulate content renders the email against a selected profile so the author can inspect personalization and message output after completing required fields.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-034",
@@ -2646,9 +2646,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "An SMS is delivered to individual people, even when the trigger concerns an account or buying group. A people-level action targets the selected members.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-035",
@@ -2675,9 +2675,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "A Take an action node targeted to People applies the communication to individual recipients rather than treating the account as the delivery endpoint.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-036",
@@ -2704,9 +2704,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "The supplied key favors experiences built on compatible Journey Optimizer B2B Edition or Marketo Engage templates because they retain broader editing support after transfer.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-037",
@@ -2733,9 +2733,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "The Contact coverage intersection combines role and solution interest. Selecting its cell reveals the people underlying that coverage measure.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-038",
@@ -2762,9 +2762,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Role acquisition over time in Role Insights shows the addition of buying-group members by role over a period. Compare that trend with campaign timing without assuming causation.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-039",
@@ -2791,9 +2791,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "The supplied key describes node totals as updating after an account completes the node. The study guide conflicts with that interpretation, so verify the current journey-map reporting behavior before relying on it.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source.",
       "verification": "This is the answer shown in your PDF. It appears to conflict with Section 4 of the study guide I wrote, which said the map shows live counts for live journeys. Check Adobe's journey map documentation before relying on either."
     },
     {
@@ -2821,9 +2821,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "A listener's event, conditions and timeout determine whether accounts advance from that specific step. Inspecting those settings first isolates a local configuration issue.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-041",
@@ -2850,9 +2850,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "The buying-group engagement score is normalized to a 0–100 scale, allowing a consistent comparison of weighted recorded engagement across groups.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-042",
@@ -2879,9 +2879,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Outcome totals show how many accounts were routed by each condition. Comparing them identifies whether the decision node, rather than a later step, explains the drop in volume.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-043",
@@ -2908,9 +2908,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "The Buying Groups Overview includes the distribution by solution interest. Drill Through opens the underlying records behind a selected visualization.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-044",
@@ -2937,9 +2937,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "A journey listener cannot use a source signal until its event definition and needed condition fields are enabled in the administrative configuration. Confirm that availability before debugging individual node rules.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-045",
@@ -2966,9 +2966,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "The supplied key identifies Manage Messages Presets as the permission for creating and maintaining these channel configurations. Check the current permission mapping in the environment.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-046",
@@ -2995,9 +2995,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Engagement score weighting configuration manages the models and their lifecycle. Updating the active weighting changes how configured activity values contribute to the score.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-047",
@@ -3024,9 +3024,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "The source identifies Marketo Engage as the connected product with which shared communication limits can be used. Shared rules help coordinate frequency across the integration.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-048",
@@ -3057,9 +3057,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Email delivery requires a mapped and populated person email address. Without that field the system lacks the recipient address needed for email functionality.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-049",
@@ -3086,9 +3086,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "Experience Platform provides the unified B2B account and person data used by the journey application. Journey orchestration consumes that data rather than replacing Platform as the underlying source.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e613-pdf-050",
@@ -3115,9 +3115,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
+      "explanation": "The Events tab within XDM Classes is where administrators enable the event fields made available to AJO B2B. Configure those fields before using them in event conditions.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-B2B-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     }
   ]
 }

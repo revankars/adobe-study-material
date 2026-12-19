@@ -521,9 +521,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "Sandbox access is assigned through the user's role in Experience Platform. The production sandbox must be included in that role before it can appear as an authorized destination.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-002",
@@ -550,9 +550,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "The SMS channel configuration connects the provider credentials to an SMS surface. Its subdomain supports shortened links and click tracking in addition to sending messages.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-003",
@@ -579,9 +579,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "An active allow list restricts sending to permitted addresses, but it does not override suppression. The address must be allowed and must not be suppressed.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-004",
@@ -608,9 +608,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "A sandbox partitions Platform resources and activities within an organization so development can be isolated from production. The source distinguishes production and development sandboxes.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-005",
@@ -642,9 +642,9 @@
         "opt-a",
         "opt-d"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "Landing pages depend on a configured landing-page subdomain and a corresponding preset. Missing either prerequisite prevents the user from creating the page.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-006",
@@ -671,9 +671,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "A domain-level allow list containing only the corporate domain permits those internal proofs but excludes recipients at other domains. Check the allow-list configuration before investigating message content.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-007",
@@ -700,9 +700,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "A custom action calls an external service from a journey. It can pass the required profile and notification data to the existing third-party messaging solution.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-008",
@@ -729,9 +729,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "The source identifies these channel infrastructure resources as shared across sandboxes, unlike sandbox-scoped content and activities. Confirm current sharing rules before changing shared configuration.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-009",
@@ -758,9 +758,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "A system-generated unitary event uses an event identifier in the event schema and orchestration configuration to recognize the incoming event and associate it with the journey.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-010",
@@ -787,9 +787,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "The suppression API supports loading addresses that must not receive messages. A CSV formatted to its bulk-upload requirements allows the existing suppression list to be onboarded programmatically.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-011",
@@ -816,9 +816,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "A published journey is changed through a new version. Edit and test that version, then publish it so the production change follows the version lifecycle.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-012",
@@ -845,9 +845,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "Closing a journey prevents new entries while allowing profiles already in progress to continue. This differs from stopping a journey immediately.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-013",
@@ -874,9 +874,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "The source identifies the report's Modify and Reset controls as the way to restore its default widget layout. Resetting the layout returns removed default widgets.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-014",
@@ -903,9 +903,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "Publishing the new version closes the previous version to new entries. Profiles already in that version follow its existing lifecycle rather than entering the old version anew.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-015",
@@ -932,9 +932,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "A read-audience entry selects the population, and a condition can restrict the audience used for the initial send. Gradually increasing the eligible volume supports an IP warm-up plan.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-016",
@@ -961,9 +961,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "An external data source can retrieve the current inventory value for use in a journey condition. Evaluate that condition before the message action so out-of-stock products do not trigger the send.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-017",
@@ -990,9 +990,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "An alternative timeout or error path handles the activity failure within the journey. Consequently an individual can take that path without necessarily being counted as a failed individual journey.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-018",
@@ -1019,9 +1019,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "A streaming audience combines the residence criterion with the recent page-visit event. An audience-qualification entry on Enter starts the journey when a profile newly qualifies.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-019",
@@ -1048,9 +1048,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "The journey's Live Report provides current performance information. Excluding test events prevents test activity from being mixed into the reported production interpretation.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-020",
@@ -1077,9 +1077,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "Force re-entrance on recurrence allows a recurring read-audience journey to restart a qualifying profile even when an earlier occurrence is still in progress.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-021",
@@ -1106,9 +1106,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "An offer needs content appropriate to each delivery channel. Channel-specific representations and placements let the same decision supply a usable email or SMS representation for the selected channel.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-022",
@@ -1135,9 +1135,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "Decision Management records its events in Platform datasets. Locate the relevant dataset and use a supported export workflow to make the event data available to the external analytics system.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-023",
@@ -1164,9 +1164,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "The supplied key identifies the Decisioning API for retrieving offer decisions and associated offer details. Check the current response schema for the metadata fields required by the integration.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-024",
@@ -1193,9 +1193,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "Simulation evaluates a decision scope and placement against a test profile. The results show which offer would be returned so the author can validate the targeted experience.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-025",
@@ -1227,9 +1227,9 @@
         "opt-b",
         "opt-d"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "A dynamic collection can omit an offer that lacks a required tag, while a manually selected collection omits offers not added to it. Check the collection type and its membership criteria.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-026",
@@ -1256,9 +1256,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "Code View exposes the simulation request and response. Comparing the submitted profile, placement and scope with the returned payload helps locate a configuration or eligibility problem.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-027",
@@ -1285,9 +1285,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "Eligibility determines which offers can participate; ranking determines their order among eligible offers. Review the decision scope's ranking method when the eligible offer selected is not the intended best offer.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-028",
@@ -1319,9 +1319,9 @@
         "opt-b",
         "opt-d"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "Separate eligibility criteria allow the collections to be evaluated as distinct parts of the decision. Ordering the higher-priority collection first expresses the intended evaluation sequence.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-029",
@@ -1348,9 +1348,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "A fallback offer is the default when no personalized offer qualifies; it is not configured with a personalized eligibility rule. Check the offer type before looking for that rule.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-030",
@@ -1377,9 +1377,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "A simulation combines test profiles with decision scopes and placements to show the resulting offer decisions. Comparing results across profiles checks whether targeting and offer selection behave as intended.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-031",
@@ -1406,9 +1406,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "The intended format requires an abbreviated month plus the formatted day and year. The supplied key's code computes a month label but does not output it, so the marked choice cannot be relied on without correcting or verifying the source.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source.",
       "verification": "This is the answer shown in your PDF. As transcribed, option C does not output the dispMonth variable it builds, so it would print only the day and year. Check this question against the original PDF before relying on it.",
       "codeOptions": true
     },
@@ -1437,9 +1437,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "The keyed configuration uses a push campaign, the appropriate push surface and rapid delivery mode for an urgent send. Audience eligibility and consent still need to be satisfied.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-033",
@@ -1466,9 +1466,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "Send-Time Optimization selects an expected engagement time for each recipient rather than sending all messages at one shared clock time. Availability and configuration should be checked for the chosen channel.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-034",
@@ -1495,9 +1495,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "The event's productListItems is an array, so the template iterates over it and reads each product's fields inside the loop. A valid event path and populated product fields are also necessary for rendering.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source.",
       "codeOptions": true
     },
     {
@@ -1525,9 +1525,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "Each proof recipient receives a rendering for each selected test profile. Five test profiles therefore produce five proof messages per recipient.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-036",
@@ -1554,9 +1554,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "The like helper checks a string against a pattern. Placing % on both sides of es matches that sequence anywhere in the city value.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source.",
       "codeOptions": true
     },
     {
@@ -1584,9 +1584,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "A proof can be targeted but excluded when the selected profile does not meet the channel's consent requirements. Review the profile's email consent and the proof exclusion details.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-038",
@@ -1613,9 +1613,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "The fallback expression supplies there when the referenced first-name value is unavailable. It avoids the malformed contains expression and keeps the message renderable when the attribute is missing.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source.",
       "codeOptions": true
     },
     {
@@ -1643,9 +1643,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "The message's email parameters identify the attribute used as the recipient address. If the German branch points to an unpopulated or incorrect attribute, the send fails even when the profile has an address elsewhere.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-040",
@@ -1672,9 +1672,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "The source recommends changing branch order for a subsequent test so the desired path can be exercised. Also use a test profile whose attributes satisfy that branch's conditions.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-041",
@@ -1701,9 +1701,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "A ZIP package can contain the supplied HTML, CSS and image assets together. Importing the package preserves the relationships needed for the email designer to load the existing build.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-042",
@@ -1730,9 +1730,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "Unexpected profile stitching starts with identity relationships and the data sources supplying them. Inspect the Identity Graph for shared or incorrectly populated identifiers before altering merge behavior.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-043",
@@ -1759,9 +1759,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "Identity fields must use a supported identity field type; the keyed answer uses a string. Represent the numeric-looking CRM identifier as a string so it can be selected as an identity.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-044",
@@ -1788,9 +1788,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "A merge policy controls how Profile reconciles fragments from multiple datasets. Dataset precedence can prioritize CRM values when source attributes conflict.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-045",
@@ -1817,9 +1817,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "A single qualifying purchase event within the specified three-hour window can be expressed as a streaming audience when its rule meets streaming-evaluation requirements.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-046",
@@ -1846,9 +1846,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "A daily batch audience can identify profiles whose account creation month and day match today regardless of year. Its nightly evaluation supports the following morning's scheduled delivery in this scenario.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-047",
@@ -1875,9 +1875,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "XDM ExperienceEvent represents time-stamped interactions such as link clicks. It is the event-oriented schema class, rather than a record class for relatively current profile attributes.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-048",
@@ -1904,9 +1904,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "The three datasets use separate declared identity values: personal email, work email and CRM account number. The matching personal-email text in the account dataset is not marked as an identity, so it does not by itself establish the identity link assumed by the scenario.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-049",
@@ -1933,9 +1933,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "The supplied key points to the email tracking event dataset, which records email interactions. The source does not establish that this dataset represents current subscription-list membership; verify the appropriate dataset before using this answer.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e606-pdf-050",
@@ -1967,9 +1967,9 @@
         "opt-c",
         "opt-d"
       ],
-      "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
+      "explanation": "Both choices create a batch dataflow for the initial load: one connects directly to the supported cloud source, and the other first moves files to SFTP. Choose based on supported connectors, transfer costs and operational requirements.",
       "incorrectExplanations": {},
-      "explanationSource": "AJO-Developer-Practice-Test-from-PDF.html"
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     }
   ]
 }

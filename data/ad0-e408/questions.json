@@ -29,9 +29,10 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "See study guide section on activity selection - testing strategy",
+      "explanation": "Experience Targeting assigns an experience to a defined audience. It suits targeted messaging when the objective is delivery to each segment rather than a statistical contest between variants.",
       "incorrectExplanations": {},
-      "chapterId": "planning_strategy"
+      "chapterId": "planning_strategy",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e408-practice-005",
@@ -94,9 +95,10 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "See study guide section on testing best practices - pitfalls",
+      "explanation": "An early lift based on only 30% of the planned sample is unstable and may reflect a novelty effect. Continue through the planned sample and test period rather than declaring a winner from the initial peak.",
       "incorrectExplanations": {},
-      "chapterId": "planning_strategy"
+      "chapterId": "planning_strategy",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e408-practice-009",
@@ -225,9 +227,10 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "See study guide section on activity priority & collision resolution",
+      "explanation": "Under the collision scenario described in the study guide, the qualifying activity with the highest configured priority takes precedence. Priority 750 is higher than 500 and 100.",
       "incorrectExplanations": {},
-      "chapterId": "configuring_managing"
+      "chapterId": "configuring_managing",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e408-practice-013",
@@ -257,9 +260,10 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "See study guide section on qa preview settings - isolation vs. realistic",
+      "explanation": "Turning default content for other activities off allows their collision behavior to be included in QA. Matching audience rules on tests whether the preview visitor actually qualifies for the targeted activity.",
       "incorrectExplanations": {},
-      "chapterId": "configuring_managing"
+      "chapterId": "configuring_managing",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e408-practice-014",
@@ -289,9 +293,10 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "See study guide section on activity configuration - success metrics",
+      "explanation": "The supplied key selects the first-order-only interpretation. Revenue reporting depends on the configured goal and counting settings; verify this answer against current Adobe documentation before relying on it.",
       "incorrectExplanations": {},
-      "chapterId": "configuring_managing"
+      "chapterId": "configuring_managing",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e408-practice-015",
@@ -321,9 +326,10 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "See study guide section on activity experience configuration",
+      "explanation": "With one offer chosen at each location, multiply the choices: 5 × 3 × 2 × 4 = 120 possible combinations. The number describes possible combinations, not a guarantee that every combination receives equal traffic.",
       "incorrectExplanations": {},
-      "chapterId": "configuring_managing"
+      "chapterId": "configuring_managing",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e408-practice-016",
@@ -386,9 +392,10 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "See study guide section on automated personalization report interpretation",
+      "explanation": "An activity-level aggregate does not establish that personalization improves every offer or visitor type. Compare the targeted and random results at offer level and check whether each comparison has enough evidence.",
       "incorrectExplanations": {},
-      "chapterId": "configuring_managing"
+      "chapterId": "configuring_managing",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e408-practice-018",
@@ -418,9 +425,10 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "See study guide section on activity-only vs. reusable audiences",
+      "explanation": "For the metric-dependency part of this combined question, making the purchase metric depend on the comparison-click metric restricts the later success event to visitors who first met the earlier condition. The preceding one-time audience scenario is a separate question and does not match these answer choices.",
       "incorrectExplanations": {},
-      "chapterId": "configuring_managing"
+      "chapterId": "configuring_managing",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e408-practice-021",
@@ -450,9 +458,10 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "See study guide section on confidence and significance",
+      "explanation": "The planned sample has not yet been reached and the stated confidence is below the scenario's 95% criterion. Continuing avoids treating an early, underpowered result as final.",
       "incorrectExplanations": {},
-      "chapterId": "testing_analysis"
+      "chapterId": "testing_analysis",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e408-practice-022",
@@ -482,9 +491,10 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "See study guide section on lift calculation and interpretation",
+      "explanation": "The absolute difference is 4.8% minus 3.2%, or 1.6 percentage points. Relative lift divides that difference by the 3.2% control rate, yielding 50%.",
       "incorrectExplanations": {},
-      "chapterId": "testing_analysis"
+      "chapterId": "testing_analysis",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e408-practice-023",
@@ -514,9 +524,10 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "See study guide section on automated personalization - important attributes misinterpretation",
+      "explanation": "An attribute-importance report describes the model's use of predictive attributes; it does not establish that the attribute caused a corresponding share of conversions. Treat the percentage as model information, not a causal effect.",
       "incorrectExplanations": {},
-      "chapterId": "testing_analysis"
+      "chapterId": "testing_analysis",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e408-practice-024",
@@ -546,9 +557,10 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "See study guide section on novelty effect in a/b testing",
+      "explanation": "The declining lift illustrates why an early result can overstate a longer-running effect. The latest observed lift is about 5%, although confidence and stability do not prove that the true effect is exactly 5%.",
       "incorrectExplanations": {},
-      "chapterId": "testing_analysis"
+      "chapterId": "testing_analysis",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e408-practice-025",
@@ -578,9 +590,10 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "See study guide section on multivariate testing interpretation",
+      "explanation": "Element contribution analysis examines the influence of individual elements across combinations, whereas an experience report alone compares whole combinations. Use it to investigate which component is associated with the strongest effect.",
       "incorrectExplanations": {},
-      "chapterId": "testing_analysis"
+      "chapterId": "testing_analysis",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e408-practice-026",
@@ -643,9 +656,10 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "See study guide section on activity delivery troubleshooting",
+      "explanation": "A competing higher-priority activity can prevent the expected experience from appearing in a collision. After checking activation, dates, URL and eligibility, inspect overlapping activities and their priorities.",
       "incorrectExplanations": {},
-      "chapterId": "testing_analysis"
+      "chapterId": "testing_analysis",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e408-practice-028",
@@ -708,9 +722,10 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "See study guide section on preset validation issue",
+      "explanation": "The preset depends on an audience that is no longer available. Restore the required audience or update the preset to reference a valid equivalent; verify the restored reference because recreating a same-named audience may produce a different identifier.",
       "incorrectExplanations": {},
-      "chapterId": "testing_analysis"
+      "chapterId": "testing_analysis",
+      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
     },
     {
       "id": "ad0-e408-q1",

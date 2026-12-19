@@ -8,6 +8,7 @@ import re
 from bs4 import BeautifulSoup
 
 from import_ajo_b2b import extract_array
+from apply_practice_explanations import apply_explanation, load_explanations
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SOURCE = "AJO-Developer-Practice-Test-from-PDF.html"
@@ -64,6 +65,7 @@ def extract_pdf_questions():
     if len(rows) != 50:
         raise ValueError(f"Expected 50 questions, found {len(rows)}")
     questions = []
+    explanations = load_explanations()
     for index, row in enumerate(rows, 1):
         if not 4 <= len(row) <= 6:
             raise ValueError(f"Unexpected format for question {index}")
@@ -85,9 +87,9 @@ def extract_pdf_questions():
             "type": "multi" if len(answers) > 1 else "single", "question": stem,
             "options": [{"id": f"opt-{chr(97 + i)}", "text": option} for i, option in enumerate(options)],
             "correctAnswers": [f"opt-{chr(97 + answer)}" for answer in answers],
-            "explanation": "Answer key taken from the supplied PDF-derived test. The source gives no rationale.",
             "incorrectExplanations": {}, "explanationSource": SOURCE,
         }
+        apply_explanation(question, explanations)
         if len(row) >= 5 and row[4]:
             question["verification"] = row[4]
         if len(row) >= 6 and row[5]:

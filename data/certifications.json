@@ -177,7 +177,7 @@
   {
     "id": "ad0-e408",
     "studyUpdated": "2026-12-16",
-    "practiceUpdated": "2026-11-22",
+    "practiceUpdated": "2026-12-19",
     "name": "Adobe Target Business Practitioner Professional",
     "code": "AD0-E408",
     "description": "Adobe Target business-practitioner study track.",
@@ -1017,7 +1017,7 @@
   {
     "id": "ad0-e606",
     "studyUpdated": "2026-12-16",
-    "practiceUpdated": "2026-12-05",
+    "practiceUpdated": "2026-12-19",
     "name": "Adobe Journey Optimizer Developer Expert",
     "code": "AD0-E606",
     "description": "Journey Optimizer developer track: journeys, offers, content, data modeling and troubleshooting.",
@@ -1234,7 +1234,7 @@
   {
     "id": "ad0-e613",
     "studyUpdated": "2026-12-16",
-    "practiceUpdated": "2026-12-05",
+    "practiceUpdated": "2026-12-19",
     "name": "Adobe Journey Optimizer B2B Edition Business Practitioner Professional",
     "code": "AD0-E613",
     "description": "Business-practitioner study track for account segmentation, buying groups, journeys, assets, analytics and administration in Journey Optimizer B2B Edition.",
@@ -1865,7 +1865,6 @@
     "id": "ad0-e610",
     "studyUpdated": "2026-12-16",
     "practiceUpdated": "2026-12-19",
-    "practiceNotice": "The 50 newly supplied questions use the source's answer key and explanations, which have not been independently verified. Some answers include additional source notes.",
     "name": "Adobe Customer Journey Analytics Developer Professional",
     "code": "AD0-E610",
     "description": "Customer Journey Analytics developer study track covering Connections, Data Views, validation, reporting and Adobe Experience Platform administration.",

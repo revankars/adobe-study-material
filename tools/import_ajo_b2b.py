@@ -4,6 +4,7 @@ import json
 import pathlib
 import re
 from bs4 import BeautifulSoup
+from apply_practice_explanations import apply_explanation, load_explanations
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "original-sources"
@@ -150,6 +151,7 @@ def main():
     pdf_questions = extract_array(pdf_script, "Q", template_strings=True)
     if len(pdf_questions) != 50:
         raise ValueError(f"Expected 50 PDF test questions, found {len(pdf_questions)}")
+    explanations = load_explanations()
     for index, item in enumerate(pdf_questions, 1):
         if len(item) not in (4, 5):
             raise ValueError(f"PDF question {index} has an unexpected format")
@@ -172,10 +174,10 @@ def main():
             "question": stem,
             "options": [{"id": f"opt-{LETTERS[i]}", "text": text} for i, text in enumerate(options)],
             "correctAnswers": [f"opt-{LETTERS[i]}" for i in answer_indices],
-            "explanation": "No explanation was provided in the supplied test. The answer key comes from the PDF screenshots.",
             "incorrectExplanations": {},
             "explanationSource": PDF_EXAM_SOURCE,
         }
+        apply_explanation(question, explanations)
         if len(item) == 5:
             question["verification"] = item[4]
         questions.append(question)

@@ -39,6 +39,9 @@ export function setAnswer(session, optionId) {
     selected.add(optionId);
   }
   session.answers[question.id] = [...selected];
+  if (session.mode === "learning" && isCorrect(question, session.answers[question.id])) {
+    submitCurrentAnswer(session);
+  }
 }
 
 export function submitCurrentAnswer(session) {

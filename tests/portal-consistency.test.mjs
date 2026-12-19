@@ -70,6 +70,32 @@ test("results do not invent a passing threshold when it is missing", () => {
   assert.equal(configured.threshold, 0.62);
 });
 
+test("correct practice answers reveal feedback after the full selection", () => {
+  const question = {
+    id: "q", type: "multi", question: "Question", topic: "Topic",
+    options: [{ id: "opt-a", text: "A" }, { id: "opt-b", text: "B" }, { id: "opt-c", text: "C" }],
+    correctAnswers: ["opt-a", "opt-b"], explanation: "Why the answers are correct."
+  };
+  const session = createQuizSession([question]);
+  setAnswer(session, "opt-a");
+  assert.doesNotMatch(renderQuiz(session), /Why the answers are correct/);
+  setAnswer(session, "opt-b");
+  assert.match(renderQuiz(session), /Why the answers are correct/);
+  assert.match(renderQuiz(session), /quiz-feedback correct/);
+
+  const incorrect = createQuizSession([question]);
+  setAnswer(incorrect, "opt-c");
+  assert.doesNotMatch(renderQuiz(incorrect), /quiz-feedback/);
+  submitCurrentAnswer(incorrect);
+  assert.match(renderQuiz(incorrect), /quiz-feedback incorrect/);
+
+  const exam = createQuizSession([question], { mode: "exam", kind: "mock" });
+  setAnswer(exam, "opt-a");
+  setAnswer(exam, "opt-b");
+  assert.doesNotMatch(renderQuiz(exam), /Why the answers are correct/);
+  assert.equal(Object.keys(exam.feedback).length, 0);
+});
+
 test("Analytics practice choices include the restored source answers", () => {
   const { questions } = JSON.parse(readFileSync(new URL("../data/ad0-e207/questions.json", import.meta.url)));
   assert.ok(questions.every((question) => question.options.every((option) => option.text !== "[Missing option]")));
@@ -145,7 +171,7 @@ test("all PDF practice questions retain their source answers and score correctly
     assert.equal(question.domainId, exam.domains[domain].id);
     assert.equal(question.type, correct.length > 1 ? "multi" : "single");
     assert.equal(question.verification, verification);
-    assert.match(question.explanation, /No explanation was provided/);
+    assert.ok(question.explanation.length > 30, question.id);
     const session = createQuizSession([question]);
     question.correctAnswers.forEach((answer) => setAnswer(session, answer));
     assert.ok(submitCurrentAnswer(session));
@@ -157,6 +183,27 @@ test("all PDF practice questions retain their source answers and score correctly
   const incomplete = createQuizSession([multi], { mode: "exam", kind: "mock" });
   setAnswer(incomplete, multi.correctAnswers[0]);
   assert.equal(buildResult(incomplete, exam).correct, 0);
+});
+
+test("all practice banks provide substantive feedback for correct answers", () => {
+  const certs = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
+  const overrides = JSON.parse(readFileSync(new URL("../data/practice-explanations.json", import.meta.url)));
+  const seen = new Set();
+  for (const cert of certs.filter((item) => item.contentAvailable)) {
+    const questions = JSON.parse(readFileSync(new URL(`../${cert.questionsFile}`, import.meta.url))).questions;
+    for (const question of questions) {
+      assert.ok(question.explanation?.trim(), question.id);
+      assert.doesNotMatch(question.explanation, /^(See study guide section on|No explanation was provided|Answer key taken from the supplied PDF-derived test\. The source gives no rationale)/, question.id);
+      if (overrides[question.id]) {
+        assert.equal(question.explanation, overrides[question.id], question.id);
+        seen.add(question.id);
+      }
+      const session = createQuizSession([question]);
+      question.correctAnswers.forEach((answer) => setAnswer(session, answer));
+      assert.ok(renderQuiz(session).includes(escapeHtml(question.explanation)), question.id);
+    }
+  }
+  assert.equal(seen.size, Object.keys(overrides).length);
 });
 
 test("CJA practice and mock sessions score all supplied questions and support search", () => {
@@ -195,6 +242,7 @@ test("CJA professional practice and mock sessions score both question sets", () 
   const supplied = questions.filter((question) => question.id.startsWith("ad0-e610-supplied-"));
   assert.equal(questions.length, 100);
   assert.equal(cert.questionCount, 100);
+  assert.equal(cert.practiceNotice, undefined);
   assert.equal(supplied.length, 50);
   assert.equal(new Set(questions.map((question) => question.id)).size, 100);
   assert.equal(supplied.filter((question) => question.type === "multi").length, 7);
