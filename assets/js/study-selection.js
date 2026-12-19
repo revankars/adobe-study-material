@@ -1,4 +1,4 @@
-import { escapeHtml } from "./study.js";
+import { escapeHtml, renderUpdatedDate } from "./study.js";
 
 /**
  * Study Material Selection Component
@@ -31,6 +31,7 @@ export function renderStudyMaterialSelection(certifications) {
           
           <div class="card-body">
             <p class="card-description">${guide.description}</p>
+            <p class="content-dates">${renderUpdatedDate("Study updated", cert.studyUpdated)}</p>
             ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
             
             <div class="card-stats">

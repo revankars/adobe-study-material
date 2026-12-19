@@ -1650,6 +1650,1580 @@
       "explanation": "This mapping reflects the progression from Platform data modeling and storage to CJA connection, data-view configuration, and Workspace analysis.",
       "incorrectExplanations": {},
       "explanationSource": "adobe_cja_50_interactive_practice_exam.html"
+    },
+    {
+      "id": "ad0-e610-supplied-001",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Data ingestion",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A data engineer wants to ingest a large lookup dataset that will exceed the 10 million unique lookups limit for CJA. Which piece of CJA functionality could they use to handle this use case in the best possible way?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Numeric Keys"
+        },
+        {
+          "id": "opt-b",
+          "text": "Identity Map"
+        },
+        {
+          "id": "opt-c",
+          "text": "Algorithmic Pruning"
+        },
+        {
+          "id": "opt-d",
+          "text": "Connection Backfill"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Algorithmic pruning trims a very large lookup dataset down to only the lookup keys that actually appear in the event data, so the dataset stays within the unique-lookup limit while every value you actually report on is still available. Numeric Keys: the key's data type does not change how many unique lookup values there are. Identity Map: used for identities and stitching, not for reducing lookup size. Connection Backfill: loads historical data into a connection; it does not reduce lookup volume. Exam takeaway: Lookup too large → prune it to the keys that are actually used (Algorithmic Pruning).",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html",
+      "verification": "The source notes that this feature name was hard to find in Adobe documentation; the supplied answer key marks Algorithmic Pruning."
+    },
+    {
+      "id": "ad0-e610-supplied-002",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "professional",
+      "type": "multi",
+      "question": "Which of the following is correct about data retention (while enabling rolling data window)?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "No data retention setting exists for profile or lookup datasets."
+        },
+        {
+          "id": "opt-b",
+          "text": "Data retention is set at a connection level and not at a dataset level."
+        },
+        {
+          "id": "opt-c",
+          "text": "Data retention is set at a dataset level and not at a connection level."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a",
+        "opt-b"
+      ],
+      "explanation": "The rolling data window is a connection setting: you turn it on and choose the number of months for the whole connection. It applies to event (time-based) data, so profile and lookup datasets have no retention setting of their own. Dataset level: incorrect. Retention isn't configured per dataset; it's set once for the connection. Exam takeaway: Rolling window = connection level. Profile and lookup datasets have no retention setting.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html",
+      "verification": "The answer key marks TWO correct options. Select both when the question allows multiple answers."
+    },
+    {
+      "id": "ad0-e610-supplied-003",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Data ingestion",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A travel agency wants to set up automated email reminders for visitors who abandoned their cart. To enable this, data about these visitors is needed in AEP to create an audience. Which data ingestion method supports minimum latency?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Machine Learning assisted source connector"
+        },
+        {
+          "id": "opt-b",
+          "text": "Cloud Source Connector"
+        },
+        {
+          "id": "opt-c",
+          "text": "Batch Ingestion"
+        },
+        {
+          "id": "opt-d",
+          "text": "Streaming Ingestion"
+        }
+      ],
+      "correctAnswers": [
+        "opt-d"
+      ],
+      "explanation": "Cart abandonment is time-sensitive. Streaming ingestion sends events to AEP in near real time, so the audience qualifies quickly and the reminder goes out while the visitor is still interested. ML-assisted / Cloud source connectors: these run on scheduled (batch-style) dataflows, which adds latency. Batch ingestion: data arrives in periodic batches, which is too slow for real-time triggers. Exam takeaway: Minimum latency → Streaming Ingestion.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-004",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "When creating a Connection in CJA, what are the 4 dataset types that can be used?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Event, Lookup, Person, Summary"
+        },
+        {
+          "id": "opt-b",
+          "text": "Event, Classification, Person, Summary"
+        },
+        {
+          "id": "opt-c",
+          "text": "Event, Lookup, Profile, Summary"
+        },
+        {
+          "id": "opt-d",
+          "text": "Event, Classification, Profile, Summary"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "A CJA connection accepts Event datasets (time series), Profile datasets (person attributes), Lookup datasets (attributes that enrich a key value) and Summary datasets (aggregated data such as cost). 'Person' is not a dataset type; the correct term is Profile. 'Classification' is Adobe Analytics terminology; in CJA the equivalent is a Lookup dataset. Exam takeaway: Remember E-L-P-S: Event, Lookup, Profile, Summary.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-005",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Data ingestion",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the processing time for live events collected via the Web SDK?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Data is processed and ingested within 90 minutes"
+        },
+        {
+          "id": "opt-b",
+          "text": "Data is processed and ingested within 120 minutes"
+        },
+        {
+          "id": "opt-c",
+          "text": "Data is processed and ingested within 30 minutes"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Per the practice test's answer key, live Web SDK event data is processed and available in CJA within about 90 minutes. 120 minutes and 30 minutes do not match the stated latency. Exam takeaway: Web SDK live data → about 90 minutes.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-006",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Stitching",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A video streaming company uses graph-based stitching to connect its web data and CRM data. Each website record has a persistent ID (Cookie ID), and a Customer ID is captured on login. Some customers log into different accounts using the same browser. Event 1 (2024-11-18 11:50): Cookie 12345, Customer ID undefined. Event 2 (2024-11-18 18:24): Cookie 12345, tom.smith@gmail.com. Event 3 (2024-11-19 09:10): Cookie 12345, jane.doe@gmail.com. Event 4 (2024-11-19 13:10): Cookie 12345, tom.smith@gmail.com. Identify what the stitched ID will be after live and replay stitching has completed.",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "tom.smith@gmail.com"
+        },
+        {
+          "id": "opt-b",
+          "text": "12345"
+        },
+        {
+          "id": "opt-c",
+          "text": "jane.doe@gmail.com"
+        },
+        {
+          "id": "opt-d",
+          "text": "jane.doe@gmail.com | tom.smith@gmail.com"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Graph-based stitching doesn't read the Customer ID on each event. It looks up the cookie in the identity graph, which resolves a shared device to one person ID. The answer key marks jane.doe@gmail.com as the single resolved person ID for cookie 12345. 12345: after stitching, the person ID replaces the cookie once a link exists in the graph. A combined value 'jane | tom': stitching always produces one person ID, never a concatenation. tom.smith@gmail.com: not the value marked in the answer key. Exam takeaway: Stitching produces ONE person ID per event, never a combined value.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html",
+      "verification": "This one is counter-intuitive. Graph resolution on shared devices depends on how the identity graph links the cookie, so review Adobe's graph-based stitching examples before the exam."
+    },
+    {
+      "id": "ad0-e610-supplied-007",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Stitching",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "The CRM team want to ingest data into CJA so it can be stitched with mobile app event data. The CRM dataset contains hashedEmail and analyticsID; the mobile app dataset contains ECID, hashedEmail and analyticsID. What should be selected as the Persistent ID in the mobile app dataset?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "hashedEmail"
+        },
+        {
+          "id": "opt-b",
+          "text": "analyticsID"
+        },
+        {
+          "id": "opt-c",
+          "text": "ECID"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "In stitching, the persistent ID is the device or cookie identifier that's present on every event (ECID). The person ID (for example hashedEmail) is the identifier that's only present when the user is known, and it's used to rewrite those events. hashedEmail and analyticsID: these are the person or transient identifiers used to stitch, not the always-present device ID. Exam takeaway: Persistent ID = always present (ECID). Person ID = known-user ID.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-008",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Data collection",
+      "difficulty": "professional",
+      "type": "multi",
+      "question": "A car retail company wants to track interactions on their website and kiosk in real time (page views, button clicks, 'schedule a test drive'). Which TWO data ingestion methods can they use as part of the data flow?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Kiosk with Web SDK through tag manager, and website with Streaming Ingestion API"
+        },
+        {
+          "id": "opt-b",
+          "text": "Both website and kiosk with Web SDK through tag manager"
+        },
+        {
+          "id": "opt-c",
+          "text": "Website with Web SDK, and kiosk application with Streaming Ingestion API"
+        },
+        {
+          "id": "opt-d",
+          "text": "Both website and kiosk with Streaming Ingestion API"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c",
+        "opt-d"
+      ],
+      "explanation": "Web SDK through tags is the standard approach for a website. A kiosk is a custom application, where the Streaming Ingestion API is the natural fit. Streaming Ingestion API for both channels is also valid real-time collection. Kiosk on Web SDK + website on API: this reverses the natural fit for each channel. Both on Web SDK through tag manager: the answer key doesn't accept this, because tag manager is a web-page deployment method and not suited to a kiosk application. Exam takeaway: Website → Web SDK. Custom app or kiosk → Streaming Ingestion API.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-009",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "professional",
+      "type": "multi",
+      "question": "Which of the following statement(s) is/are true about 'Enable rolling data window'?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The admin can define CJA data retention as a rolling window at the data view level."
+        },
+        {
+          "id": "opt-b",
+          "text": "If the checkbox is unchecked, the Adobe Experience Platform data retention setting supersedes the retention period."
+        },
+        {
+          "id": "opt-c",
+          "text": "The admin can define CJA data retention as a rolling window at the connection level."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b",
+        "opt-c"
+      ],
+      "explanation": "The rolling data window is configured on the connection. When it's not enabled, CJA follows the retention defined in Adobe Experience Platform. Data view level: incorrect, because retention is a connection setting. Exam takeaway: Same idea as Q2: retention lives on the connection.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-010",
+      "chapterId": "section-4-reporting-and-activation-16",
+      "domainId": "domain-4",
+      "topic": "API",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A development team is using the CJA API to extract dimensions and metrics for a third-party tool. The query throws errors saying it could not find the component. Which parameter is incorrect?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Component Type"
+        },
+        {
+          "id": "opt-b",
+          "text": "Component ID"
+        },
+        {
+          "id": "opt-c",
+          "text": "Component Name"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "API requests reference components by their Component ID (for example variables/page_name or metrics/revenue). A wrong or mistyped ID means the component can't be found. Component Type: describes dimension or metric; it isn't what the lookup uses. Component Name: the friendly display name, which isn't used to identify components in API calls. Exam takeaway: APIs use IDs, not display names.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-011",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An Order ID string is captured and available as a component, but there's no Orders count metric. How can the Orders metric be configured in the Data View?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Duplicate 'Order ID', rename it 'Orders', and change the Description to 'Orders'."
+        },
+        {
+          "id": "opt-b",
+          "text": "Duplicate 'Order ID', rename it 'Orders', and change the Dataset Type to Metric."
+        },
+        {
+          "id": "opt-c",
+          "text": "Duplicate 'Order ID', rename it 'Orders', and change the Schema Data Type to Integer."
+        },
+        {
+          "id": "opt-d",
+          "text": "Duplicate 'Order ID', rename it 'Orders', and change the Component Type from Dimension to Metric."
+        }
+      ],
+      "correctAnswers": [
+        "opt-d"
+      ],
+      "explanation": "In a data view, any schema field can be used as a dimension or a metric. Switching the duplicated component's Component Type to Metric counts the occurrences of Order ID, which gives you Orders. Description: only documentation text, with no functional effect. Dataset Type: set in the connection (event, lookup and so on), not on a component. Schema data type: defined in AEP and can't be changed in the data view. Exam takeaway: Dimension ↔ Metric is switched with Component Type.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-012",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Derived fields",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Web uses page_name and the mobile app uses screen_name for similar information. The team wants both in the same CJA dimension. Which derived field function solves this?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "concatenate"
+        },
+        {
+          "id": "opt-b",
+          "text": "summarize"
+        },
+        {
+          "id": "opt-c",
+          "text": "merge fields"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Merge Fields combines values from two or more fields into one dimension: where page_name is empty, screen_name is used, and so on. Concatenate: joins values into one string (for example 'home|home'), which doesn't unify them. Summarize: aggregates values; it doesn't combine fields. Exam takeaway: Same meaning, different field names → Merge Fields.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-013",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An analyst wants to improve data democratization by defining each component in the Data View. In Component Settings, where's the best place to assign a definition?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Context Labels"
+        },
+        {
+          "id": "opt-b",
+          "text": "Description"
+        },
+        {
+          "id": "opt-c",
+          "text": "Component Type"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The Description field holds a plain-language definition that users see in the component's info panel in Workspace. Context Labels: tag components for features such as Journey Canvas or Experimentation; they don't hold definitions. Component Type: dimension or metric only. Exam takeaway: Definitions → Description.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-014",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Derived fields",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A product owner wants a new page name formatted 'domainName : Original Page Name'. The page name is in web.webPageDetails.Name; the domain must be extracted from web.webPageDetails.URL. Which derived field functions are needed?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "URL Parse, Concatenate"
+        },
+        {
+          "id": "opt-b",
+          "text": "Find and Replace, Concatenate"
+        },
+        {
+          "id": "opt-c",
+          "text": "URL Parse, Find and Replace"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "URL Parse extracts the host (domain) from the URL. Concatenate then joins the domain and page name with ' : ' as the delimiter. Find and Replace: can't reliably extract a domain from a URL. URL Parse + Find and Replace: has no step that joins the two values. Exam takeaway: Extract part of a URL → URL Parse. Join values → Concatenate.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-015",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Derived fields",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A comma-delimited string of Customer ID, SKU, Price and Purchase Date is passed into 'Order Info'. You want a dimension containing only the Customer ID. Which derived field function is best?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Get First Value in Delimited List"
+        },
+        {
+          "id": "opt-b",
+          "text": "Split"
+        },
+        {
+          "id": "opt-c",
+          "text": "Regex Replace"
+        },
+        {
+          "id": "opt-d",
+          "text": "Case When"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Customer ID is the first item in the comma-delimited list. 'Get First Value in Delimited List' returns exactly that in one step. Split: also works, but it's more general (you pick an index); the question asks for the best choice. Regex Replace: possible, but more complex than needed. Case When: conditional logic, not string extraction. Exam takeaway: First item of a delimited list → Get First Value in Delimited List.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-016",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Derived fields",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A CJA developer must remove special characters captured in the Page Name field using Derived Fields. Which function should they use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Trim"
+        },
+        {
+          "id": "opt-b",
+          "text": "RegEx Replace"
+        },
+        {
+          "id": "opt-c",
+          "text": "Find and Replace"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The Trim function can remove whitespace and special characters from the start and end of values. The answer key marks it as the intended function. RegEx Replace and Find and Replace can technically do this too, but the answer key expects Trim, which has a built-in special-characters option. Exam takeaway: Remove special characters → Trim.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-017",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A metric should track orders placed on a website, identified by Page Title containing 'confirmation'. How should the metric be configured in the data view?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Insert Page Title into 'Metrics' and set include/exclude values using 'Contains the phrase'."
+        },
+        {
+          "id": "opt-b",
+          "text": "Insert the Confirmation field into 'Metrics' and don't set include/exclude values."
+        },
+        {
+          "id": "opt-c",
+          "text": "Insert the Confirmation field into 'Dimensions' and don't set include/exclude values."
+        },
+        {
+          "id": "opt-d",
+          "text": "Insert Page Title into 'Dimensions' and set include/exclude values using 'Contains the phrase'."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Adding Page Title as a METRIC and using Include/Exclude values ('contains the phrase' confirmation) counts only the events where the page title contains 'confirmation', which is your orders metric. The 'Confirmation' field doesn't exist; the information is in Page Title. Adding it as a dimension produces a list of values, not a count. Exam takeaway: Count events that match a value → metric plus include/exclude values.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-018",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A connection is set up and the admin is creating a Data View. Which setting in the data view manager controls whether a component is reported as a 'dimension' or 'metric'?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Format"
+        },
+        {
+          "id": "opt-b",
+          "text": "Schema data set type"
+        },
+        {
+          "id": "opt-c",
+          "text": "Component Type"
+        },
+        {
+          "id": "opt-d",
+          "text": "Dataset Type"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Component Type determines whether a component behaves as a dimension or a metric. Format: display settings (decimals, currency and so on). Schema or dataset type: defined in AEP or in the connection, not in the data view. Exam takeaway: Dimension vs metric → Component Type.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-019",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "On the 'Configure' step of the Data View configuration, what's the purpose of the External ID field?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The name used when ingesting datasets into CJA from external sources"
+        },
+        {
+          "id": "opt-b",
+          "text": "The name displayed when connecting to CJA from, for example, business intelligence tools"
+        },
+        {
+          "id": "opt-c",
+          "text": "The naming syntax for CJA data exports to external storage"
+        },
+        {
+          "id": "opt-d",
+          "text": "The name needed for an authenticated API connection to CJA"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The External ID is the data view's name as exposed to external tools such as BI tools that connect through the BI extension (for example Power BI or Tableau). The other options describe ingestion, export naming or API authentication, which External ID doesn't control. Exam takeaway: External ID = the name BI tools see.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-020",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An automobile company wants to: analyze views per vehicle model; format the timestamp to show only the date; include only 'Web' channel interactions; exclude sessions with fewer than 3 views. Which options can be configured in CJA to achieve the desired data manipulation?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Include/Exclude Rules and String Contains"
+        },
+        {
+          "id": "opt-b",
+          "text": "String Contains and Date Formatting"
+        },
+        {
+          "id": "opt-c",
+          "text": "Include/Exclude Rules and Date Formatting"
+        },
+        {
+          "id": "opt-d",
+          "text": "String Contains, Include/Exclude Rules, and Date Formatting"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Include/Exclude rules keep only the 'Web' channel (and can exclude low-view cases), and Date Formatting displays the timestamp as a date. 'String Contains' isn't needed: channel = 'Web' is an exact match handled by include/exclude rules. Exam takeaway: Filter values → Include/Exclude. Show only the date → Date formatting.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-021",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "CRM revenues and taxes show inconsistent decimal places in reporting. Which Data View component setting fixes the decimal places?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Format"
+        },
+        {
+          "id": "opt-b",
+          "text": "Include Exclude values"
+        },
+        {
+          "id": "opt-c",
+          "text": "Substring"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The Format setting on a metric controls its display type (decimal, currency, percent) and the number of decimal places. Include/Exclude values: filters which values count. Substring: a string manipulation and not relevant to numeric display. Exam takeaway: Decimal places → Format.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-022",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Lookups",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which schema type is NOT supported when configuring a lookup dataset component?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Boolean"
+        },
+        {
+          "id": "opt-b",
+          "text": "All of the above"
+        },
+        {
+          "id": "opt-c",
+          "text": "Number"
+        },
+        {
+          "id": "opt-d",
+          "text": "Integer"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Per the answer key, Boolean, Number and Integer key types are all unsupported for the lookup-key component. Lookup keys are matched as string values. Choosing a single type is incomplete, because all three are unsupported. Exam takeaway: Lookup keys → string. Boolean, Number and Integer → not supported.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-023",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Derived fields",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A single data view has data from multiple datasets. A developer wants a dimension with friendly names for each Platform Dataset ID. Which derived field function should they use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "classify"
+        },
+        {
+          "id": "opt-b",
+          "text": "summarize"
+        },
+        {
+          "id": "opt-c",
+          "text": "deduplicate"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Classify maps specific values (dataset IDs) to new values (friendly names such as 'Web Data' or 'CRM'), just like a lookup table built inside the data view. Summarize aggregates values, and Deduplicate removes repeated values; neither renames values. Exam takeaway: Map value A → friendly name B → Classify.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-024",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A 'Company Name' dimension has inconsistent capitalization of the first character across data sources. How can values be made consistent in the data view?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Behavior > Count values"
+        },
+        {
+          "id": "opt-b",
+          "text": "Behavior > Lower case"
+        },
+        {
+          "id": "opt-c",
+          "text": "Format > Count values"
+        },
+        {
+          "id": "opt-d",
+          "text": "Format > Lower case"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The Behavior settings for a dimension include 'Lower case', which converts all values to lowercase so variants merge into one line item. Count values: a behavior that counts values; it doesn't change case. 'Format' has no 'Lower case' option for this; case handling is under Behavior. Exam takeaway: Case differences → Behavior > Lower case.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-025",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Users can update a shoe size preference. Segmentation needs three size ranges: 4–7, 7.5–11, 11.5+. What's the correct component configuration for value bucketing?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Collect shoe size as a double (numeric); change the component type to Dimension; configure Value Bucketing ranges."
+        },
+        {
+          "id": "opt-b",
+          "text": "Collect shoe size as a string; configure Value Bucketing ranges."
+        },
+        {
+          "id": "opt-c",
+          "text": "Collect shoe size as a double (numeric); configure Value Bucketing ranges."
+        },
+        {
+          "id": "opt-d",
+          "text": "Collect shoe size as a string; change the component type to Metric; configure Value Bucketing ranges."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Value bucketing applies to numeric fields used as dimensions. The field must be numeric (double, to allow 7.5) and the component type must be Dimension so the buckets appear as line items. String values can't be bucketed by range. Without changing to Dimension, a numeric field defaults to a Metric, which can't show buckets. Exam takeaway: Numeric + Dimension → Value Bucketing.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-026",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A string dimension has values 'liverpool', 'Liverpool' and 'LIVERPOOL'. Which Data View component setting would de-duplicate these case variants?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Behaviour"
+        },
+        {
+          "id": "opt-b",
+          "text": "Metric deduplication"
+        },
+        {
+          "id": "opt-c",
+          "text": "Format"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Behavior > Lower case converts every value to the same case, so the variants become one line item (same concept as Q24). Metric deduplication: prevents double-counting metrics, not case variants of a dimension. Format: display formatting only. Exam takeaway: Case variants → Behavior.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-027",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Derived fields",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Web, CRM and Call Center data appear in the Flow visualization as dataset IDs (for example 123444), which isn't intuitive. How can the analyst show a friendly name such as 'Web Data'?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create a Derived Field and use that dimension in the Flow visualization"
+        },
+        {
+          "id": "opt-b",
+          "text": "Ask the admin to create Annotations"
+        },
+        {
+          "id": "opt-c",
+          "text": "Create filters per dataset ID, name them, and use the filters in the Flow visualization"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A derived field (for example Classify or Case When on Platform Dataset ID) creates a new dimension with friendly names that can be used directly in Flow. Annotations: add notes on charts, not dimension values. Filters: can't become flow nodes in the same way, and the approach is cumbersome. Exam takeaway: Friendly names for IDs → Derived Field.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-028",
+      "chapterId": "section-3-data-validation-and-troubleshooting-16",
+      "domainId": "domain-3",
+      "topic": "Validation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "To compare row counts for dataset 'web data' (table web_data) between AEP and CJA, what's the best Query Service query in AEP?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Select * from web_data;"
+        },
+        {
+          "id": "opt-b",
+          "text": "Select count (*) from web_data;"
+        },
+        {
+          "id": "opt-c",
+          "text": "Select _id from web_data;"
+        },
+        {
+          "id": "opt-d",
+          "text": "Select count(_id) from web_data;"
+        }
+      ],
+      "correctAnswers": [
+        "opt-d"
+      ],
+      "explanation": "count(_id) counts the records by their unique record identifier, which is the record count you compare against CJA events. Select * / Select _id: return rows, not a count, and are heavy on large datasets. count(*): the answer key prefers counting the unique _id. Exam takeaway: Compare counts → count(_id).",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-029",
+      "chapterId": "section-3-data-validation-and-troubleshooting-16",
+      "domainId": "domain-3",
+      "topic": "Bots",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An analyst enabled the IAB/ABC International Spiders and Bots List in the datastream and added the Bot Detection Information field group, but bot data still appears in the data view. Why?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Traffic was not classified in Data Prep."
+        },
+        {
+          "id": "opt-b",
+          "text": "No dataset was created for bot traffic."
+        },
+        {
+          "id": "opt-c",
+          "text": "The dataset was not enabled for Profile."
+        },
+        {
+          "id": "opt-d",
+          "text": "The analyst did not add a filter in their Data View."
+        }
+      ],
+      "correctAnswers": [
+        "opt-d"
+      ],
+      "explanation": "Bot detection in the datastream only FLAGS the traffic (it populates the bot detection fields); it doesn't remove it. To exclude it, you must add a filter in the data view that excludes events flagged as bots. Data Prep classification, a separate dataset, or Profile enablement: none of these remove flagged traffic from reports. Exam takeaway: Detection labels the traffic → a Data View filter removes it.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-030",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Data ingestion",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A developer is ad-hoc uploading a ~1,000-row product metadata CSV (the schema already exists) and wants to validate the data before ingesting it. Which steps validate it?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "After uploading the CSV and ensuring the correct delimiter is selected, validate the displayed sample data"
+        },
+        {
+          "id": "opt-b",
+          "text": "After selecting the appropriate schema, click the Preview button to perform validation"
+        },
+        {
+          "id": "opt-c",
+          "text": "After mapping the fields and ensuring the correct delimiter is selected, validate the displayed sample data"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "In the local file upload workflow, once the file is uploaded and the delimiter is set, AEP shows a sample of the data so you can check it before mapping and ingestion. Preview after selecting the schema: not the validation step in this workflow. After mapping: the sample is checked before mapping. Exam takeaway: Upload → delimiter → check sample → then map.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-031",
+      "chapterId": "section-3-data-validation-and-troubleshooting-16",
+      "domainId": "domain-3",
+      "topic": "Validation",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Dataset 'web data' has 7,650 rows in CJA but 3,825 rows in AEP. AEP has no dataset with ID '5f21c12b732044194bffc1d0'. A breakdown by Platform Dataset ID shows two IDs with 3,825 events each. What's the reason?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "CJA often duplicates the dataset for its processes to stitch datasets properly."
+        },
+        {
+          "id": "opt-b",
+          "text": "The dataset was deleted from AEP after the initial connection, then re-added to CJA with a different Platform Dataset ID."
+        },
+        {
+          "id": "opt-c",
+          "text": "There is a syncing issue between AEP and CJA."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The 50/50 split across two dataset IDs, one of which no longer exists in AEP, shows that the dataset was deleted and re-created. The old data stays in the connection under the old ID, and the new copy is ingested under the new ID, so the count doubles. CJA doesn't duplicate datasets for stitching. A 'sync issue' doesn't explain two distinct dataset IDs. Exam takeaway: Unexpected doubling → break down by Platform Dataset ID.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-032",
+      "chapterId": "section-3-data-validation-and-troubleshooting-16",
+      "domainId": "domain-3",
+      "topic": "Performance",
+      "difficulty": "professional",
+      "type": "multi",
+      "question": "A large Workspace project with many panels loads slowly. Which steps can the analyst take to optimize performance?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Reduce the number of dimensions used"
+        },
+        {
+          "id": "opt-b",
+          "text": "Clear cache and restart the browser"
+        },
+        {
+          "id": "opt-c",
+          "text": "Check the various Query, Network, Browser and Project factors"
+        },
+        {
+          "id": "opt-d",
+          "text": "Check the Analysis Workspace performance report to understand the factors; download it as CSV and share it with Adobe Customer Care or internal IT for further debugging"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c",
+        "opt-d"
+      ],
+      "explanation": "Workspace has a built-in performance report (Help > Performance) that breaks load time into project, query, network and browser factors. You review those factors and can export the report to share with Adobe or IT. Reduce dimensions / clear cache: generic tips that don't diagnose the actual cause. Exam takeaway: Slow project → Workspace performance report (the four factors).",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-033",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Connections",
+      "difficulty": "professional",
+      "type": "multi",
+      "question": "In a Connection, some records were skipped with the reason 'Invalid person ID'. What options fix this?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Fix and filter out invalid users later in Data Views and Reporting"
+        },
+        {
+          "id": "opt-b",
+          "text": "Fix any invalid user IDs in your system before ingesting the data."
+        },
+        {
+          "id": "opt-c",
+          "text": "Use Stitching to populate the undefined or all-zero user IDs with valid user IDs."
+        },
+        {
+          "id": "opt-d",
+          "text": "Invalid Person IDs can be ingested and are not skipped"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b",
+        "opt-c"
+      ],
+      "explanation": "Skipped records never reach CJA, so they must be fixed at the source, or stitching can replace undefined or all-zero IDs with a valid person ID. Fixing later in data views: skipped records aren't in CJA to filter. 'Invalid IDs are not skipped': contradicts the scenario. Exam takeaway: Skipped = never ingested → fix at the source or use stitching.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-034",
+      "chapterId": "section-3-data-validation-and-troubleshooting-16",
+      "domainId": "domain-3",
+      "topic": "Validation",
+      "difficulty": "professional",
+      "type": "multi",
+      "question": "For Year 1, Dataset A has 3,825 events in CJA but 3,830 rows in AEP. What steps can the analyst take to diagnose the discrepancy?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Check if the dataset was deleted in Adobe Experience Platform"
+        },
+        {
+          "id": "opt-b",
+          "text": "Check the Connection's skipped records to see if records were skipped due to missing person ID or timestamp."
+        },
+        {
+          "id": "opt-c",
+          "text": "Check if the Connection was deleted"
+        },
+        {
+          "id": "opt-d",
+          "text": "Check the Data View for skipped records due to missing person ID or timestamp."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a",
+        "opt-b"
+      ],
+      "explanation": "Adobe's discrepancy checklist: (1) break down events by Platform Dataset ID to check whether the dataset was deleted or re-added, and (2) review Connection details for skipped records (missing person ID or timestamp). Connection deleted: there would be no data at all. Data View skipped records: skipped records are reported on the Connection, not the Data View. Exam takeaway: Skipped records → look on the CONNECTION.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-035",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A medical company stores scheduled appointment timestamps with the Date-Time data type. The analyst wants to correlate the day of week the appointment was scheduled with the day of week of the actual appointment. What should they configure?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create a new schema field for Day-of-the-Week (Date-Time) and set the Date-Time format in the Data View to Day of Week."
+        },
+        {
+          "id": "opt-b",
+          "text": "Upload a lookup table with the timestamp and a second column with its Day of Week."
+        },
+        {
+          "id": "opt-c",
+          "text": "Duplicate the timestamp dimension in the Data View and set the Date-Time format to Day of Week."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Date-Time fields in a data view have a Date-Time format setting. Duplicating the component and setting its format to Day of Week creates a day-of-week dimension with no schema change. Do this for each timestamp, then break one down by the other. New schema field: unnecessary schema work. Lookup table: unnecessary, because the data view can derive the day of week itself. Exam takeaway: Need a day/hour/month from a timestamp → duplicate the component and set its Date-Time format.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html",
+      "verification": "The supplied answer key uses the Date-Time format setting on a duplicated component."
+    },
+    {
+      "id": "ad0-e610-supplied-036",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An analyst tracks productListItems.quantity (Integer) and wants to break down products (SKU) by the specific quantities bought each time. What should be configured in the Data View Manager?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create a derived field applying 'Summarise' and 'Math' to quantity."
+        },
+        {
+          "id": "opt-b",
+          "text": "Create a metric 'Quantities Purchased' with Last Touch allocation and Person expiration."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a new dimension 'Quantities Purchased' by adding productListItems.quantity under Dimensions."
+        },
+        {
+          "id": "opt-d",
+          "text": "Integer fields can't be dimensions, so this isn't possible."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Any numeric field can be added as a DIMENSION in a data view. As a dimension, each quantity value (1, 2, 3…) becomes a line item you can use to break down SKU. A metric would SUM quantities, not show distinct values. Integers CAN be dimensions in CJA. Exam takeaway: Want to see values as line items → add the field as a Dimension.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-037",
+      "chapterId": "section-5-aep-platform-administration-16",
+      "domainId": "domain-5",
+      "topic": "Datasets",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A B2B team wants the average Cost per Lead Form Submit for LinkedIn campaigns. How can this be achieved in CJA?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Cost in a Summary dataset; Lead Form Submits in an Event dataset; metric = Lead Form Submits / Cost"
+        },
+        {
+          "id": "opt-b",
+          "text": "Cost in a Summary dataset; Lead Form Submits in an Event dataset; metric = Cost / Lead Form Submits"
+        },
+        {
+          "id": "opt-c",
+          "text": "Cost in a Profile dataset; Lead Form Submits in an Event dataset; metric = Cost / Lead Form Submits"
+        },
+        {
+          "id": "opt-d",
+          "text": "Cost in a Profile dataset; Lead Form Submits in an Event dataset; metric = Lead Form Submits / Cost"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Aggregated ad cost (by campaign and day) belongs in a Summary dataset. Cost per lead = Cost ÷ Lead Form Submits. Profile dataset: holds person attributes, not daily campaign cost. Submits / Cost: that's leads per dollar, the inverse of what's asked. Exam takeaway: Aggregated cost → Summary dataset. 'Cost per X' = Cost / X.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-038",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An organization sells cars and bicycles. In product affinity analysis, the most popular Product Type for bicycles is '4-Wheel Drive'. What was the analyst's mistake?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The dimension was configured to persist for the Session."
+        },
+        {
+          "id": "opt-b",
+          "text": "The dimension's Persistence was set to 'All'."
+        },
+        {
+          "id": "opt-c",
+          "text": "The Product Type dimension's binding dimension was not set to Product Name."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Product Type persisted across events and got attributed to the wrong product. A binding dimension ties the persisted value to the specific product it was set with, so 'bicycle' isn't credited with a car's attribute. Session or 'All' persistence: changes how long values persist, but without binding they'd still attach to the wrong product. Exam takeaway: Attribute attached to the wrong item → binding dimension.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html",
+      "verification": "The source says the PDF answer key was hidden; the displayed answer was inferred from an underlined choice."
+    },
+    {
+      "id": "ad0-e610-supplied-039",
+      "chapterId": "section-4-reporting-and-activation-16",
+      "domainId": "domain-4",
+      "topic": "Exports",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "The Marketing team wants to send the 'Campaign Info' freeform table from a CJA project to their cloud storage. How?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Select all rows, right-click and select 'Export'."
+        },
+        {
+          "id": "opt-b",
+          "text": "Right-click the 'Campaign Info' table and select 'Export full table'."
+        },
+        {
+          "id": "opt-c",
+          "text": "Select 'Share with anyone' in the 'Share' menu."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Full Table Export (right-click the table → Export full table) sends the complete table to a cloud destination such as Amazon S3, Azure, GCP or Snowflake. Exporting selected rows only downloads locally. Sharing gives access to the project; it doesn't export to cloud storage. Exam takeaway: Cloud storage → Export full table.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-040",
+      "chapterId": "section-4-reporting-and-activation-16",
+      "domainId": "domain-4",
+      "topic": "Metrics",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An analyst needs a metric for how many DISTINCT recipients opened a marketing email. How should it be created?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Session metric; emailAction = Open"
+        },
+        {
+          "id": "opt-b",
+          "text": "People metric; emailAction = Open"
+        },
+        {
+          "id": "opt-c",
+          "text": "Event metric; emailAction = Open"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "'Distinct recipients' means unique persons. A people-based metric counts each person once, however many times they open. Session or event metrics count visits or individual opens, which overcounts repeat openers. Exam takeaway: 'Distinct people' → People metric.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-041",
+      "chapterId": "section-4-reporting-and-activation-16",
+      "domainId": "domain-4",
+      "topic": "Filters",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You want a filter that captures only users who interacted with BOTH the website and the mobile app within a 7-day period. Both datasets use 'Logged In ID' as person ID. Which configuration is correct?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Person container, 7-day window, OR condition"
+        },
+        {
+          "id": "opt-b",
+          "text": "Visit container, 7-day window, AND condition"
+        },
+        {
+          "id": "opt-c",
+          "text": "Person container, 7-day window, AND condition"
+        },
+        {
+          "id": "opt-d",
+          "text": "Event container, AND condition"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Person container (across the journey) + AND (both channels) + a 7-day time window (Within). The shared Logged In ID lets CJA link web and app events to the same person. OR: matches either channel. Visit: requires both channels in ONE visit. Event: a single event can't be both web and app. Exam takeaway: Same person, both channels, within N days → Person + AND + time window.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-042",
+      "chapterId": "section-4-reporting-and-activation-16",
+      "domainId": "domain-4",
+      "topic": "Exports",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An e-commerce company wants a daily CSV in Snowflake with each order's revenue, units and last-touch Marketing Channel, to compare against its source of truth. Which method should be used?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Workspace project: Order ID broken down by Marketing Channel (Last Touch), metrics Revenue and Units; send daily as CSV by email."
+        },
+        {
+          "id": "opt-b",
+          "text": "Full Table Export: dimension Marketing Channel (Last Touch); metrics Order ID, Revenue, Units; daily, lookback 'Yesterday', CSV, Snowflake."
+        },
+        {
+          "id": "opt-c",
+          "text": "Workspace project as in option 1; send daily as CSV to the Snowflake account."
+        },
+        {
+          "id": "opt-d",
+          "text": "Full Table Export: dimensions Order ID and Marketing Channel (Last Touch); metrics Revenue and Units; daily, lookback 'Yesterday', CSV, Snowflake."
+        }
+      ],
+      "correctAnswers": [
+        "opt-d"
+      ],
+      "explanation": "Full Table Export delivers to cloud destinations such as Snowflake on a schedule. Order ID must be a DIMENSION (one row per order) with Marketing Channel as a second dimension. 'Daily' plus a 'Yesterday' lookback sends each day's orders. Email delivery doesn't land files in Snowflake. Scheduled projects can't deliver to Snowflake. Order ID as a metric loses the per-order rows. Exam takeaway: Per-order rows to a warehouse → Full Table Export with Order ID as a dimension.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-043",
+      "chapterId": "section-5-aep-platform-administration-16",
+      "domainId": "domain-5",
+      "topic": "Governance",
+      "difficulty": "professional",
+      "type": "multi",
+      "question": "Which labels are of special interest to CJA, preventing data fields from being added to Data Views? (Select two.)",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "C4"
+        },
+        {
+          "id": "opt-b",
+          "text": "C12"
+        },
+        {
+          "id": "opt-c",
+          "text": "C8"
+        },
+        {
+          "id": "opt-d",
+          "text": "C2"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b",
+        "opt-c"
+      ],
+      "explanation": "Per the answer key, C8 (no measurement on the organization's websites or apps) and C12 (no general data export) are the contract labels CJA treats specially: fields carrying them are restricted from being added to data views. C2: export to third parties. C4: no targeting on or off site. Neither is the pair the answer key expects. Exam takeaway: CJA special labels → C8 and C12.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-044",
+      "chapterId": "section-5-aep-platform-administration-16",
+      "domainId": "domain-5",
+      "topic": "Datasets",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An e-commerce company wants to report customer activity based on loyalty points and their expiration date. There are event, profile and lookup datasets for loyalty data. Which dataset should be used?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Event dataset"
+        },
+        {
+          "id": "opt-b",
+          "text": "Profile dataset"
+        },
+        {
+          "id": "opt-c",
+          "text": "Lookup dataset"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Loyalty points and expiration date are attributes of the PERSON, so they belong in a Profile dataset keyed on the person ID. Event: time-stamped actions. Lookup: enriches a non-person key (for example a SKU). Exam takeaway: Attributes of a person → Profile dataset.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-045",
+      "chapterId": "section-1-connections-18",
+      "domainId": "domain-1",
+      "topic": "Data ingestion",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An FSI company with multiple brands has each brand in a separate Adobe Analytics report suite and wants cross-brand analysis in CJA. What are the correct steps to ingest the brands' data via the Analytics source connector?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Select all report suites → schema with AA ExperienceEvent Template → dataflow details → filtering rules → Review & Finish"
+        },
+        {
+          "id": "opt-b",
+          "text": "Select all report suites → schema → filtering rules → dataflow details → Review & Finish"
+        },
+        {
+          "id": "opt-c",
+          "text": "Select one report suite → schema → filtering rules → dataflow details → Review & Finish → repeat for another report suite"
+        },
+        {
+          "id": "opt-d",
+          "text": "Select one report suite → schema → dataflow details → filtering rules → Review & Finish → repeat"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "The Analytics source connector creates ONE dataflow per report suite, so you configure one report suite at a time (select report suite → schema → filtering rules → dataflow details → review) and repeat for each brand. Select all: not possible; one dataflow per report suite. Option 4: puts dataflow details before filtering rules. Exam takeaway: One report suite = one dataflow. Filtering comes before dataflow details.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-046",
+      "chapterId": "section-2-data-views-34",
+      "domainId": "domain-2",
+      "topic": "Data views",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What are the default names of the 3 containers configured for every CJA Data View?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Person, Session, Event"
+        },
+        {
+          "id": "opt-b",
+          "text": "Visitor, Visit, Click"
+        },
+        {
+          "id": "opt-c",
+          "text": "Visitor, Visit, Hit"
+        },
+        {
+          "id": "opt-d",
+          "text": "User, Session, Event"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "CJA data views default to Person, Session and Event (you can rename them). Visitor / Visit / Hit: Adobe Analytics terminology. Exam takeaway: CJA: Person › Session › Event.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-047",
+      "chapterId": "section-4-reporting-and-activation-16",
+      "domainId": "domain-4",
+      "topic": "Workspace",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You notice traffic spikes that match promotions (email launches, social ads). Which CJA feature highlights these key events directly on the visualizations?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Intelligent Alerts"
+        },
+        {
+          "id": "opt-b",
+          "text": "Annotations"
+        },
+        {
+          "id": "opt-c",
+          "text": "Scheduled Projects"
+        },
+        {
+          "id": "opt-d",
+          "text": "Export"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Annotations add dated notes directly on charts and tables, explaining spikes for your team. Intelligent Alerts: notify you when metrics cross thresholds. Scheduled Projects: deliver reports on a schedule. Export: shares or downloads data. Exam takeaway: Notes on a chart → Annotations.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-048",
+      "chapterId": "section-5-aep-platform-administration-16",
+      "domainId": "domain-5",
+      "topic": "Schemas",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which statement is true about a schema enabled for profile?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "It can be deleted entirely from the system."
+        },
+        {
+          "id": "opt-b",
+          "text": "Once enabled for profile, it can be disabled at any time."
+        },
+        {
+          "id": "opt-c",
+          "text": "Once you save a schema enabled for profile, it can no longer be disabled for profile."
+        },
+        {
+          "id": "opt-d",
+          "text": "It can only be modified, but not disabled."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Enabling Profile on a schema is a one-way decision. After saving, it can't be disabled for Profile (and the schema can't simply be deleted). Delete or disable at any time: not allowed after saving. 'Only modified': describes the restriction imprecisely. Exam takeaway: Profile enablement = irreversible once saved.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-049",
+      "chapterId": "section-5-aep-platform-administration-16",
+      "domainId": "domain-5",
+      "topic": "Governance",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A healthcare organization applied PHI and export-restriction governance labels at schema level, but restrictions aren't enforced during data export in CJA. What could be the reason?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The governance team didn't create policies for usage restriction in AEP"
+        },
+        {
+          "id": "opt-b",
+          "text": "There are no governance labels in AEP that restrict data export"
+        },
+        {
+          "id": "opt-c",
+          "text": "This is an error and Adobe Client Care should be contacted"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Labels only CLASSIFY data. Enforcement requires data usage POLICIES in AEP that define which marketing actions (such as export) are blocked for those labels. Export-related labels exist (for example C2 and C12). It isn't a defect; it's a missing configuration step. Exam takeaway: Labels identify → Policies define → Enforcement applies.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
+    },
+    {
+      "id": "ad0-e610-supplied-050",
+      "chapterId": "section-5-aep-platform-administration-16",
+      "domainId": "domain-5",
+      "topic": "Schemas",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A financial services organization is integrating a payment gateway and wants to capture transaction type, amount, date and similar details. Which default schema field group is recommended?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Service Transaction Details"
+        },
+        {
+          "id": "opt-b",
+          "text": "Service Payment Details"
+        },
+        {
+          "id": "opt-c",
+          "text": "Bill Pay Details"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The Service Payment Details field group contains payment transaction fields (transaction amount, ID, date and type). Service Transaction Details: broader service transactions. Bill Pay Details: bill-payment specific. Exam takeaway: Payment gateway → Service Payment Details.",
+      "incorrectExplanations": {},
+      "explanationSource": "CJA_Practice_Questions_Study_Guide.html"
     }
   ]
 }

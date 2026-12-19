@@ -92,6 +92,9 @@ h3 { font-size: 16px; }
 .course-description { min-height: 36px; margin-bottom: 14px; color: #666; font-size: 11px; line-height: 1.55; }
 .course-meta { display: flex; gap: 16px; margin-top: auto; padding: 12px 0; border-top: 1px solid #f0eeec; color: #777; font-size: 10px; }
 .course-meta strong { color: #333; }
+.content-dates { color: var(--muted); font-size: 0.85rem; }
+.date-badge { display: inline-flex; align-items: center; gap: 7px; max-width: 100%; margin: 2px 0; padding: 6px 10px; border: 1px solid #d5e9dd; border-radius: 7px; background: var(--green-soft); color: #225b3a; font-size: 11px; font-weight: 600; line-height: 1.4; }
+.date-badge-icon { flex: 0 0 15px; width: 15px; height: 15px; color: var(--green); }
 .course-card .button { width: 100%; min-height: 34px; font-size: 11px; }
 .metrics-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
 .stat-card { padding: 17px 18px; }

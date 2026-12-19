@@ -4,6 +4,11 @@ export function escapeHtml(value = "") {
   })[character]);
 }
 
+export function renderUpdatedDate(label, date) {
+  const value = date ? `<time datetime="${escapeHtml(date)}">${escapeHtml(date)}</time>` : "Not recorded";
+  return `<span class="date-badge"><svg class="date-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M7 3v4M17 3v4M3 10h18"></path></svg><span>${escapeHtml(label)}: ${value}</span></span>`;
+}
+
 function renderSection(section) {
   const paragraphs = (section.paragraphs || []).map((text) => `<p>${escapeHtml(text)}</p>`).join("");
   const bullets = section.bullets?.length

@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><title>AD0-E610 supplied practice questions</title></head><body><article class="card" id="q1">
+<header class="qhead"><span class="qnum">Q1</span><span class="topic">Data ingestion</span></header>
+<p class="qtext">A data engineer wants to ingest a large lookup dataset that will exceed the 10 million unique lookups limit for CJA. Which piece of CJA functionality could they use to handle this use case in the best possible way?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Numeric Keys</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Identity Map</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">Algorithmic Pruning</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">Connection Backfill</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> C. Algorithmic Pruning</p>
+<h4>Why</h4><p>Algorithmic pruning trims a very large lookup dataset down to only the lookup keys that actually appear in the event data, so the dataset stays within the unique-lookup limit while every value you actually report on is still available.</p>
+<h4>Why not the others</h4><ul><li>Numeric Keys: the key's data type does not change how many unique lookup values there are.</li><li>Identity Map: used for identities and stitching, not for reducing lookup size.</li><li>Connection Backfill: loads historical data into a connection; it does not reduce lookup volume.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Lookup too large → prune it to the keys that are actually used (Algorithmic Pruning).</p><p class="note">Note: The source notes that this feature name was hard to find in Adobe documentation; the supplied answer key marks Algorithmic Pruning.</p></div></details>
+</article><article class="card" id="q2">
+<header class="qhead"><span class="qnum">Q2</span><span class="topic">Connections</span></header>
+<p class="qtext">Which of the following is correct about data retention (while enabling rolling data window)? </p>
+<ol class="opts"><li class="opt correct"><span class="ltr">A</span><span class="otext">No data retention setting exists for profile or lookup datasets.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">Data retention is set at a connection level and not at a dataset level.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Data retention is set at a dataset level and not at a connection level.</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> A. No data retention setting exists for profile or lookup datasets., B. Data retention is set at a connection level and not at a dataset level.</p>
+<h4>Why</h4><p>The rolling data window is a connection setting: you turn it on and choose the number of months for the whole connection. It applies to event (time-based) data, so profile and lookup datasets have no retention setting of their own.</p>
+<h4>Why not the others</h4><ul><li>Dataset level: incorrect. Retention isn't configured per dataset; it's set once for the connection.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Rolling window = connection level. Profile and lookup datasets have no retention setting.</p><p class="note">Note: The answer key marks TWO correct options. Select both when the question allows multiple answers.</p></div></details>
+</article><article class="card" id="q3">
+<header class="qhead"><span class="qnum">Q3</span><span class="topic">Data ingestion</span></header>
+<p class="qtext">A travel agency wants to set up automated email reminders for visitors who abandoned their cart. To enable this, data about these visitors is needed in AEP to create an audience. Which data ingestion method supports minimum latency?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Machine Learning assisted source connector</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Cloud Source Connector</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Batch Ingestion</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">D</span><span class="otext">Streaming Ingestion</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> D. Streaming Ingestion</p>
+<h4>Why</h4><p>Cart abandonment is time-sensitive. Streaming ingestion sends events to AEP in near real time, so the audience qualifies quickly and the reminder goes out while the visitor is still interested.</p>
+<h4>Why not the others</h4><ul><li>ML-assisted / Cloud source connectors: these run on scheduled (batch-style) dataflows, which adds latency.</li><li>Batch ingestion: data arrives in periodic batches, which is too slow for real-time triggers.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Minimum latency → Streaming Ingestion.</p></div></details>
+</article><article class="card" id="q4">
+<header class="qhead"><span class="qnum">Q4</span><span class="topic">Connections</span></header>
+<p class="qtext">When creating a Connection in CJA, what are the 4 dataset types that can be used?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Event, Lookup, Person, Summary</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Event, Classification, Person, Summary</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">Event, Lookup, Profile, Summary</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">Event, Classification, Profile, Summary</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> C. Event, Lookup, Profile, Summary</p>
+<h4>Why</h4><p>A CJA connection accepts Event datasets (time series), Profile datasets (person attributes), Lookup datasets (attributes that enrich a key value) and Summary datasets (aggregated data such as cost).</p>
+<h4>Why not the others</h4><ul><li>'Person' is not a dataset type; the correct term is Profile.</li><li>'Classification' is Adobe Analytics terminology; in CJA the equivalent is a Lookup dataset.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Remember E-L-P-S: Event, Lookup, Profile, Summary.</p></div></details>
+</article><article class="card" id="q5">
+<header class="qhead"><span class="qnum">Q5</span><span class="topic">Data ingestion</span></header>
+<p class="qtext">What is the processing time for live events collected via the Web SDK?</p>
+<ol class="opts"><li class="opt correct"><span class="ltr">A</span><span class="otext">Data is processed and ingested within 90 minutes</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Data is processed and ingested within 120 minutes</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Data is processed and ingested within 30 minutes</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> A. Data is processed and ingested within 90 minutes</p>
+<h4>Why</h4><p>Per the practice test's answer key, live Web SDK event data is processed and available in CJA within about 90 minutes.</p>
+<h4>Why not the others</h4><ul><li>120 minutes and 30 minutes do not match the stated latency.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Web SDK live data → about 90 minutes.</p></div></details>
+</article><article class="card" id="q6">
+<header class="qhead"><span class="qnum">Q6</span><span class="topic">Stitching</span></header>
+<p class="qtext">A video streaming company uses graph-based stitching to connect its web data and CRM data. Each website record has a persistent ID (Cookie ID), and a Customer ID is captured on login. Some customers log into different accounts using the same browser. Event 1 (2024-11-18 11:50): Cookie 12345, Customer ID undefined. Event 2 (2024-11-18 18:24): Cookie 12345, tom.smith@gmail.com. Event 3 (2024-11-19 09:10): Cookie 12345, jane.doe@gmail.com. Event 4 (2024-11-19 13:10): Cookie 12345, tom.smith@gmail.com. Identify what the stitched ID will be after live and replay stitching has completed.</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">tom.smith@gmail.com</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">12345</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">jane.doe@gmail.com</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">jane.doe@gmail.com | tom.smith@gmail.com</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> C. jane.doe@gmail.com</p>
+<h4>Why</h4><p>Graph-based stitching doesn't read the Customer ID on each event. It looks up the cookie in the identity graph, which resolves a shared device to one person ID. The answer key marks jane.doe@gmail.com as the single resolved person ID for cookie 12345.</p>
+<h4>Why not the others</h4><ul><li>12345: after stitching, the person ID replaces the cookie once a link exists in the graph.</li><li>A combined value 'jane | tom': stitching always produces one person ID, never a concatenation.</li><li>tom.smith@gmail.com: not the value marked in the answer key.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Stitching produces ONE person ID per event, never a combined value.</p><p class="note">Note: This one is counter-intuitive. Graph resolution on shared devices depends on how the identity graph links the cookie, so review Adobe's graph-based stitching examples before the exam.</p></div></details>
+</article><article class="card" id="q7">
+<header class="qhead"><span class="qnum">Q7</span><span class="topic">Stitching</span></header>
+<p class="qtext">The CRM team want to ingest data into CJA so it can be stitched with mobile app event data. The CRM dataset contains hashedEmail and analyticsID; the mobile app dataset contains ECID, hashedEmail and analyticsID. What should be selected as the Persistent ID in the mobile app dataset?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">hashedEmail</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">analyticsID</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">ECID</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> C. ECID</p>
+<h4>Why</h4><p>In stitching, the persistent ID is the device or cookie identifier that's present on every event (ECID). The person ID (for example hashedEmail) is the identifier that's only present when the user is known, and it's used to rewrite those events.</p>
+<h4>Why not the others</h4><ul><li>hashedEmail and analyticsID: these are the person or transient identifiers used to stitch, not the always-present device ID.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Persistent ID = always present (ECID). Person ID = known-user ID.</p></div></details>
+</article><article class="card" id="q8">
+<header class="qhead"><span class="qnum">Q8</span><span class="topic">Data collection</span></header>
+<p class="qtext">A car retail company wants to track interactions on their website and kiosk in real time (page views, button clicks, 'schedule a test drive'). Which TWO data ingestion methods can they use as part of the data flow? </p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Kiosk with Web SDK through tag manager, and website with Streaming Ingestion API</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Both website and kiosk with Web SDK through tag manager</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">Website with Web SDK, and kiosk application with Streaming Ingestion API</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">D</span><span class="otext">Both website and kiosk with Streaming Ingestion API</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> C. Website with Web SDK, and kiosk application with Streaming Ingestion API, D. Both website and kiosk with Streaming Ingestion API</p>
+<h4>Why</h4><p>Web SDK through tags is the standard approach for a website. A kiosk is a custom application, where the Streaming Ingestion API is the natural fit. Streaming Ingestion API for both channels is also valid real-time collection.</p>
+<h4>Why not the others</h4><ul><li>Kiosk on Web SDK + website on API: this reverses the natural fit for each channel.</li><li>Both on Web SDK through tag manager: the answer key doesn't accept this, because tag manager is a web-page deployment method and not suited to a kiosk application.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Website → Web SDK. Custom app or kiosk → Streaming Ingestion API.</p></div></details>
+</article><article class="card" id="q9">
+<header class="qhead"><span class="qnum">Q9</span><span class="topic">Connections</span></header>
+<p class="qtext">Which of the following statement(s) is/are true about 'Enable rolling data window'? </p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">The admin can define CJA data retention as a rolling window at the data view level.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">If the checkbox is unchecked, the Adobe Experience Platform data retention setting supersedes the retention period.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">The admin can define CJA data retention as a rolling window at the connection level.</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> B. If the checkbox is unchecked, the Adobe Experience Platform data retention setting supersedes the retention period., C. The admin can define CJA data retention as a rolling window at the connection level.</p>
+<h4>Why</h4><p>The rolling data window is configured on the connection. When it's not enabled, CJA follows the retention defined in Adobe Experience Platform.</p>
+<h4>Why not the others</h4><ul><li>Data view level: incorrect, because retention is a connection setting.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Same idea as Q2: retention lives on the connection.</p></div></details>
+</article><article class="card" id="q10">
+<header class="qhead"><span class="qnum">Q10</span><span class="topic">API</span></header>
+<p class="qtext">A development team is using the CJA API to extract dimensions and metrics for a third-party tool. The query throws errors saying it could not find the component. Which parameter is incorrect?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Component Type</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">Component ID</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Component Name</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> B. Component ID</p>
+<h4>Why</h4><p>API requests reference components by their Component ID (for example variables/page_name or metrics/revenue). A wrong or mistyped ID means the component can't be found.</p>
+<h4>Why not the others</h4><ul><li>Component Type: describes dimension or metric; it isn't what the lookup uses.</li><li>Component Name: the friendly display name, which isn't used to identify components in API calls.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> APIs use IDs, not display names.</p></div></details>
+</article><article class="card" id="q11">
+<header class="qhead"><span class="qnum">Q11</span><span class="topic">Data views</span></header>
+<p class="qtext">An Order ID string is captured and available as a component, but there's no Orders count metric. How can the Orders metric be configured in the Data View?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Duplicate 'Order ID', rename it 'Orders', and change the Description to 'Orders'.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Duplicate 'Order ID', rename it 'Orders', and change the Dataset Type to Metric.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Duplicate 'Order ID', rename it 'Orders', and change the Schema Data Type to Integer.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">D</span><span class="otext">Duplicate 'Order ID', rename it 'Orders', and change the Component Type from Dimension to Metric.</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> D. Duplicate 'Order ID', rename it 'Orders', and change the Component Type from Dimension to Metric.</p>
+<h4>Why</h4><p>In a data view, any schema field can be used as a dimension or a metric. Switching the duplicated component's Component Type to Metric counts the occurrences of Order ID, which gives you Orders.</p>
+<h4>Why not the others</h4><ul><li>Description: only documentation text, with no functional effect.</li><li>Dataset Type: set in the connection (event, lookup and so on), not on a component.</li><li>Schema data type: defined in AEP and can't be changed in the data view.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Dimension ↔ Metric is switched with Component Type.</p></div></details>
+</article><article class="card" id="q12">
+<header class="qhead"><span class="qnum">Q12</span><span class="topic">Derived fields</span></header>
+<p class="qtext">Web uses page_name and the mobile app uses screen_name for similar information. The team wants both in the same CJA dimension. Which derived field function solves this?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">concatenate</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">summarize</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">merge fields</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> C. merge fields</p>
+<h4>Why</h4><p>Merge Fields combines values from two or more fields into one dimension: where page_name is empty, screen_name is used, and so on.</p>
+<h4>Why not the others</h4><ul><li>Concatenate: joins values into one string (for example 'home|home'), which doesn't unify them.</li><li>Summarize: aggregates values; it doesn't combine fields.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Same meaning, different field names → Merge Fields.</p></div></details>
+</article><article class="card" id="q13">
+<header class="qhead"><span class="qnum">Q13</span><span class="topic">Data views</span></header>
+<p class="qtext">An analyst wants to improve data democratization by defining each component in the Data View. In Component Settings, where's the best place to assign a definition?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Context Labels</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">Description</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Component Type</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> B. Description</p>
+<h4>Why</h4><p>The Description field holds a plain-language definition that users see in the component's info panel in Workspace.</p>
+<h4>Why not the others</h4><ul><li>Context Labels: tag components for features such as Journey Canvas or Experimentation; they don't hold definitions.</li><li>Component Type: dimension or metric only.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Definitions → Description.</p></div></details>
+</article><article class="card" id="q14">
+<header class="qhead"><span class="qnum">Q14</span><span class="topic">Derived fields</span></header>
+<p class="qtext">A product owner wants a new page name formatted 'domainName : Original Page Name'. The page name is in web.webPageDetails.Name; the domain must be extracted from web.webPageDetails.URL. Which derived field functions are needed?</p>
+<ol class="opts"><li class="opt correct"><span class="ltr">A</span><span class="otext">URL Parse, Concatenate</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Find and Replace, Concatenate</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">URL Parse, Find and Replace</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> A. URL Parse, Concatenate</p>
+<h4>Why</h4><p>URL Parse extracts the host (domain) from the URL. Concatenate then joins the domain and page name with ' : ' as the delimiter.</p>
+<h4>Why not the others</h4><ul><li>Find and Replace: can't reliably extract a domain from a URL.</li><li>URL Parse + Find and Replace: has no step that joins the two values.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Extract part of a URL → URL Parse. Join values → Concatenate.</p></div></details>
+</article><article class="card" id="q15">
+<header class="qhead"><span class="qnum">Q15</span><span class="topic">Derived fields</span></header>
+<p class="qtext">A comma-delimited string of Customer ID, SKU, Price and Purchase Date is passed into 'Order Info'. You want a dimension containing only the Customer ID. Which derived field function is best?</p>
+<ol class="opts"><li class="opt correct"><span class="ltr">A</span><span class="otext">Get First Value in Delimited List</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Split</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Regex Replace</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">Case When</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> A. Get First Value in Delimited List</p>
+<h4>Why</h4><p>Customer ID is the first item in the comma-delimited list. 'Get First Value in Delimited List' returns exactly that in one step.</p>
+<h4>Why not the others</h4><ul><li>Split: also works, but it's more general (you pick an index); the question asks for the best choice.</li><li>Regex Replace: possible, but more complex than needed.</li><li>Case When: conditional logic, not string extraction.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> First item of a delimited list → Get First Value in Delimited List.</p></div></details>
+</article><article class="card" id="q16">
+<header class="qhead"><span class="qnum">Q16</span><span class="topic">Derived fields</span></header>
+<p class="qtext">A CJA developer must remove special characters captured in the Page Name field using Derived Fields. Which function should they use?</p>
+<ol class="opts"><li class="opt correct"><span class="ltr">A</span><span class="otext">Trim</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">RegEx Replace</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Find and Replace</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> A. Trim</p>
+<h4>Why</h4><p>The Trim function can remove whitespace and special characters from the start and end of values. The answer key marks it as the intended function.</p>
+<h4>Why not the others</h4><ul><li>RegEx Replace and Find and Replace can technically do this too, but the answer key expects Trim, which has a built-in special-characters option.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Remove special characters → Trim.</p></div></details>
+</article><article class="card" id="q17">
+<header class="qhead"><span class="qnum">Q17</span><span class="topic">Data views</span></header>
+<p class="qtext">A metric should track orders placed on a website, identified by Page Title containing 'confirmation'. How should the metric be configured in the data view?</p>
+<ol class="opts"><li class="opt correct"><span class="ltr">A</span><span class="otext">Insert Page Title into 'Metrics' and set include/exclude values using 'Contains the phrase'.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Insert the Confirmation field into 'Metrics' and don't set include/exclude values.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Insert the Confirmation field into 'Dimensions' and don't set include/exclude values.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">Insert Page Title into 'Dimensions' and set include/exclude values using 'Contains the phrase'.</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> A. Insert Page Title into 'Metrics' and set include/exclude values using 'Contains the phrase'.</p>
+<h4>Why</h4><p>Adding Page Title as a METRIC and using Include/Exclude values ('contains the phrase' confirmation) counts only the events where the page title contains 'confirmation', which is your orders metric.</p>
+<h4>Why not the others</h4><ul><li>The 'Confirmation' field doesn't exist; the information is in Page Title.</li><li>Adding it as a dimension produces a list of values, not a count.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Count events that match a value → metric plus include/exclude values.</p></div></details>
+</article><article class="card" id="q18">
+<header class="qhead"><span class="qnum">Q18</span><span class="topic">Data views</span></header>
+<p class="qtext">A connection is set up and the admin is creating a Data View. Which setting in the data view manager controls whether a component is reported as a 'dimension' or 'metric'?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Format</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Schema data set type</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">Component Type</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">Dataset Type</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> C. Component Type</p>
+<h4>Why</h4><p>Component Type determines whether a component behaves as a dimension or a metric.</p>
+<h4>Why not the others</h4><ul><li>Format: display settings (decimals, currency and so on).</li><li>Schema or dataset type: defined in AEP or in the connection, not in the data view.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Dimension vs metric → Component Type.</p></div></details>
+</article><article class="card" id="q19">
+<header class="qhead"><span class="qnum">Q19</span><span class="topic">Data views</span></header>
+<p class="qtext">On the 'Configure' step of the Data View configuration, what's the purpose of the External ID field?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">The name used when ingesting datasets into CJA from external sources</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">The name displayed when connecting to CJA from, for example, business intelligence tools</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">The naming syntax for CJA data exports to external storage</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">The name needed for an authenticated API connection to CJA</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> B. The name displayed when connecting to CJA from, for example, business intelligence tools</p>
+<h4>Why</h4><p>The External ID is the data view's name as exposed to external tools such as BI tools that connect through the BI extension (for example Power BI or Tableau).</p>
+<h4>Why not the others</h4><ul><li>The other options describe ingestion, export naming or API authentication, which External ID doesn't control.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> External ID = the name BI tools see.</p></div></details>
+</article><article class="card" id="q20">
+<header class="qhead"><span class="qnum">Q20</span><span class="topic">Data views</span></header>
+<p class="qtext">An automobile company wants to: analyze views per vehicle model; format the timestamp to show only the date; include only 'Web' channel interactions; exclude sessions with fewer than 3 views. Which options can be configured in CJA to achieve the desired data manipulation?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Include/Exclude Rules and String Contains</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">String Contains and Date Formatting</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">Include/Exclude Rules and Date Formatting</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">String Contains, Include/Exclude Rules, and Date Formatting</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> C. Include/Exclude Rules and Date Formatting</p>
+<h4>Why</h4><p>Include/Exclude rules keep only the 'Web' channel (and can exclude low-view cases), and Date Formatting displays the timestamp as a date.</p>
+<h4>Why not the others</h4><ul><li>'String Contains' isn't needed: channel = 'Web' is an exact match handled by include/exclude rules.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Filter values → Include/Exclude. Show only the date → Date formatting.</p></div></details>
+</article><article class="card" id="q21">
+<header class="qhead"><span class="qnum">Q21</span><span class="topic">Data views</span></header>
+<p class="qtext">CRM revenues and taxes show inconsistent decimal places in reporting. Which Data View component setting fixes the decimal places?</p>
+<ol class="opts"><li class="opt correct"><span class="ltr">A</span><span class="otext">Format</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Include Exclude values</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Substring</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> A. Format</p>
+<h4>Why</h4><p>The Format setting on a metric controls its display type (decimal, currency, percent) and the number of decimal places.</p>
+<h4>Why not the others</h4><ul><li>Include/Exclude values: filters which values count.</li><li>Substring: a string manipulation and not relevant to numeric display.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Decimal places → Format.</p></div></details>
+</article><article class="card" id="q22">
+<header class="qhead"><span class="qnum">Q22</span><span class="topic">Lookups</span></header>
+<p class="qtext">Which schema type is NOT supported when configuring a lookup dataset component?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Boolean</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">All of the above</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Number</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">Integer</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> B. All of the above</p>
+<h4>Why</h4><p>Per the answer key, Boolean, Number and Integer key types are all unsupported for the lookup-key component. Lookup keys are matched as string values.</p>
+<h4>Why not the others</h4><ul><li>Choosing a single type is incomplete, because all three are unsupported.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Lookup keys → string. Boolean, Number and Integer → not supported.</p></div></details>
+</article><article class="card" id="q23">
+<header class="qhead"><span class="qnum">Q23</span><span class="topic">Derived fields</span></header>
+<p class="qtext">A single data view has data from multiple datasets. A developer wants a dimension with friendly names for each Platform Dataset ID. Which derived field function should they use?</p>
+<ol class="opts"><li class="opt correct"><span class="ltr">A</span><span class="otext">classify</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">summarize</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">deduplicate</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> A. classify</p>
+<h4>Why</h4><p>Classify maps specific values (dataset IDs) to new values (friendly names such as 'Web Data' or 'CRM'), just like a lookup table built inside the data view.</p>
+<h4>Why not the others</h4><ul><li>Summarize aggregates values, and Deduplicate removes repeated values; neither renames values.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Map value A → friendly name B → Classify.</p></div></details>
+</article><article class="card" id="q24">
+<header class="qhead"><span class="qnum">Q24</span><span class="topic">Data views</span></header>
+<p class="qtext">A 'Company Name' dimension has inconsistent capitalization of the first character across data sources. How can values be made consistent in the data view?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Behavior &gt; Count values</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">Behavior &gt; Lower case</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Format &gt; Count values</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">Format &gt; Lower case</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> B. Behavior &gt; Lower case</p>
+<h4>Why</h4><p>The Behavior settings for a dimension include 'Lower case', which converts all values to lowercase so variants merge into one line item.</p>
+<h4>Why not the others</h4><ul><li>Count values: a behavior that counts values; it doesn't change case.</li><li>'Format' has no 'Lower case' option for this; case handling is under Behavior.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Case differences → Behavior &gt; Lower case.</p></div></details>
+</article><article class="card" id="q25">
+<header class="qhead"><span class="qnum">Q25</span><span class="topic">Data views</span></header>
+<p class="qtext">Users can update a shoe size preference. Segmentation needs three size ranges: 4–7, 7.5–11, 11.5+. What's the correct component configuration for value bucketing?</p>
+<ol class="opts"><li class="opt correct"><span class="ltr">A</span><span class="otext">Collect shoe size as a double (numeric); change the component type to Dimension; configure Value Bucketing ranges.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Collect shoe size as a string; configure Value Bucketing ranges.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Collect shoe size as a double (numeric); configure Value Bucketing ranges.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">Collect shoe size as a string; change the component type to Metric; configure Value Bucketing ranges.</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> A. Collect shoe size as a double (numeric); change the component type to Dimension; configure Value Bucketing ranges.</p>
+<h4>Why</h4><p>Value bucketing applies to numeric fields used as dimensions. The field must be numeric (double, to allow 7.5) and the component type must be Dimension so the buckets appear as line items.</p>
+<h4>Why not the others</h4><ul><li>String values can't be bucketed by range.</li><li>Without changing to Dimension, a numeric field defaults to a Metric, which can't show buckets.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Numeric + Dimension → Value Bucketing.</p></div></details>
+</article><article class="card" id="q26">
+<header class="qhead"><span class="qnum">Q26</span><span class="topic">Data views</span></header>
+<p class="qtext">A string dimension has values 'liverpool', 'Liverpool' and 'LIVERPOOL'. Which Data View component setting would de-duplicate these case variants?</p>
+<ol class="opts"><li class="opt correct"><span class="ltr">A</span><span class="otext">Behaviour</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Metric deduplication</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Format</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> A. Behaviour</p>
+<h4>Why</h4><p>Behavior &gt; Lower case converts every value to the same case, so the variants become one line item (same concept as Q24).</p>
+<h4>Why not the others</h4><ul><li>Metric deduplication: prevents double-counting metrics, not case variants of a dimension.</li><li>Format: display formatting only.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Case variants → Behavior.</p></div></details>
+</article><article class="card" id="q27">
+<header class="qhead"><span class="qnum">Q27</span><span class="topic">Derived fields</span></header>
+<p class="qtext">Web, CRM and Call Center data appear in the Flow visualization as dataset IDs (for example 123444), which isn't intuitive. How can the analyst show a friendly name such as 'Web Data'?</p>
+<ol class="opts"><li class="opt correct"><span class="ltr">A</span><span class="otext">Create a Derived Field and use that dimension in the Flow visualization</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Ask the admin to create Annotations</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Create filters per dataset ID, name them, and use the filters in the Flow visualization</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> A. Create a Derived Field and use that dimension in the Flow visualization</p>
+<h4>Why</h4><p>A derived field (for example Classify or Case When on Platform Dataset ID) creates a new dimension with friendly names that can be used directly in Flow.</p>
+<h4>Why not the others</h4><ul><li>Annotations: add notes on charts, not dimension values.</li><li>Filters: can't become flow nodes in the same way, and the approach is cumbersome.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Friendly names for IDs → Derived Field.</p></div></details>
+</article><article class="card" id="q28">
+<header class="qhead"><span class="qnum">Q28</span><span class="topic">Validation</span></header>
+<p class="qtext">To compare row counts for dataset 'web data' (table web_data) between AEP and CJA, what's the best Query Service query in AEP?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Select * from web_data;</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Select count (*) from web_data;</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Select _id from web_data;</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">D</span><span class="otext">Select count(_id) from web_data;</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> D. Select count(_id) from web_data;</p>
+<h4>Why</h4><p>count(_id) counts the records by their unique record identifier, which is the record count you compare against CJA events.</p>
+<h4>Why not the others</h4><ul><li>Select * / Select _id: return rows, not a count, and are heavy on large datasets.</li><li>count(*): the answer key prefers counting the unique _id.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Compare counts → count(_id).</p></div></details>
+</article><article class="card" id="q29">
+<header class="qhead"><span class="qnum">Q29</span><span class="topic">Bots</span></header>
+<p class="qtext">An analyst enabled the IAB/ABC International Spiders and Bots List in the datastream and added the Bot Detection Information field group, but bot data still appears in the data view. Why?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Traffic was not classified in Data Prep.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">No dataset was created for bot traffic.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">The dataset was not enabled for Profile.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">D</span><span class="otext">The analyst did not add a filter in their Data View.</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> D. The analyst did not add a filter in their Data View.</p>
+<h4>Why</h4><p>Bot detection in the datastream only FLAGS the traffic (it populates the bot detection fields); it doesn't remove it. To exclude it, you must add a filter in the data view that excludes events flagged as bots.</p>
+<h4>Why not the others</h4><ul><li>Data Prep classification, a separate dataset, or Profile enablement: none of these remove flagged traffic from reports.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Detection labels the traffic → a Data View filter removes it.</p></div></details>
+</article><article class="card" id="q30">
+<header class="qhead"><span class="qnum">Q30</span><span class="topic">Data ingestion</span></header>
+<p class="qtext">A developer is ad-hoc uploading a ~1,000-row product metadata CSV (the schema already exists) and wants to validate the data before ingesting it. Which steps validate it?</p>
+<ol class="opts"><li class="opt correct"><span class="ltr">A</span><span class="otext">After uploading the CSV and ensuring the correct delimiter is selected, validate the displayed sample data</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">After selecting the appropriate schema, click the Preview button to perform validation</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">After mapping the fields and ensuring the correct delimiter is selected, validate the displayed sample data</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> A. After uploading the CSV and ensuring the correct delimiter is selected, validate the displayed sample data</p>
+<h4>Why</h4><p>In the local file upload workflow, once the file is uploaded and the delimiter is set, AEP shows a sample of the data so you can check it before mapping and ingestion.</p>
+<h4>Why not the others</h4><ul><li>Preview after selecting the schema: not the validation step in this workflow.</li><li>After mapping: the sample is checked before mapping.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Upload → delimiter → check sample → then map.</p></div></details>
+</article><article class="card" id="q31">
+<header class="qhead"><span class="qnum">Q31</span><span class="topic">Validation</span></header>
+<p class="qtext">Dataset 'web data' has 7,650 rows in CJA but 3,825 rows in AEP. AEP has no dataset with ID '5f21c12b732044194bffc1d0'. A breakdown by Platform Dataset ID shows two IDs with 3,825 events each. What's the reason?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">CJA often duplicates the dataset for its processes to stitch datasets properly.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">The dataset was deleted from AEP after the initial connection, then re-added to CJA with a different Platform Dataset ID.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">There is a syncing issue between AEP and CJA.</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> B. The dataset was deleted from AEP after the initial connection, then re-added to CJA with a different Platform Dataset ID.</p>
+<h4>Why</h4><p>The 50/50 split across two dataset IDs, one of which no longer exists in AEP, shows that the dataset was deleted and re-created. The old data stays in the connection under the old ID, and the new copy is ingested under the new ID, so the count doubles.</p>
+<h4>Why not the others</h4><ul><li>CJA doesn't duplicate datasets for stitching.</li><li>A 'sync issue' doesn't explain two distinct dataset IDs.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Unexpected doubling → break down by Platform Dataset ID.</p></div></details>
+</article><article class="card" id="q32">
+<header class="qhead"><span class="qnum">Q32</span><span class="topic">Performance</span></header>
+<p class="qtext">A large Workspace project with many panels loads slowly. Which steps can the analyst take to optimize performance? </p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Reduce the number of dimensions used</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Clear cache and restart the browser</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">Check the various Query, Network, Browser and Project factors</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">D</span><span class="otext">Check the Analysis Workspace performance report to understand the factors; download it as CSV and share it with Adobe Customer Care or internal IT for further debugging</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> C. Check the various Query, Network, Browser and Project factors, D. Check the Analysis Workspace performance report to understand the factors; download it as CSV and share it with Adobe Customer Care or internal IT for further debugging</p>
+<h4>Why</h4><p>Workspace has a built-in performance report (Help &gt; Performance) that breaks load time into project, query, network and browser factors. You review those factors and can export the report to share with Adobe or IT.</p>
+<h4>Why not the others</h4><ul><li>Reduce dimensions / clear cache: generic tips that don't diagnose the actual cause.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Slow project → Workspace performance report (the four factors).</p></div></details>
+</article><article class="card" id="q33">
+<header class="qhead"><span class="qnum">Q33</span><span class="topic">Connections</span></header>
+<p class="qtext">In a Connection, some records were skipped with the reason 'Invalid person ID'. What options fix this? </p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Fix and filter out invalid users later in Data Views and Reporting</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">Fix any invalid user IDs in your system before ingesting the data.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">Use Stitching to populate the undefined or all-zero user IDs with valid user IDs.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">Invalid Person IDs can be ingested and are not skipped</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> B. Fix any invalid user IDs in your system before ingesting the data., C. Use Stitching to populate the undefined or all-zero user IDs with valid user IDs.</p>
+<h4>Why</h4><p>Skipped records never reach CJA, so they must be fixed at the source, or stitching can replace undefined or all-zero IDs with a valid person ID.</p>
+<h4>Why not the others</h4><ul><li>Fixing later in data views: skipped records aren't in CJA to filter.</li><li>'Invalid IDs are not skipped': contradicts the scenario.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Skipped = never ingested → fix at the source or use stitching.</p></div></details>
+</article><article class="card" id="q34">
+<header class="qhead"><span class="qnum">Q34</span><span class="topic">Validation</span></header>
+<p class="qtext">For Year 1, Dataset A has 3,825 events in CJA but 3,830 rows in AEP. What steps can the analyst take to diagnose the discrepancy? </p>
+<ol class="opts"><li class="opt correct"><span class="ltr">A</span><span class="otext">Check if the dataset was deleted in Adobe Experience Platform</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">Check the Connection's skipped records to see if records were skipped due to missing person ID or timestamp.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Check if the Connection was deleted</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">Check the Data View for skipped records due to missing person ID or timestamp.</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> A. Check if the dataset was deleted in Adobe Experience Platform, B. Check the Connection's skipped records to see if records were skipped due to missing person ID or timestamp.</p>
+<h4>Why</h4><p>Adobe's discrepancy checklist: (1) break down events by Platform Dataset ID to check whether the dataset was deleted or re-added, and (2) review Connection details for skipped records (missing person ID or timestamp).</p>
+<h4>Why not the others</h4><ul><li>Connection deleted: there would be no data at all.</li><li>Data View skipped records: skipped records are reported on the Connection, not the Data View.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Skipped records → look on the CONNECTION.</p></div></details>
+</article><article class="card" id="q35">
+<header class="qhead"><span class="qnum">Q35</span><span class="topic">Data views</span></header>
+<p class="qtext">A medical company stores scheduled appointment timestamps with the Date-Time data type. The analyst wants to correlate the day of week the appointment was scheduled with the day of week of the actual appointment. What should they configure?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Create a new schema field for Day-of-the-Week (Date-Time) and set the Date-Time format in the Data View to Day of Week.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Upload a lookup table with the timestamp and a second column with its Day of Week.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">Duplicate the timestamp dimension in the Data View and set the Date-Time format to Day of Week.</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> C. Duplicate the timestamp dimension in the Data View and set the Date-Time format to Day of Week.</p>
+<h4>Why</h4><p>Date-Time fields in a data view have a Date-Time format setting. Duplicating the component and setting its format to Day of Week creates a day-of-week dimension with no schema change. Do this for each timestamp, then break one down by the other.</p>
+<h4>Why not the others</h4><ul><li>New schema field: unnecessary schema work.</li><li>Lookup table: unnecessary, because the data view can derive the day of week itself.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Need a day/hour/month from a timestamp → duplicate the component and set its Date-Time format.</p><p class="note">Note: The supplied answer key uses the Date-Time format setting on a duplicated component.</p></div></details>
+</article><article class="card" id="q36">
+<header class="qhead"><span class="qnum">Q36</span><span class="topic">Data views</span></header>
+<p class="qtext">An analyst tracks productListItems.quantity (Integer) and wants to break down products (SKU) by the specific quantities bought each time. What should be configured in the Data View Manager?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Create a derived field applying 'Summarise' and 'Math' to quantity.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Create a metric 'Quantities Purchased' with Last Touch allocation and Person expiration.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">Create a new dimension 'Quantities Purchased' by adding productListItems.quantity under Dimensions.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">Integer fields can't be dimensions, so this isn't possible.</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> C. Create a new dimension 'Quantities Purchased' by adding productListItems.quantity under Dimensions.</p>
+<h4>Why</h4><p>Any numeric field can be added as a DIMENSION in a data view. As a dimension, each quantity value (1, 2, 3…) becomes a line item you can use to break down SKU.</p>
+<h4>Why not the others</h4><ul><li>A metric would SUM quantities, not show distinct values.</li><li>Integers CAN be dimensions in CJA.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Want to see values as line items → add the field as a Dimension.</p></div></details>
+</article><article class="card" id="q37">
+<header class="qhead"><span class="qnum">Q37</span><span class="topic">Datasets</span></header>
+<p class="qtext">A B2B team wants the average Cost per Lead Form Submit for LinkedIn campaigns. How can this be achieved in CJA?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Cost in a Summary dataset; Lead Form Submits in an Event dataset; metric = Lead Form Submits / Cost</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">Cost in a Summary dataset; Lead Form Submits in an Event dataset; metric = Cost / Lead Form Submits</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Cost in a Profile dataset; Lead Form Submits in an Event dataset; metric = Cost / Lead Form Submits</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">Cost in a Profile dataset; Lead Form Submits in an Event dataset; metric = Lead Form Submits / Cost</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> B. Cost in a Summary dataset; Lead Form Submits in an Event dataset; metric = Cost / Lead Form Submits</p>
+<h4>Why</h4><p>Aggregated ad cost (by campaign and day) belongs in a Summary dataset. Cost per lead = Cost ÷ Lead Form Submits.</p>
+<h4>Why not the others</h4><ul><li>Profile dataset: holds person attributes, not daily campaign cost.</li><li>Submits / Cost: that's leads per dollar, the inverse of what's asked.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Aggregated cost → Summary dataset. 'Cost per X' = Cost / X.</p></div></details>
+</article><article class="card" id="q38">
+<header class="qhead"><span class="qnum">Q38</span><span class="topic">Data views</span></header>
+<p class="qtext">An organization sells cars and bicycles. In product affinity analysis, the most popular Product Type for bicycles is '4-Wheel Drive'. What was the analyst's mistake?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">The dimension was configured to persist for the Session.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">The dimension's Persistence was set to 'All'.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">The Product Type dimension's binding dimension was not set to Product Name.</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> C. The Product Type dimension's binding dimension was not set to Product Name.</p>
+<h4>Why</h4><p>Product Type persisted across events and got attributed to the wrong product. A binding dimension ties the persisted value to the specific product it was set with, so 'bicycle' isn't credited with a car's attribute.</p>
+<h4>Why not the others</h4><ul><li>Session or 'All' persistence: changes how long values persist, but without binding they'd still attach to the wrong product.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Attribute attached to the wrong item → binding dimension.</p><p class="note">Note: The source says the PDF answer key was hidden; the displayed answer was inferred from an underlined choice.</p></div></details>
+</article><article class="card" id="q39">
+<header class="qhead"><span class="qnum">Q39</span><span class="topic">Exports</span></header>
+<p class="qtext">The Marketing team wants to send the 'Campaign Info' freeform table from a CJA project to their cloud storage. How?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Select all rows, right-click and select 'Export'.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">Right-click the 'Campaign Info' table and select 'Export full table'.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Select 'Share with anyone' in the 'Share' menu.</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> B. Right-click the 'Campaign Info' table and select 'Export full table'.</p>
+<h4>Why</h4><p>Full Table Export (right-click the table → Export full table) sends the complete table to a cloud destination such as Amazon S3, Azure, GCP or Snowflake.</p>
+<h4>Why not the others</h4><ul><li>Exporting selected rows only downloads locally.</li><li>Sharing gives access to the project; it doesn't export to cloud storage.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Cloud storage → Export full table.</p></div></details>
+</article><article class="card" id="q40">
+<header class="qhead"><span class="qnum">Q40</span><span class="topic">Metrics</span></header>
+<p class="qtext">An analyst needs a metric for how many DISTINCT recipients opened a marketing email. How should it be created?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Session metric; emailAction = Open</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">People metric; emailAction = Open</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Event metric; emailAction = Open</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> B. People metric; emailAction = Open</p>
+<h4>Why</h4><p>'Distinct recipients' means unique persons. A people-based metric counts each person once, however many times they open.</p>
+<h4>Why not the others</h4><ul><li>Session or event metrics count visits or individual opens, which overcounts repeat openers.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> 'Distinct people' → People metric.</p></div></details>
+</article><article class="card" id="q41">
+<header class="qhead"><span class="qnum">Q41</span><span class="topic">Filters</span></header>
+<p class="qtext">You want a filter that captures only users who interacted with BOTH the website and the mobile app within a 7-day period. Both datasets use 'Logged In ID' as person ID. Which configuration is correct?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Person container, 7-day window, OR condition</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Visit container, 7-day window, AND condition</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">Person container, 7-day window, AND condition</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">Event container, AND condition</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> C. Person container, 7-day window, AND condition</p>
+<h4>Why</h4><p>Person container (across the journey) + AND (both channels) + a 7-day time window (Within). The shared Logged In ID lets CJA link web and app events to the same person.</p>
+<h4>Why not the others</h4><ul><li>OR: matches either channel.</li><li>Visit: requires both channels in ONE visit.</li><li>Event: a single event can't be both web and app.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Same person, both channels, within N days → Person + AND + time window.</p></div></details>
+</article><article class="card" id="q42">
+<header class="qhead"><span class="qnum">Q42</span><span class="topic">Exports</span></header>
+<p class="qtext">An e-commerce company wants a daily CSV in Snowflake with each order's revenue, units and last-touch Marketing Channel, to compare against its source of truth. Which method should be used?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Workspace project: Order ID broken down by Marketing Channel (Last Touch), metrics Revenue and Units; send daily as CSV by email.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Full Table Export: dimension Marketing Channel (Last Touch); metrics Order ID, Revenue, Units; daily, lookback 'Yesterday', CSV, Snowflake.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Workspace project as in option 1; send daily as CSV to the Snowflake account.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">D</span><span class="otext">Full Table Export: dimensions Order ID and Marketing Channel (Last Touch); metrics Revenue and Units; daily, lookback 'Yesterday', CSV, Snowflake.</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> D. Full Table Export: dimensions Order ID and Marketing Channel (Last Touch); metrics Revenue and Units; daily, lookback 'Yesterday', CSV, Snowflake.</p>
+<h4>Why</h4><p>Full Table Export delivers to cloud destinations such as Snowflake on a schedule. Order ID must be a DIMENSION (one row per order) with Marketing Channel as a second dimension. 'Daily' plus a 'Yesterday' lookback sends each day's orders.</p>
+<h4>Why not the others</h4><ul><li>Email delivery doesn't land files in Snowflake.</li><li>Scheduled projects can't deliver to Snowflake.</li><li>Order ID as a metric loses the per-order rows.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Per-order rows to a warehouse → Full Table Export with Order ID as a dimension.</p></div></details>
+</article><article class="card" id="q43">
+<header class="qhead"><span class="qnum">Q43</span><span class="topic">Governance</span></header>
+<p class="qtext">Which labels are of special interest to CJA, preventing data fields from being added to Data Views? (Select two.) </p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">C4</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">C12</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">C8</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">C2</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> B. C12, C. C8</p>
+<h4>Why</h4><p>Per the answer key, C8 (no measurement on the organization's websites or apps) and C12 (no general data export) are the contract labels CJA treats specially: fields carrying them are restricted from being added to data views.</p>
+<h4>Why not the others</h4><ul><li>C2: export to third parties.</li><li>C4: no targeting on or off site. Neither is the pair the answer key expects.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> CJA special labels → C8 and C12.</p></div></details>
+</article><article class="card" id="q44">
+<header class="qhead"><span class="qnum">Q44</span><span class="topic">Datasets</span></header>
+<p class="qtext">An e-commerce company wants to report customer activity based on loyalty points and their expiration date. There are event, profile and lookup datasets for loyalty data. Which dataset should be used?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Event dataset</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">Profile dataset</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Lookup dataset</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> B. Profile dataset</p>
+<h4>Why</h4><p>Loyalty points and expiration date are attributes of the PERSON, so they belong in a Profile dataset keyed on the person ID.</p>
+<h4>Why not the others</h4><ul><li>Event: time-stamped actions.</li><li>Lookup: enriches a non-person key (for example a SKU).</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Attributes of a person → Profile dataset.</p></div></details>
+</article><article class="card" id="q45">
+<header class="qhead"><span class="qnum">Q45</span><span class="topic">Data ingestion</span></header>
+<p class="qtext">An FSI company with multiple brands has each brand in a separate Adobe Analytics report suite and wants cross-brand analysis in CJA. What are the correct steps to ingest the brands' data via the Analytics source connector?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Select all report suites → schema with AA ExperienceEvent Template → dataflow details → filtering rules → Review &amp; Finish</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Select all report suites → schema → filtering rules → dataflow details → Review &amp; Finish</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">Select one report suite → schema → filtering rules → dataflow details → Review &amp; Finish → repeat for another report suite</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">Select one report suite → schema → dataflow details → filtering rules → Review &amp; Finish → repeat</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> C. Select one report suite → schema → filtering rules → dataflow details → Review &amp; Finish → repeat for another report suite</p>
+<h4>Why</h4><p>The Analytics source connector creates ONE dataflow per report suite, so you configure one report suite at a time (select report suite → schema → filtering rules → dataflow details → review) and repeat for each brand.</p>
+<h4>Why not the others</h4><ul><li>Select all: not possible; one dataflow per report suite.</li><li>Option 4: puts dataflow details before filtering rules.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> One report suite = one dataflow. Filtering comes before dataflow details.</p></div></details>
+</article><article class="card" id="q46">
+<header class="qhead"><span class="qnum">Q46</span><span class="topic">Data views</span></header>
+<p class="qtext">What are the default names of the 3 containers configured for every CJA Data View?</p>
+<ol class="opts"><li class="opt correct"><span class="ltr">A</span><span class="otext">Person, Session, Event</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Visitor, Visit, Click</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Visitor, Visit, Hit</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">User, Session, Event</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> A. Person, Session, Event</p>
+<h4>Why</h4><p>CJA data views default to Person, Session and Event (you can rename them).</p>
+<h4>Why not the others</h4><ul><li>Visitor / Visit / Hit: Adobe Analytics terminology.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> CJA: Person › Session › Event.</p></div></details>
+</article><article class="card" id="q47">
+<header class="qhead"><span class="qnum">Q47</span><span class="topic">Workspace</span></header>
+<p class="qtext">You notice traffic spikes that match promotions (email launches, social ads). Which CJA feature highlights these key events directly on the visualizations?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Intelligent Alerts</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">Annotations</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Scheduled Projects</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">Export</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> B. Annotations</p>
+<h4>Why</h4><p>Annotations add dated notes directly on charts and tables, explaining spikes for your team.</p>
+<h4>Why not the others</h4><ul><li>Intelligent Alerts: notify you when metrics cross thresholds.</li><li>Scheduled Projects: deliver reports on a schedule.</li><li>Export: shares or downloads data.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Notes on a chart → Annotations.</p></div></details>
+</article><article class="card" id="q48">
+<header class="qhead"><span class="qnum">Q48</span><span class="topic">Schemas</span></header>
+<p class="qtext">Which statement is true about a schema enabled for profile?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">It can be deleted entirely from the system.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">Once enabled for profile, it can be disabled at any time.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">C</span><span class="otext">Once you save a schema enabled for profile, it can no longer be disabled for profile.</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">D</span><span class="otext">It can only be modified, but not disabled.</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> C. Once you save a schema enabled for profile, it can no longer be disabled for profile.</p>
+<h4>Why</h4><p>Enabling Profile on a schema is a one-way decision. After saving, it can't be disabled for Profile (and the schema can't simply be deleted).</p>
+<h4>Why not the others</h4><ul><li>Delete or disable at any time: not allowed after saving.</li><li>'Only modified': describes the restriction imprecisely.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Profile enablement = irreversible once saved.</p></div></details>
+</article><article class="card" id="q49">
+<header class="qhead"><span class="qnum">Q49</span><span class="topic">Governance</span></header>
+<p class="qtext">A healthcare organization applied PHI and export-restriction governance labels at schema level, but restrictions aren't enforced during data export in CJA. What could be the reason?</p>
+<ol class="opts"><li class="opt correct"><span class="ltr">A</span><span class="otext">The governance team didn't create policies for usage restriction in AEP</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">B</span><span class="otext">There are no governance labels in AEP that restrict data export</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">This is an error and Adobe Client Care should be contacted</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> A. The governance team didn't create policies for usage restriction in AEP</p>
+<h4>Why</h4><p>Labels only CLASSIFY data. Enforcement requires data usage POLICIES in AEP that define which marketing actions (such as export) are blocked for those labels.</p>
+<h4>Why not the others</h4><ul><li>Export-related labels exist (for example C2 and C12).</li><li>It isn't a defect; it's a missing configuration step.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Labels identify → Policies define → Enforcement applies.</p></div></details>
+</article><article class="card" id="q50">
+<header class="qhead"><span class="qnum">Q50</span><span class="topic">Schemas</span></header>
+<p class="qtext">A financial services organization is integrating a payment gateway and wants to capture transaction type, amount, date and similar details. Which default schema field group is recommended?</p>
+<ol class="opts"><li class="opt"><span class="ltr">A</span><span class="otext">Service Transaction Details</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt correct"><span class="ltr">B</span><span class="otext">Service Payment Details</span><span aria-label="Correct answer" class="tick">✓</span></li><li class="opt"><span class="ltr">C</span><span class="otext">Bill Pay Details</span><span aria-label="Correct answer" class="tick">✓</span></li></ol>
+<details><summary>Show answer and explanation</summary>
+<div class="ans"><p class="correct-line"><strong>Correct answer:</strong> B. Service Payment Details</p>
+<h4>Why</h4><p>The Service Payment Details field group contains payment transaction fields (transaction amount, ID, date and type).</p>
+<h4>Why not the others</h4><ul><li>Service Transaction Details: broader service transactions.</li><li>Bill Pay Details: bill-payment specific.</li></ul>
+<p class="tip"><strong>Exam takeaway:</strong> Payment gateway → Service Payment Details.</p></div></details>
+</article></body></html>

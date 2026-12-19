@@ -1,6 +1,8 @@
 [
   {
     "id": "ad0-e207",
+    "studyUpdated": "2026-12-16",
+    "practiceUpdated": "2026-12-05",
     "name": "Adobe Analytics Architect Master",
     "code": "AD0-E207",
     "description": "Analytics architecture and implementation study track.",
@@ -174,6 +176,8 @@
   },
   {
     "id": "ad0-e408",
+    "studyUpdated": "2026-12-16",
+    "practiceUpdated": "2026-11-22",
     "name": "Adobe Target Business Practitioner Professional",
     "code": "AD0-E408",
     "description": "Adobe Target business-practitioner study track.",
@@ -321,6 +325,8 @@
   },
   {
     "id": "ad0-e409",
+    "studyUpdated": "2026-12-16",
+    "practiceUpdated": "2026-11-22",
     "name": "Adobe Target Architect Master",
     "code": "AD0-E409",
     "description": "Architecture, integration, implementation, and troubleshooting for Adobe Target.",
@@ -512,6 +518,8 @@
   },
   {
     "id": "ad0-e607",
+    "studyUpdated": "2026-12-16",
+    "practiceUpdated": "2026-11-21",
     "name": "Adobe Journey Optimizer Business Practitioner Professional",
     "code": "AD0-E607",
     "description": "Master journey optimization, offer decisioning, and content authoring in Adobe Journey Optimizer.",
@@ -803,6 +811,8 @@
   },
   {
     "id": "ad0-e605",
+    "studyUpdated": "2026-12-16",
+    "practiceUpdated": "2026-11-22",
     "name": "Adobe Real-Time CDP Developer Expert",
     "code": "AD0-E615",
     "description": "Real-Time CDP developer track: data modeling, identity, segmentation, governance, ingestion and activation.",
@@ -1006,6 +1016,8 @@
   },
   {
     "id": "ad0-e606",
+    "studyUpdated": "2026-12-16",
+    "practiceUpdated": "2026-12-05",
     "name": "Adobe Journey Optimizer Developer Expert",
     "code": "AD0-E606",
     "description": "Journey Optimizer developer track: journeys, offers, content, data modeling and troubleshooting.",
@@ -1221,6 +1233,8 @@
   },
   {
     "id": "ad0-e613",
+    "studyUpdated": "2026-12-16",
+    "practiceUpdated": "2026-12-05",
     "name": "Adobe Journey Optimizer B2B Edition Business Practitioner Professional",
     "code": "AD0-E613",
     "description": "Business-practitioner study track for account segmentation, buying groups, journeys, assets, analytics and administration in Journey Optimizer B2B Edition.",
@@ -1369,6 +1383,8 @@
   },
   {
     "id": "ad0-e604",
+    "studyUpdated": "2026-12-16",
+    "practiceUpdated": "2026-12-05",
     "name": "Adobe Customer Journey Analytics Developer Expert",
     "code": "AD0-E604",
     "description": "Developer study track covering Customer Journey Analytics connections, data views, validation, troubleshooting, reporting and activation.",
@@ -1676,6 +1692,8 @@
   },
   {
     "id": "ad2-e905",
+    "studyUpdated": "2026-12-16",
+    "practiceUpdated": "2026-12-11",
     "name": "Adobe CX Coworker Qualified Credential",
     "code": "AD2-E905",
     "description": "Study agentic architecture, insight-to-action workflows, AEM, external AI platforms and Brand Concierge.",
@@ -1845,6 +1863,9 @@
   },
   {
     "id": "ad0-e610",
+    "studyUpdated": "2026-12-16",
+    "practiceUpdated": "2026-12-19",
+    "practiceNotice": "The 50 newly supplied questions use the source's answer key and explanations, which have not been independently verified. Some answers include additional source notes.",
     "name": "Adobe Customer Journey Analytics Developer Professional",
     "code": "AD0-E610",
     "description": "Customer Journey Analytics developer study track covering Connections, Data Views, validation, reporting and Adobe Experience Platform administration.",
@@ -1858,7 +1879,7 @@
       "examPrepGuide": "https://certification.adobe.com/courses/1264",
       "practiceTest": "https://certification.adobe.com/courses/1260"
     },
-    "questionCount": 50,
+    "questionCount": 100,
     "studyChapters": 9,
     "studyTopics": 56,
     "studySections": [
@@ -2141,6 +2162,8 @@
   },
   {
     "id": "ad0-e608",
+    "studyUpdated": "2026-12-16",
+    "practiceUpdated": "2026-12-14",
     "name": "Adobe Customer Journey Analytics Business Practitioner Professional",
     "code": "AD0-E608",
     "description": "Business-practitioner study track for CJA components, Workspace reporting, report distribution, and data analysis.",

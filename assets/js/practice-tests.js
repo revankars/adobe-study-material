@@ -1,4 +1,4 @@
-import { escapeHtml } from "./study.js";
+import { escapeHtml, renderUpdatedDate } from "./study.js";
 
 /**
  * Practice Tests Component
@@ -28,7 +28,9 @@ export function renderPracticeTestsSelection(certifications) {
           
           <div class="test-block-body">
             <p class="test-description">${description}</p>
+            <p class="content-dates">${renderUpdatedDate("Practice updated", cert.practiceUpdated)}</p>
             ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
+            ${cert.practiceNotice ? `<p class="callout">${escapeHtml(cert.practiceNotice)}</p>` : ""}
             
             <div class="test-stats">
               <div class="stat">

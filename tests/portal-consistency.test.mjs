@@ -187,6 +187,54 @@ test("CJA practice and mock sessions score all supplied questions and support se
   assert.ok(results.some((result) => result.certId === "ad0-e604" && result.questionId));
 });
 
+test("CJA professional practice and mock sessions score both question sets", () => {
+  const certs = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
+  const questions = JSON.parse(readFileSync(new URL("../data/ad0-e610/questions.json", import.meta.url))).questions;
+  const exam = JSON.parse(readFileSync(new URL("../data/ad0-e610/exam.json", import.meta.url)));
+  const cert = certs.find((item) => item.id === "ad0-e610");
+  const supplied = questions.filter((question) => question.id.startsWith("ad0-e610-supplied-"));
+  assert.equal(questions.length, 100);
+  assert.equal(cert.questionCount, 100);
+  assert.equal(supplied.length, 50);
+  assert.equal(new Set(questions.map((question) => question.id)).size, 100);
+  assert.equal(supplied.filter((question) => question.type === "multi").length, 7);
+  for (const kind of ["practice", "mock"]) {
+    const session = createQuizSession(questions, { kind, mode: kind === "mock" ? "exam" : "learning" });
+    for (let i = 0; i < session.questions.length; i++) {
+      session.index = i;
+      session.questions[i].correctAnswers.forEach((answer) => setAnswer(session, answer));
+      assert.ok(submitCurrentAnswer(session));
+    }
+    const result = buildResult(session, exam);
+    assert.equal(result.correct, 100);
+    assert.equal(result.domainScores.reduce((total, domain) => total + domain.total, 0), 100);
+    assert.match(renderResult(result, exam), /PDF answer key was hidden/);
+  }
+  const multi = supplied.find((question) => question.type === "multi");
+  const incomplete = createQuizSession([multi]);
+  setAnswer(incomplete, multi.correctAnswers[0]);
+  assert.equal(buildResult(incomplete, exam).correct, 0);
+  const results = searchPortal(supplied[0].question, certs, {}, { [cert.id]: { questions: { questions } } });
+  assert.ok(results.some((result) => result.questionId === supplied[0].id));
+});
+
+test("content dates distinguish study and practice updates", () => {
+  const certs = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
+  const cert = certs.find((item) => item.id === "ad0-e610");
+  const dashboard = renderDashboard([cert], { chapters: [] }, { questions: [] },
+    { results: [], completedChapters: [] }, { certificationId: cert.id, domains: [] });
+  assert.equal((dashboard.match(/class="date-badge"/g) || []).length, 2);
+  assert.equal((dashboard.match(/class="date-badge-icon"[^>]*aria-hidden="true"/g) || []).length, 2);
+  assert.match(dashboard, /Study updated: <time datetime="2026-12-16">2026-12-16<\/time>/);
+  assert.match(dashboard, /Practice updated: <time datetime="2026-12-19">2026-12-19<\/time>/);
+  assert.match(renderStudyMaterialSelection([cert]), /Study updated: <time datetime="2026-12-16"/);
+  assert.match(renderPracticeTestsSelection([cert]), /Practice updated: <time datetime="2026-12-19"/);
+  assert.match(renderMockTestsSelection([cert]), /Practice updated: <time datetime="2026-12-19"/);
+  const unknown = { ...cert, studyUpdated: undefined, practiceUpdated: undefined };
+  assert.match(renderStudyMaterialSelection([unknown]), /Study updated: Not recorded/);
+  assert.match(renderPracticeTestsSelection([unknown]), /Practice updated: Not recorded/);
+});
+
 test("CX Coworker track supports practice, mock, revision and search", () => {
   const certs = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
   const index = JSON.parse(readFileSync(new URL("../data/guide-search.json", import.meta.url)));

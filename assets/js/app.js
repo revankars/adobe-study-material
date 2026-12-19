@@ -1,6 +1,6 @@
 import { createInitialState, loadProgress, saveProgress, downloadProgress, validateImportedProgress } from "./storage.js";
 import { renderDashboard } from "./dashboard.js";
-import { escapeHtml } from "./study.js";
+import { escapeHtml, renderUpdatedDate } from "./study.js";
 import { loadJson } from "./data.js";
 import { createQuizSession, selectedAnswer, setAnswer, submitCurrentAnswer, buildResult, renderQuiz, renderResult } from "./quiz.js";
 import { renderPracticeTestsSelection } from "./practice-tests.js";
@@ -204,6 +204,7 @@ function openStudyGuide(certId, anchor, from) {
       <div class="study-frame-bar">
         ${back}
         <span class="study-frame-title">${title} study guide</span>
+        <span class="content-dates">${renderUpdatedDate("Study updated", cert?.studyUpdated)}</span>
         <a class="study-frame-open" href="${src}" target="_blank" rel="noopener">Open in new tab ↗</a>
       </div>
       <iframe class="study-frame" src="${src}" title="${title} study guide"></iframe>
@@ -312,8 +313,8 @@ function viewRevision() {
 
 function renderQuizQuestion() {
   setSectionName(currentQuizSession.kind === "mock" ? "Mock examination" : "Practice tests");
-  const notice = certifications.find((cert) => cert.id === currentCertificationId)?.contentNotice;
-  getContentElement().innerHTML = `${notice ? `<p class="callout">${escapeHtml(notice)}</p>` : ""}${renderQuiz(currentQuizSession)}`;
+  const cert = certifications.find((item) => item.id === currentCertificationId);
+  getContentElement().innerHTML = `<p class="content-dates">${renderUpdatedDate("Practice updated", cert?.practiceUpdated)}</p>${cert?.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}${cert?.practiceNotice ? `<p class="callout">${escapeHtml(cert.practiceNotice)}</p>` : ""}${renderQuiz(currentQuizSession)}`;
   attachEventListeners();
 }
 

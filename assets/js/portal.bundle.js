@@ -24,6 +24,11 @@ function escapeHtml(value = "") {
   })[character]);
 }
 
+function renderUpdatedDate(label, date) {
+  const value = date ? `<time datetime="${escapeHtml(date)}">${escapeHtml(date)}</time>` : "Not recorded";
+  return `<span class="date-badge"><svg class="date-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M7 3v4M17 3v4M3 10h18"></path></svg><span>${escapeHtml(label)}: ${value}</span></span>`;
+}
+
 function renderSection(section) {
   const paragraphs = (section.paragraphs || []).map((text) => `<p>${escapeHtml(text)}</p>`).join("");
   const bullets = section.bullets?.length
@@ -130,7 +135,7 @@ function renderStudy(chaptersData, questionsData, state, certName = "") {
       </article>
     </div>`;
 }
-  return { escapeHtml, renderStudy };
+  return { escapeHtml, renderUpdatedDate, renderStudy };
 })();
 
 const NS_storage = (function () {
@@ -194,7 +199,7 @@ function downloadProgress(state) {
 })();
 
 const NS_dashboard = (function () {
-  const { escapeHtml } = NS_study;
+  const { escapeHtml, renderUpdatedDate } = NS_study;
 
 function renderDashboard(certifications, chapters, questions, state, exam) {
   const attempted = state.results.reduce((total, result) => total + result.total, 0);
@@ -233,6 +238,7 @@ function renderDashboard(certifications, chapters, questions, state, exam) {
         </div>
         <p class="course-description">${escapeHtml(cert.description)}</p>
         ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
+        <p class="content-dates">${renderUpdatedDate("Study updated", cert.studyUpdated)}<br>${renderUpdatedDate("Practice updated", cert.practiceUpdated)}</p>
         <div class="course-meta"><span><strong>${cert.studyChapters ?? "—"}</strong> guide ${cert.studyChapters === 1 ? "section" : "sections"}</span><span><strong>${cert.questionCount ?? "—"}</strong> questions</span></div>
         <details class="course-sections"><summary>Guide sections</summary><ol>${(cert.studySections || []).map((section) => `<li>${escapeHtml(section.title)}</li>`).join("")}</ol></details>
         <button class="button primary" data-action="${current ? "open-study" : (cert.contentAvailable ? "load-certification" : "course-unavailable")}" data-cert-id="${cert.id}">${current ? "Study Material" : (cert.contentAvailable ? "Study Material" : "Content not added yet")}</button>
@@ -482,7 +488,7 @@ function renderResult(result, exam) {
 })();
 
 const NS_practice_tests = (function () {
-  const { escapeHtml } = NS_study;
+  const { escapeHtml, renderUpdatedDate } = NS_study;
 
 /**
  * Practice Tests Component
@@ -512,7 +518,9 @@ function renderPracticeTestsSelection(certifications) {
           
           <div class="test-block-body">
             <p class="test-description">${description}</p>
+            <p class="content-dates">${renderUpdatedDate("Practice updated", cert.practiceUpdated)}</p>
             ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
+            ${cert.practiceNotice ? `<p class="callout">${escapeHtml(cert.practiceNotice)}</p>` : ""}
             
             <div class="test-stats">
               <div class="stat">
@@ -590,7 +598,7 @@ function getTestDescription(certId) {
 })();
 
 const NS_mock_tests = (function () {
-  const { escapeHtml } = NS_study;
+  const { escapeHtml, renderUpdatedDate } = NS_study;
 
 /**
  * Mock Tests Component
@@ -625,7 +633,9 @@ function renderMockTestsSelection(certifications) {
           
           <div class="test-block-body">
             <p class="test-description">${description}</p>
+            <p class="content-dates">${renderUpdatedDate("Practice updated", cert.practiceUpdated)}</p>
             ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
+            ${cert.practiceNotice ? `<p class="callout">${escapeHtml(cert.practiceNotice)}</p>` : ""}
             
             <div class="test-stats">
               <div class="stat">
@@ -707,7 +717,7 @@ function getMockTestDescription(certId) {
 })();
 
 const NS_study_selection = (function () {
-  const { escapeHtml } = NS_study;
+  const { escapeHtml, renderUpdatedDate } = NS_study;
 
 /**
  * Study Material Selection Component
@@ -740,6 +750,7 @@ function renderStudyMaterialSelection(certifications) {
           
           <div class="card-body">
             <p class="card-description">${guide.description}</p>
+            <p class="content-dates">${renderUpdatedDate("Study updated", cert.studyUpdated)}</p>
             ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
             
             <div class="card-stats">
@@ -943,7 +954,7 @@ function searchPortal(query, certifications, guideIndex, loadedData) {
 const NS_app = (function () {
   const { createInitialState, loadProgress, saveProgress, downloadProgress, validateImportedProgress } = NS_storage;
   const { renderDashboard } = NS_dashboard;
-  const { escapeHtml } = NS_study;
+  const { escapeHtml, renderUpdatedDate } = NS_study;
   const { loadJson } = NS_data;
   const { createQuizSession, selectedAnswer, setAnswer, submitCurrentAnswer, buildResult, renderQuiz, renderResult } = NS_quiz;
   const { renderPracticeTestsSelection } = NS_practice_tests;
@@ -1147,6 +1158,7 @@ function openStudyGuide(certId, anchor, from) {
       <div class="study-frame-bar">
         ${back}
         <span class="study-frame-title">${title} study guide</span>
+        <span class="content-dates">${renderUpdatedDate("Study updated", cert?.studyUpdated)}</span>
         <a class="study-frame-open" href="${src}" target="_blank" rel="noopener">Open in new tab ↗</a>
       </div>
       <iframe class="study-frame" src="${src}" title="${title} study guide"></iframe>
@@ -1255,8 +1267,8 @@ function viewRevision() {
 
 function renderQuizQuestion() {
   setSectionName(currentQuizSession.kind === "mock" ? "Mock examination" : "Practice tests");
-  const notice = certifications.find((cert) => cert.id === currentCertificationId)?.contentNotice;
-  getContentElement().innerHTML = `${notice ? `<p class="callout">${escapeHtml(notice)}</p>` : ""}${renderQuiz(currentQuizSession)}`;
+  const cert = certifications.find((item) => item.id === currentCertificationId);
+  getContentElement().innerHTML = `<p class="content-dates">${renderUpdatedDate("Practice updated", cert?.practiceUpdated)}</p>${cert?.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}${cert?.practiceNotice ? `<p class="callout">${escapeHtml(cert.practiceNotice)}</p>` : ""}${renderQuiz(currentQuizSession)}`;
   attachEventListeners();
 }
 

@@ -1,4 +1,4 @@
-import { escapeHtml } from "./study.js";
+import { escapeHtml, renderUpdatedDate } from "./study.js";
 
 export function renderDashboard(certifications, chapters, questions, state, exam) {
   const attempted = state.results.reduce((total, result) => total + result.total, 0);
@@ -37,6 +37,7 @@ export function renderDashboard(certifications, chapters, questions, state, exam
         </div>
         <p class="course-description">${escapeHtml(cert.description)}</p>
         ${cert.contentNotice ? `<p class="callout">${escapeHtml(cert.contentNotice)}</p>` : ""}
+        <p class="content-dates">${renderUpdatedDate("Study updated", cert.studyUpdated)}<br>${renderUpdatedDate("Practice updated", cert.practiceUpdated)}</p>
         <div class="course-meta"><span><strong>${cert.studyChapters ?? "—"}</strong> guide ${cert.studyChapters === 1 ? "section" : "sections"}</span><span><strong>${cert.questionCount ?? "—"}</strong> questions</span></div>
         <details class="course-sections"><summary>Guide sections</summary><ol>${(cert.studySections || []).map((section) => `<li>${escapeHtml(section.title)}</li>`).join("")}</ol></details>
         <button class="button primary" data-action="${current ? "open-study" : (cert.contentAvailable ? "load-certification" : "course-unavailable")}" data-cert-id="${cert.id}">${current ? "Study Material" : (cert.contentAvailable ? "Study Material" : "Content not added yet")}</button>
