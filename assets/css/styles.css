@@ -23,7 +23,7 @@ body { margin: 0; min-width: 320px; background: #faf9f8; color: var(--ink); }
 button, input { font: inherit; }
 button { cursor: pointer; }
 .app-shell { display: flex; min-height: 100vh; }
-.sidebar { width: 248px; flex: 0 0 248px; display: flex; flex-direction: column; padding: 24px 16px 18px; color: white; background: var(--sidebar); }
+.sidebar { position: sticky; top: 0; align-self: flex-start; width: 248px; height: 100vh; height: 100dvh; overflow-y: auto; flex: 0 0 248px; display: flex; flex-direction: column; padding: 24px 16px 18px; color: white; background: var(--sidebar); }
 .brand { display: flex; align-items: center; gap: 12px; padding: 0 9px 30px; color: white; text-decoration: none; }
 .brand-mark { width: 36px; height: 36px; display: grid; place-items: center; color: white; background: var(--red); border-radius: 9px; font: 800 24px "Manrope", sans-serif; }
 .brand strong, .brand small { display: block; }
