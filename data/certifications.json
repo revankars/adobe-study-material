@@ -2162,7 +2162,7 @@
   {
     "id": "ad0-e608",
     "studyUpdated": "2026-12-16",
-    "practiceUpdated": "2026-12-14",
+    "practiceUpdated": "2026-12-19",
     "name": "Adobe Customer Journey Analytics Business Practitioner Professional",
     "code": "AD0-E608",
     "description": "Business-practitioner study track for CJA components, Workspace reporting, report distribution, and data analysis.",
@@ -2179,7 +2179,7 @@
       "experienceLeagueDataViews": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/data-views",
       "experienceLeagueWorkspace": "https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/curate-share/send-schedule-files"
     },
-    "questionCount": 50,
+    "questionCount": 100,
     "studyChapters": 6,
     "studyTopics": 39,
     "studySections": [

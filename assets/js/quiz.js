@@ -9,10 +9,13 @@ function shuffle(items) {
   return result;
 }
 
-export function createQuizSession(questions, { mode = "learning", kind = "practice", durationMinutes = null } = {}) {
+export function createQuizSession(questions, { mode = "learning", kind = "practice", durationMinutes = null, questionLimit = null } = {}) {
   if (!questions.length) throw new Error("There are no questions available for this session.");
+  const selectedQuestions = questionLimit
+    ? shuffle(questions).slice(0, Math.min(questionLimit, questions.length))
+    : shuffle(questions);
   return {
-    questions: shuffle(questions).map((question) => ({ ...question, options: shuffle(question.options) })),
+    questions: selectedQuestions.map((question) => ({ ...question, options: shuffle(question.options) })),
     mode,
     kind,
     index: 0,

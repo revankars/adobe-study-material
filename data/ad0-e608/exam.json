@@ -2,7 +2,9 @@
   "certificationId": "ad0-e608",
   "code": "AD0-E608",
   "name": "Adobe Customer Journey Analytics Business Practitioner Professional",
-  "specifications": {},
+  "specifications": {
+    "timeLimit": 100
+  },
   "domains": [
     {
       "id": "domain-1",

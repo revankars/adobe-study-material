@@ -1650,6 +1650,1456 @@
       "explanation": "Annotations communicate known context and help interpret trends; they are not data transformations or causal evidence.",
       "incorrectExplanations": {},
       "explanationSource": "CJA_50_Practice_Questions.html"
+    },
+    {
+      "id": "ad0-e608-practice-051",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer for a retail company sets the attribution model for a dimension to “First Touch.” Why would a “First Touch” attribution model be used?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "To understand effective touchpoints for conversion"
+        },
+        {
+          "id": "opt-b",
+          "text": "To understand effective touchpoints for content velocity"
+        },
+        {
+          "id": "opt-c",
+          "text": "To understand effective touchpoints for brand awareness"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "First Touch gives 100% of the credit to the first touchpoint in the lookback window, the one that introduced the person to the brand. That makes it the model for brand awareness and customer acquisition. To find the touchpoints that close conversions, you'd use Last Touch. Content velocity is about how much content gets consumed, not about attribution.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-052",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A report requires you to build an audience of web visitors that viewed the Checkout page, then afterward went to the Cart page in a single session. Which of the following filters will output the correct audience?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Filter A: Include Visitor — Page Name equals Checkout THEN Page Name equals Cart (no time restriction)"
+        },
+        {
+          "id": "opt-b",
+          "text": "Filter B: Include Visitor — Page Name equals Checkout THEN Within 1 Session(s) Page Name equals Cart"
+        },
+        {
+          "id": "opt-c",
+          "text": "Filter C: Include Event — Page Name equals Checkout THEN Within 1 Session(s) Page Name equals Cart"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The question asks for people (an audience) who did Checkout then Cart in a single session. Filter A uses the right container (Visitor/Person) and sequence, but it has no session restriction. It would also include anyone who reached Cart in a later session, so it doesn't meet the single-session requirement. Filter B keeps the Visitor container, so the output is people, and adds a 'Within 1 Session' restriction on the THEN step, which keeps both steps in one session. Filter C is invalid because a sequence can't span more than one event inside an Event container. The cleanest real-world build is a Person container with a nested Session container holding Checkout THEN Cart.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-053",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What does it mean when a filter is present in a calculated metric but is absent from the filters in the left rail?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The filter was created as “Adhoc”"
+        },
+        {
+          "id": "opt-b",
+          "text": "The filter is already in use"
+        },
+        {
+          "id": "opt-c",
+          "text": "The filter requires admin access"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A filter built on the fly inside a calculated metric (or a project) is an ad hoc, project-only filter. It's never saved as a reusable component, so it doesn't appear in the left-rail filter list. You'd have to save it explicitly (make it public) to see it there. Being 'in use' doesn't hide a component, and filters don't need admin access.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-054",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A business team is curious what percentage of web visitors are known vs. anonymous. A visitor becomes known when they either create an account or log in for the first time on a new browser. Creating an account or logging in appends a Customer ID to the user's web events. What calculated metric can be built to display the percentage of web visitors that are known?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "(Customer ID exists (People)) / (Customer ID does not exist (People))"
+        },
+        {
+          "id": "opt-b",
+          "text": "(Customer ID exists (People)) / People"
+        },
+        {
+          "id": "opt-c",
+          "text": "(Customer ID does not exist (People)) / People"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Percentage known = known people ÷ all people. So the numerator is People filtered by 'Customer ID exists', and the denominator is total People. Option A divides known by unknown, which is a ratio, not a percentage of the total. Option C calculates the anonymous share.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-055",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "As a CJA Business Practitioner, you are verifying a report that provides the percentage of sessions per device using calculated metrics. This calculated metric needs to have only whole numbers. However, it currently reflects decimal values with percent. What could be the probable reason for having decimal values?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Calculated metric has ‘Format’ as Percent and ‘Decimal places’ as 0."
+        },
+        {
+          "id": "opt-b",
+          "text": "Calculated metric has ‘Format’ as Percent and ‘Decimal places’ as 2."
+        },
+        {
+          "id": "opt-c",
+          "text": "Calculated metric has ‘Format’ as Decimal and ‘Decimal places’ as 2."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The output shows a % sign with decimals, so the Format is Percent and Decimal places is above 0 (2 is the default). Setting Decimal places to 0 would give whole-number percentages. A Decimal format wouldn't show a percent sign.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-056",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You are building a dashboard to answer the question of how someone's demographic information may relate to their web behavior. In particular, you want to learn how the Page Views Metric changes as people's education level changes. To do so, you enable the persistence of the education level Dimension with a “Most Recent” Allocation Model and “Person Reporting Window” Expiration. Why would setting persistence be helpful?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Persistence allows you to non-retroactively (applying to future events) relate the education level Dimension to the Page Views Metric past just the event it is initially set on"
+        },
+        {
+          "id": "opt-b",
+          "text": "Persistence allows you to filter down the education level Dimension so that only events with corresponding Page Views are seen in the dashboard"
+        },
+        {
+          "id": "opt-c",
+          "text": "Persistence allows you to retroactively relate the education level Dimension to the Page Views Metric past just the event it is initially set on"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "In CJA, persistence is a data view component setting applied at report run time, not at collection time. Changing it reapplies to all historical data (it's retroactive), unlike classic Adobe Analytics eVars. With persistence on, the education value carries to the person's other events, so Page Views on those events can be related to it. Persistence doesn't filter data.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-057",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A retail company wants to analyze their customers journey across their website, mobile app, in-store, and customer contact center. Which filter container level is recommended to support cross channel analysis across multiple sessions in this scenario in CJA?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Event"
+        },
+        {
+          "id": "opt-b",
+          "text": "Person"
+        },
+        {
+          "id": "opt-c",
+          "text": "Session"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Only the Person container spans every session and every channel stitched to the same person ID. Session and Event containers are limited to a single session or event, so they can't follow a cross-channel journey over time.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-058",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "The call center of a company has seen a spike in recent call volume, and they have discovered the cause to be their website. The analytics team has been tasked with uncovering the reason for these calls using a Data View that combines call center data and website analytics data, and they want to know what part of the site is driving the call center volume up. Which action would help answer that question?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create a freeform table showing Call Reason (as your dimension), Page Views (Time Decay | 15 minutes attribution Lookback window: Session) as your metric."
+        },
+        {
+          "id": "opt-b",
+          "text": "Create a freeform table showing Page Name (as your dimension), Calls (Time Decay | 15 minutes attribution Lookback window: Session) as your metric."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a freeform table showing Call Reason (as your dimension), Calls (Time Decay | 15 minutes attribution Lookback window: Session) as your metric."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The question is which part of the site drives calls, so the site element (Page Name) is the dimension and Calls is the metric. Applying attribution (Time Decay, session lookback) to Calls credits the pages viewed just before the call. Call Reason as the dimension describes the call, not the site section.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-059",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An insurance organization wants to build a dashboard for its agents. The dashboard should have the ability to select an agent value (agent is captured in a schema dimension). It should also have the ability to select four major cities covered by corresponding agent. A Workspace report is already created with a panel having required data and provided to you. As a CJA Business Practitioner, you plan to update this workspace panel by creating two quick filters with rules as below.\n\nQuick Filter 1: Agent = Agent Name\nQuick Filter 2: City = City 1 OR City = City 2 OR City = City 3 OR City = City 4\n\nYou realize later the solution approach is invalid. What could be the possible reason for this approach to be invalid?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Quick filter supports only 1 rule per filter."
+        },
+        {
+          "id": "opt-b",
+          "text": "Only 1 Quick filter can be created for 1 panel."
+        },
+        {
+          "id": "opt-c",
+          "text": "Quick filter does not support 4 rules."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "A quick filter can hold a maximum of 3 rules. Quick Filter 2 needs 4 OR rules, so it can't be built. You can add multiple quick filters to a panel, and each one can have more than one rule (up to 3), so the other two statements are false. A drop-down filter on City is a better way to let users pick a city.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-060",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which feature in CJA allows you to view information about a component, including its description, similar components, and other components it is frequently used with?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Annotations"
+        },
+        {
+          "id": "opt-b",
+          "text": "Cross Channel Analytics"
+        },
+        {
+          "id": "opt-c",
+          "text": "Data Dictionary"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "The Data Dictionary (and the component info panel it feeds) shows a component's description, owner, tags, similar components, and the components it's often used with. Annotations mark dates and events on charts. Cross-Channel Analytics is identity stitching.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-061",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An organization considers any interaction from website, mobile app or call center as ‘an engagement event’ and web, mobile, and phone call as its channels. As a CJA business practitioner, how can you create a weekly report that reflects average engagement per channel?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create a filter for all events with condition as channel = mobile OR website OR phone call."
+        },
+        {
+          "id": "opt-b",
+          "text": "Create a calculated metric with sum of all engagement events multiplied by total number of channels."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a calculated metric with sum of all engagement events divided by total number of channels."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "An average is the total divided by the count, so: total engagement events ÷ number of channels. A filter only scopes the data and doesn't calculate an average, and multiplying gives a meaningless number. Use the calculated metric with a Week dimension to get the weekly view.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-062",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "When you drag a Histogram visualization into your report, you notice that the first bar is quite large, but the other items have no value. Given the settings displayed in the image, what can you do to try to improve the visualization?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Change the Starting Bucket to 1."
+        },
+        {
+          "id": "opt-b",
+          "text": "Select the Limit max items radio button."
+        },
+        {
+          "id": "opt-c",
+          "text": "Change the Counting Method to Session"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "With Counting method = Event, each event is counted on its own, and an event almost always has exactly 1 product view, so everything lands in bucket 1. Switching to Session (or Person) adds up product views per session, which spreads values across buckets and shows the real distribution. Starting bucket is already 1. 'Limit max items' is a general checkbox that doesn't affect bucket distribution.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-063",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An analyst needs to show a trended view of the registered visitors to their website broken down by new registrations versus existing users. The website requires authentication and records an event when a user signs in. It also records an event when a new account is created. How can the analyst create the desired visualization?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create a filter for users who create an account then sign in, another for users who sign in, then use them both to create a stacked area chart."
+        },
+        {
+          "id": "opt-b",
+          "text": "Create a filter for users who create an account then sign in, another for users who sign in and exclude those who create an account, then use them both in a stacked bar chart."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a filter for users who create an account, another for users who sign in and exclude those who create an account, then use them both in a stacked bar chart."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "You need two mutually exclusive groups. New = create account THEN sign in. Existing = sign in, EXCLUDING account creators. Option A overlaps, because new users also sign in and would be counted twice. Option C's 'new' filter doesn't require sign-in, so it doesn't match the definition of a registered visitor. A stacked bar chart trended by time shows the split.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-064",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An organization requires a dashboard which has data visualizations for all its key KPIs. This dashboard is to be created for executive users who can access it anytime, anywhere. As a CJA Business Practitioner with admin privileges, what is the recommended option to create this dashboard?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Report Builder Report"
+        },
+        {
+          "id": "opt-b",
+          "text": "Workspace Project"
+        },
+        {
+          "id": "opt-c",
+          "text": "Mobile Scorecard"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Mobile Scorecards (curated mobile dashboards) are designed for executives to check key KPIs at a glance from a phone, anytime and anywhere. Report Builder is an Excel add-in. A Workspace project is a full desktop analysis tool, not optimized for on-the-go executive use.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-065",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A customer is looking at a report in workspace where he has added country dimension in freeform against orders metric. Customer wants to analyze the orders where customer touched the promotion page and then placed an order in the reporting window. He creates a 'Person' level container and uses the sequential definition as 'Page equals promotion_page then orders exists'. What will the report show?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Report will show orders that were placed only after promotion page was viewed in the reporting window"
+        },
+        {
+          "id": "opt-b",
+          "text": "Report will show orders that were placed after promotion page was viewed and may show orders placed before that page"
+        },
+        {
+          "id": "opt-c",
+          "text": "Report will not show any orders as sequential definitions are not allowed with 'Person' level containers"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "A Person-level filter qualifies the person. Once a person meets the sequence, ALL of their data in the reporting window is included, including orders placed before they saw the promotion page. To keep only post-promotion orders, you'd use 'Only After Sequence' or a narrower container. Sequential definitions are allowed in Person containers.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-066",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "In order to perform a non-time based calculated Cohort Analysis report, which Cohort inclusion setting criteria should you select?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Custom Dimension Cohort"
+        },
+        {
+          "id": "opt-b",
+          "text": "Rolling Calculation"
+        },
+        {
+          "id": "opt-c",
+          "text": "Latency Table"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "A Custom Dimension Cohort groups the cohort by a dimension (for example, marketing channel or campaign) instead of by time period, which makes it non-time based. Rolling calculation and latency tables are time-based cohort settings.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-067",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An insurance organization wants to report on its customers who have connected to its agents through its website, mobile app, or phone calls in the last 7 days. The organization wants the number of customers connecting through each channel to be highlighted on the top of dashboard, so that key data stands out. As a CJA business practitioner, what visualization would you recommend to be used in Workspace?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Text"
+        },
+        {
+          "id": "opt-b",
+          "text": "Summary Change"
+        },
+        {
+          "id": "opt-c",
+          "text": "Summary Number"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "A Summary Number shows a single large key number (for example, customers via web) at the top of a dashboard so it stands out. Summary Change shows a change between two values, which wasn't requested. Text is for notes.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-068",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An insurance organization wants a histogram chart on the number of times its customers have connected to its agents through website, mobile app or phone calls in the last 7 days. The histogram should display the number of customers who tried to reach agents less than 3 times, 3–6 times, 6–9 times, and more than 9 times. As a CJA business practitioner you have created a calculated metric to add agent contact events. You now plan to add this calculated metric to histogram with Person as ‘counting method’. What could be the possible reason for this approach to be invalid?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Histogram supports standard bucket size of 5 or 10 and not 3"
+        },
+        {
+          "id": "opt-b",
+          "text": "Histogram supports only standard metrics and not calculated metrics."
+        },
+        {
+          "id": "opt-c",
+          "text": "Histogram supports only Event as counting method and not Person"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "The Histogram visualization accepts only standard metrics, not calculated metrics. Bucket size is configurable (3 is fine), and the counting method can be Event, Session, or Person.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-069",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which visualization do you choose for retention or churn analysis?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Histogram"
+        },
+        {
+          "id": "opt-b",
+          "text": "Cohort table"
+        },
+        {
+          "id": "opt-c",
+          "text": "Donut"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "A Cohort table groups people by a shared starting event and tracks whether they return over later periods. That's the standard retention and churn view.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-070",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which visualization do you use to analyze progression against user-defined goal ranges?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Area"
+        },
+        {
+          "id": "opt-b",
+          "text": "Line"
+        },
+        {
+          "id": "opt-c",
+          "text": "Bullet graph"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "A Bullet graph compares a metric's actual value against a target and qualitative ranges (for example, poor, average, good). It's built for measuring progress toward goals.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-071",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which is the correct date range to show data from last Friday through this Saturday assuming Sunday is the first day of the week?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Start: Start of current week minus 2 days / End: Start of current week plus 6 days"
+        },
+        {
+          "id": "opt-b",
+          "text": "Start: Start of current week minus 3 days / End: End of current week"
+        },
+        {
+          "id": "opt-c",
+          "text": "Start: Start of current week minus 2 days / End: Start of current week minus 1 day"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Start of current week = this Sunday. Minus 2 days = last Friday. Plus 6 days = this Saturday. Option B starts on last Thursday. Option C ends on last Saturday, so it covers only Fri–Sat of last week.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-072",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A CJA workspace report needs to display data for ‘past 7 days’. However, the data displayed in the report belongs to ‘first 7 days’, when the report was created. What could be the possible issue with the calendar panel for this incorrect result?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "‘Use rolling dates’ option checked in the calendar panel, but Fixed day was selected as ‘End’ option."
+        },
+        {
+          "id": "opt-b",
+          "text": "‘Use rolling dates’ option was unchecked in the calendar panel after selecting date range as 7 days."
+        },
+        {
+          "id": "opt-c",
+          "text": "‘Use rolling dates’ option checked in the calendar panel, but Fixed day was selected as ‘Start’ option."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "With 'Use rolling dates' unchecked, the dates are frozen at the days chosen when the project was built, so the report keeps showing those original 7 days. Checking rolling dates keeps the range moving relative to today.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-073",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A company ran an A/B test on their paid social media messaging, showcasing products from two different categories, with the goal of understanding which product category drove more sales on which platform. All the ads were tagged with appropriate campaign parameters. The product analyst tasked with assessing test performance has several data views from which to choose. Which one would best support product category analysis?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The data view with social impressions from all platforms, email send data, web analytics data, and product classification information."
+        },
+        {
+          "id": "opt-b",
+          "text": "The data view with social impressions from all platforms, web analytics data, sales data, and product classification information."
+        },
+        {
+          "id": "opt-c",
+          "text": "The data view with email send data, web analytics data, sales data, survey information, and product classification information."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "To answer 'which category drove more sales on which platform' you need social impressions (platform), web analytics (the click-through journey), sales data (the outcome), and product classification (category). Option A has no sales data. Option C has no social data.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-074",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which visualization do you choose to visualize and analyze exact customer paths?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Treemap"
+        },
+        {
+          "id": "opt-b",
+          "text": "Cohort table"
+        },
+        {
+          "id": "opt-c",
+          "text": "Flow"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "A Flow visualization shows the actual paths people take between dimension items (pages, channels, and so on), before and after a chosen point.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-075",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is a valid filter container combination when you are applying a filter in a Customer Journey Analytics Workspace fallout analysis?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A filter used as a checkpoint in fallout uses a container that is a lower level than the overall context of the fallout visualization."
+        },
+        {
+          "id": "opt-b",
+          "text": "A filter used as a checkpoint in fallout uses a container that is the same level as the overall context of the fallout visualization."
+        },
+        {
+          "id": "opt-c",
+          "text": "A filter used as a checkpoint in fallout uses a container that is a higher level than the overall context of the fallout visualization."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Fallout checkpoints are evaluated step by step within the fallout context (Person or Session). A checkpoint filter needs a lower-level container, such as Event inside a Session/Person context, so each step is a distinct moment. A same-level or higher-level container would qualify the whole person or session at once and break the step-by-step sequence.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-076",
+      "chapterId": "distribution",
+      "domainId": "domain-3",
+      "topic": "Distribution",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the most accurate definition of the “Approve” feature in the date range manager?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "It informs users that the date ranges are “official.”"
+        },
+        {
+          "id": "opt-b",
+          "text": "It makes the date range editable for non-admin users."
+        },
+        {
+          "id": "opt-c",
+          "text": "It allows non-admin users to access the date range."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Approving a date range (or other component) in the component manager marks it as official and trusted for users. It doesn't change edit rights or access. Sharing controls access.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-077",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "The marketing team of an insurance business wants to review their weekly performance every Monday. They need a workspace project with data for past week from Monday to Sunday for reporting. As a CJA Business Practitioner, how will you create a custom calendar date range to address this requirement, considering the week starts from Sunday as per default data view calendar settings?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "In the calendar control check ‘Use rolling dates’ option and choose Start as ‘Start of current week’ plus 1 day and End as ‘Start of current week’ plus 8 days"
+        },
+        {
+          "id": "opt-b",
+          "text": "In the calendar control select ‘Last 7 days’ from the Preset dropdown and then uncheck ‘Use rolling dates’ option with rolling weekly value"
+        },
+        {
+          "id": "opt-c",
+          "text": "In the calendar control check ‘Use rolling dates’ option and choose Start as ‘Start of current week’ minus 6 days and End as ‘Start of current week’ plus 1 day"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "The week starts Sunday, so 'Start of current week' on a Monday is yesterday (Sunday). Minus 6 days = the previous Monday. The End anchors to the start of the current week (Sunday/Monday boundary), which closes the Monday–Sunday window, and rolling dates keep it moving every week. Option A points to the current and future week. Option B fixes the dates permanently because rolling is unchecked.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-078",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An analyst works at a company that sells both direct to customer (D2C) and business to business (B2B). They have been asked to perform an analysis on the effectiveness of a new social campaign on the company's D2C sales. There are several data views from which they can choose to perform their analysis, each one based on a different connection and person ID. Which data view should they use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A data view from a connection based on work email address."
+        },
+        {
+          "id": "opt-b",
+          "text": "A data view from a connection based on personal email address."
+        },
+        {
+          "id": "opt-c",
+          "text": "A data view from a connection based on social network handle."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "D2C buyers are individual consumers, and personal email is the identity that ties them to their purchases. Work email is a B2B identity. Social handles usually aren't present in sales/order data, so they can't link the campaign to D2C sales.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-079",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An analyst is creating a dashboard that needs to contain year-over-year comparisons for at least the past twelve months, possibly longer. There are three data views that contain the sources needed and are based on the identity that the analyst wants to use. Which data view should the analyst use?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The data view with the 18-month rolling data window."
+        },
+        {
+          "id": "opt-b",
+          "text": "The data view with the 36-month rolling data window."
+        },
+        {
+          "id": "opt-c",
+          "text": "The data view with the 24-month rolling data window."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Year-over-year for 12 months needs 24 months of data. 'Possibly longer' means you need extra headroom, so the 36-month window is the only one that supports more than 12 months of YoY. 18 months isn't enough for even a full 12-month YoY.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-080",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An organization follows a fiscal year which starts in month of October and ends in September. As a CJA Business Practitioner you are asked to implement the current fiscal year as date range in annual reports. What is the recommended way to achieve it through custom date range?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Create a custom date range enabling rolling date range option, with Start as ‘Start of current year minus 3 months’ and End as ‘End of current year minus 3 months’."
+        },
+        {
+          "id": "opt-b",
+          "text": "Create a custom date range enabling rolling date range option, with Start as ‘Start of current year minus 3 months’ and End as ‘End of current year plus 9 months’."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a custom date range enabling rolling date range option, with Start as ‘Start of current year plus 9 months’ and End as ‘End of current year minus 3 months’."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Start of current year (Jan 1) minus 3 months = Oct 1 of the prior year. End of current year (Dec 31) minus 3 months = Sep 30. That's exactly October–September. Option B runs 21 months, and option C's start falls after its end.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-081",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Which visualization best represents how visitors leave or continue through a predefined sequence of touchpoints?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Scatterplot"
+        },
+        {
+          "id": "opt-b",
+          "text": "Fallout"
+        },
+        {
+          "id": "opt-c",
+          "text": "Flow"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Fallout measures how many people continue or drop off at each step of a sequence you define. Flow shows open-ended paths, not a fixed sequence.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-082",
+      "chapterId": "distribution",
+      "domainId": "domain-3",
+      "topic": "Distribution",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A project is shared with a colleague who has \"Can edit\" access as an individual and “Can view” access as a group. What access will your colleague experience?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The user is limited to the lowest level of access possible."
+        },
+        {
+          "id": "opt-b",
+          "text": "The user's access is based only on the group level."
+        },
+        {
+          "id": "opt-c",
+          "text": "The user gets the highest level of access possible."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "When a user gets permissions from more than one share (individual and group), CJA applies the most permissive level. The colleague can edit.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-083",
+      "chapterId": "distribution",
+      "domainId": "domain-3",
+      "topic": "Distribution",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A non-admin CJA user needs to share a newly created report with a specific user group to which they belong. This group needs edit access for the report. What is the most effective way to do this?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Grant edit access to the specific user group."
+        },
+        {
+          "id": "opt-b",
+          "text": "Grant edit access to each individual user."
+        },
+        {
+          "id": "opt-c",
+          "text": "Put the report in the Company folder."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Sharing with the group and setting 'Can edit' gives everyone access in one step, and new group members inherit it. Sharing user by user is slow and hard to maintain. A Company folder doesn't target one group or grant edit rights.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-084",
+      "chapterId": "distribution",
+      "domainId": "domain-3",
+      "topic": "Distribution",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the order of governance operations for curated components (dimensions, metrics, filters, date ranges) that ultimately determines what a user can see in a Workspace?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Workspace-level curation and product profiles governance in the Adobe Experience Cloud Admin Console of curated components cross-synch to maintain alignment."
+        },
+        {
+          "id": "opt-b",
+          "text": "Workspace-level curation is a primary filter and overrides any product profile level governance of components in the Adobe Experience Cloud Admin Console."
+        },
+        {
+          "id": "opt-c",
+          "text": "Workspace level curation is a secondary filter that applies after application of product profiles governed components in the Adobe Experience Cloud Admin Console."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Admin Console product profiles (data view / component permissions) decide what a user is allowed to access. Workspace project curation then narrows that set further. Curation can't grant access the product profile doesn't allow.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-085",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What is the ideal column-setting element to use when creating a report broken out by day with a future end date?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Conditional formatting"
+        },
+        {
+          "id": "opt-b",
+          "text": "Interpret zero as no value"
+        },
+        {
+          "id": "opt-c",
+          "text": "Auto-generated"
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "Future days have no data and would show as 0, which pulls trend lines down. 'Interpret zero as no value' treats those zeros as blanks, so charts end at the last real data point.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-086",
+      "chapterId": "distribution",
+      "domainId": "domain-3",
+      "topic": "Distribution",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What are the supported export file types for ‘Send file now’ or ‘Send file on schedule’ within a Customer Journey Analytics Workspace?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "TSV, CSV"
+        },
+        {
+          "id": "opt-b",
+          "text": "XLS/XLSX, PDF"
+        },
+        {
+          "id": "opt-c",
+          "text": "CSV, PDF"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Workspace 'Send file now' and scheduled sends deliver the project as a PDF and/or CSV.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-087",
+      "chapterId": "distribution",
+      "domainId": "domain-3",
+      "topic": "Distribution",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "At Company A, you are directed to reorganize projects and use subfolders to further group associated Workspaces. What is the maximum number of subfolder levels in a single folder within Customer Journey Analytics Projects folder management system?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "5 subfolders"
+        },
+        {
+          "id": "opt-b",
+          "text": "50 subfolders"
+        },
+        {
+          "id": "opt-c",
+          "text": "10 subfolders"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "The Workspace projects folder structure supports nesting up to 10 subfolder levels.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-088",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "What filter container would you use for isolating a behavior in a specific section of your website?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Event container"
+        },
+        {
+          "id": "opt-b",
+          "text": "Person container"
+        },
+        {
+          "id": "opt-c",
+          "text": "Session container"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "To isolate behavior that happens in one section (for example, pages where Site Section = X), you filter at the single event (hit) level. Session and Person containers bring in everything else those sessions or people did.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-089",
+      "chapterId": "distribution",
+      "domainId": "domain-3",
+      "topic": "Distribution",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An audience created in CJA was shared with AEP Real-time CDP for targeting. During a maintenance activity, the audience was deleted accidentally in CJA. How will deletion of audience in CJA affect audience in AEP Real-time CDP?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Shared audience is not deleted from AEP Real-time CDP"
+        },
+        {
+          "id": "opt-b",
+          "text": "Profiles of shared audience are deleted from AEP Real-time CDP"
+        },
+        {
+          "id": "opt-c",
+          "text": "Shared audience deletion is not allowed in CJA"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Deleting the audience in CJA doesn't delete the audience or its profiles in Experience Platform. The Platform audience stays, but it stops being refreshed from CJA. You can delete audiences in CJA.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-090",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A company sells large machines and parts and accessories for those machines. They have recently added a how-to video section to their site and want to know which group of users is visiting the video page. An analyst builds the following Venn diagram as part of their analysis. What conclusion can the analyst draw?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Visitors that view Parts and Accessories pages are more likely to also view the How-to Video page."
+        },
+        {
+          "id": "opt-b",
+          "text": "Visitors that view Parts and Accessories pages are more likely to also view the Large Machines page."
+        },
+        {
+          "id": "opt-c",
+          "text": "Visitors that view Large Machines pages are more likely to also view the How-to Video page."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The Parts & Accessories circle (orange) has a large overlap with the How-to Videos circle (teal). The small Large Machines circle (purple) barely overlaps either one. So the parts/accessories audience is the main group watching how-to videos.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-091",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You work for a large Telecom organization that has both a Retail section and a Support section of the website. After some deep analysis, you have found that the average number of pages per visit for your overall site is 12.4 pages. However, in the customer support area, you notice that the average number of pages per visit is 21.6 pages. Additionally, “Voice of the Customer” research shows that customers often rate your organization's support as poor. You also know that when people purchase a cell phone plan, that part of the journey can take 6 pages just to select the phone and the call plan. How should you address this?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Since more pages engaged can mean higher revenue, you should look for ways to raise the number of pages per visit for the retail portion of your site."
+        },
+        {
+          "id": "opt-b",
+          "text": "Initiate some analysis around how people move through the support section looking for evidence of finding answers and then comparing those visits with visits that end in a support call."
+        },
+        {
+          "id": "opt-c",
+          "text": "You should implement a content velocity metric to understand what products and support answers drive the highest page counts to boost the products and answers that are the best."
+        }
+      ],
+      "correctAnswers": [
+        "opt-b"
+      ],
+      "explanation": "In support, more pages usually means people are struggling to find answers, and the poor VoC ratings support that. The right step is to analyze support paths for successful self-service versus visits that end in a support call. Raising page counts or boosting high-page content would make the problem worse.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-092",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A customer visits a website from a paid social campaign on March 13th. On April 18th, the same customer visits the site again after using a search engine to find the website and adds some items to their cart. The customer finally completes their purchase on April 20th after clicking a paid search ad to get to the website. When an analyst looks at channel attribution for this order, they see organic search and paid search both getting credit for the order. They are using an Inverse-J attribution model with a 30-day lookback window. Why are only paid search and organic search getting credit for the order?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "The lookback window for the orders is too short"
+        },
+        {
+          "id": "opt-b",
+          "text": "The attribution model gives more credit to later touches"
+        },
+        {
+          "id": "opt-c",
+          "text": "The attribution model gives more credit to early touches"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "March 13 to April 20 is 38 days, which is outside the 30-day lookback window. So the paid social touch isn't eligible for credit. If it were in the window, Inverse-J would actually give the first touch a large share.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-093",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You are trying to understand which types of page content contributed to a successful conversion during a specific visit to your websites. Which type of Filter container should you use to narrow down your data?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "A Session container."
+        },
+        {
+          "id": "opt-b",
+          "text": "A Person container."
+        },
+        {
+          "id": "opt-c",
+          "text": "An Event container."
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "'During a specific visit' means session scope. A Session container keeps all page content from sessions that converted, so you can see what contributed. Person is too broad. Event would keep only the conversion hit itself.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-094",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer wants to know how well her brand awareness campaigns are performing at bringing in new customers. Which calculated metric would provide the most insight on their performance?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Orders (Last Touch | Person) ÷ Orders (Participation | Person)"
+        },
+        {
+          "id": "opt-b",
+          "text": "Orders (Last Touch | Person) ÷ Orders (First Touch | Person)"
+        },
+        {
+          "id": "opt-c",
+          "text": "Orders (First Touch | Person) ÷ Orders (Participation | Person)"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Brand awareness and acquisition are measured with First Touch. Dividing First Touch orders by Participation orders shows how often the campaign was the introducing touch among all the orders it was involved in. That measures its strength at bringing in new customers. Last Touch ratios measure closing ability.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-095",
+      "chapterId": "components",
+      "domainId": "domain-1",
+      "topic": "Components",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You have been asked to build a project showing website KPIs for your client, a large retail pet supply company. Which metrics should be included as Key Performance Indicators for online retailers?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Bounce Rate, Page Velocity, Time on Site"
+        },
+        {
+          "id": "opt-b",
+          "text": "Email Sends, Video Views, Bounce Rate"
+        },
+        {
+          "id": "opt-c",
+          "text": "Orders, Revenue, Cart Additions"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "Retail KPIs tie directly to commerce outcomes: orders, revenue, and cart additions. The other options are engagement or diagnostic metrics, not business KPIs.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-096",
+      "chapterId": "reporting",
+      "domainId": "domain-2",
+      "topic": "Reporting",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "A marketer is trying to understand if a particular campaign was successfully converting first-time users or return users. Assume someone qualifies as a first-time user as long as it's the first session within the reporting window. Which component could be used to support differentiating first time users from return users within a given reporting window?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Sessions starts Metric"
+        },
+        {
+          "id": "opt-b",
+          "text": "New session Metric"
+        },
+        {
+          "id": "opt-c",
+          "text": "Session type Dimension"
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "The Session Type dimension has two values: 'First-time' (the person's first session within the reporting window) and 'Return'. That's exactly the definition in the question, and you can break down campaign conversions by it.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-097",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "Assume the following scenario: On April 10, a visitor arrives to your site from a link on a social media post, adds 3 items to their cart, then leaves. On April 14, the same visitor receives an email reminding them about their items in cart. The visitor clicks the link in the email directing them to your site, visits 2 other sites to see if they can find similar products, then leaves your site without purchasing. On April 16, the same visitor receives an SMS text that 2 of the items in their cart have gone on a sale for 15% off, linking them to their cart. The visitor clicks the link in the SMS text and purchases their cart for a total of $240.\n\nWhich attribution model should you use if you need to equally credit each channel $80 for the visitor's purchase?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Linear attribution model with a person lookback window"
+        },
+        {
+          "id": "opt-b",
+          "text": "Linear attribution model with a session lookback window"
+        },
+        {
+          "id": "opt-c",
+          "text": "Participation attribution model with a person lookback window"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "Equal split = Linear ($240 ÷ 3 channels = $80). The three touches happen in different sessions, so you need a Person lookback window. A session lookback would see only the SMS touch. Participation gives each channel the full $240.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-098",
+      "chapterId": "distribution",
+      "domainId": "domain-3",
+      "topic": "Distribution",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "An analyst creates a filter for people that have engaged with a product. How can the analyst share this subset of people with AEP for customer targeting and personalization?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Audiences can only be created in AEP by admin users."
+        },
+        {
+          "id": "opt-b",
+          "text": "The filter can be directly published to AEP without additional steps."
+        },
+        {
+          "id": "opt-c",
+          "text": "Audiences that incorporate filters can be published to AEP."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "A filter can't be published by itself. You create a CJA audience (which can use the filter) and publish that audience to Experience Platform / Real-Time CDP. Admins aren't the only ones who can create audiences; it depends on permissions.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-099",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You must analyze the impact of marketing email engagement on order value, using one dataset containing email click data and another dataset containing order value. Both datasets record the relevant person ID for each event. You choose a metric attribution model for order value that allows you to relate email activity to subsequent order value. This is the table created to report email name, clicks, and order value. What is a valid insight gained about the impact of marketing email engagement on order value?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Email 4 was the last email clicked before orders totalling $54.3 million."
+        },
+        {
+          "id": "opt-b",
+          "text": "Email 3 had the greatest average attributed order value per email click."
+        },
+        {
+          "id": "opt-c",
+          "text": "Email 5 is attributed $38.4 million in order value during the attribution window."
+        }
+      ],
+      "correctAnswers": [
+        "opt-c"
+      ],
+      "explanation": "The table uses a J-Curve model with a 90-day lookback, and Email 5 shows $38,392,545 (about $38.4M) of attributed order value. That's a valid reading. Option A is wrong because J-Curve isn't Last Touch, so you can't say 'last email clicked'. Option B is wrong because Email 3 = $126.1M ÷ 15,560 clicks ≈ $8.1K per click, while Email 1 = $500.8M ÷ 10,102 ≈ $49.6K per click.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
+    },
+    {
+      "id": "ad0-e608-practice-100",
+      "chapterId": "analysis",
+      "domainId": "domain-4",
+      "topic": "Data Analysis",
+      "difficulty": "professional",
+      "type": "single",
+      "question": "You are trying to analyze how long it takes for a customer to make an online purchase. The process from brand awareness to purchase is long (taking multiple days and site visits) and for most customers, they visit your company site from multiple channels before purchasing. However, you have already analyzed the funnel from first touch to conversion. Instead, you would like to analyze the period between the customer's final site arrival and the purchase. Which dimension would be used in the lookback window of an attribution model to answer this question?",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "Session"
+        },
+        {
+          "id": "opt-b",
+          "text": "Custom Time"
+        },
+        {
+          "id": "opt-c",
+          "text": "Person"
+        }
+      ],
+      "correctAnswers": [
+        "opt-a"
+      ],
+      "explanation": "The final site arrival through purchase is one session, so a Session lookback window scopes attribution to it. Person covers the whole multi-visit journey you've already analyzed, and a custom time window doesn't line up with the visit boundary.",
+      "incorrectExplanations": {},
+      "explanationSource": "cja_practice_exam.html"
     }
   ]
 }

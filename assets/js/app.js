@@ -274,12 +274,14 @@ function startMockTestForCertification(certId) {
       // If not available, calculate as number of questions * 100 seconds / 60 to get minutes
       const durationMinutes = certExam.specifications?.timeLimit || 
                              Math.ceil((questionsArray.length * 100) / 60);
+      const questionLimit = certId === "ad0-e608" ? 50 : null;
       
       activateCachedCertification(certId);
       currentQuizSession = createQuizSession(questionsArray, {
         mode: "exam",
         kind: "mock",
-        durationMinutes: durationMinutes
+        durationMinutes: durationMinutes,
+        questionLimit: questionLimit
       });
       renderQuizQuestion();
       startMockTimer();

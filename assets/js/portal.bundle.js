@@ -274,10 +274,13 @@ function shuffle(items) {
   return result;
 }
 
-function createQuizSession(questions, { mode = "learning", kind = "practice", durationMinutes = null } = {}) {
+function createQuizSession(questions, { mode = "learning", kind = "practice", durationMinutes = null, questionLimit = null } = {}) {
   if (!questions.length) throw new Error("There are no questions available for this session.");
+  const selectedQuestions = questionLimit
+    ? shuffle(questions).slice(0, Math.min(questionLimit, questions.length))
+    : shuffle(questions);
   return {
-    questions: shuffle(questions).map((question) => ({ ...question, options: shuffle(question.options) })),
+    questions: selectedQuestions.map((question) => ({ ...question, options: shuffle(question.options) })),
     mode,
     kind,
     index: 0,
@@ -1231,12 +1234,14 @@ function startMockTestForCertification(certId) {
       // If not available, calculate as number of questions * 100 seconds / 60 to get minutes
       const durationMinutes = certExam.specifications?.timeLimit || 
                              Math.ceil((questionsArray.length * 100) / 60);
+      const questionLimit = certId === "ad0-e608" ? 50 : null;
       
       activateCachedCertification(certId);
       currentQuizSession = createQuizSession(questionsArray, {
         mode: "exam",
         kind: "mock",
-        durationMinutes: durationMinutes
+        durationMinutes: durationMinutes,
+        questionLimit: questionLimit
       });
       renderQuizQuestion();
       startMockTimer();
