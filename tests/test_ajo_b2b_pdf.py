@@ -20,7 +20,12 @@ class AjoB2bPdfTest(unittest.TestCase):
             source = root / "original-sources"
             source.mkdir()
             (root / "data").mkdir()
-            for name in (import_ajo_b2b.GUIDE_SOURCE, import_ajo_b2b.EXAM_SOURCE, import_ajo_b2b.PDF_EXAM_SOURCE):
+            for name in (
+                import_ajo_b2b.GUIDE_SOURCE,
+                import_ajo_b2b.EXAM_SOURCE,
+                import_ajo_b2b.PDF_EXAM_SOURCE,
+                import_ajo_b2b.EXPLAINED_EXAM_SOURCE,
+            ):
                 shutil.copyfile(ROOT / "original-sources" / name, source / name)
             shutil.copyfile(ROOT / "data/certifications.json", root / "data/certifications.json")
             with patch.object(import_ajo_b2b, "ROOT", root), patch.object(import_ajo_b2b, "SOURCE", source):

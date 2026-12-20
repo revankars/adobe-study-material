@@ -150,28 +150,48 @@ test("search entries link to real guide anchors", () => {
   }
 });
 
-test("all PDF practice questions retain their source answers and score correctly", () => {
-  const source = readFileSync(new URL("../original-sources/AJO-B2B-Practice-Test-from-PDF.html", import.meta.url), "utf8");
-  const array = source.match(/const Q=(\[[\s\S]*?\n\]);/);
-  assert.ok(array, "PDF question array is present");
-  const rows = JSON.parse(array[1].replace(/`((?:\\.|[^`])*)`/g, (_, value) =>
+test("all updated AJO B2B questions retain supplied answers and explanations", () => {
+  const source = readFileSync(new URL("../original-sources/AD4-E613_AJO_B2B_Practice_Exam.html", import.meta.url), "utf8");
+  const qdata = source.match(/<script id="qdata" type="application\/json">([\s\S]*?)<\/script>/);
+  assert.ok(qdata, "explained question data is present");
+  const rows = JSON.parse(qdata[1]);
+  const originalSource = readFileSync(new URL("../original-sources/AJO-B2B-Practice-Test-from-PDF.html", import.meta.url), "utf8");
+  const originalArray = originalSource.match(/const Q=(\[[\s\S]*?\n\]);/);
+  assert.ok(originalArray, "original PDF question array is present");
+  const originalRows = JSON.parse(originalArray[1].replace(/`((?:\\.|[^`])*)`/g, (_, value) =>
     JSON.stringify(JSON.parse(`"${value.replace(/"/g, '\\"')}"`))));
   const bank = JSON.parse(readFileSync(new URL("../data/ad0-e613/questions.json", import.meta.url))).questions;
   const exam = JSON.parse(readFileSync(new URL("../data/ad0-e613/exam.json", import.meta.url)));
   const imported = bank.filter((question) => question.id.startsWith("ad0-e613-pdf-"));
+  const certifications = JSON.parse(readFileSync(new URL("../data/certifications.json", import.meta.url)));
+  const certification = certifications.find((item) => item.id === "ad0-e613");
   assert.equal(bank.length, 100);
+  assert.equal(certification.questionCount, bank.length);
   assert.equal(imported.length, 50);
   assert.equal(new Set(bank.map((question) => question.id)).size, bank.length);
-  for (const [index, item] of rows.entries()) {
-    const [domain, stem, options, correct, verification] = item;
-    const question = imported[index];
-    assert.equal(question.question, stem);
-    assert.deepEqual(question.options.map((option) => option.text), options);
-    assert.deepEqual(question.correctAnswers, correct.map((answer) => `opt-${"abcdefghijklmnopqrstuvwxyz"[answer]}`));
+  for (const kind of ["practice", "mock"]) {
+    const session = createQuizSession(bank, { kind, mode: kind === "mock" ? "exam" : "learning" });
+    assert.equal(session.questions.length, bank.length);
+    assert.equal(session.questions.filter((question) => question.id.startsWith("ad0-e613-pdf-")).length, 50);
+  }
+  const questionKey = (text) => text.replace(/[^\p{L}\p{N}]/gu, "").toLowerCase();
+  const importedByStem = new Map(imported.map((question) => [questionKey(question.question), question]));
+  const originalByStem = new Map(originalRows.map((item) => [questionKey(item[1]), item]));
+  assert.equal(importedByStem.size, 50);
+  for (const row of rows) {
+    const question = importedByStem.get(questionKey(row.q));
+    const original = originalByStem.get(questionKey(row.q));
+    assert.ok(question, `imported question ${row.n}`);
+    assert.ok(original, `original domain metadata for question ${row.n}`);
+    const [domain, , , , verification] = original;
+    assert.equal(question.question, row.q);
+    assert.deepEqual(question.options.map((option) => option.text), row.o);
+    assert.deepEqual(question.correctAnswers, row.a.map((answer) => `opt-${"abcdefghijklmnopqrstuvwxyz"[answer]}`));
     assert.equal(question.domainId, exam.domains[domain].id);
-    assert.equal(question.type, correct.length > 1 ? "multi" : "single");
+    assert.equal(question.type, row.a.length > 1 ? "multi" : "single");
+    assert.equal(question.explanation, row.e);
+    assert.equal(question.explanationSource, "AD4-E613_AJO_B2B_Practice_Exam.html");
     assert.equal(question.verification, verification);
-    assert.ok(question.explanation.length > 30, question.id);
     const session = createQuizSession([question]);
     question.correctAnswers.forEach((answer) => setAnswer(session, answer));
     assert.ok(submitCurrentAnswer(session));

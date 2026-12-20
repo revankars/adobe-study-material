@@ -11,6 +11,7 @@ SOURCE = ROOT / "original-sources"
 GUIDE_SOURCE = "AJO-B2B-Business-Practitioner-Study-Guide.html"
 EXAM_SOURCE = "AJO-B2B-Practice-Exam.html"
 PDF_EXAM_SOURCE = "AJO-B2B-Practice-Test-from-PDF.html"
+EXPLAINED_EXAM_SOURCE = "AD4-E613_AJO_B2B_Practice_Exam.html"
 GUIDE_OUTPUT = "Complete_Study_Guide_AD0-E613.html"
 CERT_ID = "ad0-e613"
 CERT_NAME = "Adobe Journey Optimizer B2B Edition Business Practitioner Professional"
@@ -58,6 +59,10 @@ def normalize(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
+def question_key(text):
+    return re.sub(r"\W+", "", normalize(text)).casefold()
+
+
 def read_domains(soup):
     domains = []
     for heading in soup.select("main h2[id^='section-']"):
@@ -90,8 +95,9 @@ def main():
     guide_source = SOURCE / GUIDE_SOURCE
     exam_source = SOURCE / EXAM_SOURCE
     pdf_exam_source = SOURCE / PDF_EXAM_SOURCE
-    if not all(path.is_file() for path in (guide_source, exam_source, pdf_exam_source)):
-        raise FileNotFoundError("Copy the supplied study guide and both practice tests into original-sources/ first")
+    explained_exam_source = SOURCE / EXPLAINED_EXAM_SOURCE
+    if not all(path.is_file() for path in (guide_source, exam_source, pdf_exam_source, explained_exam_source)):
+        raise FileNotFoundError("Copy the supplied study guide and practice tests into original-sources/ first")
     certifications_path = ROOT / "data" / "certifications.json"
     certifications = json.loads(certifications_path.read_text(encoding="utf8"))
 
@@ -151,11 +157,24 @@ def main():
     pdf_questions = extract_array(pdf_script, "Q", template_strings=True)
     if len(pdf_questions) != 50:
         raise ValueError(f"Expected 50 PDF test questions, found {len(pdf_questions)}")
+    explained_soup = BeautifulSoup(explained_exam_source.read_text(encoding="utf8"), "html.parser")
+    qdata = explained_soup.find("script", id="qdata")
+    if qdata is None:
+        raise ValueError("The explained practice exam has no qdata script")
+    explained_questions = json.loads(qdata.string or qdata.get_text())
+    if len(explained_questions) != 50:
+        raise ValueError(f"Expected 50 explained practice questions, found {len(explained_questions)}")
+    pdf_questions_by_stem = {question_key(item[1]): item for item in pdf_questions}
+    explained_questions_by_stem = {question_key(item["q"]): item for item in explained_questions}
+    if len(pdf_questions_by_stem) != 50 or set(pdf_questions_by_stem) != set(explained_questions_by_stem):
+        raise ValueError("Explained practice questions do not match the existing 50-question set")
     explanations = load_explanations()
     for index, item in enumerate(pdf_questions, 1):
         if len(item) not in (4, 5):
             raise ValueError(f"PDF question {index} has an unexpected format")
-        domain_index, stem, options, answer_indices = item[:4]
+        domain_index, original_stem, _, _, *metadata = item
+        explained = explained_questions_by_stem[question_key(original_stem)]
+        stem, options, answer_indices, explanation = explained["q"], explained["o"], explained["a"], explained["e"]
         if not isinstance(domain_index, int) or not 0 <= domain_index < len(domains):
             raise ValueError(f"PDF question {index} refers to an unknown domain")
         if not stem.strip() or not 2 <= len(options) <= len(LETTERS) or any(not option.strip() for option in options):
@@ -164,6 +183,8 @@ def main():
             not isinstance(answer, int) or not 0 <= answer < len(options) for answer in answer_indices
         ):
             raise ValueError(f"PDF question {index} has an invalid answer key")
+        if not isinstance(explained["n"], int) or not normalize(explanation):
+            raise ValueError(f"PDF question {index} has an invalid source number or no explanation")
         question = {
             "id": f"ad0-e613-pdf-{index:03d}",
             "chapterId": domains[domain_index]["chapterId"],
@@ -174,12 +195,12 @@ def main():
             "question": stem,
             "options": [{"id": f"opt-{LETTERS[i]}", "text": text} for i, text in enumerate(options)],
             "correctAnswers": [f"opt-{LETTERS[i]}" for i in answer_indices],
+            "explanation": explanation,
             "incorrectExplanations": {},
-            "explanationSource": PDF_EXAM_SOURCE,
+            "explanationSource": EXPLAINED_EXAM_SOURCE,
         }
-        apply_explanation(question, explanations)
-        if len(item) == 5:
-            question["verification"] = item[4]
+        if metadata:
+            question["verification"] = metadata[0]
         questions.append(question)
         domain_counts[domain_index] += 1
 

@@ -1658,27 +1658,27 @@
       "topic": "Segmentation and Buying Group Creation",
       "difficulty": "professional",
       "type": "single",
-      "question": "A User is preparing to launch an account-based journey and wants entry to rely on a prebuilt, rules-based set of companies from an upstream data source, rather than recreating membership in a separately maintained named collection.\n\nWhich configuration meets this requirement?",
+      "question": "A user is preparing to launch an account-based journey and wants entry to rely on a prebuilt, rules-based set of companies from an upstream data source, rather than recreating membership in a separately maintained named collection.\n\nWhich configuration meets this requirement?",
       "options": [
         {
           "id": "opt-a",
-          "text": "A published static account list generated from the current qualified set."
+          "text": "An account audience created in Adobe Experience Platform."
         },
         {
           "id": "opt-b",
-          "text": "A manually maintained named-account list built for this initiative."
+          "text": "A published static account list generated from the current qualified set."
         },
         {
           "id": "opt-c",
-          "text": "An account audience created in Adobe Experience Platform."
+          "text": "A manually maintained named-account list built for this initiative."
         }
       ],
       "correctAnswers": [
-        "opt-c"
+        "opt-a"
       ],
-      "explanation": "An account audience is a rules-based population evaluated in Experience Platform. It can provide journey entry without manually maintaining a separate named roster.",
+      "explanation": "Account audiences are rules-based segments built in Adobe Experience Platform (the upstream source) and used in the Account audience node. Account lists are collections maintained in AJO B2B, which is what the requirement wants to avoid.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-002",
@@ -1691,23 +1691,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Build the role template with person attributes defining decision makers and offer interest defining influencers."
+          "text": "Build the role template with \"or\" logic for both person attributes and offer interest."
         },
         {
           "id": "opt-b",
-          "text": "Build the role using combined conditions from person attributes and offer-related criteria."
+          "text": "Build the role template with person attributes defining decision makers and offer interest defining influencers."
         },
         {
           "id": "opt-c",
-          "text": "Build the role template with \"or\" logic for both person attributes and offer interest."
+          "text": "Build the role using combined conditions from person attributes and offer-related criteria."
         }
       ],
       "correctAnswers": [
-        "opt-b"
+        "opt-c"
       ],
-      "explanation": "Role criteria can combine person attributes with relevant interest signals. This identifies evaluators using the broader persona and offer context rather than job title alone.",
+      "explanation": "Role assignment rules can combine several conditions (person attributes plus activity or interest criteria). Requiring both signals together identifies true technical evaluators. \"Or\" logic would be too loose, and splitting the signals across different roles does not identify one role precisely.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-003",
@@ -1720,23 +1720,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "A live published roles template that defines the buying group roles to associate with the solution interest."
+          "text": "An active buying group creation job linked to the account audience selected in Adobe Experience Platform."
         },
         {
           "id": "opt-b",
-          "text": "A draft account journey with at least one Send email action node configured for the target account audience."
+          "text": "A live published roles template that defines the buying group roles to associate with the solution interest."
         },
         {
           "id": "opt-c",
-          "text": "An active buying group creation job linked to the account audience selected in Adobe Experience Platform."
+          "text": "A draft account journey with at least one Send email action node configured for the target account audience."
         }
       ],
       "correctAnswers": [
-        "opt-a"
+        "opt-b"
       ],
-      "explanation": "A solution interest must be associated with a live roles template. Publishing the template first makes its buying-group roles available for the new offering.",
+      "explanation": "When you create a solution interest you must select a roles template, and only live (published) templates are available. The buying group creation job comes after the solution interest, and a journey is not a prerequisite.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-004",
@@ -1749,23 +1749,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Create a published static account list from the approved roster."
-        },
-        {
-          "id": "opt-b",
           "text": "Create a dynamic account audience from matching firmographic rules."
         },
         {
-          "id": "opt-c",
+          "id": "opt-b",
           "text": "Create a journey entry condition from matched company-name values."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create a published static account list from the approved roster."
         }
       ],
       "correctAnswers": [
-        "opt-a"
+        "opt-c"
       ],
-      "explanation": "A static account list captures the approved roster rather than automatically expanding as attributes change. Publishing it makes the predetermined group available for use.",
+      "explanation": "The roster is predetermined and must stay frozen, which is what a static account list is for. A published static list can be referenced in journeys (for example, to exclude or split those accounts). A dynamic audience would drift as data changes, and hard-coding company-name conditions is fragile and hard to maintain.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-005",
@@ -1792,9 +1792,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "A solution interest's roles-template association is not changed in place. A second published template and a new solution interest allow a different stakeholder design without disrupting existing groups.",
+      "explanation": "Each solution interest is paired with one roles template. A different stakeholder design means a second roles template, published (live) and attached to a new solution interest. Live templates cannot simply be edited without impact, and reusing the existing template would not give the expansion motion its own design.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-006",
@@ -1807,11 +1807,11 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "That each business unit can use its own framework when it is tied to a different solution interest."
+          "text": "That several frameworks can coexist, but only one can remain live at a time."
         },
         {
           "id": "opt-b",
-          "text": "That several frameworks can coexist, but only one can remain live at a time."
+          "text": "That each business unit can use its own framework when it is tied to a different solution interest."
         },
         {
           "id": "opt-c",
@@ -1821,9 +1821,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "The source describes the stages framework as shared across the deployment. Business units should agree on a common framework rather than assuming independent active frameworks for each unit.",
+      "explanation": "The \"framework\" is the buying group stages model. Adobe documents that only one stages model is supported, so it should be planned with Marketing and Sales before you publish it. All business units must share that one model.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-007",
@@ -1850,9 +1850,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Only a live roles template is eligible for association with a solution interest. Publishing the correctly configured draft makes it available downstream.",
+      "explanation": "The \"buyer-role logic\" is a roles template and the \"selling object\" is a solution interest. Only live (published) roles templates can be selected for a solution interest. Since the logic is correct, the template just needs to be published.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-008",
@@ -1865,27 +1865,27 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "An Account List."
-        },
-        {
-          "id": "opt-b",
           "text": "A Static List of contacts that includes the parent account field."
         },
         {
-          "id": "opt-c",
+          "id": "opt-b",
           "text": "A Smart List of contacts that includes the parent account field."
         },
         {
-          "id": "opt-d",
+          "id": "opt-c",
           "text": "An Account Audience."
+        },
+        {
+          "id": "opt-d",
+          "text": "An Account List."
         }
       ],
       "correctAnswers": [
-        "opt-d"
+        "opt-c"
       ],
-      "explanation": "Buying-group creation pairs an account audience, which identifies the target accounts, with a solution interest, which identifies the offering and associated role design.",
+      "explanation": "A buying group creation job is defined by a solution interest plus an account audience (from Experience Platform). The job finds people in those accounts and assigns them to roles from the roles template. Static and Smart Lists are Marketo Engage person-level objects, and account lists are used in journeys, not as the buying-group generation source.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-009",
@@ -1898,23 +1898,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Create one solution interest so both offerings can be paired with the same live role template."
-        },
-        {
-          "id": "opt-b",
           "text": "Create separate role templates so the same solution interest can be paired with either live role template as needed."
         },
         {
-          "id": "opt-c",
+          "id": "opt-b",
           "text": "Create separate solution interests so each offering can be paired with its own appropriate live role template."
+        },
+        {
+          "id": "opt-c",
+          "text": "Create one solution interest so both offerings can be paired with the same live role template."
         }
       ],
       "correctAnswers": [
-        "opt-c"
+        "opt-b"
       ],
-      "explanation": "Separate solution interests represent the two offerings and can each be associated with the relevant published roles template. This accommodates different buying committees.",
+      "explanation": "A solution interest represents one offering and is paired with one roles template. Two offerings with different stakeholder patterns therefore need two solution interests, each with its own live roles template. One solution interest cannot switch between templates.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-010",
@@ -1927,11 +1927,11 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Add a Split Paths node within the stage to route the buying group based on the triggering activity."
+          "text": "Create a parallel Buying Group model for each path and link them through a shared Solution Interest."
         },
         {
           "id": "opt-b",
-          "text": "Create a parallel Buying Group model for each path and link them through a shared Solution Interest."
+          "text": "Add a Split Paths node within the stage to route the buying group based on the triggering activity."
         },
         {
           "id": "opt-c",
@@ -1941,9 +1941,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Multiple transitions let a stage define distinct conditions and destination stages. Each qualifying activity can therefore lead to its configured next stage.",
+      "explanation": "The buying group stages model supports non-linear progression: for each stage you define transition rules (\"Allowed transit to\") that can point to several next stages. Only one stage model is supported, so parallel models are not possible, and Split Paths is a journey node, not part of a stage model.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-011",
@@ -1952,7 +1952,7 @@
       "topic": "Segmentation and Buying Group Creation",
       "difficulty": "professional",
       "type": "single",
-      "question": "A User creates an account audience for high-value healthcare companies. Several expected accounts meet the revenue and industry criteria, but they do not move into activation. Review shows that a required standard account attribute used in downstream processing is blank on those records.\n\nWhat should the User add before using this audience operationally?",
+      "question": "A user creates an account audience for high-value healthcare companies. Several expected accounts meet the revenue and industry criteria, but they do not move into activation. Review shows that a required standard account attribute used in downstream processing is blank on those records.\n\nWhat should the user add before using this audience operationally?",
       "options": [
         {
           "id": "opt-a",
@@ -1970,9 +1970,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Filtering for the required populated account field excludes records that cannot satisfy the downstream operational prerequisite, even when their other audience attributes match.",
+      "explanation": "Adding a rule that requires the standard field to be populated means the audience only contains accounts that can be activated and processed downstream. A static list would still include the incomplete records, and a wait step cannot fix missing data.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-012",
@@ -1985,23 +1985,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "The label is taken directly from the target company record in Adobe Real-Time CDP B2B Edition."
-        },
-        {
-          "id": "opt-b",
           "text": "The label is inherited from the live role template associated with the selected offering."
         },
         {
-          "id": "opt-c",
+          "id": "opt-b",
           "text": "The label is generated in a read-only format based on the selected offering and target company."
+        },
+        {
+          "id": "opt-c",
+          "text": "The label is taken directly from the target company record in Adobe Real-Time CDP B2B Edition."
         }
       ],
       "correctAnswers": [
-        "opt-c"
+        "opt-b"
       ],
-      "explanation": "The source describes buying-group names as generated from the account and solution interest. The read-only label is not a manually entered name in that creation workflow.",
+      "explanation": "Buying groups created by a buying group creation job are named automatically from the solution interest and the account. The name is system-generated and read-only, so it cannot be typed in.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-013",
@@ -2014,23 +2014,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Reuse the closest default role, adjust its weighting, and assign members manually when needed."
-        },
-        {
-          "id": "opt-b",
           "text": "Create a separate role outside the template and maintain assignments independently for each offering."
         },
         {
-          "id": "opt-c",
+          "id": "opt-b",
           "text": "Create a custom role, add it to the roles template, and define auto-assignment by job title."
+        },
+        {
+          "id": "opt-c",
+          "text": "Reuse the closest default role, adjust its weighting, and assign members manually when needed."
         }
       ],
       "correctAnswers": [
-        "opt-c"
+        "opt-b"
       ],
-      "explanation": "A custom role covers the missing responsibility, while the role template's matching criteria support automatic assignment. Reusing the template applies the role logic to associated offerings.",
+      "explanation": "Roles templates hold the buying-group roles and the rules that automatically assign people (for example, job title contains \"Security Operations\"). Adding a custom role to the template makes the setup reusable for every solution interest that uses that template, without manual work. Roles outside a template, or manual assignment, defeat the automation goal.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-014",
@@ -2043,23 +2043,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "A published static account list created from the leadership-provided roster."
-        },
-        {
-          "id": "opt-b",
           "text": "A dynamic account audience built from matching firmographic criteria."
         },
         {
-          "id": "opt-c",
+          "id": "opt-b",
           "text": "A rule-based account audience configured for industry and company-size criteria."
+        },
+        {
+          "id": "opt-c",
+          "text": "A published static account list created from the leadership-provided roster."
         }
       ],
       "correctAnswers": [
-        "opt-a"
+        "opt-c"
       ],
-      "explanation": "A static account list preserves the approved company roster instead of adding accounts that later match similar rules. Publish the list for use in the pilot.",
+      "explanation": "A static account list holds exactly the accounts you add to it and never grows on its own. Dynamic lists and rule-based audiences re-evaluate their criteria, so new look-alike companies would join. Because the roster is fixed and pre-approved, a published static account list is the only option that keeps the population exactly as approved.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-015",
@@ -2072,32 +2072,32 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "The dashboard filters and widgets match Sales reporting views."
-        },
-        {
-          "id": "opt-b",
-          "text": "The naming conventions match Sales' pipeline terminology."
-        },
-        {
-          "id": "opt-c",
           "text": "The completeness thresholds align with Marketing Operations scoring guidelines."
         },
         {
+          "id": "opt-b",
+          "text": "The account audience aligns with Sales' coverage model."
+        },
+        {
+          "id": "opt-c",
+          "text": "The dashboard filters and widgets match Sales reporting views."
+        },
+        {
           "id": "opt-d",
-          "text": "The roles template matches Sales' agreed-upon personas for the solution."
+          "text": "The naming conventions match Sales' pipeline terminology."
         },
         {
           "id": "opt-e",
-          "text": "The account audience aligns with Sales' coverage model."
+          "text": "The roles template matches Sales' agreed-upon personas for the solution."
         }
       ],
       "correctAnswers": [
-        "opt-d",
+        "opt-b",
         "opt-e"
       ],
-      "explanation": "The roles template determines which stakeholder personas are represented, and the account audience determines which companies are targeted. Both should match Sales' agreed model before creating groups.",
+      "explanation": "A creation job uses two inputs besides the solution interest: the account audience (which accounts get buying groups) and the roles template (who fills which role). Aligning both with Sales makes the output match Sales expectations. Dashboards and naming do not change what the job produces, and completeness thresholds are a Marketing Operations setting.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-016",
@@ -2114,19 +2114,19 @@
         },
         {
           "id": "opt-b",
-          "text": "Set a timeout on the Take an action node."
+          "text": "Set a timeout on the Add to account list action."
         },
         {
           "id": "opt-c",
-          "text": "Set a timeout on the Add to account list action."
+          "text": "Set a timeout on the Take an action node."
         }
       ],
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "A listener timeout defines how long the journey waits for the event. When the event does not occur in that period, the timeout path provides the requested fallback.",
+      "explanation": "A Listen for an event node can have a timeout. If the event does not happen within that time, the account takes the timeout path, which is the fallback route. Action nodes run immediately and have no timeout for waiting on activity.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-017",
@@ -2135,15 +2135,15 @@
       "topic": "Journey Construction",
       "difficulty": "professional",
       "type": "single",
-      "question": "A marketer has already published an account journey. The journey routes audiences through a split path that sends various different emails to different types of accounts. After launch, feedback comes back from the sales team: There should be branching logic that further isolates target account messaging. The practitioner now needs to determine the proper next step, taking into account the limitations of making structural changes to a journey that is already live.\n\nWhat should the practitioner do next?",
+      "question": "A marketer has already published an account journey. The journey routes audiences through a split path that sends various different emails to different types of accounts. After launch, feedback comes back from the sales team: there should be branching logic that further isolates target account messaging. The practitioner now needs to determine the proper next step, taking into account the limitations of making structural changes to a journey that is already live.\n\nWhat should the practitioner do next?",
       "options": [
         {
           "id": "opt-a",
-          "text": "Duplicate the live journey and make the required changes in the duplicate draft."
+          "text": "Edit the live journey and publish the updated branching logic immediately."
         },
         {
           "id": "opt-b",
-          "text": "Edit the live journey and publish the updated branching logic immediately."
+          "text": "Duplicate the live journey and make the required changes in the duplicate draft."
         },
         {
           "id": "opt-c",
@@ -2151,11 +2151,11 @@
         }
       ],
       "correctAnswers": [
-        "opt-a"
+        "opt-b"
       ],
-      "explanation": "The supplied key directs the author to duplicate the live journey and make structural changes in the draft. The new design can then be reviewed and published through its lifecycle.",
+      "explanation": "A live journey cannot be edited structurally. The available actions are Duplicate, Close to new entries and Abort. Duplicating creates an editable draft where the new branching can be built and then published.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-018",
@@ -2172,19 +2172,19 @@
         },
         {
           "id": "opt-b",
-          "text": "A Take an Action node with the account event."
+          "text": "A Listen for an event node with the person event."
         },
         {
           "id": "opt-c",
-          "text": "A Listen for an event node with the person event."
+          "text": "A Take an Action node with the account event."
         }
       ],
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "A Listen for an event node pauses the relevant path until the specified account event occurs or a configured timeout is reached.",
+      "explanation": "\"Has an interesting moment\" is an account event in a Listen for an event node. The node holds the journey until the event happens (with an optional timeout). Take an action nodes perform actions and do not listen.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-019",
@@ -2197,23 +2197,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Add a Take an Action node configured to route people by role type."
-        },
-        {
-          "id": "opt-b",
           "text": "Add a Wait node configured to group people by role type before continuing."
         },
         {
-          "id": "opt-c",
+          "id": "opt-b",
           "text": "Add a Split Paths node configured to branch by people."
+        },
+        {
+          "id": "opt-c",
+          "text": "Add a Take an Action node configured to route people by role type."
         }
       ],
       "correctAnswers": [
-        "opt-c"
+        "opt-b"
       ],
-      "explanation": "A people-level split routes individual members according to person conditions while remaining within the surrounding account journey context.",
+      "explanation": "Split paths by people routes each person by conditions such as buying-group role, and the people paths then merge back into the account context. Wait and Take an action nodes do not branch.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-020",
@@ -2226,7 +2226,7 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Add a Take an Action node."
+          "text": "Add another Split by Accounts node."
         },
         {
           "id": "opt-b",
@@ -2234,15 +2234,15 @@
         },
         {
           "id": "opt-c",
-          "text": "Add another Split by Accounts node."
+          "text": "Add a Take an Action node."
         }
       ],
       "correctAnswers": [
-        "opt-c"
+        "opt-a"
       ],
-      "explanation": "A downstream account-level split evaluates additional company conditions for the accounts reaching that branch. It does not substitute person-level criteria for account criteria.",
+      "explanation": "Split paths by accounts nodes can be nested to add more account-level branching inside an existing account path. Entry conditions only apply at the start of the journey, and Take an action does not branch.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-021",
@@ -2269,9 +2269,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "A listener configured for the completeness-score change and the relevant solution interest reacts to the change for that offering focus.",
+      "explanation": "Buying group events such as \"Change in buying group completeness score\" are account events in a Listen for an event node and are scoped to a solution interest (the offering). Without the solution interest the event is not tied to the right buying group.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-022",
@@ -2284,23 +2284,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Pause the journey and save the draft before deleting the split node."
-        },
-        {
-          "id": "opt-b",
           "text": "Delete the downstream nodes in each branch before deleting the split node."
         },
         {
-          "id": "opt-c",
+          "id": "opt-b",
           "text": "Disable the split conditions in each branch before deleting the split node."
+        },
+        {
+          "id": "opt-c",
+          "text": "Pause the journey and save the draft before deleting the split node."
         }
       ],
       "correctAnswers": [
-        "opt-b"
+        "opt-a"
       ],
-      "explanation": "The split cannot be removed while its branches still contain dependent downstream nodes. Remove those branch nodes first, then delete the split.",
+      "explanation": "This is a documented journey guardrail: to delete a Split path node, you must first delete all later nodes in each path.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-023",
@@ -2327,9 +2327,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Waiting from the end of the journey bases re-entry timing on completion, preventing the next entry from being scheduled relative to the original start while the account remains in progress.",
+      "explanation": "The re-entry setting \"Wait from end of journey\" starts the re-entry timer only after an account completes the journey, so an in-progress account can never restart it. The other options are workarounds that do not control re-entry per account.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-024",
@@ -2338,11 +2338,11 @@
       "topic": "Journey Construction",
       "difficulty": "professional",
       "type": "single",
-      "question": "An account audience includes the following criteria:\n– Industry equals \"Financial Services\".\n– Annual revenue exceeds $50 million.\n– Account has a matched buying group for the \"Cybersecurity Platform\" solution interest.\n\nUpon publishing the journey, accounts are entering as expected. Two weeks later, the company acquires a new batch of accounts with no duplicates. These new accounts meet all three audience criteria. However, the new accounts are not entering the journey.\n\nWhat is preventing the new accounts from entering the journey?",
+      "question": "An account audience includes the following criteria:\n- Industry equals \"Financial Services\".\n- Annual revenue exceeds $50 million.\n- Account has a matched buying group for the \"Cybersecurity Platform\" solution interest.\n\nUpon publishing the journey, accounts are entering as expected. Two weeks later, the company acquires a new batch of accounts with no duplicates. These new accounts meet all three audience criteria. However, the new accounts are not entering the journey.\n\nWhat is preventing the new accounts from entering the journey?",
       "options": [
         {
           "id": "opt-a",
-          "text": "The journey uses an Entry qualifier that limits each account to a single entry of the journey."
+          "text": "The account audience is configured with streaming segmentations not enabled for profile."
         },
         {
           "id": "opt-b",
@@ -2350,15 +2350,15 @@
         },
         {
           "id": "opt-c",
-          "text": "The account audience is configured with streaming segmentations not enabled for profile."
+          "text": "The journey uses an Entry qualifier that limits each account to a single entry of the journey."
         }
       ],
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "The stated schedule limits entry to its configured date and time. Meeting the audience conditions later does not by itself override that entry schedule.",
+      "explanation": "The new accounts have never been in the journey, so a single-entry rule would not block them. A schedule-based entry setting that only admitted accounts at a specific date and time explains why accounts that qualify later are left out. (This matches the practice exam's key.)",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-025",
@@ -2371,23 +2371,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Data management features such as score updates, field changes, task creation, approval steps, and account enrichment."
+          "text": "Qualification tools such as audience rules, profile filters, account criteria, segment definitions, and scoring thresholds."
         },
         {
           "id": "opt-b",
-          "text": "Orchestration nodes such as actions, event listeners, path splits, waits, and path merges."
+          "text": "Data management features such as score updates, field changes, task creation, approval steps, and account enrichment."
         },
         {
           "id": "opt-c",
-          "text": "Qualification tools such as audience rules, profile filters, account criteria, segment definitions, and scoring thresholds."
+          "text": "Orchestration nodes such as actions, event listeners, path splits, waits, and path merges."
         }
       ],
       "correctAnswers": [
-        "opt-b"
+        "opt-c"
       ],
-      "explanation": "Actions, event listeners, waits, splits and merges are the journey nodes that express the requested communication, response handling and subsequent path reunification.",
+      "explanation": "Each requirement maps to a journey node: send = Take an action, wait for responses = Listen for an event / Wait, branch = Split paths, reunite = Merge paths. These are the journey orchestration nodes.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-026",
@@ -2400,23 +2400,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "The Published on column."
+          "text": "The Last update column."
         },
         {
           "id": "opt-b",
-          "text": "The Journey status column."
+          "text": "The Published on column."
         },
         {
           "id": "opt-c",
-          "text": "The Last update column."
+          "text": "The Journey status column."
         }
       ],
       "correctAnswers": [
-        "opt-b"
+        "opt-c"
       ],
-      "explanation": "Journey status indicates where an item is in its lifecycle and therefore whether the relevant editing actions are available. Review it before attempting a change.",
+      "explanation": "Only journeys in Draft status can be edited. A live journey is read-only, and closed, aborted or finished journeys can only be duplicated. The Status column shows this, while the date columns do not show whether a journey can be edited.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-027",
@@ -2433,19 +2433,19 @@
         },
         {
           "id": "opt-b",
-          "text": "Split Paths by people nodes cannot be nested within an existing people-level split path."
+          "text": "Split Paths by people nodes cannot include more than two condition paths within a single node."
         },
         {
           "id": "opt-c",
-          "text": "Split Paths by people nodes cannot include more than two condition paths within a single node."
+          "text": "Split Paths by people nodes cannot be nested within an existing people-level split path."
         }
       ],
       "correctAnswers": [
-        "opt-b"
+        "opt-c"
       ],
-      "explanation": "The supplied guardrail disallows nesting a people-level split inside another people-level split. Restructure the person conditions instead of adding the nested split.",
+      "explanation": "Journey guardrails do not allow a Split paths by people node inside another people split. A people split must be merged back to the account level before you add another one. People splits can contain email and SMS actions and can have more than two paths.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-028",
@@ -2454,7 +2454,7 @@
       "topic": "Journey Construction",
       "difficulty": "professional",
       "type": "single",
-      "question": "A user is designing a long-running Adobe Journey Optimizer B2B Edition account journey for a curated set of strategic accounts. Requirements are:\n--Marketing must be able to manually add or remove accounts over time without republishing the journey.\n--The setup should avoid using the limited pool of Adobe Real-Time CDP account audiences.\n\nWhich configuration best meets these requirements?",
+      "question": "A user is designing a long-running Adobe Journey Optimizer B2B Edition account journey for a curated set of strategic accounts. Requirements are:\n- Marketing must be able to manually add or remove accounts over time without republishing the journey.\n- The setup should avoid using the limited pool of Adobe Real-Time CDP account audiences.\n\nWhich configuration best meets these requirements?",
       "options": [
         {
           "id": "opt-a",
@@ -2472,9 +2472,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "Account lists provide an alternative to consuming another Real-Time CDP account audience. The source identifies static or dynamic account lists for this use case; verify the chosen list's maintenance behavior before relying on manual changes.",
+      "explanation": "Account lists are managed inside AJO B2B. Accounts can be added or removed (static) or picked up by criteria (dynamic) while the journey is live, and they do not use up the limited number of Real-Time CDP account audiences. A person audience does not fit an account journey.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-029",
@@ -2487,23 +2487,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Stop new entries to the journey."
-        },
-        {
-          "id": "opt-b",
           "text": "Abort the journey."
         },
         {
-          "id": "opt-c",
+          "id": "opt-b",
           "text": "Pause the journey."
+        },
+        {
+          "id": "opt-c",
+          "text": "Stop new entries to the journey."
         }
       ],
       "correctAnswers": [
-        "opt-b"
+        "opt-a"
       ],
-      "explanation": "Aborting stops the journey rather than merely preventing new entry. The requirement explicitly includes stopping accounts already waiting or progressing through it.",
+      "explanation": "Aborting a live journey stops accounts already in the journey and blocks new entries, and it cannot be undone. \"Close to new entries\" only blocks new entries while accounts already inside keep progressing, and pausing is temporary.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-030",
@@ -2512,11 +2512,11 @@
       "topic": "Journey Construction",
       "difficulty": "professional",
       "type": "single",
-      "question": "A user at a company is creating an account journey in Adobe Journey Optimizer B2B Edition to re-engage dormant buying groups for Product A. The journey targets an account audience of mid-market accounts that have not engaged with marketing content in the past 90 days. The user designs the following journey flow:\n1. Account audience node — Selects the mid-market dormant accounts audience.\n2. Send email action — Delivers a re-engagement email featuring new Product A capabilities.\n\nThe user attempts to publish the journey but receives a validation error indicating that the journey cannot be published. The user confirms that all email content assets are authored and approved, the account audience is active in Adobe Experience Platform, and the solution interest and roles template are correctly configured.\n\nWhat would the user do to resolve the validation error and successfully publish the journey?",
+      "question": "A user at a company is creating an account journey in Adobe Journey Optimizer B2B Edition to re-engage dormant buying groups for Product A. The journey targets an account audience of mid-market accounts that have not engaged with marketing content in the past 90 days. The user designs the following journey flow:\n1. Account audience node: Selects the mid-market dormant accounts audience.\n2. Send email action: Delivers a re-engagement email featuring new Product A capabilities.\n\nThe user attempts to publish the journey but receives a validation error indicating that the journey cannot be published. The user confirms that all email content assets are authored and approved, the account audience is active in Adobe Experience Platform, and the solution interest and roles template are correctly configured.\n\nWhat would the user do to resolve the validation error and successfully publish the journey?",
       "options": [
         {
           "id": "opt-a",
-          "text": "Set a Listen for an event node and a Wait node set to 14 days."
+          "text": "Set a second Account audience node after the send email action node."
         },
         {
           "id": "opt-b",
@@ -2524,15 +2524,15 @@
         },
         {
           "id": "opt-c",
-          "text": "Set a second Account audience node after the send email action node."
+          "text": "Set a Listen for an event node and a Wait node set to 14 days."
         }
       ],
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "The supplied key identifies a missing journey end date as the publishing blocker. Setting it satisfies that scheduling prerequisite once the other stated requirements are met.",
+      "explanation": "In Journey settings, the End date is required to publish and can be at most three years after the start date. The flow itself (audience then send email) is valid, so the missing end date is the cause.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-031",
@@ -2545,7 +2545,7 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Use the generative authoring tool to recreate the design from a description of the agency-delivered assets."
+          "text": "Select an existing template and copy the agency-delivered content into the template structure."
         },
         {
           "id": "opt-b",
@@ -2553,15 +2553,15 @@
         },
         {
           "id": "opt-c",
-          "text": "Select an existing template and copy the agency-delivered content into the template structure."
+          "text": "Use the generative authoring tool to recreate the design from a description of the agency-delivered assets."
         }
       ],
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "Importing the delivered assets starts with the existing email build instead of rebuilding its layout. The designer can then be used for the required edits and review.",
+      "explanation": "The email designer can import HTML (for example a .zip with the HTML and images). This keeps the agency's build as-is and still allows light edits. Copying into a template or regenerating with AI means rebuilding the layout.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-032",
@@ -2574,23 +2574,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Create two separate email assets and use audience targeting so each recipient sees the correct hero section."
+          "text": "Insert account-based personalization tokens in the hero section and rely on fallback text for non-manufacturing recipients."
         },
         {
           "id": "opt-b",
-          "text": "Enable conditional content on the component and define rule-based variants for the different recipient conditions."
+          "text": "Create two separate email assets and use audience targeting so each recipient sees the correct hero section."
         },
         {
           "id": "opt-c",
-          "text": "Insert account-based personalization tokens in the hero section and rely on fallback text for non-manufacturing recipients."
+          "text": "Enable conditional content on the component and define rule-based variants for the different recipient conditions."
         }
       ],
       "correctAnswers": [
-        "opt-b"
+        "opt-c"
       ],
-      "explanation": "Conditional content defines alternative versions of a component and rules for selecting them. The manufacturing-account condition selects one hero, with a default for other recipients.",
+      "explanation": "Conditional content (dynamic content) lets one component show different variants based on rules such as account industry = Manufacturing, with a default for everyone else. It works in a single email. Tokens only swap text, and two separate emails add unnecessary overhead.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-033",
@@ -2603,11 +2603,11 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Use the personalization editor to verify the output in each field before the required email fields are defined."
+          "text": "Use Litmus rendering tests to verify the output across devices after the email is approved for delivery."
         },
         {
           "id": "opt-b",
-          "text": "Use Litmus rendering tests to verify the output across devices after the email is approved for delivery."
+          "text": "Use the personalization editor to verify the output in each field before the required email fields are defined."
         },
         {
           "id": "opt-c",
@@ -2617,9 +2617,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Simulate content renders the email against a selected profile so the author can inspect personalization and message output after completing required fields.",
+      "explanation": "Simulate content previews the subject line, body and personalized fields using a selected profile. It works once the required email fields (subject, sender and so on) are filled in. Rendering tests check device display, and the personalization editor is not a preview tool.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-034",
@@ -2636,19 +2636,19 @@
         },
         {
           "id": "opt-b",
-          "text": "Wait for a mobile engagement signal."
+          "text": "Route the audience through a people split."
         },
         {
           "id": "opt-c",
-          "text": "Route the audience through a people split."
+          "text": "Wait for a mobile engagement signal."
         }
       ],
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "An SMS is delivered to individual people, even when the trigger concerns an account or buying group. A people-level action targets the selected members.",
+      "explanation": "Send SMS is a people-level action (a Take an action node in a people context). Once targeting is set, the message is sent with that action. A split only routes people, and waiting for a signal sends nothing.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-035",
@@ -2661,23 +2661,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "A Take an action node targeted to People."
-        },
-        {
-          "id": "opt-b",
           "text": "A Listen for an event node configured for SMS activity."
         },
         {
-          "id": "opt-c",
+          "id": "opt-b",
           "text": "A Split by People node configured for recipient selection."
+        },
+        {
+          "id": "opt-c",
+          "text": "A Take an action node targeted to People."
         }
       ],
       "correctAnswers": [
-        "opt-a"
+        "opt-c"
       ],
-      "explanation": "A Take an action node targeted to People applies the communication to individual recipients rather than treating the account as the delivery endpoint.",
+      "explanation": "Messages such as SMS and email are sent by a Take an action node with People as the target. A Listen node waits for activity and a people split routes recipients, but neither one sends the message.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-036",
@@ -2704,9 +2704,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "The supplied key favors experiences built on compatible Journey Optimizer B2B Edition or Marketo Engage templates because they retain broader editing support after transfer.",
+      "explanation": "GenStudio experiences built from a Journey Optimizer B2B or Marketo Engage template keep their structure when imported, so they remain fully editable in the AJO B2B email designer. Experiences built on other layouts may come across with limited editing.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-037",
@@ -2719,23 +2719,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Click on the Engagement Dashboard and Engagement by Buying Group."
-        },
-        {
-          "id": "opt-b",
           "text": "Click the relevant cell in the Contact coverage section of the Intelligent Dashboard."
         },
         {
-          "id": "opt-c",
+          "id": "opt-b",
           "text": "Click the Buying Group Overview to see which roles are missing."
+        },
+        {
+          "id": "opt-c",
+          "text": "Click on the Engagement Dashboard and Engagement by Buying Group."
         }
       ],
       "correctAnswers": [
-        "opt-b"
+        "opt-a"
       ],
-      "explanation": "The Contact coverage intersection combines role and solution interest. Selecting its cell reveals the people underlying that coverage measure.",
+      "explanation": "The Intelligent Dashboard's Contact coverage view is a grid of roles by solution interest. Clicking a cell shows the individual people in that role and offering. The other dashboards show aggregates, not the people in one cell.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-038",
@@ -2752,19 +2752,19 @@
         },
         {
           "id": "opt-b",
-          "text": "Use the Intelligent Dashboard and review Contact coverage by role."
+          "text": "Use the Role Insights Dashboard and review Role acquisition over time."
         },
         {
           "id": "opt-c",
-          "text": "Use the Role Insights Dashboard and review Role acquisition over time."
+          "text": "Use the Intelligent Dashboard and review Contact coverage by role."
         }
       ],
       "correctAnswers": [
-        "opt-c"
+        "opt-b"
       ],
-      "explanation": "Role acquisition over time in Role Insights shows the addition of buying-group members by role over a period. Compare that trend with campaign timing without assuming causation.",
+      "explanation": "Role acquisition over time shows new members added to each role over time, so it can be compared with marketing activity. Completeness by stage and coverage by role are point-in-time snapshots.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-039",
@@ -2791,9 +2791,9 @@
       "correctAnswers": [
         "opt-b"
       ],
-      "explanation": "The supplied key describes node totals as updating after an account completes the node. The study guide conflicts with that interpretation, so verify the current journey-map reporting behavior before relying on it.",
+      "explanation": "Node totals on the journey map count accounts that have completed (exited) the node, not accounts that have just entered. For example, an account waiting on a Wait node is counted only after the wait ends, which explains timing differences.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source.",
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html",
       "verification": "This is the answer shown in your PDF. It appears to conflict with Section 4 of the study guide I wrote, which said the map shows live counts for live journeys. Check Adobe's journey map documentation before relying on either."
     },
     {
@@ -2821,9 +2821,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "A listener's event, conditions and timeout determine whether accounts advance from that specific step. Inspecting those settings first isolates a local configuration issue.",
+      "explanation": "The question asks about the step's own setup, so start with the node properties: the event chosen, its constraints and the timeout or fallback path. Audience and reporting checks come later.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-041",
@@ -2836,11 +2836,11 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Rely on the total response volume, which is reported as an unweighted count of tracked interactions."
+          "text": "Rely on the most recent activity date, which is reported as the primary indicator of comparative activity."
         },
         {
           "id": "opt-b",
-          "text": "Rely on the most recent activity date, which is reported as the primary indicator of comparative activity."
+          "text": "Rely on the total response volume, which is reported as an unweighted count of tracked interactions."
         },
         {
           "id": "opt-c",
@@ -2850,9 +2850,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "The buying-group engagement score is normalized to a 0–100 scale, allowing a consistent comparison of weighted recorded engagement across groups.",
+      "explanation": "Buying-group scores (completeness and engagement) are normalized to a 0-100 scale, so buying groups with very different activity levels can be compared. Raw counts and last-activity dates are not normalized.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-042",
@@ -2865,7 +2865,7 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Review the totals for each outcome from that decision point to see how many companies met each condition."
+          "text": "Review the account audience definition used at entry to see which companies were allowed into the journey."
         },
         {
           "id": "opt-b",
@@ -2873,15 +2873,15 @@
         },
         {
           "id": "opt-c",
-          "text": "Review the account audience definition used at entry to see which companies were allowed into the journey."
+          "text": "Review the totals for each outcome from that decision point to see how many companies met each condition."
         }
       ],
       "correctAnswers": [
-        "opt-a"
+        "opt-c"
       ],
-      "explanation": "Outcome totals show how many accounts were routed by each condition. Comparing them identifies whether the decision node, rather than a later step, explains the drop in volume.",
+      "explanation": "The per-path totals on the split node show directly how many accounts matched each condition. That shows whether the split logic is limiting the flow. Entry audiences and later nodes are outside or after the decision point being checked.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-043",
@@ -2894,23 +2894,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Open the Buying Groups Overview Dashboard and select Drill Through from the distribution visualization."
+          "text": "Open the Buying Group Dashboard and export the role-coverage data for offline analysis."
         },
         {
           "id": "opt-b",
-          "text": "Open the Intelligent Dashboard and review the surging-account summary for the segment."
+          "text": "Open the Buying Groups Overview Dashboard and select Drill Through from the distribution visualization."
         },
         {
           "id": "opt-c",
-          "text": "Open the Buying Group Dashboard and export the role-coverage data for offline analysis."
+          "text": "Open the Intelligent Dashboard and review the surging-account summary for the segment."
         }
       ],
       "correctAnswers": [
-        "opt-a"
+        "opt-b"
       ],
-      "explanation": "The Buying Groups Overview includes the distribution by solution interest. Drill Through opens the underlying records behind a selected visualization.",
+      "explanation": "The Buying Groups overview dashboard shows the distribution by solution interest, and the chart's ... menu has Drill through to see the records behind it. The other options do not show distribution by offering or give record-level drill-through.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-044",
@@ -2923,11 +2923,11 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Verify that the event definition and required condition fields were enabled through administrative setup."
+          "text": "Verify that the incoming records contain values for the fields referenced by the node conditions."
         },
         {
           "id": "opt-b",
-          "text": "Verify that the incoming records contain values for the fields referenced by the node conditions."
+          "text": "Verify that the event definition and required condition fields were enabled through administrative setup."
         },
         {
           "id": "opt-c",
@@ -2935,11 +2935,11 @@
         }
       ],
       "correctAnswers": [
-        "opt-a"
+        "opt-b"
       ],
-      "explanation": "A journey listener cannot use a source signal until its event definition and needed condition fields are enabled in the administrative configuration. Confirm that availability before debugging individual node rules.",
+      "explanation": "Experience Platform events must first be configured by an admin (Administration > Configurations > XDM Classes, Events tab), including which fields can be used as constraints. If that is not done, the event cannot work in journeys. Checking this comes before checking data or node conditions.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-045",
@@ -2952,23 +2952,23 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Manage Messages Presets"
-        },
-        {
-          "id": "opt-b",
           "text": "View Messages Presets"
         },
         {
-          "id": "opt-c",
+          "id": "opt-b",
           "text": "Manage Messages General settings"
+        },
+        {
+          "id": "opt-c",
+          "text": "Manage Messages Presets"
         }
       ],
       "correctAnswers": [
-        "opt-a"
+        "opt-c"
       ],
-      "explanation": "The supplied key identifies Manage Messages Presets as the permission for creating and maintaining these channel configurations. Check the current permission mapping in the environment.",
+      "explanation": "In Journey Optimizer, \"Manage messages presets\" is the permission to create, edit and delete channel configurations. \"View\" is read-only and \"General settings\" covers other settings. Note: the current B2B web channel page lists \"Manage B2B Channels Configurations\", which is not one of these options, so Manage Messages Presets is the best answer here.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-046",
@@ -2995,9 +2995,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "Engagement score weighting configuration manages the models and their lifecycle. Updating the active weighting changes how configured activity values contribute to the score.",
+      "explanation": "Engagement score weighting models are managed under Administration > Configurations > Engagement score weighting, with active, draft and archived versions. The stages model is under Accounts > Buying Groups > Stages, and creating buying groups is a separate task.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-047",
@@ -3024,9 +3024,9 @@
       "correctAnswers": [
         "opt-a"
       ],
-      "explanation": "The source identifies Marketo Engage as the connected product with which shared communication limits can be used. Shared rules help coordinate frequency across the integration.",
+      "explanation": "Shared communication limits let AJO B2B and a connected Marketo Engage instance use one global communication-limit rule set, so people are not over-contacted across both tools.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-048",
@@ -3039,27 +3039,27 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "The email opt-In Field."
+          "text": "The email opt-in field."
         },
         {
           "id": "opt-b",
-          "text": "The email unsubscribed field set to False."
-        },
-        {
-          "id": "opt-c",
           "text": "The email address field."
         },
         {
+          "id": "opt-c",
+          "text": "The email opt-out field."
+        },
+        {
           "id": "opt-d",
-          "text": "The email opt-out Field."
+          "text": "The email unsubscribed field set to False."
         }
       ],
       "correctAnswers": [
-        "opt-c"
+        "opt-b"
       ],
-      "explanation": "Email delivery requires a mapped and populated person email address. Without that field the system lacks the recipient address needed for email functionality.",
+      "explanation": "Email delivery needs the person's email address field to be mapped and filled in. Opt-in and unsubscribe fields affect eligibility, but without an address there is nothing to send to.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-049",
@@ -3072,7 +3072,7 @@
       "options": [
         {
           "id": "opt-a",
-          "text": "Adobe Experience Platform"
+          "text": "Adobe Journey Optimizer B2B Edition"
         },
         {
           "id": "opt-b",
@@ -3080,15 +3080,15 @@
         },
         {
           "id": "opt-c",
-          "text": "Adobe Journey Optimizer B2B Edition"
+          "text": "Adobe Experience Platform"
         }
       ],
       "correctAnswers": [
-        "opt-a"
+        "opt-c"
       ],
-      "explanation": "Experience Platform provides the unified B2B account and person data used by the journey application. Journey orchestration consumes that data rather than replacing Platform as the underlying source.",
+      "explanation": "Experience Platform is the main data store for accounts, people and opportunities. AJO B2B owns journeys, buying groups and roles, and syncs data from Experience Platform.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     },
     {
       "id": "ad0-e613-pdf-050",
@@ -3115,9 +3115,9 @@
       "correctAnswers": [
         "opt-c"
       ],
-      "explanation": "The Events tab within XDM Classes is where administrators enable the event fields made available to AJO B2B. Configure those fields before using them in event conditions.",
+      "explanation": "In AJO B2B, go to Administration > Configurations > XDM Classes, open the Events tab, add an event definition and choose which fields can be used. Schemas and Sources are Experience Platform data setup, not AJO B2B event field selection.",
       "incorrectExplanations": {},
-      "explanationSource": "Portal-authored rationale based on study material; answer key retained from source."
+      "explanationSource": "AD4-E613_AJO_B2B_Practice_Exam.html"
     }
   ]
 }
